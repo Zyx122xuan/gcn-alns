@@ -12,3 +12,11 @@ paper/
 /data/real/*usage_moments.npz
 /results/real_v1/p5/resume/
 /data/real/real_v1_links/
+/results/real_v1/p6/diagnosis/resume/
+/data/real/teacher_v1/
+/results/real_v1/logs/
+/results/real_v1/validation/
+/results/real_v1/test/
+/results/real_v1/*lock
+/results/real_v1/resource_controls/
+/data/real/paired_controls/

@@ -252,7 +252,8 @@ def run_experiment(instances_dir, out_dir, cfg: Config,
                    verbose: bool = True,
                    protocol_path: str | Path | None = None,
                    split: str | None = None,
-                   instance_scales: list[str] | None = None) -> list[dict]:
+                   instance_scales: list[str] | None = None,
+                   instance_ids: list[str] | None = None) -> list[dict]:
     """Run ``algorithms`` over all instances; write raw JSON + summary CSVs.
 
     ``instances_dir`` may be a single directory or a list of directories.
@@ -292,6 +293,13 @@ def run_experiment(instances_dir, out_dir, cfg: Config,
         if not entries:
             raise ValueError("No instances in the requested scales")
     evaluation_split = split or "development"
+    if instance_ids is not None:
+        # Preserve the full protocol identity and all model checks for a
+        # predeclared subset, e.g. the three large timing probes.
+        requested = set(instance_ids)
+        entries = [r for r in entries if r["iid"] in requested]
+        if not requested or len(requested) != len(instance_ids) or len(entries) != len(requested):
+            raise ValueError("Missing, duplicated or out-of-split instance IDs")
 
     model_path = str(Path(model_path or cfg.get("gcn.model_path", "results/gcn_model.pt")).resolve())
     if protocol and split == "test" and "GCN-ALNS" in algorithms:

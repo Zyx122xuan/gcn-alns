@@ -1,0 +1,27 @@
+{
+  "selected": "a2_on",
+  "feasible": {
+    "alns": 176,
+    "a2_off": 157,
+    "a2_on": 162
+  },
+  "n": 270,
+  "seconds": 1553.9167611598969,
+  "workers": 14,
+  "times": {
+    "a2_off_training": 23.530725240707397,
+    "a2_on_training": 24.240644931793213,
+    "alns_validation": 424.71001744270325,
+    "a2_off_validation": 401.2643573284149,
+    "a2_on_validation": 366.56604194641113
+  },
+  "protocol_sha256": "b6aeff2b26c3921096fa1429e69196c84b373dfd0da5750856fe6e2f6c8a203d",
+  "model_sha256": "3cd03054405174b898547dd99e45b2d081f73951aea6c928c59ed6a2ac9086de",
+  "code_sha256": "4d0e485114281fbf2e62e78d11664ec6f06bfff590052ec174f7e861e5453fc5",
+  "teacher_sha256": "ae25b3dc50bcf1ab6b7cbfba0f72be2d0539c2bfb80240d4845b96aa4b073c6f",
+  "validation_hashes": {
+    "alns": "5cbf263d40d65c3e35af495594de8d6605a22786f5bd783376a6aac805a4d951",
+    "a2_off": "3308f801d3c977f3be3af94b476a063864c365e24cfcf610c409d13b45430690",
+    "a2_on": "eb83c7902dd471f6be665fd48d76e9ee856ff41e582199db8d3d05ebca0dff92"
+  }
+}

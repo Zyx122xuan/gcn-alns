@@ -45,6 +45,25 @@ def active_backup_ratio(instance: Instance, solution: Solution) -> float:
     return n_active / len(tasks)
 
 
+def fault_metrics(res):
+    fields = {"n_faults_by_kind": {k:len(v) for k,v in res.by_kind.items()}}
+    for kind, values in res.by_kind.items():
+        fields[f"r_max_{kind}"] = max(values) if values else None
+        fields[f"avg_r_{kind}"] = sum(values)/len(values) if values else None
+    return fields
+
+
+def mean_queue_wait(instance, solution, sched, factory):
+    """Time spent ready for processing but waiting on a serialized node."""
+    waits = []
+    wf = instance.workflow
+    for (i,k),start in sched.start.items():
+        ready = max((min(sched.finish[p,q]+factory.comm_delay(q,k,wf.data.get((p,i),0.0))
+                         for q in solution.replicas(p)) for p in wf.predecessors(i)), default=0.0)
+        waits.append(max(0.0,start-ready))
+    return sum(waits)/len(waits) if waits else None
+
+
 def evaluate(instance: Instance, solution: Solution, cfg: Config,
              algorithm: str, factory=None, scheduler=None, rep: int = 0,
              ) -> dict:
@@ -104,4 +123,6 @@ def evaluate(instance: Instance, solution: Solution, cfg: Config,
         "convergence_iter": conv,
         "first_feasible_iter": first_feas,
         "prune_ratio": prune,
+        "avg_queue_wait": mean_queue_wait(instance,solution,sched,factory),
+        **fault_metrics(res),
     }
