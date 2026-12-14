@@ -10,3 +10,5 @@ paper/
 /data/raw/
 /data/real/*machine_windows.*
 /data/real/*usage_moments.npz
+/results/real_v1/p5/resume/
+/data/real/real_v1_links/

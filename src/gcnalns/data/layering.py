@@ -41,7 +41,8 @@ def _domain(machine, layer, groups, source):
 
 
 def build_nodes(machines: list[dict], cfg: Config, *, capacity_mode: str | None = None,
-                fd_source: str | None = None, cap_ref: float | None = None) -> dict[int, Node]:
+                fd_source: str | None = None, cap_ref: float | dict | None = None,
+                bounds=None) -> dict[int, Node]:
     """Map a snapshot. Hybrid's reference is supplied externally, never fit on the sample."""
     lay = cfg["layering"]
     mode = lay.get("capacity_mode", "synthetic") if capacity_mode is None else capacity_mode
@@ -66,10 +67,15 @@ def build_nodes(machines: list[dict], cfg: Config, *, capacity_mode: str | None 
     else:
         cap_k = cap_w["cpu"] * (1 - cpu_util) + cap_w["mem"] * (1 - mem_util)
     if mode == "hybrid":
-        if cap_ref is None or not np.isfinite(cap_ref) or cap_ref <= 0:
+        refs = cap_ref if isinstance(cap_ref, dict) else dict.fromkeys(lay["layers"], cap_ref)
+        if any(refs.get(k) is None or not np.isfinite(refs[k]) or refs[k] <= 0 for k in lay["layers"]):
             raise ValueError("Hybrid mapping requires a fixed positive cap_ref")
         mapping = cfg["real_v1"]["mapping"]
-        multiplier = np.clip(cap_k / cap_ref, *mapping["hybrid_multiplier_bounds"])
+        if bounds is None:
+            bounds = (cfg.get("real_v1.protocol.bounds")[0] if isinstance(cap_ref, dict)
+                      else mapping["hybrid_multiplier_bounds"])
+        if not 0 < bounds[0] < bounds[1]:
+            raise ValueError("Invalid multiplier bounds")
     load_k = 0.5 * cpu_util + 0.5 * mem_util
     var_k = 0.5 * cpu_var + 0.5 * mem_var
     var_norm = _minmax(var_k)
@@ -105,6 +111,8 @@ def build_nodes(machines: list[dict], cfg: Config, *, capacity_mode: str | None 
     groups = cfg["fault_domain"]["groups"]
 
     nodes: dict[int, Node] = {}
+    if mode == "hybrid":
+        multiplier = np.clip(cap_k / [refs[layer_of[i]] for i in range(n)], *bounds)
     for idx, m in enumerate(machines):
         layer = layer_of[idx]
         if mode == "hybrid":

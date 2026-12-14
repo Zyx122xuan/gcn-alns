@@ -61,6 +61,10 @@ def domain_index_map(cfg: Config) -> dict[str, int]:
 
     Indices are consistent across instances so the embedding table is shared.
     """
+    vocab = cfg.get("fault_domain.vocabulary")
+    if vocab is not None:
+        # Frozen training labels only. Zero is reserved for unseen domains.
+        return {label: i for i, label in enumerate(vocab, start=1)}
     groups = cfg["fault_domain"]["groups"]
     mapping: dict[str, int] = {}
     offset = 0
@@ -73,6 +77,9 @@ def domain_index_map(cfg: Config) -> dict[str, int]:
 
 
 def num_domains(cfg: Config) -> int:
+    vocab = cfg.get("fault_domain.vocabulary")
+    if vocab is not None:
+        return len(vocab) + 1
     groups = cfg["fault_domain"]["groups"]
     return int(sum(int(groups[l]) for l in LAYERS))
 

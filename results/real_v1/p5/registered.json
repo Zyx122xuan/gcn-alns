@@ -1,0 +1,240 @@
+{
+  "plan": {
+    "seed": 52026,
+    "sampling": "cluster",
+    "cluster_cap": 5,
+    "bounds": [
+      [
+        0.6,
+        1.4
+      ],
+      [
+        0.5,
+        1.5
+      ]
+    ],
+    "clip_target": 0.1,
+    "windows": {
+      "train": 6,
+      "val": 3,
+      "test": 3
+    },
+    "files": {
+      "train": [
+        "CyberShake_30.xml",
+        "Epigenomics_24.xml",
+        "Sipht_30.xml"
+      ],
+      "val": [
+        "Montage_25.xml",
+        "Inspiral_30.xml"
+      ],
+      "small": [
+        "Montage_50.xml",
+        "CyberShake_50.xml",
+        "Epigenomics_46.xml",
+        "Inspiral_50.xml",
+        "Sipht_60.xml"
+      ],
+      "medium": [
+        "Montage_100.xml",
+        "CyberShake_100.xml",
+        "Epigenomics_100.xml",
+        "Inspiral_100.xml",
+        "Sipht_100.xml"
+      ],
+      "large": [
+        "Montage_1000.xml",
+        "CyberShake_1000.xml",
+        "Epigenomics_997.xml",
+        "Inspiral_1000.xml",
+        "Sipht_1000.xml"
+      ]
+    },
+    "test_reps": {
+      "medium": {
+        "small": 3,
+        "medium": 2,
+        "large": 1
+      },
+      "low": {
+        "small": 1,
+        "medium": 1
+      },
+      "high": {
+        "small": 1,
+        "medium": 1
+      }
+    },
+    "calibration": {
+      "iterations": 200,
+      "workers": 14,
+      "threshold": 0.1,
+      "targets": {
+        "tight": [
+          0.1,
+          0.4
+        ],
+        "medium": [
+          0.4,
+          0.7
+        ],
+        "loose": [
+          0.7,
+          0.95
+        ]
+      },
+      "grid": [
+        [
+          1.1,
+          0.03
+        ],
+        [
+          1.15,
+          0.05
+        ],
+        [
+          1.2,
+          0.08
+        ],
+        [
+          1.3,
+          0.1
+        ],
+        [
+          1.4,
+          0.15
+        ],
+        [
+          1.5,
+          0.2
+        ],
+        [
+          1.6,
+          0.25
+        ],
+        [
+          1.75,
+          0.35
+        ],
+        [
+          1.9,
+          0.45
+        ],
+        [
+          2.0,
+          0.6
+        ],
+        [
+          2.25,
+          0.8
+        ],
+        [
+          2.5,
+          1.0
+        ],
+        [
+          3.0,
+          1.5
+        ],
+        [
+          3.5,
+          2.0
+        ]
+      ]
+    }
+  },
+  "plan_sha256": "35cc2635e1d2be54f07383248f1357e4bbe56a18cc9d78c98d5ac3301e8ba92f",
+  "windows": {
+    "train": {
+      "low": [
+        0,
+        10,
+        21,
+        26,
+        66,
+        90
+      ],
+      "medium": [
+        7,
+        15,
+        33,
+        49,
+        63,
+        72
+      ],
+      "high": [
+        6,
+        54,
+        78,
+        84,
+        102,
+        107
+      ]
+    },
+    "val": {
+      "low": [
+        112,
+        117,
+        136
+      ],
+      "medium": [
+        87,
+        111,
+        131
+      ],
+      "high": [
+        126,
+        150,
+        156
+      ]
+    },
+    "test": {
+      "low": [
+        141,
+        164,
+        170
+      ],
+      "medium": [
+        147,
+        171,
+        184
+      ],
+      "high": [
+        175,
+        186,
+        191
+      ]
+    }
+  },
+  "original": {
+    "tight": {
+      "alpha": 1.15,
+      "beta": 0.05
+    },
+    "medium": {
+      "alpha": 1.3,
+      "beta": 0.1
+    },
+    "loose": {
+      "alpha": 1.5,
+      "beta": 0.2
+    },
+    "tight2": {
+      "alpha": 1.15,
+      "beta": 0.1
+    },
+    "tight3": {
+      "alpha": 1.15,
+      "beta": 0.15
+    }
+  },
+  "recovery": {
+    "delta_detect": 1.0,
+    "delta_replan": 0.5,
+    "delta_switch": 0.5,
+    "delta_sync": 0.5,
+    "delta_link_rec": 2.0
+  },
+  "config_sha256": "1789baaafe425765bf20bdbe9546ebe4527943efbebd98c5cf93e9e36e2943f0"
+}

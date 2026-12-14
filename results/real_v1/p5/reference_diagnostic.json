@@ -1,0 +1,16 @@
+{
+  "scope": "Post-freeze resource comparison only",
+  "all_hours": 682846,
+  "all_median": 0.35516666666666663,
+  "train_median": 0.3463394241417498,
+  "all_by_layer": {
+    "cloud": 0.4290807799442896,
+    "edge": 0.3631564245810055,
+    "device": 0.3154044638272047
+  },
+  "counts": {
+    "cloud": 126397,
+    "edge": 335443,
+    "device": 221006
+  }
+}

@@ -33,4 +33,6 @@ def generate_sla(instance: Instance, cfg: Config, scenario: str = "medium") -> t
     sc = cfg["sla"]["scenarios"][scenario]
     deadline = sc["alpha"] * t_ref
     recovery_window = sc["beta"] * t_ref
+    if cfg.get("sla.r_floor") is not None:
+        recovery_window = max(float(cfg.get("sla.r_floor")), recovery_window)
     return t_ref, deadline, recovery_window

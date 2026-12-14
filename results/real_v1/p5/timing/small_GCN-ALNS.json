@@ -1,0 +1,15 @@
+{
+  "scale": "small",
+  "algorithm": "GCN-ALNS",
+  "iterations": 100,
+  "workers": 6,
+  "schedule_s": 1.1258940999978222,
+  "internal_verify_s": [],
+  "final_verify_s": 0.13873979999334551,
+  "gcn_s": 0.2863107000011951,
+  "seed": 82026,
+  "window": 5,
+  "file": "Inspiral_50.xml",
+  "sha256": "af01a203c49ceefbb0820ceb514496d6034b91b1f3943f8f14b1bc149fd68ab7",
+  "checkpoint_proxy": "6a4cf00246dd5de6d5ec034a4a245aee2cbe534a03cc3556b37930da696cf093"
+}

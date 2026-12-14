@@ -46,9 +46,9 @@ def build_workflow(raw: dict, cfg: Config) -> Workflow:
 
 def build_instance(raw_workflow: dict, machines: list[dict], cfg: Config,
                    iid: str, scenario: str = "medium",
-                   meta: dict | None = None) -> Instance:
+                   meta: dict | None = None, *, node_options: dict | None = None) -> Instance:
     wf = build_workflow(raw_workflow, cfg)
-    nodes = build_nodes(machines, cfg)
+    nodes = build_nodes(machines, cfg, **(node_options or {}))
     materialize = len(nodes) <= 60
     continuum, factory = build_continuum(nodes, cfg, materialize=materialize)
     inst = Instance(iid=iid, workflow=wf, continuum=continuum,
@@ -135,8 +135,15 @@ def load_instance(path: str | Path, cfg: Config | None = None) -> Instance:
 def generate_instances(cfg: Config, out: str | Path, *, scale: str = "small",
                        n: int = 20, load: str = "medium", seed: int | None = None,
                        scenarios: list[str] | None = None, iid_prefix: str = "",
-                       overwrite: bool = True) -> list[Path]:
+                       overwrite: bool = True, wf_source="synthetic", dax_dir=None,
+                       res_source="synthetic", alibaba_cache=None, fd_source=None,
+                       sampling=None, cluster_cap=None, capacity_mode=None) -> list[Path]:
     """Generate a batch; protocol preparation uses a separate seed/ID namespace."""
+    if wf_source != "synthetic" or res_source != "synthetic":
+        from .real_inputs import generate_batch
+        return generate_batch(cfg, Path(out), scale, n, load, seed, scenarios, iid_prefix, overwrite,
+                              wf_source, dax_dir, res_source, alibaba_cache, fd_source, sampling,
+                              cluster_cap, capacity_mode)
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     base_seed = seed if seed is not None else cfg.get("seeds.global", 2026)
@@ -179,15 +186,30 @@ def main() -> None:
     parser.add_argument("--scale", default="small", choices=["small", "medium", "large"])
     parser.add_argument("--load", default="medium", choices=["low", "medium", "high"])
     parser.add_argument("--seed", type=int, default=None)
+    parser.add_argument("--wf-source",choices=["synthetic","dax","wfcommons"],default="synthetic")
+    parser.add_argument("--dax-dir",type=Path)
+    parser.add_argument("--res-source",choices=["synthetic","alibaba"],default="synthetic")
+    parser.add_argument("--alibaba-cache",type=Path)
+    parser.add_argument("--fd-source",choices=["hash","trace1","trace2"])
+    parser.add_argument("--sampling",choices=["cluster","random"])
+    parser.add_argument("--cluster-cap",type=int)
+    parser.add_argument("--capacity-mode",choices=["hybrid","absolute"])
     parser.add_argument("--scenarios", nargs="+", default=None,
                         help="SLA scenarios to build; default: tight medium loose "
                              "(extra tiers like tight2/tight3 must be requested "
                              "explicitly and go into a dedicated instance set)")
     args = parser.parse_args()
 
-    cfg = load_config(args.config)
+    real = args.wf_source != "synthetic" or args.res_source != "synthetic"
+    cfg = load_config(args.config or ("results/real_v1/p5/real_config.yaml" if real else None))
+    if real and args.out == "data/instances":
+        args.out = "data/real/generated"
     paths = generate_instances(cfg, args.out, scale=args.scale, n=args.n,
-                               load=args.load, seed=args.seed, scenarios=args.scenarios)
+                               load=args.load, seed=args.seed, scenarios=args.scenarios,
+                               wf_source=args.wf_source, dax_dir=args.dax_dir,
+                               res_source=args.res_source, alibaba_cache=args.alibaba_cache,
+                               fd_source=args.fd_source, sampling=args.sampling, cluster_cap=args.cluster_cap,
+                               capacity_mode=args.capacity_mode, overwrite=not real)
     print(f"generated {len(paths)} instances into {args.out}")
 
 

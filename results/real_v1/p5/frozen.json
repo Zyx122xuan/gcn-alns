@@ -1,0 +1,72 @@
+{
+  "registration": "a6cea6a044e783f71924af1d439dd245f8994cb58427cd73b3b43afdd57c57f7",
+  "cache": "992fc50875cfb51dd6c6b87150c3f143beefd5432e39e6c0a053b55cb02ff2f2",
+  "references": {
+    "cloud": 0.4283472222222222,
+    "edge": 0.3590403319405757,
+    "device": 0.3083704735376045
+  },
+  "training_counts": {
+    "cloud": 10725,
+    "edge": 28660,
+    "device": 19505
+  },
+  "bounds": [
+    0.5,
+    1.5
+  ],
+  "floor": 2.0,
+  "structural": "ac465be8503961f160c555d2c794404e8a8cc087ec2f06a4a263e41b512a9634",
+  "workers": 14,
+  "source": "fdc8dfaa956a4e7906d8e3d54ff78847e74caaeb4b7eaa211bab5593e68fd27a",
+  "dax": {
+    "CyberShake_30.xml": "230b9861c69cb9b04165b6d37952a39059aaa1a406350f6c03b238c81aa0228e",
+    "Epigenomics_24.xml": "867696c4d3028eded842bec41c9ce3ef6ddceb3ccd925212f1282281101c7af1",
+    "Sipht_30.xml": "f9d6bcaf70a9b3f9e57bd599955da2dd90fa35b8c2b9daabea7e137e36534bb6",
+    "Montage_25.xml": "3c791f17b8e57a06e5e7afad57fffc625c0611caf168036efeaa18b1888bab19",
+    "Inspiral_30.xml": "6d8773fecf8376fda8c5df5c33c527a2485c721371b11f476f4858e1e8f5229b"
+  },
+  "rates": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.05555555555555555,
+    0.2777777777777778,
+    0.4444444444444444,
+    0.6111111111111112,
+    0.7222222222222222,
+    0.7777777777777778,
+    0.8333333333333334,
+    0.8888888888888888
+  ],
+  "selection": {
+    "tight": {
+      "index": 7,
+      "alpha": 1.75,
+      "beta": 0.35,
+      "rate": 0.2777777777777778
+    },
+    "medium": {
+      "index": 9,
+      "alpha": 2.0,
+      "beta": 0.6,
+      "rate": 0.6111111111111112
+    },
+    "loose": {
+      "index": 12,
+      "alpha": 3.0,
+      "beta": 1.5,
+      "rate": 0.8333333333333334
+    }
+  },
+  "score": [
+    0,
+    0,
+    0.097222222222
+  ],
+  "grid_sha256": "58419f3bbf57672711f8305d0b9db7e21de746e92009a7c192cacfc9c0fb150e",
+  "baseline_sha256": "ba0bbf2eab42de73a4ec3e8f0e5f60dea6e3e2b10f78dbad8e147a4161f3ea63"
+}

@@ -1,0 +1,5 @@
+results/real_v1/p5/PLAN_ZH.md text eol=lf
+tools/calibrate_real.py text eol=lf
+results/real_v1/p5/real_config.yaml text eol=lf
+results/real_v1/p5/*.csv -text
+data/protocols/real_v1/**/*.json -text
