@@ -1,0 +1,13 @@
+{
+  "stage": "main",
+  "seconds": 9319.403368234634,
+  "started": 1797261396.2568004,
+  "remaining_hours": 1854.7696976631278,
+  "workers": 14,
+  "report": "ab6abe1d9d1af3d56b99064e9fda363bf242eb7b02038589fcfaed0adaa8d55f",
+  "table": "904aae4127d1786321c7738562feab5a9a05778a348ba97371d61d5ccd1858db",
+  "code_sha256": "4d0e485114281fbf2e62e78d11664ec6f06bfff590052ec174f7e861e5453fc5",
+  "protocol": "f7279bbc43e9ffd93484bd9b2e9de3fd445455c82fa996993e52a3c80cf3dedf",
+  "model_sha256": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+  "w6": 0.25
+}
