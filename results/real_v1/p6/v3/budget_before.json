@@ -1,0 +1,83 @@
+{
+  "scenarios": [
+    {
+      "hours": {
+        "main": 27.571212616669882,
+        "ablation": 320.7041149541983,
+        "loads": 32.19498943667035,
+        "faults": 28.356764587534297,
+        "sensitivity": 19.904683178754205,
+        "domains": 49.3390946083382,
+        "scaling": 0.0,
+        "probe": 556.6865772975929
+      },
+      "baseline_remaining": 125,
+      "through_probe": 517.0668166988936,
+      "total": 1034.757436679758,
+      "workers": 14,
+      "probe_only": 38.9959573167285,
+      "verification_fraction": 0.1
+    },
+    {
+      "hours": {
+        "main": 27.571212616669882,
+        "ablation": 320.7041149541983,
+        "loads": 32.19498943667035,
+        "faults": 28.356764587534297,
+        "sensitivity": 19.904683178754205,
+        "domains": 49.3390946083382,
+        "scaling": 0.0,
+        "probe": 1404.2700508976325
+      },
+      "baseline_remaining": 125,
+      "through_probe": 573.5723816055629,
+      "total": 1882.3409102797978,
+      "workers": 14,
+      "probe_only": 95.50152222339781,
+      "verification_fraction": 0.3
+    },
+    {
+      "hours": {
+        "main": 27.571212616669882,
+        "ablation": 320.7041149541983,
+        "loads": 32.19498943667035,
+        "faults": 28.356764587534297,
+        "sensitivity": 19.904683178754205,
+        "domains": 49.3390946083382,
+        "scaling": 0.0,
+        "probe": 2675.6452612976923
+      },
+      "baseline_remaining": 125,
+      "through_probe": 658.3307289655668,
+      "total": 3153.7161206798573,
+      "workers": 14,
+      "probe_only": 180.25986958340178,
+      "verification_fraction": 0.6
+    }
+  ],
+  "ablations": [
+    "ablation_Full",
+    "ablation_wo_GCN",
+    "ablation_wo_Recovery_Penalty",
+    "ablation_wo_Fault-Domain",
+    "ablation_wo_Deployment_Risk",
+    "ablation_wo_Dynamic_Resched",
+    "ablation_wo_Hybrid_(all-passive)",
+    "ablation_wo_Hybrid_(all-active)",
+    "ablation_wo_Warm_Start",
+    "ablation_wo_GCN_Destroy",
+    "ablation_wo_Feasibility-First",
+    "ablation_wo_Restart",
+    "ablation_wo_Init-Diversify"
+  ],
+  "excluded_from_holm": [
+    "w/o GCN Mode"
+  ],
+  "guidance": [
+    "sens_insert_cost_w6_0.0",
+    "sens_insert_cost_w6_0.25",
+    "sens_insert_cost_w6_0.5",
+    "sens_insert_cost_w6_1.0",
+    "sens_insert_cost_w6_2.0"
+  ]
+}

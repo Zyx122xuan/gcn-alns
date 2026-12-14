@@ -6,7 +6,8 @@ import time
 import pandas as pd
 
 from gcnalns.config import Config,load_config
-from gcnalns.data.protocol import load_protocol
+from scripts.real_protocol3 import load_v3,V3
+from scripts.real_runner3 import run_panel,frozen
 from gcnalns.experiments.runner import DEFAULT_ALGORITHMS, STOCHASTIC, run_experiment
 from gcnalns.experiments.run_ablation import VARIANTS
 from gcnalns.utils.io import load_json
@@ -15,7 +16,7 @@ from scripts.real_teacher import ROOT,WORKERS
 from scripts.expand_real_teacher import V2,MODEL,PROTOCOL2 as PROTOCOL
 
 BASELINES=ROOT/"test"
-TEST=ROOT/"test_v2"
+TEST=ROOT/"test_v3"
 BRIEFS=ROOT/"briefs"
 PAIR=["ALNS","GCN-ALNS"]
 LARGE=DEFAULT_ALGORITHMS[:8]+PAIR
@@ -25,7 +26,35 @@ PROBES=["test_Montage_large_medium_r0_tight_real",
 STAGES=["main","ablation","loads","faults","sensitivity","domains","scaling","probe"]
 TITLES=["小中规模主对比","小中规模消融","负载场景","故障类型统计","小规模敏感性",
         "故障域专项","可扩展性","大规模三例探针"]
-HOURS=[60.32,345.37,32.20,28.36,30.01,14.80,.33,1390.14+17.66]
+
+
+def remaining(ratio=.3):
+    from tools.estimate_real_hours import costs
+    a,g,v=costs("small",ratio)
+    b,h,u=costs("medium",ratio)
+    al,gl,vl=costs("large",ratio)
+    # Accounting uses completed baseline keys, never sealed metrics.
+    from collections import Counter
+    import json
+    done=Counter()
+    with (BASELINES/"raw_json/main_medium.jsonl").open(encoding="utf8") as f:
+        for line in f:
+            if line.endswith("\n"):
+                done[json.loads(line)["algorithm"]]+=1
+    left=sum(300-done[k] for k in ("GA-Placement","RA-MOMA","ALNS"))
+    if left<0 or len(list(jobs("ablation",round3=True)))!=13:
+        raise ValueError("Inconsistent work estimate")
+    hours=dict(main=450*g+300*h+left*b,ablation=13*(450*g+300*h),
+               loads=30*(10*(a+g+b+h)+6*(v+u)),
+               faults=14400*v+5700*u+450*vl,
+               # m_max x2, recovery x4, iterations x5 (upper bound), w6 x5
+               sensitivity=45*(11*(a+g)+5*g)+3*15*(3*a+2*v),
+               domains=2*(450*g+300*h),scaling=0.,
+               probe=45*(al+gl)+15*8*2*vl)
+    return dict(hours=hours,baseline_remaining=left,through_probe=sum(hours.values())-
+                (42*(al+gl)+12*8*2*vl),total=sum(hours.values()),workers=WORKERS,
+                probe_only=3*(al+gl)+3*8*2*vl,verification_fraction=ratio)
+
 
 
 def ids(scale=None,loads=("medium",),rep=None,family=None,scenario=None):
@@ -41,7 +70,8 @@ def ids(scale=None,loads=("medium",),rep=None,family=None,scenario=None):
     return sorted(df.iid.tolist())
 
 
-def jobs(stage):
+def jobs(stage, *, round3=False):
+    """Retain the original registered catalogue for historical plan tests."""
     """(tag, IDs, algorithms, repeats, iterations, ablation, one-factor override)."""
     def run(tag, subset, algs=PAIR, repeat=3, iterations=1000, ablation=None, overrides=None):
         return (tag, subset, algs, repeat, iterations, ablation, overrides or {})
@@ -51,6 +81,8 @@ def jobs(stage):
     elif stage=="ablation":
         for label,variant in VARIANTS.items():
             tag="ablation_"+label.replace("/","").replace(" ","_")
+            if round3 and tag=="ablation_wo_GCN_Mode":
+                continue
             yield run(tag,ids(),["GCN-ALNS"],10,ablation=variant)
     elif stage=="loads":
         for tier in ("low","high"):
@@ -59,7 +91,7 @@ def jobs(stage):
         subset=ids("small",rep=0)
         for key,values,methods in [("alns.m_max",[2,3],PAIR),
                                     ("alns.max_iter",[50,100,200,500,1000],PAIR),
-                                    ("insert_cost.w6",[0.,.5,1.,2.],["GCN-ALNS"]),
+                                    ("insert_cost.w6",[0.,.25,.5,1.,2.] if round3 else [0.,.5,1.,2.],["GCN-ALNS"]),
                                     ("alns.recovery_penalty_weight",[10.,50.,100.,200.],PAIR)]:
             for value in values:
                 tag="sens_"+key.replace(".","_")+"_"+str(value)
@@ -76,10 +108,8 @@ def run_job(job,cfg):
         section,entry=k.split(".")
         configured[section][entry]=v
     suffix=" ["+tag+"]" if tag.startswith(("sens_","ablation_")) else ""
-    result=run_experiment(None,TEST,configured,algorithms=methods,repeats=repeats,
-                          ablation=ablation,model_path=MODEL,tag=tag,
-                          algo_label_suffix=suffix,workers=WORKERS,max_iter=iterations,
-                          protocol_path=PROTOCOL,split="test",instance_ids=subset,skip_missing_gcn=False)
+    configured["alns"]["max_iter"]=iterations
+    result=run_panel(TEST,tag,"test",methods,subset,repeats,configured,ablation,suffix)
     expected={(i,m+suffix,r) for i in subset for m in methods
               for r in range(repeats if m in STOCHASTIC else 1)}
     if len(result)!=len(expected) or {(r["iid"],r["algorithm"],r["rep"]) for r in result}!=expected:
@@ -88,7 +118,7 @@ def run_job(job,cfg):
 
 
 def main_frame():
-    selection=load_json(V2/"selection.json")
+    selection=frozen()
     rows=[]
     for scale in ("small","medium"):
         for root,methods,key in [(BASELINES,DEFAULT_ALGORITHMS[:-1],"parent"),
@@ -143,7 +173,7 @@ def resource_controls(cfg):
     lock=load_json(ROOT/"p5/frozen.json")
     windows=partition(cfg)["test"]
     pools,manifest=read_pools(cfg,windows)
-    splits=load_protocol(PROTOCOL)["splits"]
+    splits=load_v3()["splits"]
     registered=set(ids("small",rep=0))
     primary={row["iid"]:row for row in splits["test"] if row["iid"] in registered}
     records=[]
@@ -169,7 +199,7 @@ def resource_controls(cfg):
                 paths.append(path)
         if len(paths)!=15:
             raise ValueError("Incomplete resource control")
-        assert_disjoint(dict(train=splits["train"],val=splits["val"],test=collect_instances(paths)))
+        assert_disjoint(dict(learning=splits["train"]+splits["val"],test=collect_instances(paths)))
         # No unseen second-level labels are fed to the primary GCN. Keep the
         # control panel identical for all three one-factor contrasts.
         directory=ROOT/"resource_controls"/name
@@ -201,18 +231,20 @@ def study(stage,cfg):
         selected["total_s"]=selected.runtime+selected.verify_time
         columns=["total_s","verify_time","gcn_infer_time","prune_ratio"]
         return selected.groupby(["scale","algorithm"])[columns].mean().reset_index(),"复用中负载 LIGO 的 small 和 medium 主运行。大规模仅参加主对比。"
-    frame=pd.concat([run_job(j,cfg) for j in jobs(stage)],ignore_index=True)
+    frame=pd.concat([run_job(j,cfg) for j in jobs(stage,round3=True)],ignore_index=True)
     if stage=="probe":
         costs=estimate_probe(frame)
         return costs,"三例各一次已完成，计入第一次重复。已暂停，等待用户确认剩余机时。"
     group=["tag","scale","algorithm"]
     extra=""
+    if stage=="ablation":
+        extra="w/o GCN Mode 不适用。A2-off 未启用模式头，该项与 Full 等价，排除于 Holm 校正之外。13 组含 Full，共 12 个消融对照。"
     if stage=="main":
         baseline=wait_baselines()
         frame=main_frame()
         frame.to_csv(TEST/"csv"/"main_combined.csv",index=False)
         extra=(f"非 GCN 共 3000 条，切换保留 1307 条。基线续跑 {baseline['seconds']/3600:.3f} 小时，"
-               "与第二轮教师、训练和验证部分并行。新模型独立运行 750 条，按相同测试实例哈希合并。")
+               "与第二、三轮教师、训练和验证部分并行。新模型独立运行 750 条，按相同测试实例哈希合并。")
     if stage=="loads":
         other=main_frame()
         matched=other[other.iid.isin(ids(rep=0))&other.algorithm.isin(frame.algorithm.unique())]
@@ -239,23 +271,20 @@ def run_stage(stage):
         if old["table"]!=file_hash(table) or old["report"]!=file_hash(report):
             raise ValueError("Completed stage changed")
         return
-    selection=load_json(V2/"selection.json")
-    if (selection["model_sha256"]!=file_hash(MODEL) or
-            selection["selected_config_sha256"]!=file_hash(V2/"selected.yaml")):
-        raise ValueError("Frozen model changed")
-    cfg=load_config(V2/"selected.yaml")
+    selection=frozen()
+    cfg=load_config(V3/"fixed.yaml")
     if cfg["insert_cost"]["w6"]!=selection["w6"]:
         raise ValueError("Wrong guidance strength")
     if idx and not (BRIEFS/(STAGES[idx-1]+".json")).exists():
         raise ValueError("Earlier stage unfinished")
-    if load_protocol(PROTOCOL)["sha256"]!=selection["protocol_sha256"]:
+    if load_v3()["sha256"]!=selection["protocol_sha256"]:
         raise ValueError("Protocol changed")
     start=time.time()
     print("Starting",stage,"workers",WORKERS,flush=True)
     results,extra=study(stage,cfg)
     results.to_csv(table,index=False)
     elapsed=time.time()-start
-    remain=results.hours.sum() if stage=="probe" else sum(HOURS[idx+1:])
+    remain=results.hours.sum() if stage=="probe" else sum(remaining()["hours"][name] for name in STAGES[idx+1:])
     headline=f"# {TITLES[idx]}简报\n\n阶段实测 {elapsed/3600:.3f} 小时，并发上限 {WORKERS}。"
     headline+=f"剩余预算约 {remain:.1f} 进程小时，理想并发折合 {remain/WORKERS:.1f} 小时。"
     if stage!="probe":
