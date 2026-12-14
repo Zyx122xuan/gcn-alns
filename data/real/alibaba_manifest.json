@@ -1,0 +1,79 @@
+{
+  "raw": {
+    "meta": "machine_meta.tar.gz",
+    "meta_sha256": "b5b1b786b22cd413a3674b8f2ebfb2f02fac991c95df537f363ef2797c8f6d55",
+    "usage": "machine_usage.tar.gz",
+    "usage_sha256": "3e6ee87fd204bb85b9e234c5c75a5096580fdabc8f085b224033080090753a7a",
+    "duration_s": 691200,
+    "window_s": 3600,
+    "scan_version": 1
+  },
+  "config": {
+    "duration_s": 691200,
+    "window_s": 3600,
+    "min_samples": 180,
+    "chunk_rows": 1000000,
+    "available_status": [
+      "USING"
+    ],
+    "min_machines": 500,
+    "quantiles": [
+      0.33,
+      0.67
+    ],
+    "selection": "evenly_spaced_by_time",
+    "windows_per_tier": 12,
+    "preview": "nearest_tier_median"
+  },
+  "cache": "alibaba_v2018_machine_windows.parquet",
+  "cache_sha256": "992fc50875cfb51dd6c6b87150c3f143beefd5432e39e6c0a053b55cb02ff2f2",
+  "usage": {
+    "rows": 246934820,
+    "outside_time": 0,
+    "unknown_machine": 0,
+    "invalid_util": 6,
+    "valid": 246934814
+  },
+  "machines": 4034,
+  "events": 17592,
+  "thresholds": [
+    0.6116578607746626,
+    0.6577801437422562
+  ],
+  "status": {
+    "USING": 17587,
+    "IMPORT_INSTALLING": 5
+  },
+  "events_outside_duration": 127,
+  "inventory_machines": 4034,
+  "inventory": {
+    "cpu_num": {
+      "96": 4034
+    },
+    "mem_size": {
+      "100": 4034
+    }
+  },
+  "missing_fd2_events": 34,
+  "missing_fd2_machines": 26,
+  "missing_fd2_eligible": 11,
+  "machine_windows": 774528,
+  "reasons": {
+    "eligible": 682846,
+    "few_samples": 79000,
+    "no_meta": 12649,
+    "unavailable": 33
+  },
+  "selected_reasons": {
+    "eligible": 130265,
+    "few_samples": 12593,
+    "no_meta": 2359,
+    "unavailable": 7
+  },
+  "machines_by_reason": {
+    "eligible": 4022,
+    "few_samples": 3960,
+    "no_meta": 147,
+    "unavailable": 1
+  }
+}

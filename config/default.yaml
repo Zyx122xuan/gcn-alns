@@ -171,6 +171,24 @@ scales:
 # ---- Workflow types (sec.5.6.1) ---------------------------------------------
 workflow_types: [Montage, CyberShake, Epigenomics, LIGO, SIPHT]
 
+# Isolated real-data preprocessing and diagnostic examples (never read by synthetic).
+real_v1:
+  trace:
+    duration_s: 691200
+    window_s: 3600
+    min_samples: 180
+    chunk_rows: 1000000
+    available_status: [USING]
+    min_machines: 500
+    quantiles: [0.33, 0.67]
+    selection: evenly_spaced_by_time
+    windows_per_tier: 12
+    preview: nearest_tier_median
+  preview:
+    seed: 32026
+    tier_factors: {cloud: 3.0, edge: 1.75, device: 0.5}
+    small_files: [Montage_50.xml, CyberShake_50.xml, Epigenomics_46.xml, Inspiral_50.xml, Sipht_60.xml]
+
 # ---- Baseline heuristics thresholds -----------------------------------------
 baselines:
   hybrid_criticality_quantile: 0.70   # tasks above this h_i quantile get backup
