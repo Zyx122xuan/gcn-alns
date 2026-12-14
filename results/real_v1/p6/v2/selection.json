@@ -1,0 +1,109 @@
+{
+  "parent": "b6aeff2b26c3921096fa1429e69196c84b373dfd0da5750856fe6e2f6c8a203d",
+  "train": 486,
+  "val": 54,
+  "training_resources": 162,
+  "training_hours": [
+    0,
+    6,
+    7,
+    10,
+    15,
+    21,
+    26,
+    33,
+    49,
+    54,
+    63,
+    66,
+    72,
+    78,
+    84,
+    90,
+    102,
+    107
+  ],
+  "offsets": [
+    0,
+    100000,
+    200000
+  ],
+  "plan_commit": "b5950dbc14fa4be7d659f4b48e5c71960f97f40b",
+  "plan_sha256": "1f6170c59feaf43c61d344e4fe64ea2ed42fe3c304dec16c384c330a638c10e4",
+  "config_sha256": "c553257fa8a5c47f5d25f4d5ab36da352c282b71ff43d0110ea549dbbcf3d044",
+  "schedule_order": "ranku",
+  "test_unchanged": true,
+  "protocol_sha256": "7f9dc57337fce2ba12dea7f418e3f9434eee7e1000ab1d4b8f2c68b0ba602e82",
+  "selected": "a2_off",
+  "w6": 0.25,
+  "passed": 161,
+  "n": 270,
+  "alns_passed": 176,
+  "seconds": 3035.7134244441986,
+  "workers": 14,
+  "model_sha256": "c1eb5cadec602392cb52ae6cac0354381152ef0404115accda2cdfb86cb60c3e",
+  "code_sha256": "4d0e485114281fbf2e62e78d11664ec6f06bfff590052ec174f7e861e5453fc5",
+  "selected_config_sha256": "5a5c70541c82f13e71304eba66e9ff144f9c7ac4cc6a9372a94ba34b4ae7cc65",
+  "results": [
+    {
+      "tag": "val2_a2_on_w025",
+      "mode": "a2_on",
+      "w6": 0.25,
+      "passed": 161,
+      "count": 270,
+      "cost": 847.7136461377337,
+      "raw_sha256": "1f6d4b2e239af7a31e2cf21f9b22986930ebabefd843421d9e2119006e853d34",
+      "process_seconds": 4991.272113400133
+    },
+    {
+      "tag": "val2_a2_on_w050",
+      "mode": "a2_on",
+      "w6": 0.5,
+      "passed": 161,
+      "count": 270,
+      "cost": 849.8203733420058,
+      "raw_sha256": "4b0eaa90b75411d7a5f7a7eccc01aae425f890997ec198d30c3e9d4f23478028",
+      "process_seconds": 5006.079320500634
+    },
+    {
+      "tag": "val2_a2_on_w100",
+      "mode": "a2_on",
+      "w6": 1.0,
+      "passed": 144,
+      "count": 270,
+      "cost": 875.7512586618475,
+      "raw_sha256": "da1ac46f033bf9c190cbdbe29d1160ef7ad4b2c8c1fb964e84f5d55a153aa6d2",
+      "process_seconds": 4915.541401600058
+    },
+    {
+      "tag": "val2_a2_off_w025",
+      "mode": "a2_off",
+      "w6": 0.25,
+      "passed": 161,
+      "count": 270,
+      "cost": 808.8997676743276,
+      "raw_sha256": "c6366f597c6e3ea0055485ead7ef59a8042de75785e13b5ea311bfb186c4d7f2",
+      "process_seconds": 5110.204618199961
+    },
+    {
+      "tag": "val2_a2_off_w050",
+      "mode": "a2_off",
+      "w6": 0.5,
+      "passed": 157,
+      "count": 270,
+      "cost": 845.0426642888631,
+      "raw_sha256": "b783db166c2c37c18cd1a56538e0733d6187813b835abff29a7aa1496972e1e8",
+      "process_seconds": 5040.01612009987
+    },
+    {
+      "tag": "val2_a2_off_w100",
+      "mode": "a2_off",
+      "w6": 1.0,
+      "passed": 151,
+      "count": 270,
+      "cost": 868.3990362569978,
+      "raw_sha256": "7811f55c34140af5583056c16cb8b54a03bbc2dc0bb9b9d229580d05ed0e58bc",
+      "process_seconds": 4850.076419099903
+    }
+  ]
+}

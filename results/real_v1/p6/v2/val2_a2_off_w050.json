@@ -1,0 +1,10 @@
+{
+  "tag": "val2_a2_off_w050",
+  "mode": "a2_off",
+  "w6": 0.5,
+  "passed": 157,
+  "count": 270,
+  "cost": 845.0426642888631,
+  "raw_sha256": "b783db166c2c37c18cd1a56538e0733d6187813b835abff29a7aa1496972e1e8",
+  "process_seconds": 5040.01612009987
+}
