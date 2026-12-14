@@ -20,3 +20,6 @@ paper/
 /results/real_v1/*lock
 /results/real_v1/resource_controls/
 /data/real/paired_controls/
+/data/real/teacher_v2/
+/results/real_v1/p6/v2/validation/
+/results/real_v1/test_v2/

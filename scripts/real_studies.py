@@ -11,9 +11,11 @@ from gcnalns.experiments.runner import DEFAULT_ALGORITHMS, STOCHASTIC, run_exper
 from gcnalns.experiments.run_ablation import VARIANTS
 from gcnalns.utils.io import load_json
 from gcnalns.utils.provenance import file_hash,write_manifest,code_version
-from scripts.real_teacher import P6,ROOT,PROTOCOL,WORKERS
+from scripts.real_teacher import ROOT,WORKERS
+from scripts.expand_real_teacher import V2,MODEL,PROTOCOL2 as PROTOCOL
 
-TEST=ROOT/"test"
+BASELINES=ROOT/"test"
+TEST=ROOT/"test_v2"
 BRIEFS=ROOT/"briefs"
 PAIR=["ALNS","GCN-ALNS"]
 LARGE=DEFAULT_ALGORITHMS[:8]+PAIR
@@ -45,7 +47,7 @@ def jobs(stage):
         return (tag, subset, algs, repeat, iterations, ablation, overrides or {})
     if stage=="main":
         for scale in ("small","medium"):
-            yield run("main_"+scale,ids(scale),DEFAULT_ALGORITHMS,10)
+            yield run("main_"+scale,ids(scale),["GCN-ALNS"],10)
     elif stage=="ablation":
         for label,variant in VARIANTS.items():
             tag="ablation_"+label.replace("/","").replace(" ","_")
@@ -75,7 +77,7 @@ def run_job(job,cfg):
         configured[section][entry]=v
     suffix=" ["+tag+"]" if tag.startswith(("sens_","ablation_")) else ""
     result=run_experiment(None,TEST,configured,algorithms=methods,repeats=repeats,
-                          ablation=ablation,model_path=ROOT/"gcn_model.pt",tag=tag,
+                          ablation=ablation,model_path=MODEL,tag=tag,
                           algo_label_suffix=suffix,workers=WORKERS,max_iter=iterations,
                           protocol_path=PROTOCOL,split="test",instance_ids=subset,skip_missing_gcn=False)
     expected={(i,m+suffix,r) for i in subset for m in methods
@@ -86,8 +88,37 @@ def run_job(job,cfg):
 
 
 def main_frame():
-    return pd.concat([pd.read_json(TEST/"raw_json"/f"main_{s}.json") for s in ["small","medium"]],
-                     ignore_index=True)
+    selection=load_json(V2/"selection.json")
+    rows=[]
+    for scale in ("small","medium"):
+        for root,methods,key in [(BASELINES,DEFAULT_ALGORITHMS[:-1],"parent"),
+                                 (TEST,["GCN-ALNS"],"protocol_sha256")]:
+            part=load_json(root/"raw_json"/f"main_{scale}.json")
+            expected={(iid,m,r) for iid in ids(scale) for m in methods
+                      for r in range(10 if m in STOCHASTIC else 1)}
+            if (len(part)!=len(expected) or
+                    {(r["iid"],r["algorithm"],r["rep"]) for r in part}!=expected or
+                    any(r["evaluation_split"]!="test" or r["protocol_sha256"]!=selection[key]
+                        or r["code_sha256"]!=selection["code_sha256"] or
+                        (root==TEST and r["model_sha256"]!=selection["model_sha256"]) for r in part)):
+                raise ValueError("Unexpected main records")
+            rows.extend(part)
+    df=pd.DataFrame(rows)
+    if df.groupby("iid").instance_sha256.nunique().max()!=1:
+        raise ValueError("Unpaired test inputs")
+    return df
+
+
+def wait_baselines():
+    import psutil
+    path=ROOT/"logs"/"baseline_status.json"
+    while (state:=load_json(path))["stage"]!="complete":
+        if not psutil.pid_exists(state["pid"]):
+            from scripts.real_baselines import main
+            main()
+            continue
+        time.sleep(30)
+    return state
 
 
 def estimate_probe(frame):
@@ -176,6 +207,12 @@ def study(stage,cfg):
         return costs,"三例各一次已完成，计入第一次重复。已暂停，等待用户确认剩余机时。"
     group=["tag","scale","algorithm"]
     extra=""
+    if stage=="main":
+        baseline=wait_baselines()
+        frame=main_frame()
+        frame.to_csv(TEST/"csv"/"main_combined.csv",index=False)
+        extra=(f"非 GCN 共 3000 条，切换保留 1307 条。基线续跑 {baseline['seconds']/3600:.3f} 小时，"
+               "与第二轮教师、训练和验证部分并行。新模型独立运行 750 条，按相同测试实例哈希合并。")
     if stage=="loads":
         other=main_frame()
         matched=other[other.iid.isin(ids(rep=0))&other.algorithm.isin(frame.algorithm.unique())]
@@ -202,10 +239,13 @@ def run_stage(stage):
         if old["table"]!=file_hash(table) or old["report"]!=file_hash(report):
             raise ValueError("Completed stage changed")
         return
-    selection=load_json(P6/"selection.json")
-    if selection["model_sha256"]!=file_hash(ROOT/"gcn_model.pt"):
+    selection=load_json(V2/"selection.json")
+    if (selection["model_sha256"]!=file_hash(MODEL) or
+            selection["selected_config_sha256"]!=file_hash(V2/"selected.yaml")):
         raise ValueError("Frozen model changed")
-    cfg=load_config(P6/(selection["selected"]+".yaml"))
+    cfg=load_config(V2/"selected.yaml")
+    if cfg["insert_cost"]["w6"]!=selection["w6"]:
+        raise ValueError("Wrong guidance strength")
     if idx and not (BRIEFS/(STAGES[idx-1]+".json")).exists():
         raise ValueError("Earlier stage unfinished")
     if load_protocol(PROTOCOL)["sha256"]!=selection["protocol_sha256"]:
@@ -226,5 +266,6 @@ def run_stage(stage):
     report.write_text(headline+"\n\n"+extra+"\n\n"+"\n".join(rows)+"\n",encoding="utf8")
     write_manifest(dict(stage=stage,seconds=elapsed,started=start,remaining_hours=remain,
                         workers=WORKERS,report=file_hash(report),table=file_hash(table),
-                        code_sha256=code_version()["sha256"],protocol=selection["protocol_sha256"]),receipt)
+                        code_sha256=code_version()["sha256"],protocol=selection["protocol_sha256"],
+                        model_sha256=selection["model_sha256"],w6=selection["w6"]),receipt)
     print(headline,flush=True)

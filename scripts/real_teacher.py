@@ -41,13 +41,17 @@ def main():
         if dest.exists() and dest.read_text(encoding="utf8")!=text:
             raise ValueError("Changed learning config")
         dest.write_text(text,encoding="utf8")
+    build_demonstrations(protocol,cfg,DATA,P6,start)
+
+
+def build_demonstrations(protocol,cfg,folder,out,start):
     version=code_version()
     key=content_hash([version["sha256"],protocol["sha256"],cfg.data])
-    cache=DATA/key
+    cache=folder/key
     cache.mkdir(parents=True,exist_ok=True)
-    target=DATA/"dataset.pkl"
-    if target.exists() and (P6/"teacher.json").exists():
-        previous=load_json(P6/"teacher.json")
+    target=folder/"dataset.pkl"
+    if target.exists() and (out/"teacher.json").exists():
+        previous=load_json(out/"teacher.json")
         if previous["key"]!=key or file_hash(target)!=previous["sha256"]:
             raise ValueError("Changed teacher inputs")
         print("Existing dataset verified")
@@ -87,7 +91,7 @@ def main():
     save(data,target)
     stats=dict(key=key,started=start,seconds=time.time()-start,workers=WORKERS,sha256=file_hash(target),
                missing=sorted(missing),counts={k:len(v) for k,v in split.items()},inputs=len(records))
-    write_manifest(stats,P6/"teacher.json")
+    write_manifest(stats,out/"teacher.json")
     print(stats["counts"],stats["seconds"])
 
 

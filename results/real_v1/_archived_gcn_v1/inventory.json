@@ -1,0 +1,20 @@
+{
+  "test_gcn_rows": 0,
+  "solution_files": 0,
+  "prior_non_gcn_counts": {
+    "HEFT": 45,
+    "PEFT": 45,
+    "No-FT": 45,
+    "Reactive-Only": 45,
+    "Full-Proactive": 45,
+    "Critical-Path Backup": 45,
+    "Criticality-Based Hybrid": 45,
+    "Reliability-Aware": 45,
+    "RECR-D": 45,
+    "HFWPF": 45,
+    "GA-Placement": 450,
+    "RA-MOMA": 407
+  },
+  "audit": "identity-only",
+  "time": 1797249486.4917493
+}
