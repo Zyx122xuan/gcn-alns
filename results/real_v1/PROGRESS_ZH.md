@@ -32,3 +32,25 @@ Alibaba 解析器对事件表取首行且缺样时会随机填值。新路径不
 训练与验证也须按整张图分开。旧协议、旧结果、算法、模型计算和恢复验证逻辑均保持原样。
 经典 DAX 属于科学工作流生成器基准，不能表述成真实执行日志。未下载 batch_instance，
 故不可声称从 batch 日志实测排队时间。
+
+## P2 原始输入预检（待确认，尚未转换）
+
+取得 [WorkflowSim 固定版本](https://github.com/WorkflowSim/WorkflowSim-1.0/tree/d3ea21afd8ce6479bd292d3bd7469045d7a36089/config/dax)
+的 20 份 DAX。只使用一个镜像，未做跨镜像一致性断言。
+每个文件的 URL 和 SHA-256 在 data/raw/pegasus_dax/SOURCES.md，指纹也保存在
+[原始文件核查表](dax_preflight.csv)。未发现重复任务 ID、未定义的依赖端点或环。
+表中 longest_path_edges 是最长路径的边数，尚未计算按运行秒数加权的关键路径。
+
+- 5,855 个任务，9,365 条依赖。CyberShake 有 1,154 条边没有同名共享文件。
+- 每个依赖上按文件名求交集，共 11,944 个文件传输记录，其中 6,143 对的两端字节数不同。
+  SIPHT 有 38 对涉及零字节。保留文件名标称规模与实际任务数两列的区别，例如
+  Epigenomics_46 有 47 个任务，Sipht_30/60/100/1000 分别有 29/58/97/968 个任务。
+- Epigenomics_997 有 57 个负运行时间和 4 个零运行时间，最小为 −1.64 秒。
+  209 条 uses 标签含负字节数，其中涉及 95 对共享文件传输。未对原值取绝对值、截断或替换。
+  需先确认非正运行时间、负字节数与两端冲突的处理方式。
+
+Alibaba 的两个原始压缩包均与[官方 SHA-256](https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2018/trace_2018.md)
+相符，地址与校验值记录于 data/raw/alibaba_v2018/SOURCES.md。元数据含 17,592 条事件，
+4,034 台机器，所有记录均为 96 核、归一化内存 100。USING 有 17,587 条，
+IMPORT_INSTALLING 有 5 条，均在同一台机器。此处仅为元数据预检，未计算窗口或修改分层。
+P2 预检时 src 代码指纹与 P1 相同。未创建测试集或运行调度实验。
