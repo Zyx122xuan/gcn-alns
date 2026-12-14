@@ -1,0 +1,16 @@
+tier,window,seed,method,iid,makespan_s,saturated,peak_fraction
+low,74,32100,hybrid,preview_Montage_low_hybrid_real,17.6612698965729,0,0.18867924528301888
+low,74,32100,hybrid,preview_CyberShake_low_hybrid_real,66.3627349357419,0,0.14634146341463414
+low,74,32100,hybrid,preview_Epigenomics_low_hybrid_real,1981.6079999999997,0,0.16981132075471697
+low,74,32100,hybrid,preview_LIGO_low_hybrid_real,369.20749792133404,0,0.11320754716981132
+low,74,32100,hybrid,preview_SIPHT_low_hybrid_real,1189.675487179487,0,0.10256410256410256
+medium,5,32031,hybrid,preview_Montage_medium_hybrid_real,18.19469644336606,0,0.20408163265306123
+medium,5,32031,hybrid,preview_CyberShake_medium_hybrid_real,66.64270275873882,0,0.14634146341463414
+medium,5,32031,hybrid,preview_Epigenomics_medium_hybrid_real,1981.6079999999997,0,0.1836734693877551
+medium,5,32031,hybrid,preview_LIGO_medium_hybrid_real,371.03442337542515,0,0.10810810810810811
+medium,5,32031,hybrid,preview_SIPHT_medium_hybrid_real,1189.675487179487,0,0.10810810810810811
+high,57,32083,hybrid,preview_Montage_high_hybrid_real,20.9030361759176,0,0.18867924528301888
+high,57,32083,hybrid,preview_CyberShake_high_hybrid_real,69.33076142585975,0,0.1724137931034483
+high,57,32083,hybrid,preview_Epigenomics_high_hybrid_real,1981.6079999999997,0,0.21212121212121213
+high,57,32083,hybrid,preview_LIGO_high_hybrid_real,435.1522309840647,0,0.13793103448275862
+high,57,32083,hybrid,preview_SIPHT_high_hybrid_real,1189.675487179487,0,0.1724137931034483

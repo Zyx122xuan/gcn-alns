@@ -64,8 +64,9 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
 
 
 def load_real_config(path: str | os.PathLike[str] | None = None) -> Config:
-    """Resolve real_v1's execution order without changing cached synthetic defaults."""
+    """Resolve real_v1 order and resource mapping without mutating synthetic defaults."""
     from copy import deepcopy
     data = deepcopy(load_config(path).data)
     data["schedule"] = dict(data["real_v1"]["schedule"])
+    data["layering"].update(data["real_v1"]["mapping"])
     return Config(data)
