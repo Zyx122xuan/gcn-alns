@@ -1,0 +1,223 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-06T10:57:44.360497+08:00",
+  "records": 10500,
+  "new_policy_records": 1500,
+  "reused_records": 9000,
+  "instances": 75,
+  "instance_allocation": {
+    "small": 45,
+    "medium": 30
+  },
+  "configurations": 14,
+  "paired_comparisons_recomputed": 52,
+  "protocol_sha256": "0e20eb8f74bce033de5b4e881e319d667d1bf3c87bafb87b8e312f89b33a98cb",
+  "model_sha256": "6a4cf00246dd5de6d5ec034a4a245aee2cbe534a03cc3556b37930da696cf093",
+  "lineage": {
+    "ablation_wo_Hybrid_(all-active)": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1_policyfix_v2\\test\\raw_json\\ablation_wo_Hybrid_(all-active).json",
+      "sha256": "0b39398997e94ff137d3c1714ba5bb2acbdfb200cf9767d371eeae5e0e99b513",
+      "code_sha256": "7ecfe730c4739f723afec893be720d89840c3ae2ad9f8e29679c830a026d3938"
+    },
+    "ablation_wo_Hybrid_(all-passive)": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1_policyfix_v2\\test\\raw_json\\ablation_wo_Hybrid_(all-passive).json",
+      "sha256": "55853a08101f7756dab6901a970196ccb7c6b1991d782bdb891688aab7978ed2",
+      "code_sha256": "7ecfe730c4739f723afec893be720d89840c3ae2ad9f8e29679c830a026d3938"
+    },
+    "ablation_Full": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_Full.json",
+      "sha256": "d61353101d5c417fcffcc73ea537912ed35e68485066e7f4e51237b0e38bbcd9",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Deployment_Risk": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Deployment_Risk.json",
+      "sha256": "2a33338874a5d672af1421eb76535dd05d7c8e3b0d97412129aad06aef50b98d",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Dynamic_Resched": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Dynamic_Resched.json",
+      "sha256": "26e664bd9ac2a747caf817bf99896f090becb5b99564717cdc3b9a8ea5f874c9",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Fault-Domain": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Fault-Domain.json",
+      "sha256": "1cdd73a075204f65bc9c9e592eea2913a7b6410c59f621a5af8d9f3eda0503bc",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Feasibility-First": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Feasibility-First.json",
+      "sha256": "e1fea40fadd3556fb39aa428ef0fc0d218cbbabb4b6d6b9ec5a772dbd9ded8f5",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_GCN": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_GCN.json",
+      "sha256": "1be8e9ebb9746337053cb7bb1a7eb6105cc299f5135e2cc44bbf5c4e00978953",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_GCN_Destroy": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_GCN_Destroy.json",
+      "sha256": "4b316f36162594a506ad5c187f3119556710bb2bce6e7401ba29ae2da8d5e3a2",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_GCN_Mode": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_GCN_Mode.json",
+      "sha256": "0c154f0806794a1fa200ea2362391c95a1f89a8f6a53a631a239deccbdcec201",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Init-Diversify": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Init-Diversify.json",
+      "sha256": "c6a5456b9fe27ec5af2e5112bbef8dc451b4520513ddf8958dfbaa92c8c60473",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Recovery_Penalty": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Recovery_Penalty.json",
+      "sha256": "3cf93631e5624e3c697e7ffdc95a5986ec38e525fd84c48b31f5dc4edeb037e5",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Restart": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Restart.json",
+      "sha256": "d4b6dddf8371cff0da1b3511f5e98d7095231bf5a3fdee172ca97d618c4637e8",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Warm_Start": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Warm_Start.json",
+      "sha256": "88fed28b96a5b9968fcf4b95c171b7eb1d350ac0c1c1cac6a950cf5775450dd1",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    }
+  },
+  "source_files_sha256": {
+    "results/independent_v1_policyfix_v2/state.json": "64ea1275551c2c5a556305aa901c785e6cf30faf5227f40f8dff91c089b28e5c",
+    "results/independent_v1_policyfix_v2/summary.json": "5291424bc294743849ff1cf6ad4180eaa8a08a420c2207bfaec425088962c650",
+    "results/independent_v1_policyfix_v2/rerun_plan.json": "06c3819cd80f161b426fbcfe77514ee098dbd86175b9beb3d925809a67676178",
+    "results/independent_v1_policyfix_v2/test/raw_json/ablation_wo_Hybrid_(all-active).json": "0b39398997e94ff137d3c1714ba5bb2acbdfb200cf9767d371eeae5e0e99b513",
+    "results/independent_v1_policyfix_v2/test/raw_json/ablation_wo_Hybrid_(all-passive).json": "55853a08101f7756dab6901a970196ccb7c6b1991d782bdb891688aab7978ed2",
+    "results/independent_v1/test/raw_json/ablation_Full.json": "d61353101d5c417fcffcc73ea537912ed35e68485066e7f4e51237b0e38bbcd9",
+    "results/independent_v1/test/raw_json/ablation_wo_Deployment_Risk.json": "2a33338874a5d672af1421eb76535dd05d7c8e3b0d97412129aad06aef50b98d",
+    "results/independent_v1/test/raw_json/ablation_wo_Dynamic_Resched.json": "26e664bd9ac2a747caf817bf99896f090becb5b99564717cdc3b9a8ea5f874c9",
+    "results/independent_v1/test/raw_json/ablation_wo_Fault-Domain.json": "1cdd73a075204f65bc9c9e592eea2913a7b6410c59f621a5af8d9f3eda0503bc",
+    "results/independent_v1/test/raw_json/ablation_wo_Feasibility-First.json": "e1fea40fadd3556fb39aa428ef0fc0d218cbbabb4b6d6b9ec5a772dbd9ded8f5",
+    "results/independent_v1/test/raw_json/ablation_wo_GCN.json": "1be8e9ebb9746337053cb7bb1a7eb6105cc299f5135e2cc44bbf5c4e00978953",
+    "results/independent_v1/test/raw_json/ablation_wo_GCN_Destroy.json": "4b316f36162594a506ad5c187f3119556710bb2bce6e7401ba29ae2da8d5e3a2",
+    "results/independent_v1/test/raw_json/ablation_wo_GCN_Mode.json": "0c154f0806794a1fa200ea2362391c95a1f89a8f6a53a631a239deccbdcec201",
+    "results/independent_v1/test/raw_json/ablation_wo_Init-Diversify.json": "c6a5456b9fe27ec5af2e5112bbef8dc451b4520513ddf8958dfbaa92c8c60473",
+    "results/independent_v1/test/raw_json/ablation_wo_Recovery_Penalty.json": "3cf93631e5624e3c697e7ffdc95a5986ec38e525fd84c48b31f5dc4edeb037e5",
+    "results/independent_v1/test/raw_json/ablation_wo_Restart.json": "d4b6dddf8371cff0da1b3511f5e98d7095231bf5a3fdee172ca97d618c4637e8",
+    "results/independent_v1/test/raw_json/ablation_wo_Warm_Start.json": "88fed28b96a5b9968fcf4b95c171b7eb1d350ac0c1c1cac6a950cf5775450dd1",
+    "results/independent_v1_policyfix_v2/report_helpers.py": "f353d89979d08f49e8250eaa60625d8be0ac075677754ca59fedcbd2c6799c06"
+  },
+  "historical_files_verified_unchanged": 21021,
+  "render_script_sha256": "b2a474497a6c8725103870f386058546bb29f5edc0f37f7e596c4abe64bb8003",
+  "figures": {
+    "fig_policy_feasibility": {
+      "title": "Strict protection policies: SLA feasibility",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. All runs included. Average seeds within each instance, then equally weight instances. 95% instance-bootstrap intervals (2,000 resamples); omit for constant samples. Counts below bars are successful/total optimizer runs, not independent sample sizes. Overall paired Holm pH: all-active 2.72e-09; all-passive 5.19e-04. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "严格纯策略与Full的可行率；PPT主图，包含总体差值。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_policy_feasibility_by_scale": {
+      "title": "Strict protection policies: SLA feasibility by scale",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. All runs included. Average seeds within each instance, then equally weight instances. 95% instance-bootstrap intervals (2,000 resamples); omit for constant samples. Counts below bars are successful/total optimizer runs, not independent sample sizes. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "严格纯策略与Full的可行率；按小/中规模分别展示。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_policy_tradeoff": {
+      "title": "Hybrid protection: feasibility gains with a conditional-cost tradeoff",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. Full minus each strict policy. Cost is relative to that policy and conditioned on matched successes. 95% instance-bootstrap intervals; pH is Holm-adjusted paired t-test p across 13 comparisons per metric. Strict all-active cost: only 4 small instances / 27 pairs (Wilcoxon p=0.125); strict all-passive: 28 instances / 221 pairs. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "PPT主图：可行率增益和条件成本取舍并列展示，保留纯主动样本量限制。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_ablation_feasibility": {
+      "title": "Updated ablation comparison: SLA-feasible rate",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. All 14 configurations; 75 instances each. Seeds averaged within instance; 95% instance-bootstrap intervals. The bottom four variants change repair constraints or recovery/protection policy, not only search heuristics. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "14组消融可行率总览，标明策略/约束变动与搜索组件的区别。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_ablation_feasibility_effects": {
+      "title": "Paired feasibility effects: Full minus each variant",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. Points are means of instance-level paired differences; bars are unadjusted 95% instance-bootstrap intervals. pH is the paired t-test p adjusted by Holm over all 13 comparisons within each metric; n counts paired instances. A bootstrap interval excluding zero does not by itself imply Holm significance. All 75 instances enter each feasibility comparison. The bottom four variants change constraints or recovery/protection policy. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "13组可行率配对差、95%区间和最新Holm p值。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_ablation_cost_effects": {
+      "title": "Paired deployment-cost effects: lower values favor Full",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. Points are means of instance-level paired differences; bars are unadjusted 95% instance-bootstrap intervals. pH is the paired t-test p adjusted by Holm over all 13 comparisons within each metric; n counts paired instances. A bootstrap interval excluding zero does not by itself imply Holm significance. Cost, recovery margin and first-feasible iteration use only matched instance/seed runs where both methods succeed, then average within each instance. Sample populations differ across comparisons. Cost is relative to the variant. The two panels use different x-axis ranges. Strict all-active has only 4 paired instances / 27 paired runs, all small; its unadjusted Wilcoxon p=0.125. Full costs +3.18% versus strict all-passive on 28 paired instances / 221 paired runs. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "13组配对条件成本；分面避免全主动的大效应压缩其他组件，完整更新Holm标注。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_ablation_safety_margin_effects": {
+      "title": "Paired recovery-margin effects: no Holm-significant difference",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. Points are means of instance-level paired differences; bars are unadjusted 95% instance-bootstrap intervals. pH is the paired t-test p adjusted by Holm over all 13 comparisons within each metric; n counts paired instances. A bootstrap interval excluding zero does not by itself imply Holm significance. Cost, recovery margin and first-feasible iteration use only matched instance/seed runs where both methods succeed, then average within each instance. Sample populations differ across comparisons. All 13 Holm-adjusted tests are nonsignificant. A higher conditional margin is not itself a lower violation rate. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "13组恢复余量配对差；全部Holm校正后未显著，不将趋势写成已证实优势。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    },
+    "fig_ablation_first_feasible_iter_effects": {
+      "title": "Paired first-feasible iteration: no Holm-significant difference",
+      "caption": "Source: independent_v1 + strict-policy v2; 75 fixed small/medium instances, 10 seeds per configuration. Points are means of instance-level paired differences; bars are unadjusted 95% instance-bootstrap intervals. pH is the paired t-test p adjusted by Holm over all 13 comparisons within each metric; n counts paired instances. A bootstrap interval excluding zero does not by itself imply Holm significance. Cost, recovery margin and first-feasible iteration use only matched instance/seed runs where both methods succeed, then average within each instance. Sample populations differ across comparisons. All 13 Holm-adjusted tests are nonsignificant. Iteration counts are not measured wall-clock time to feasibility. Only the 2 pure-policy groups are rerun; Full and 11 unaffected groups retain their original records.",
+      "purpose_zh": "13组首达可行迭代配对差，明确迭代不等于墙钟加速。",
+      "formats": [
+        "png",
+        "svg",
+        "csv"
+      ]
+    }
+  },
+  "output_files_sha256": {
+    "fig_ablation_cost_effects.csv": "9bb394a431dff3afcb813bb3b1343d8f7484907bb5bbc5ebd51b273505048b23",
+    "fig_ablation_cost_effects.png": "f6c21cb6bb10d91a74cab7b0c943961e9a8f31fac8aee1230326aacaa1fa252f",
+    "fig_ablation_cost_effects.svg": "30e97de76c0b397f7ab8264261788ca50ea11faf37cd00aa110893c2b61f8fd1",
+    "fig_ablation_feasibility.csv": "8298177d81fea065f09ec4e28a9ada9f0443962867dfd1d3bd27e061f548dde6",
+    "fig_ablation_feasibility.png": "fe95900b0946f68fd7131ab3ff2f0910aa187b317f736205dfc4c6af558a88ea",
+    "fig_ablation_feasibility.svg": "66d91766948b9a15be4bd3fc4695a261bb647490547d36a9bfba1b3b0d4f5e0e",
+    "fig_ablation_feasibility_effects.csv": "24df48dbdbca45d1aca0b333036ceeed85dc178a1959be7fe56c017290f905cd",
+    "fig_ablation_feasibility_effects.png": "c7e1d128d47698b6b108b2fda09cb8b18618b84ff05dcd0add83f7fc0fe44409",
+    "fig_ablation_feasibility_effects.svg": "6a0584486991be30dca417564abb70db0610a6c6316014b46caa1870cc09a0d4",
+    "fig_ablation_first_feasible_iter_effects.csv": "f324fe607fc0928084afa3eb441d50bf7daf37702e5796c4d4895eba08c83f97",
+    "fig_ablation_first_feasible_iter_effects.png": "18ba8bfd5591577def357447687e0fadd232757d13f75caf3ac49d16de3952db",
+    "fig_ablation_first_feasible_iter_effects.svg": "970c16df1b670110a5f5845fe920e23e25e2d93046a50ab660457f538eb8e329",
+    "fig_ablation_safety_margin_effects.csv": "0ed8c9f2ec4a51d0a032d728d9ea20f994199dbb5c1028dbab6ed43aa1edb5ee",
+    "fig_ablation_safety_margin_effects.png": "da9b9b4e6a3b44f2c3619cf3adc752cb302472626d22345e1e30a4cee3b895fa",
+    "fig_ablation_safety_margin_effects.svg": "344ab12f1b68451dc709adf71b1ba6d046be4a65477d1d6426888a92375e176c",
+    "fig_policy_feasibility.csv": "cfada5c3c3461d3883aac4bb87a6c5fd5800b5bf8864bc7acaf6a45008d3b4ec",
+    "fig_policy_feasibility.png": "deae1ce2ac531d234f7a9c61fee44f2e6a59d8028b712af23c1114546c46659d",
+    "fig_policy_feasibility.svg": "8ee9507189a495d0256281d093e0f628ae599801b47c54a34de91167f47289b7",
+    "fig_policy_feasibility_by_scale.csv": "938f761bd938536d56280340e513799b89c5be878f51f62b3385c426f6811733",
+    "fig_policy_feasibility_by_scale.png": "6f5f387a5f1cae51aa5925c40876222a5a3526755f5887568f3bc9917cddea8d",
+    "fig_policy_feasibility_by_scale.svg": "6c2085cea421f0f9f5535585f33c77d24fb9ec7c0fcd351ee7ee334aa9bf18ad",
+    "fig_policy_tradeoff.csv": "9a9cd4cad54cc1bb69906833e40e8f9fb6cd4d0cc3d98db08af3da99ead138c6",
+    "fig_policy_tradeoff.png": "94ac3501909c3a681989fec0bbb5acd58ab33fc346d6295b529b1d40c939ecfb",
+    "fig_policy_tradeoff.svg": "e564d70ec7afe71e6d416b1004cd97138452a32ccb6402bcc00606a3ee441dae",
+    "instance_plot_data.csv": "400d50f88862af9ff7441904fa68e659977df80b3077de9279f0224cc087c7b2",
+    "paired_instance_effects.csv": "e049c2c3196ca8132207347c3490e4164d02cb3a032c4005f97d4b558a2706cb",
+    "preview_contact_sheet.png": "cde67c9f35055e77b62a0cdc749e56e10ff4917ef7e91dbb06b1142bb92d3648",
+    "README.md": "129793c68d58c93d5bc9e83c52e6c333e98efc2dd4c1d39c147c68364022f649",
+    "recomputed_paired_statistics.json": "639c76ab5af2e51cdf2390d6d38f77af1dff7b37d326e6bc982de524e4fba8b3"
+  }
+}

@@ -17,6 +17,7 @@ import numpy as np
 from ...config import Config
 from ...core.cost import compute_cost
 from ...core.model import Instance, Solution
+from ...core.protection import check_protection_policy, forced_protection_mode
 from ...core.recovery import effective_budget, estimate_rmax, verify
 from ...core.schedule_eval import compute_schedule
 from ...data.links import get_factory
@@ -45,6 +46,9 @@ class ALNS(Scheduler):
         self.w_pen = a["recovery_penalty_weight"]
         self.w_dead = a["deadline_penalty_weight"]
         self.ablation = ablation or {}
+        self.protection_mode = forced_protection_mode(self.ablation)
+        if self.protection_mode == "all-active" and self.m_max < 2:
+            raise ValueError("all-active requires alns.m_max >= 2")
         # B2 restart diversification can be ablated off (falls back to plain
         # break-on-stagnation).
         if not self.ablation.get("restarts", True):
@@ -73,7 +77,8 @@ class ALNS(Scheduler):
         # V reflects the *definition* of feasibility (both deadline & recovery),
         # regardless of whether the recovery penalty is included in the cost obj.
         viol = dead_viol + rec_viol
-        est_feasible = (dead_viol <= 1e-9) and (est_r <= r_eff + 1e-9)
+        est_feasible = ((dead_viol <= 1e-9) and (est_r <= r_eff + 1e-9)
+                        and check_protection_policy(instance, sol, self.ablation, self.m_max))
         return obj, bd.total, sched, est_r, r_eff, est_feasible, viol
 
     def _search_objective(self, obj, viol, cost, have_feasible):
@@ -119,6 +124,16 @@ class ALNS(Scheduler):
         for sol in self._candidate_inits(instance, factory, gcn_score, gcn_mode):
             if sol is None:
                 continue
+            if self.protection_mode is not None:
+                # Project ALL tasks of every seed (hybrid, HEFT and GCN) into
+                # the forced policy before ranking or verifying warm starts.
+                sched = compute_schedule(instance, sol, factory, self.cfg)
+                budget = max(effective_budget(
+                    instance, min(sched.cmax, instance.deadline)), 0.0)
+                repairer = Repairer(instance, factory, self.cfg, budget, gcn_score,
+                                    ablation=self.ablation, gcn_mode=gcn_mode)
+                from .operators import repair_insert
+                repair_insert(instance, sol, [], repairer, self.m_max)
             obj, cost, sched, est_r, r_eff, est_feas, viol = self._quick_eval(
                 instance, sol, factory)
             key = (0 if est_feas else 1, viol, obj)
@@ -291,6 +306,10 @@ class ALNS(Scheduler):
         self.first_feasible_iter = first_feas_iter
         self.prune_ratio = total_prune / total_eval if total_eval else 0.0
         out.meta["found_feasible"] = best_feasible is not None
+        if self.protection_mode is not None:
+            out.meta["protection_policy"] = self.protection_mode
+            out.meta["protection_policy_satisfied"] = check_protection_policy(
+                instance, out, self.ablation, self.m_max)
         return out
 
     # -- adaptive helpers ---------------------------------------------------

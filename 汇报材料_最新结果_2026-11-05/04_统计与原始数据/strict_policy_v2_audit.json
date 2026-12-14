@@ -1,0 +1,16 @@
+{
+  "all-active": {
+    "records": 750,
+    "strict_policy_valid_records": 750,
+    "feasible_records": 29,
+    "capacity_invalid_records": 0,
+    "saved_solution_hashes_verified": 750
+  },
+  "all-passive": {
+    "records": 750,
+    "strict_policy_valid_records": 750,
+    "feasible_records": 226,
+    "capacity_invalid_records": 0,
+    "saved_solution_hashes_verified": 750
+  }
+}

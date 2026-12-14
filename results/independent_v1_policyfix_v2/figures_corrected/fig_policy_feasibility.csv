@@ -1,0 +1,4 @@
+tag,scale,mean_percent,ci95_low,ci95_high,n_instances,n_successful_runs,n_runs
+ablation_Full,all,41.86666666666667,31.866666666666667,52.666666666666664,75,314,750
+ablation_wo_Hybrid_(all-active),all,3.8666666666666667,0.4,8.666666666666666,75,29,750
+ablation_wo_Hybrid_(all-passive),all,30.133333333333333,20.933333333333334,40.53333333333333,75,226,750

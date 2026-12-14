@@ -1,0 +1,10 @@
+tag,scale,n_instances,n_runs,n_successful_instances,feasibility_percent,conditional_instance_mean_cost
+ablation_Full,all,75,750,41,41.86666666666666,427.9839316833589
+ablation_Full,small,45,450,20,31.333333333333336,224.73953020644385
+ablation_Full,medium,30,300,21,57.666666666666664,621.55002832804
+ablation_wo_Hybrid_(all-active),all,75,750,4,3.8666666666666667,527.62776107614
+ablation_wo_Hybrid_(all-active),small,45,450,4,6.444444444444445,527.62776107614
+ablation_wo_Hybrid_(all-active),medium,30,300,0,0.0,
+ablation_wo_Hybrid_(all-passive),all,75,750,29,30.133333333333333,411.0030177325348
+ablation_wo_Hybrid_(all-passive),small,45,450,13,22.444444444444446,199.35021770518463
+ablation_wo_Hybrid_(all-passive),medium,30,300,16,41.666666666666664,582.9709177547569

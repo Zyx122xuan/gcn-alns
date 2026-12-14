@@ -16,6 +16,7 @@ import numpy as np
 
 from ...core.dag import topological_order
 from ...core.model import Instance, Solution
+from ...core.protection import forced_protection_mode
 from ...core.schedule_eval import exec_time
 from .insertion import Repairer, _apply_place
 
@@ -151,6 +152,19 @@ def _choose_active_replicas(repairer: Repairer, sol, i, primary_k, where, finish
                  if k not in chosen
                  and (not isolate or nodes[k].fault_domain not in domains)
                  and repairer.feasible_node(i, k, used_cpu, used_mem, where, finish, node_free)]
+        if not cands and forced_protection_mode(repairer.ablation) == "all-active":
+            # A late or over-capacity candidate may be explored, but cannot
+            # silently change the required policy. Prefer capacity-valid nodes
+            # even when the deadline screen rejects them; the full verifier
+            # rejects any remaining capacity/SLA violation.
+            available = [k for k in nodes if k not in chosen
+                         and (not isolate or nodes[k].fault_domain not in domains)]
+            task = inst.workflow.tasks[i]
+            cands = [k for k in available
+                     if used_cpu[k] + task.resource <= nodes[k].res_cpu + 1e-9
+                     and used_mem[k] + task.mem <= nodes[k].res_mem + 1e-9]
+            if not cands:
+                cands = available
         if not cands:
             break
         k = max(cands, key=lambda k: (gscore(i, k) if gscore else 0.0,
@@ -166,6 +180,7 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
     sol = partial  # mutate in place (already stripped)
     order = topological_order(instance.workflow)
     removed_set = set(removed)
+    forced_mode = forced_protection_mode(repairer.ablation)
 
     where: dict[int, int] = {}
     finish: dict[int, float] = {}
@@ -190,7 +205,22 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
             for k in repl:
                 used_cpu[k] -= instance.workflow.tasks[i].resource
                 used_mem[k] -= instance.workflow.tasks[i].mem
-            _apply_place(repairer, sol, i, repl, sol.mode.get(i, False),
+            active = sol.mode.get(i, False)
+            if forced_mode == "all-passive":
+                repl, active = repl[:1], False
+            elif forced_mode == "all-active":
+                # Normalize every retained warm-start task as well as removed
+                # tasks. Already valid placements remain exactly unchanged.
+                domains = {instance.continuum.nodes[k].fault_domain for k in repl}
+                isolated = (not repairer.ablation.get("fault_domain", True)
+                            or len(domains) == len(repl))
+                if not (2 <= len(repl) <= m_max and len(set(repl)) == len(repl)
+                        and isolated):
+                    repl = _choose_active_replicas(
+                        repairer, sol, i, repl[0], where, finish,
+                        node_free, used_cpu, used_mem, m_max)
+                active = True
+            _apply_place(repairer, sol, i, repl, active,
                          where, finish, node_free, used_cpu, used_mem)
             continue
 
@@ -208,9 +238,8 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
         #   False + "all-passive" -> always passive recompute (overrides budget)
         _, comm_in = repairer._comm_in(i, best_k, where, finish)
         recrisk = repairer.rec_risk(i, best_k, comm_in)
-        hybrid = repairer.ablation.get("hybrid", True)
-        if hybrid is False:
-            active = repairer.ablation.get("hybrid_mode", "all-active") == "all-active"
+        if forced_mode is not None:
+            active = forced_mode == "all-active"
         else:
             active = recrisk > repairer.budget
             # A2: let the learned FT-mode head request an active backup where it
@@ -222,7 +251,9 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
         if active:
             nodes = _choose_active_replicas(repairer, sol, i, best_k, where, finish,
                                             node_free, used_cpu, used_mem, m_max)
-            active = len(nodes) >= 2
+            # If the topology cannot supply a second isolated node, retain the
+            # requested active flag. The hard policy gate rejects this attempt.
+            active = forced_mode == "all-active" or len(nodes) >= 2
         _apply_place(repairer, sol, i, nodes, active,
                      where, finish, node_free, used_cpu, used_mem)
 
@@ -276,6 +307,8 @@ def repair_passive_downgrade(instance, sol, removed, repairer, m_max):
 
 def _enhance_active(instance, sol, repairer, m_max):
     """Promote high recovery-risk passive tasks to active backup."""
+    if forced_protection_mode(repairer.ablation) is not None:
+        return
     from ..base import topo_node_order
     from ..replicas import add_active_replicas
     promote = set()
@@ -294,6 +327,8 @@ def _enhance_active(instance, sol, repairer, m_max):
 
 def _downgrade_passive(instance, sol, repairer):
     """Demote active tasks whose passive risk already fits the budget."""
+    if forced_protection_mode(repairer.ablation) is not None:
+        return
     from ..base import topo_node_order
     changed = False
     for i in list(sol.placement.keys()):

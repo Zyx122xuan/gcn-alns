@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "iid": "heldout_CyberShake_small_medium_loose_r1",
+      "rep": 0,
+      "feasible": true,
+      "all_nontiming_metrics_and_deployment_identical": true
+    },
+    {
+      "iid": "heldout_CyberShake_small_medium_loose_r0",
+      "rep": 0,
+      "feasible": false,
+      "all_nontiming_metrics_and_deployment_identical": true
+    }
+  ],
+  "historical_full_sha256": "d61353101d5c417fcffcc73ea537912ed35e68485066e7f4e51237b0e38bbcd9"
+}

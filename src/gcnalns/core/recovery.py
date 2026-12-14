@@ -33,6 +33,7 @@ from ..data.links import LinkFactory
 from .dag import topological_order
 from .fault_set import Fault, build_fault_set
 from .model import Instance, Solution
+from .protection import check_protection_policy
 from .schedule_eval import (
     ScheduleResult,
     check_resource_feasibility,
@@ -339,6 +340,8 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     res.feasible = (
         base.feasible
         and check_resource_feasibility(instance, solution)
+        and check_protection_policy(instance, solution, ablation,
+                                    int(cfg.get("alns.m_max", 2)))
         and base.cmax <= instance.deadline + 1e-9
         and r_max <= res.r_eff + 1e-9
     )

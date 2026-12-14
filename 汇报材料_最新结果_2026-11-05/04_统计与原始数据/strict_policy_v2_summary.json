@@ -1,0 +1,831 @@
+{
+  "schema_version": 2,
+  "records": 1500,
+  "strict_policy_valid_records": 1500,
+  "historical_files_unchanged": 21021,
+  "policy_audits": {
+    "all-active": {
+      "records": 750,
+      "strict_policy_valid_records": 750,
+      "feasible_records": 29,
+      "capacity_invalid_records": 0,
+      "saved_solution_hashes_verified": 750
+    },
+    "all-passive": {
+      "records": 750,
+      "strict_policy_valid_records": 750,
+      "feasible_records": 226,
+      "capacity_invalid_records": 0,
+      "saved_solution_hashes_verified": 750
+    }
+  },
+  "lineage": {
+    "ablation_wo_Hybrid_(all-active)": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1_policyfix_v2\\test\\raw_json\\ablation_wo_Hybrid_(all-active).json",
+      "sha256": "0b39398997e94ff137d3c1714ba5bb2acbdfb200cf9767d371eeae5e0e99b513",
+      "code_sha256": "7ecfe730c4739f723afec893be720d89840c3ae2ad9f8e29679c830a026d3938"
+    },
+    "ablation_wo_Hybrid_(all-passive)": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1_policyfix_v2\\test\\raw_json\\ablation_wo_Hybrid_(all-passive).json",
+      "sha256": "55853a08101f7756dab6901a970196ccb7c6b1991d782bdb891688aab7978ed2",
+      "code_sha256": "7ecfe730c4739f723afec893be720d89840c3ae2ad9f8e29679c830a026d3938"
+    },
+    "ablation_Full": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_Full.json",
+      "sha256": "d61353101d5c417fcffcc73ea537912ed35e68485066e7f4e51237b0e38bbcd9",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Deployment_Risk": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Deployment_Risk.json",
+      "sha256": "2a33338874a5d672af1421eb76535dd05d7c8e3b0d97412129aad06aef50b98d",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Dynamic_Resched": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Dynamic_Resched.json",
+      "sha256": "26e664bd9ac2a747caf817bf99896f090becb5b99564717cdc3b9a8ea5f874c9",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Fault-Domain": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Fault-Domain.json",
+      "sha256": "1cdd73a075204f65bc9c9e592eea2913a7b6410c59f621a5af8d9f3eda0503bc",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Feasibility-First": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Feasibility-First.json",
+      "sha256": "e1fea40fadd3556fb39aa428ef0fc0d218cbbabb4b6d6b9ec5a772dbd9ded8f5",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_GCN": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_GCN.json",
+      "sha256": "1be8e9ebb9746337053cb7bb1a7eb6105cc299f5135e2cc44bbf5c4e00978953",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_GCN_Destroy": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_GCN_Destroy.json",
+      "sha256": "4b316f36162594a506ad5c187f3119556710bb2bce6e7401ba29ae2da8d5e3a2",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_GCN_Mode": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_GCN_Mode.json",
+      "sha256": "0c154f0806794a1fa200ea2362391c95a1f89a8f6a53a631a239deccbdcec201",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Init-Diversify": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Init-Diversify.json",
+      "sha256": "c6a5456b9fe27ec5af2e5112bbef8dc451b4520513ddf8958dfbaa92c8c60473",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Recovery_Penalty": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Recovery_Penalty.json",
+      "sha256": "3cf93631e5624e3c697e7ffdc95a5986ec38e525fd84c48b31f5dc4edeb037e5",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Restart": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Restart.json",
+      "sha256": "d4b6dddf8371cff0da1b3511f5e98d7095231bf5a3fdee172ca97d618c4637e8",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    },
+    "ablation_wo_Warm_Start": {
+      "source": "D:\\zyx\\gcn-alns\\results\\independent_v1\\test\\raw_json\\ablation_wo_Warm_Start.json",
+      "sha256": "88fed28b96a5b9968fcf4b95c171b7eb1d350ac0c1c1cac6a950cf5775450dd1",
+      "code_sha256": "75b407f286b90d95c3de7222a6f0aa2ad9ea59a29933083eae6c7b6f4a687696"
+    }
+  },
+  "ablation_paired": {
+    "ablation_wo_Deployment_Risk": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 0.4,
+        "ci95": [
+          -1.4666666666666666,
+          2.269999999999982
+        ],
+        "p_t": 0.6886573143118208,
+        "p_wilcoxon": 0.5998917227480722,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 34,
+        "n_paired_runs": 279,
+        "mean_difference": 1.1543494542850876,
+        "ci95": [
+          0.3749743461610068,
+          1.8952647510890508
+        ],
+        "p_t": 0.009232256880481262,
+        "p_wilcoxon": 0.009070051251910627,
+        "p_t_holm": 0.0738580550438501
+      },
+      "safety_margin": {
+        "n_instances": 34,
+        "n_paired_runs": 279,
+        "mean_difference": 0.12606352411795693,
+        "ci95": [
+          -0.048932306338404986,
+          0.3196397942526761
+        ],
+        "p_t": 0.1739505242746601,
+        "p_wilcoxon": 0.2556125132832676,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 34,
+        "n_paired_runs": 279,
+        "mean_difference": 28.74313725490196,
+        "ci95": [
+          -23.053406862745103,
+          101.19617647058823
+        ],
+        "p_t": 0.37769180184867224,
+        "p_wilcoxon": 0.7156020623007808,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Dynamic_Resched": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 31.6,
+        "ci95": [
+          22.666666666666668,
+          41.46666666666667
+        ],
+        "p_t": 8.314185478019871e-09,
+        "p_wilcoxon": 1.640765507647537e-07,
+        "p_t_holm": 9.977022573623845e-08
+      },
+      "cost_total": {
+        "n_instances": 10,
+        "n_paired_runs": 77,
+        "mean_difference": -3.524887986535404,
+        "ci95": [
+          -7.747754098418926,
+          0.9104535203028612
+        ],
+        "p_t": 0.1639293156353728,
+        "p_wilcoxon": 0.130859375,
+        "p_t_holm": 0.819646578176864
+      },
+      "safety_margin": {
+        "n_instances": 10,
+        "n_paired_runs": 77,
+        "mean_difference": -0.32411035377000263,
+        "ci95": [
+          -1.7239057854530673,
+          0.8318767190451378
+        ],
+        "p_t": 0.6556060822222906,
+        "p_wilcoxon": 0.76953125,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 10,
+        "n_paired_runs": 77,
+        "mean_difference": -24.36111111111112,
+        "ci95": [
+          -160.7121111111111,
+          116.61672222222217
+        ],
+        "p_t": 0.7585339628163498,
+        "p_wilcoxon": 0.5146697234497355,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Fault-Domain": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 0.4,
+        "ci95": [
+          -0.9333333333333333,
+          2.0
+        ],
+        "p_t": 0.6048339011647242,
+        "p_wilcoxon": 0.7731112675004357,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 36,
+        "n_paired_runs": 292,
+        "mean_difference": 0.05429041842830496,
+        "ci95": [
+          -0.5209421775275468,
+          0.5324972352949263
+        ],
+        "p_t": 0.8434693086722337,
+        "p_wilcoxon": 0.3793746688088797,
+        "p_t_holm": 1.0
+      },
+      "safety_margin": {
+        "n_instances": 36,
+        "n_paired_runs": 292,
+        "mean_difference": -0.018132946265134904,
+        "ci95": [
+          -0.13299532807547948,
+          0.07299716942307659
+        ],
+        "p_t": 0.7378361297995877,
+        "p_wilcoxon": 0.9587607499379828,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 36,
+        "n_paired_runs": 292,
+        "mean_difference": -6.955687830687832,
+        "ci95": [
+          -23.461818783068782,
+          9.430205026455015
+        ],
+        "p_t": 0.40870825682370093,
+        "p_wilcoxon": 0.20262160771231197,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Feasibility-First": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 6.666666666666667,
+        "ci95": [
+          2.8,
+          10.666666666666666
+        ],
+        "p_t": 0.001494568432234392,
+        "p_wilcoxon": 0.0014249530063083948,
+        "p_t_holm": 0.014945684322343921
+      },
+      "cost_total": {
+        "n_instances": 31,
+        "n_paired_runs": 248,
+        "mean_difference": 0.4395387638446202,
+        "ci95": [
+          -0.4329592526356068,
+          1.3812747186153398
+        ],
+        "p_t": 0.3702220608833111,
+        "p_wilcoxon": 0.23554996872208356,
+        "p_t_holm": 1.0
+      },
+      "safety_margin": {
+        "n_instances": 31,
+        "n_paired_runs": 248,
+        "mean_difference": 0.05128214878043778,
+        "ci95": [
+          -0.11303565901388607,
+          0.22865312873677432
+        ],
+        "p_t": 0.5770099283210637,
+        "p_wilcoxon": 0.6378178967698778,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 31,
+        "n_paired_runs": 248,
+        "mean_difference": 37.268010752688184,
+        "ci95": [
+          -6.134408602150538,
+          83.67245295698922
+        ],
+        "p_t": 0.12871802517046269,
+        "p_wilcoxon": 0.30519775344657996,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_GCN": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 1.7333333333333334,
+        "ci95": [
+          -1.4666666666666666,
+          4.933333333333334
+        ],
+        "p_t": 0.2931447146617161,
+        "p_wilcoxon": 0.29005230167208373,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 35,
+        "n_paired_runs": 272,
+        "mean_difference": -2.348657467881936,
+        "ci95": [
+          -3.420433286959564,
+          -1.2945261414843796
+        ],
+        "p_t": 0.00015857094201314053,
+        "p_wilcoxon": 0.0003297168295830488,
+        "p_t_holm": 0.0017442803621445459
+      },
+      "safety_margin": {
+        "n_instances": 35,
+        "n_paired_runs": 272,
+        "mean_difference": 0.367657691860522,
+        "ci95": [
+          0.02000302086585604,
+          0.788728931477895
+        ],
+        "p_t": 0.0721884359476815,
+        "p_wilcoxon": 0.1683733132085763,
+        "p_t_holm": 0.866261231372178
+      },
+      "first_feasible_iter": {
+        "n_instances": 35,
+        "n_paired_runs": 272,
+        "mean_difference": -30.46380952380953,
+        "ci95": [
+          -108.7457142857143,
+          46.97814285714286
+        ],
+        "p_t": 0.45078448046840014,
+        "p_wilcoxon": 0.9616763959455763,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_GCN_Destroy": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": -0.4,
+        "ci95": [
+          -1.8666666666666667,
+          0.8
+        ],
+        "p_t": 0.5520493641435078,
+        "p_wilcoxon": 0.6093947909288484,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 35,
+        "n_paired_runs": 278,
+        "mean_difference": -1.283295439379472,
+        "ci95": [
+          -2.290490144916649,
+          -0.11799406542303532
+        ],
+        "p_t": 0.022914402821910703,
+        "p_wilcoxon": 0.005648916761856526,
+        "p_t_holm": 0.16040081975337492
+      },
+      "safety_margin": {
+        "n_instances": 35,
+        "n_paired_runs": 278,
+        "mean_difference": 0.17703977046187422,
+        "ci95": [
+          -0.19435579833063607,
+          0.6343100490510767
+        ],
+        "p_t": 0.41442035478576256,
+        "p_wilcoxon": 0.5544616600964218,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 35,
+        "n_paired_runs": 278,
+        "mean_difference": 13.561292517006802,
+        "ci95": [
+          -24.979840136054428,
+          71.34085374149659
+        ],
+        "p_t": 0.5818667118923326,
+        "p_wilcoxon": 0.4935097866559647,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_GCN_Mode": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 1.7333333333333334,
+        "ci95": [
+          -1.2,
+          4.8
+        ],
+        "p_t": 0.258771656916317,
+        "p_wilcoxon": 0.3643599852740378,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 34,
+        "n_paired_runs": 275,
+        "mean_difference": -0.952033456454115,
+        "ci95": [
+          -1.9942286955373494,
+          -0.055959212283620476
+        ],
+        "p_t": 0.06222188055894551,
+        "p_wilcoxon": 0.21882562656238658,
+        "p_t_holm": 0.37333128335367305
+      },
+      "safety_margin": {
+        "n_instances": 34,
+        "n_paired_runs": 275,
+        "mean_difference": 0.07620401432616335,
+        "ci95": [
+          -0.06611537371760137,
+          0.2282840172101755
+        ],
+        "p_t": 0.31523509196073374,
+        "p_wilcoxon": 0.26450786232203294,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 34,
+        "n_paired_runs": 275,
+        "mean_difference": -23.732026143790854,
+        "ci95": [
+          -71.56363562091502,
+          21.840285947712335
+        ],
+        "p_t": 0.338953201451191,
+        "p_wilcoxon": 0.2360189360536452,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Hybrid_(all-active)": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 38.0,
+        "ci95": [
+          27.466666666666665,
+          48.53333333333333
+        ],
+        "p_t": 2.09607914531271e-10,
+        "p_wilcoxon": 2.589103525457532e-08,
+        "p_t_holm": 2.724902888906523e-09
+      },
+      "cost_total": {
+        "n_instances": 4,
+        "n_paired_runs": 27,
+        "mean_difference": -62.80680340257296,
+        "ci95": [
+          -68.63960324812054,
+          -55.99639822710029
+        ],
+        "p_t": 0.000492528728789888,
+        "p_wilcoxon": 0.125,
+        "p_t_holm": 0.0049252872878988805
+      },
+      "safety_margin": {
+        "n_instances": 4,
+        "n_paired_runs": 27,
+        "mean_difference": -0.14980658191248813,
+        "ci95": [
+          -0.38006441123823753,
+          0.273744539840614
+        ],
+        "p_t": 0.5329730255629894,
+        "p_wilcoxon": 0.875,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 4,
+        "n_paired_runs": 27,
+        "mean_difference": 29.74166666666666,
+        "ci95": [
+          -138.725,
+          313.3
+        ],
+        "p_t": 0.848983731908626,
+        "p_wilcoxon": 0.875,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Hybrid_(all-passive)": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 11.733333333333333,
+        "ci95": [
+          6.533333333333333,
+          17.2
+        ],
+        "p_t": 4.721360491573114e-05,
+        "p_wilcoxon": 8.342190190118424e-05,
+        "p_t_holm": 0.0005193496540730425
+      },
+      "cost_total": {
+        "n_instances": 28,
+        "n_paired_runs": 221,
+        "mean_difference": 3.1791075304118466,
+        "ci95": [
+          1.7125578380670918,
+          4.918544687183422
+        ],
+        "p_t": 0.0006706160662991042,
+        "p_wilcoxon": 8.20159912109375e-05,
+        "p_t_holm": 0.0060355445966919375
+      },
+      "safety_margin": {
+        "n_instances": 28,
+        "n_paired_runs": 221,
+        "mean_difference": 0.1718174677796466,
+        "ci95": [
+          -0.16377932427294348,
+          0.560167370210852
+        ],
+        "p_t": 0.36824943641018415,
+        "p_wilcoxon": 0.5670346617698669,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 28,
+        "n_paired_runs": 221,
+        "mean_difference": -92.93392857142858,
+        "ci95": [
+          -158.96943452380955,
+          -35.76129464285717
+        ],
+        "p_t": 0.006692014699165786,
+        "p_wilcoxon": 0.005233909190788298,
+        "p_t_holm": 0.08699619108915521
+      }
+    },
+    "ablation_wo_Init-Diversify": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 0.0,
+        "ci95": [
+          -2.1366666666666663,
+          2.1333333333333333
+        ],
+        "p_t": 1.0,
+        "p_wilcoxon": 0.9435751873094886,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 39,
+        "n_paired_runs": 289,
+        "mean_difference": 0.2687839341711138,
+        "ci95": [
+          -0.19443303404217147,
+          0.7735327474463253
+        ],
+        "p_t": 0.2735716700653054,
+        "p_wilcoxon": 0.5699338801555559,
+        "p_t_holm": 1.0
+      },
+      "safety_margin": {
+        "n_instances": 39,
+        "n_paired_runs": 289,
+        "mean_difference": -0.06425380180021462,
+        "ci95": [
+          -0.1979268375310701,
+          0.06297686332001877
+        ],
+        "p_t": 0.3534514001976088,
+        "p_wilcoxon": 0.5202133776633694,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 39,
+        "n_paired_runs": 289,
+        "mean_difference": 37.42692307692308,
+        "ci95": [
+          -16.924935897435898,
+          110.66206730769228
+        ],
+        "p_t": 0.271088140426573,
+        "p_wilcoxon": 0.8838460571465129,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Recovery_Penalty": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_t": 1.0,
+        "p_wilcoxon": 1.0,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 41,
+        "n_paired_runs": 314,
+        "mean_difference": -2.484004288561439,
+        "ci95": [
+          -3.2891380664673098,
+          -1.7510451544932055
+        ],
+        "p_t": 2.6346027583958414e-07,
+        "p_wilcoxon": 1.305879077228879e-06,
+        "p_t_holm": 3.424983585914594e-06
+      },
+      "safety_margin": {
+        "n_instances": 41,
+        "n_paired_runs": 314,
+        "mean_difference": -0.1901706666896729,
+        "ci95": [
+          -0.3681532261034976,
+          -0.03726549842567835
+        ],
+        "p_t": 0.0337552715104807,
+        "p_wilcoxon": 0.037511670521472626,
+        "p_t_holm": 0.4388185296362491
+      },
+      "first_feasible_iter": {
+        "n_instances": 41,
+        "n_paired_runs": 314,
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_t": 1.0,
+        "p_wilcoxon": 1.0,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Restart": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": 3.6,
+        "ci95": [
+          1.6,
+          5.866666666666666
+        ],
+        "p_t": 0.002173821751078969,
+        "p_wilcoxon": 0.0007527454282757943,
+        "p_t_holm": 0.01956439575971072
+      },
+      "cost_total": {
+        "n_instances": 38,
+        "n_paired_runs": 287,
+        "mean_difference": -0.5839175929139704,
+        "ci95": [
+          -0.8399960424318711,
+          -0.34826596379828606
+        ],
+        "p_t": 7.108522012262862e-05,
+        "p_wilcoxon": 1.1805397710215685e-05,
+        "p_t_holm": 0.0008530226414715435
+      },
+      "safety_margin": {
+        "n_instances": 38,
+        "n_paired_runs": 287,
+        "mean_difference": -0.02096889102153353,
+        "ci95": [
+          -0.14992716446453425,
+          0.11994032988578396
+        ],
+        "p_t": 0.7659842424902767,
+        "p_wilcoxon": 0.809337503179622,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 38,
+        "n_paired_runs": 287,
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_t": 1.0,
+        "p_wilcoxon": 1.0,
+        "p_t_holm": 1.0
+      }
+    },
+    "ablation_wo_Warm_Start": {
+      "feasible": {
+        "n_instances": 75,
+        "n_paired_runs": 750,
+        "mean_difference": -0.5333333333333333,
+        "ci95": [
+          -1.3333333333333333,
+          0.13333333333333333
+        ],
+        "p_t": 0.15868804754236907,
+        "p_wilcoxon": 0.15729920705028516,
+        "p_t_holm": 1.0
+      },
+      "cost_total": {
+        "n_instances": 38,
+        "n_paired_runs": 307,
+        "mean_difference": 0.18680801280345802,
+        "ci95": [
+          -0.3401181104372518,
+          0.8532856249734155
+        ],
+        "p_t": 0.5525194230810746,
+        "p_wilcoxon": 0.8067663226228976,
+        "p_t_holm": 1.0
+      },
+      "safety_margin": {
+        "n_instances": 38,
+        "n_paired_runs": 307,
+        "mean_difference": 0.09254107176501215,
+        "ci95": [
+          -0.12957735422830002,
+          0.31453065498918753
+        ],
+        "p_t": 0.42782239754592466,
+        "p_wilcoxon": 0.221330082993901,
+        "p_t_holm": 1.0
+      },
+      "first_feasible_iter": {
+        "n_instances": 38,
+        "n_paired_runs": 307,
+        "mean_difference": 1.739473684210526,
+        "ci95": [
+          -9.513552631578948,
+          12.29374999999999
+        ],
+        "p_t": 0.7466928159597083,
+        "p_wilcoxon": 0.3328797545683888,
+        "p_t_holm": 1.0
+      }
+    }
+  },
+  "descriptive": [
+    {
+      "tag": "ablation_Full",
+      "scale": "all",
+      "n_instances": 75,
+      "n_runs": 750,
+      "n_successful_instances": 41,
+      "feasibility_percent": 41.86666666666666,
+      "conditional_instance_mean_cost": 427.9839316833589
+    },
+    {
+      "tag": "ablation_Full",
+      "scale": "small",
+      "n_instances": 45,
+      "n_runs": 450,
+      "n_successful_instances": 20,
+      "feasibility_percent": 31.333333333333336,
+      "conditional_instance_mean_cost": 224.73953020644385
+    },
+    {
+      "tag": "ablation_Full",
+      "scale": "medium",
+      "n_instances": 30,
+      "n_runs": 300,
+      "n_successful_instances": 21,
+      "feasibility_percent": 57.666666666666664,
+      "conditional_instance_mean_cost": 621.55002832804
+    },
+    {
+      "tag": "ablation_wo_Hybrid_(all-active)",
+      "scale": "all",
+      "n_instances": 75,
+      "n_runs": 750,
+      "n_successful_instances": 4,
+      "feasibility_percent": 3.8666666666666667,
+      "conditional_instance_mean_cost": 527.62776107614
+    },
+    {
+      "tag": "ablation_wo_Hybrid_(all-active)",
+      "scale": "small",
+      "n_instances": 45,
+      "n_runs": 450,
+      "n_successful_instances": 4,
+      "feasibility_percent": 6.444444444444445,
+      "conditional_instance_mean_cost": 527.62776107614
+    },
+    {
+      "tag": "ablation_wo_Hybrid_(all-active)",
+      "scale": "medium",
+      "n_instances": 30,
+      "n_runs": 300,
+      "n_successful_instances": 0,
+      "feasibility_percent": 0.0,
+      "conditional_instance_mean_cost": null
+    },
+    {
+      "tag": "ablation_wo_Hybrid_(all-passive)",
+      "scale": "all",
+      "n_instances": 75,
+      "n_runs": 750,
+      "n_successful_instances": 29,
+      "feasibility_percent": 30.133333333333333,
+      "conditional_instance_mean_cost": 411.0030177325348
+    },
+    {
+      "tag": "ablation_wo_Hybrid_(all-passive)",
+      "scale": "small",
+      "n_instances": 45,
+      "n_runs": 450,
+      "n_successful_instances": 13,
+      "feasibility_percent": 22.444444444444446,
+      "conditional_instance_mean_cost": 199.35021770518463
+    },
+    {
+      "tag": "ablation_wo_Hybrid_(all-passive)",
+      "scale": "medium",
+      "n_instances": 30,
+      "n_runs": 300,
+      "n_successful_instances": 16,
+      "feasibility_percent": 41.666666666666664,
+      "conditional_instance_mean_cost": 582.9709177547569
+    }
+  ],
+  "claim": "在本批75个小/中规模实例上，Full相对两种严格纯策略的可行率均有经Holm校正后的正向证据。",
+  "scope": "1500 corrected runs; reuse 9000 unaffected records with explicit cross-version lineage"
+}
