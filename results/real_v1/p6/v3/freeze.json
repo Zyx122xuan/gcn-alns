@@ -1,0 +1,15 @@
+{
+  "mode": "a2_off",
+  "w6": 0.25,
+  "epochs": 100,
+  "seed": 2026,
+  "code_sha256": "4d0e485114281fbf2e62e78d11664ec6f06bfff590052ec174f7e861e5453fc5",
+  "protocol_sha256": "f7279bbc43e9ffd93484bd9b2e9de3fd445455c82fa996993e52a3c80cf3dedf",
+  "model_sha256": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+  "selected_config_sha256": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+  "plan_sha256": "e2afa338a958e3acf0345f8da0177aa434deb11ebcd78ab259bb944f3351907a",
+  "provenance_sha256": "dc0913d12e4d24c8c2df7b74ba3482d7b611304ac63161119b09ddaa3a0eb866",
+  "parent": "b6aeff2b26c3921096fa1429e69196c84b373dfd0da5750856fe6e2f6c8a203d",
+  "seconds": 597.1091542243958,
+  "frozen_at": 1797259590.9095955
+}

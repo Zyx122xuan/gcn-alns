@@ -1,0 +1,34 @@
+{
+  "n": 675,
+  "passed": {
+    "GCN-ALNS": 483,
+    "ALNS": 494
+  },
+  "paired": 460,
+  "mean_cost": {
+    "GCN-ALNS": 1856.4498989249794,
+    "ALNS": 1861.8532558659351
+  },
+  "difference": -5.403356940955746,
+  "seconds": 3665.6340038776398,
+  "budget": {
+    "hours": {
+      "main": 25.71414681666938,
+      "ablation": 320.7041149541983,
+      "loads": 32.19498943667035,
+      "faults": 28.356764587534297,
+      "sensitivity": 19.904683178754205,
+      "domains": 49.3390946083382,
+      "scaling": 0.0,
+      "probe": 1404.2700508976325
+    },
+    "baseline_remaining": 45,
+    "through_probe": 571.7153158055623,
+    "total": 1880.4838444797972,
+    "workers": 14,
+    "probe_only": 95.50152222339781,
+    "verification_fraction": 0.3
+  },
+  "model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+  "validation_sha256": "61bfe910bf298f71670b2cdac7678e69ef34f7b93ef6e6efdaa30b5ac044b289"
+}
