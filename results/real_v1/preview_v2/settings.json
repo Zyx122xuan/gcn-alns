@@ -1,0 +1,26 @@
+{
+  "cap_ref": 0.3551666666666667,
+  "eligible_hours": 682846,
+  "cache_sha256": "992fc50875cfb51dd6c6b87150c3f143beefd5432e39e6c0a053b55cb02ff2f2",
+  "settings": {
+    "seed": 32026,
+    "tier_factors": {
+      "cloud": 3.0,
+      "edge": 1.75,
+      "device": 0.5
+    },
+    "hybrid_multiplier_bounds": [
+      0.7,
+      1.3
+    ],
+    "small_files": [
+      "Montage_50.xml",
+      "CyberShake_50.xml",
+      "Epigenomics_46.xml",
+      "Inspiral_50.xml",
+      "Sipht_60.xml"
+    ]
+  },
+  "f_std": 1000.0,
+  "script_sha256": "a5e3282fccd6b2661630e452bc98cf267259bbf51743c0cb4962d0fd54150a8e"
+}

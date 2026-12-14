@@ -1,5 +1,8 @@
 # 汇报 A · Alibaba v2018 负载窗口与容量映射
 
+**更新**　[补充汇报 A](preview_v2/REPORT_A2_ZH.md) 已加入方案 4 和 HEFT 顺序复核。
+以下保留初版三个备选方案及其历史建议，最新建议见补充汇报。
+
 **建议选用方案 3，直接使用剩余资源比例。** 同样的 CPU 和内存利用率在不同时间窗口对应相同的计算能力。
 这一选择保留负载变化，便于解释后续低、中、高负载实验。三种方案都只在独立诊断脚本中运行，
 尚未修改正式分层、算法、SLA 或恢复验证。未生成 real_v1 测试集，未训练 GCN。
@@ -107,7 +110,7 @@ $env:PYTHONPATH="src"
 python tools/audit_dax_conflicts.py
 python tools/report_dax.py
 python -m gcnalns.data.alibaba_snapshot
-python tools/preview_real_capacity.py
+python tools/preview_real_capacity.py --legacy
 python -m pytest -p no:cacheprovider
 ```
 

@@ -187,6 +187,7 @@ real_v1:
   preview:
     seed: 32026
     tier_factors: {cloud: 3.0, edge: 1.75, device: 0.5}
+    hybrid_multiplier_bounds: [0.7, 1.3]
     small_files: [Montage_50.xml, CyberShake_50.xml, Epigenomics_46.xml, Inspiral_50.xml, Sipht_60.xml]
 
 # ---- Baseline heuristics thresholds -----------------------------------------
