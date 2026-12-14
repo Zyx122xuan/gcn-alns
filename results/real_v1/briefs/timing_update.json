@@ -1,0 +1,99 @@
+{
+  "at": "2026-12-15T01:53:05+08:00",
+  "completed": {
+    "small_CyberShake": {
+      "baseline": 90,
+      "v3": 90
+    },
+    "small_Epigenomics": {
+      "baseline": 90,
+      "v3": 90
+    },
+    "small_LIGO": {
+      "baseline": 90,
+      "v3": 90
+    },
+    "small_Montage": {
+      "baseline": 90,
+      "v3": 90
+    },
+    "small_SIPHT": {
+      "baseline": 90,
+      "v3": 90
+    },
+    "medium_CyberShake": {
+      "baseline": 60,
+      "v3": 60
+    },
+    "medium_Epigenomics": {
+      "baseline": 60,
+      "v3": 60
+    },
+    "medium_LIGO": {
+      "baseline": 60,
+      "v3": 60
+    },
+    "medium_Montage": {
+      "baseline": 60,
+      "v3": 60
+    },
+    "medium_SIPHT": {
+      "baseline": 60,
+      "v3": 60
+    }
+  },
+  "ratios": {
+    "CyberShake": 0.9623348903447589,
+    "Epigenomics": 1.009212152341608,
+    "LIGO": 0.9859575578686126,
+    "Montage": 0.7952225563146988,
+    "SIPHT": 1.0448905310691314
+  },
+  "profiles": [
+    {
+      "ratio": 0.1,
+      "stages": {
+        "main": 0.0,
+        "ablation": 463.3445805303623,
+        "loads": 69.17101367484281,
+        "faults": 28.356764587534297,
+        "sensitivity": 16.757958779360383,
+        "domains": 71.28378162005573,
+        "scaling": 0.0,
+        "probe": 556.6865772975929
+      },
+      "total": 1205.6006764897484,
+      "through_probe": 687.910056508884
+    },
+    {
+      "ratio": 0.3,
+      "stages": {
+        "main": 0.0,
+        "ablation": 463.3445805303623,
+        "loads": 69.17101367484281,
+        "faults": 28.356764587534297,
+        "sensitivity": 16.757958779360383,
+        "domains": 71.28378162005573,
+        "scaling": 0.0,
+        "probe": 1404.2700508976325
+      },
+      "total": 2053.184150089788,
+      "through_probe": 744.4156214155535
+    },
+    {
+      "ratio": 0.6,
+      "stages": {
+        "main": 0.0,
+        "ablation": 463.3445805303623,
+        "loads": 69.17101367484281,
+        "faults": 28.356764587534297,
+        "sensitivity": 16.757958779360383,
+        "domains": 71.28378162005573,
+        "scaling": 0.0,
+        "probe": 2675.6452612976923
+      },
+      "total": 3324.5593604898477,
+      "through_probe": 829.1739687755571
+    }
+  ]
+}

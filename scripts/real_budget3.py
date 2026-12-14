@@ -21,7 +21,7 @@ def times(path):
     return groups
 
 
-def report():
+def report(after_main=False):
     frozen()
     val=times(V3/"validation/raw_json/reference.jsonl")
     families=sorted({family for _,family in val})
@@ -69,12 +69,24 @@ def report():
     report+=["",f"理想并发按 {WORKERS} 路折算。单组探针只有 6 条长搜索任务，并发利用率受限。中间情景的阶段预算如下。",""]
     report.extend(f"- {k} 约 {v:.1f} 进程小时" for k,v in profiles[1]["stages"].items())
     report+=["","最后一项含待确认的大规模剩余运行。队列在三例探针后暂停。因实际 medium 基线耗时明显高于 P5 短计时，近期排期优先参考本复核表。"]
-    if (V3/"BUDGET_ZH.md").exists():
-        raise ValueError("Keep the first post-freeze estimate immutable")
-    write_manifest(dict(at=t,completed=counts,ratios=factor,profiles=profiles),V3/"timing_update.json")
-    (V3/"BUDGET_ZH.md").write_text("\n".join(report)+"\n",encoding="utf8")
+    folder=V3
+    if after_main:
+        if pending or sum(r["v3"] for r in counts.values())!=750:
+            raise ValueError("Main panel not complete")
+        folder=TEST.parent/"briefs"
+        report[0]="# 小中主对比完成后的剩余机时"
+        report[2]=f"以主对比完成为计时起点，复核于 {t}。不扣除已启动的消融零星进度。"
+        report[4]="依据新模型和 ALNS 各 750 次正式运行记录的调度和验证耗时，按规模和工作流分别取均值。消融与负载场景耗时按同规模主对比推算。"
+        report[-1]="最后一项含待确认的大规模剩余运行。队列在三例探针后暂停。主对比简报的自动预算仍使用 P5 计时，排期以本复核为准。"
+    if (folder/"BUDGET_ZH.md").exists():
+        raise ValueError("Keep estimates immutable")
+    write_manifest(dict(at=t,completed=counts,ratios=factor,profiles=profiles),folder/"timing_update.json")
+    (folder/"BUDGET_ZH.md").write_text("\n".join(report)+"\n",encoding="utf8")
     print(profiles[1])
 
 
 if __name__=="__main__":
-    report()
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--after-main",action="store_true")
+    report(parser.parse_args().after_main)
