@@ -34,6 +34,19 @@ def topological_order(wf: Workflow) -> list[int]:
     return order
 
 
+def schedule_order(wf: Workflow, cfg: Config | None = None) -> list[int]:
+    """Execution order only. Structural ranks are computed in the original DAG order."""
+    order = topological_order(wf)
+    mode = cfg.get("schedule.order", "topo") if cfg is not None else "topo"
+    if mode == "ranku":
+        # Upward ranks are monotone along dependencies. Stable sort preserves
+        # the original topological order for ties (also when all ranks are zero).
+        order.sort(key=lambda t: wf.tasks[t].ranku, reverse=True)
+    elif mode != "topo":
+        raise ValueError(f"Unknown schedule.order: {mode}")
+    return order
+
+
 def _average_compute(continuum: Continuum) -> float:
     return float(np.mean([n.compute for n in continuum.nodes.values()]))
 

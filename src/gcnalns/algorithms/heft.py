@@ -16,7 +16,7 @@ import time
 import numpy as np
 
 from ..config import Config
-from ..core.dag import compute_structural, topological_order
+from ..core.dag import compute_structural, schedule_order
 from ..core.model import Instance, Solution
 from ..data.links import LinkFactory, get_factory
 from .base import Scheduler, topo_node_order
@@ -69,7 +69,11 @@ def _greedy_eft_place(instance: Instance, factory: LinkFactory,
     # breaking ties by the caller's priority (so a task is never placed before
     # one of its predecessors). HEFT's ranku order is already topological; PEFT's
     # mean-OCT order is not guaranteed to be, so this guard is required.
-    task_order = _topo_priority_order(wf, task_order)
+    # Preserve PEFT's OCT priority and legacy placement in topo experiments.
+    if oct_table is None and factory.cfg.get("schedule.order") == "ranku":
+        task_order = schedule_order(wf, factory.cfg)
+    else:
+        task_order = _topo_priority_order(wf, task_order)
 
     sol = Solution()
     node_free = {k: 0.0 for k in nodes}
@@ -115,7 +119,7 @@ def _greedy_eft_place(instance: Instance, factory: LinkFactory,
         finish[i] = best_eft
         where[i] = best_k
 
-    sol.order = topo_node_order(instance, sol)
+    sol.order = topo_node_order(instance, sol, factory.cfg)
     return sol
 
 
@@ -138,7 +142,7 @@ def _compute_oct(instance: Instance, factory: LinkFactory) -> dict[tuple[int, in
     wf = instance.workflow
     nodes = list(instance.continuum.nodes.keys())
     succ = {t: wf.successors(t) for t in wf.tasks}
-    order = topological_order(wf)
+    order = schedule_order(wf, factory.cfg)
     avg_lat, avg_bw = 0.0, 0.0
     sample = []
     for k in nodes[: min(len(nodes), 20)]:

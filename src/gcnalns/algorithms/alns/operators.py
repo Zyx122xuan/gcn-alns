@@ -14,7 +14,7 @@ import math
 
 import numpy as np
 
-from ...core.dag import topological_order
+from ...core.dag import schedule_order
 from ...core.model import Instance, Solution
 from ...core.protection import forced_protection_mode
 from ...core.schedule_eval import exec_time
@@ -178,7 +178,7 @@ def _choose_active_replicas(repairer: Repairer, sol, i, primary_k, where, finish
 def _repair_core(instance: Instance, partial: Solution, removed: list[int],
                  repairer: Repairer, score_fn, m_max: int) -> Solution:
     sol = partial  # mutate in place (already stripped)
-    order = topological_order(instance.workflow)
+    order = schedule_order(instance.workflow, repairer.cfg)
     removed_set = set(removed)
     forced_mode = forced_protection_mode(repairer.ablation)
 
@@ -258,7 +258,7 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
                      where, finish, node_free, used_cpu, used_mem)
 
     from ..base import topo_node_order
-    sol.order = topo_node_order(instance, sol)
+    sol.order = topo_node_order(instance, sol, repairer.cfg)
     return sol
 
 
@@ -322,7 +322,7 @@ def _enhance_active(instance, sol, repairer, m_max):
             promote.add(i)
     if promote:
         add_active_replicas(instance, sol, promote, m_max, repairer.cfg)
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, repairer.cfg)
 
 
 def _downgrade_passive(instance, sol, repairer):
@@ -342,7 +342,7 @@ def _downgrade_passive(instance, sol, repairer):
             sol.mode[i] = False
             changed = True
     if changed:
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, repairer.cfg)
 
 
 REPAIR_OPS = {

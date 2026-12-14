@@ -86,7 +86,7 @@ class FullProactive(Scheduler):
         sol = _greedy_eft_place(instance, factory, _ranku_order(instance))
         m = self.cfg.get("alns.m_max", 2)
         add_active_replicas(instance, sol, set(instance.workflow.tasks), m, self.cfg)
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, self.cfg)
         self.runtime = time.perf_counter() - t0
         return sol
 
@@ -105,7 +105,7 @@ class CriticalPathBackup(Scheduler):
         cp = {i for i, t in instance.workflow.tasks.items() if t.slack <= thr}
         m = self.cfg.get("alns.m_max", 2)
         add_active_replicas(instance, sol, cp, m, self.cfg)
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, self.cfg)
         self.runtime = time.perf_counter() - t0
         return sol
 
@@ -124,6 +124,6 @@ class CriticalityHybrid(Scheduler):
         backup = {i for i, t in instance.workflow.tasks.items() if t.criticality >= thr}
         m = self.cfg.get("alns.m_max", 2)
         add_active_replicas(instance, sol, backup, m, self.cfg)
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, self.cfg)
         self.runtime = time.perf_counter() - t0
         return sol

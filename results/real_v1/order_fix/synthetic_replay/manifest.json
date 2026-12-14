@@ -1,0 +1,11 @@
+{
+  "workers": 10,
+  "seed": 2026,
+  "code_sha256": "59d26b9abd9527cc7e3d6eee6daca547d71afe1531114a8bfb88da1825f907e9",
+  "script_sha256": "6cbcd7d99b774d6c373248a96768ea5f582edff1b355a1e017fb3445d6a48e18",
+  "source": "results\\independent_v1\\test",
+  "input_manifests": {
+    "small": "f76c18c281a0ac53181b65e637616684163a9c5071d72bb028634887055ee2f0",
+    "medium": "41507dda94ac5d6608e6498ca41f5940ef7e261e21121fe9a5d58018038a3b7f"
+  }
+}

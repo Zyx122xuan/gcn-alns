@@ -30,7 +30,7 @@ from dataclasses import dataclass, field
 
 from ..config import Config
 from ..data.links import LinkFactory
-from .dag import topological_order
+from .dag import schedule_order
 from .fault_set import Fault, build_fault_set
 from .model import Instance, Solution
 from .protection import check_protection_policy
@@ -154,7 +154,7 @@ def simulate_fault(instance: Instance, solution: Solution, base: ScheduleResult,
     else:
         failed_nodes = set()
 
-    order = topological_order(wf)
+    order = schedule_order(wf, cfg)
     f_omega: dict[int, float] = {}
     node_omega: dict[int, int] = {}
     node_free: dict[int, float] = {k: 0.0 for k in instance.continuum.nodes}

@@ -9,7 +9,7 @@ Reference:
 Static adaptation (see reproductions/README.md):
 * Alg.1 constraint distribution -> per-task sub-deadlines via a dynamic-balance
   convex combination of EFT/LFT (energy allocation dropped, alpha_energy = 0).
-* Alg.2 main body -> tasks ordered by EDF (earliest sub-deadline first); each
+* Alg.2 main body -> tasks follow evaluator order, with sub-deadline gating; each
   task is placed on the resource minimising the normalised penalty
   ``PN = zeta*cost + beta*deadline + gamma*reliability`` (eq.43), energy omitted.
 * Alg.3 TRM -> a task whose placement violates its sub-deadline / reliability
@@ -25,7 +25,7 @@ import time
 
 from ..algorithms.base import Scheduler, topo_node_order
 from ..algorithms.replicas import add_active_replicas
-from ..core.dag import compute_structural, topological_order
+from ..core.dag import compute_structural, schedule_order
 from ..core.model import Instance, Solution
 from ..core.recovery import effective_budget, estimate_rmax
 from ..core.schedule_eval import compute_schedule, exec_time
@@ -54,7 +54,7 @@ class RECRD(Scheduler):
         # TRM stage 2: recovery-budget-driven promotion under estimate_rmax.
         self._trm_recovery(instance, sol, factory, m_max)
 
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, cfg)
         self.runtime = time.perf_counter() - t0
         return sol
 
@@ -77,7 +77,7 @@ class RECRD(Scheduler):
         # resources, the mismatch is far more damaging than for a spread-out
         # EFT baseline, so we plan in the evaluator's order. The sub-deadlines
         # still drive Alg.2 through the resource-selection gate below.
-        order = topological_order(wf)
+        order = schedule_order(wf, self.cfg)
         # Alg.1 line 6: the balance factor is dynamic, so sub-deadlines are
         # re-derived per placement from the slack that is still unspent.
         dyn = DynamicSubDeadlines(instance, float(p["db"]))

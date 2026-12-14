@@ -141,7 +141,7 @@ class GAPlacement(Scheduler):
                 best, best_obj, best_feas, best_gen = pop[gi], float(objs[gi]), cand_feas, gen
 
         sol = self._decode(instance, best[0], best[1])
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, self.cfg)
         sol.meta["found_feasible"] = best_feas
         self.convergence_iter = best_gen
         self.runtime = time.perf_counter() - t0

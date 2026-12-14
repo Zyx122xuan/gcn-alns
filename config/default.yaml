@@ -8,6 +8,7 @@
 # f_std: standard node compute capability used to convert Pegasus job runtime
 # into workload p_i = runtime_i * f_std (units: MI when runtime in s, f_std in MI/s).
 f_std: 1000.0
+schedule: {order: topo}
 
 # ---- Recovery timing constants (Implementation Spec sec.8 / sec.9) ----------
 recovery:
@@ -173,6 +174,7 @@ workflow_types: [Montage, CyberShake, Epigenomics, LIGO, SIPHT]
 
 # Isolated real-data preprocessing and diagnostic examples (never read by synthetic).
 real_v1:
+  schedule: {order: ranku}
   trace:
     duration_s: 691200
     window_s: 3600

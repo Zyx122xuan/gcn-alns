@@ -16,7 +16,7 @@ import math
 from typing import Callable
 
 from ...config import Config
-from ...core.dag import topological_order
+from ...core.dag import schedule_order
 from ...core.model import Instance, Solution
 from ...core.schedule_eval import exec_time
 from ...data.links import LinkFactory
@@ -41,7 +41,7 @@ class Repairer:
         self.w = cfg["insert_cost"]
         self.normalize = bool(self.w.get("normalize", True))
         self.rcv = cfg["recovery"]
-        self.order = topological_order(instance.workflow)
+        self.order = schedule_order(instance.workflow, cfg)
         self.pred = {t: instance.workflow.predecessors(t) for t in instance.workflow.tasks}
         # counters for pruning ratio
         self.n_eval = 0

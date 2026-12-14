@@ -27,12 +27,13 @@ class Scheduler(abc.ABC):
         raise NotImplementedError
 
 
-def topo_node_order(instance: Instance, solution: Solution) -> dict[int, list[int]]:
+def topo_node_order(instance: Instance, solution: Solution,
+                    cfg: Config | None = None) -> dict[int, list[int]]:
     """Derive each node's execution order O as the topological order restricted
     to tasks placed on that node (a valid linear extension of the DAG)."""
-    from ..core.dag import topological_order
+    from ..core.dag import schedule_order
 
-    order = topological_order(instance.workflow)
+    order = schedule_order(instance.workflow, cfg)
     node_order: dict[int, list[int]] = {k: [] for k in instance.continuum.nodes}
     for i in order:
         for k in solution.replicas(i):

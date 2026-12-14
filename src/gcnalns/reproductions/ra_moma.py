@@ -150,7 +150,7 @@ class RAMOMA(Scheduler):
                 pop, evals, gen, best, best_cost, best_feas, best_gen)
 
         sol = self._decode(best[0], best[1])
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, self.cfg)
         sol.meta["found_feasible"] = best_feas
         self.convergence_iter = best_gen
         self.runtime = time.perf_counter() - t0

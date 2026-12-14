@@ -18,7 +18,7 @@ from dataclasses import dataclass, field
 
 from ..config import Config
 from ..data.links import LinkFactory
-from .dag import topological_order
+from .dag import schedule_order
 from .model import Instance, Solution
 
 
@@ -47,7 +47,7 @@ def compute_schedule(instance: Instance, solution: Solution, factory: LinkFactor
                      cfg: Config | None = None) -> ScheduleResult:
     """Compute the no-fault schedule for ``solution``."""
     wf = instance.workflow
-    order = topological_order(wf)
+    order = schedule_order(wf, cfg if cfg is not None else factory.cfg)
     pred = {t: wf.predecessors(t) for t in wf.tasks}
 
     res = ScheduleResult()
@@ -81,19 +81,18 @@ def compute_schedule(instance: Instance, solution: Solution, factory: LinkFactor
     res.node_free = node_free
     res.cmax = max(res.eff_finish.values()) if res.eff_finish else 0.0
 
-    _compute_sched_slack(instance, solution, res, factory)
+    _compute_sched_slack(instance, solution, res, factory, order)
     return res
 
 
 def _compute_sched_slack(instance: Instance, solution: Solution,
-                         res: ScheduleResult, factory: LinkFactory) -> None:
+                         res: ScheduleResult, factory: LinkFactory, order: list[int]) -> None:
     """Latest finish time / slack for each task w.r.t. this schedule's makespan.
 
     slack_i = LFT_i - F_i where LFT is computed backward from C_max using the
     effective placement comm delays.
     """
     wf = instance.workflow
-    order = topological_order(wf)
     succ = {t: wf.successors(t) for t in wf.tasks}
     lft: dict[int, float] = {}
     for i in reversed(order):

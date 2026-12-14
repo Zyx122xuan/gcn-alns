@@ -77,7 +77,7 @@ class HFWPF(Scheduler):
         m_max = int(cfg.get("alns.m_max", 2))
         if active:
             add_active_replicas(instance, sol, active, m_max, cfg)
-        sol.order = topo_node_order(instance, sol)
+        sol.order = topo_node_order(instance, sol, self.cfg)
         self.runtime = time.perf_counter() - t0
         return sol
 

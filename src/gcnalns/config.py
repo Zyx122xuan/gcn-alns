@@ -61,3 +61,11 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
     with open(cfg_path, "r", encoding="utf-8") as fh:
         raw = yaml.safe_load(fh)
     return Config(_coerce_inf(raw))
+
+
+def load_real_config(path: str | os.PathLike[str] | None = None) -> Config:
+    """Resolve real_v1's execution order without changing cached synthetic defaults."""
+    from copy import deepcopy
+    data = deepcopy(load_config(path).data)
+    data["schedule"] = dict(data["real_v1"]["schedule"])
+    return Config(data)
