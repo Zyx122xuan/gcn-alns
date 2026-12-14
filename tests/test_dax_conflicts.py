@@ -41,10 +41,13 @@ def test_medians_use_observed_edges_only_and_each_side_independently():
         ("1", "2", kind, [("m", 10, 5), ("n", 10, 5)]),
         ("1", "3", other, [("x", 100, 100)]),
         ("1", "4", kind, [("bad", -5, -5)]),
-        ("1", "5", ("c", "d"), []),
+        ("1", "5", ("c", "d"), [("bad2", -2, -2)]),
+        ("1", "6", kind, []),
+        ("1", "7", ("d", "e"), []),
     ])
     assert len(pairs) == 2
     assert totals["type_median"] == totals["dag_median"] == 1
+    assert totals["control"] == 2
     assert totals["estimated_parent"] == 120 + 20 + 60
     assert totals["estimated_child"] == 110 + 10 + 55
 
@@ -54,8 +57,28 @@ def test_no_conflict_or_observations():
     summary = audit.summarize("sample", [row])
     assert summary["ratio_p50"] is None
     assert summary["observed_change_pct"] == 0
-    with pytest.raises(ValueError, match="No observed edges"):
-        audit.compare([("a", "b", ("a", "b"), [])])
+    with pytest.raises(ValueError, match="No observed transfers"):
+        audit.compare([("a", "b", ("a", "b"), [("f", -2, -2)])])
+
+
+@pytest.mark.parametrize("child_input", ["", '<uses link="input" file="other" size="40"/>'])
+def test_no_shared_file_retains_zero_byte_dependency(child_input):
+    root = ET.fromstring(f"""
+    <adag xmlns="urn:dax">
+      <job id="p" name="make"><uses link="output" file="x" size="24000"/></job>
+      <job id="c" name="zip">{child_input}
+        <uses link="output" file="archive.zip" size="202"/>
+      </job>
+      <child ref="c"><parent ref="p"/></child>
+    </adag>""")
+    edges = list(audit.transfers(audit.read_jobs(root), root))
+    volume = audit.edge_volumes(edges)["p", "c"]
+    assert volume.source == "control"
+    assert volume.parent_bytes == volume.child_bytes == 0
+    report = audit.summarize("zip", [audit.compare(edges)])
+    assert report["control_edges"] == 1
+    assert report["type_median"] == report["dag_median"] == 0
+    assert report["estimated_change_pct"] is None
 
 
 def test_pooled_ratios_and_byte_weighted_percent_change():

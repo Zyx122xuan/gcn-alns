@@ -4,64 +4,32 @@ import hashlib
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
-from statistics import median
 
 import numpy as np
-
-
-def read_jobs(root):
-    jobs = {j.attrib["id"]: j for j in root.findall("{*}job")}
-    if len(jobs) != len(root.findall("{*}job")):
-        raise ValueError("Duplicate job ID")
-    return jobs
-
-
-def transfers(jobs, root):
-    files = defaultdict(dict)
-    for jid, job in jobs.items():
-        for use in job.findall("{*}uses"):
-            group = files[jid, use.attrib["link"]]
-            name = use.attrib["file"]
-            if name in group:
-                raise ValueError(f"Duplicate file on {jid}: {name}")
-            group[name] = int(use.attrib["size"])
-    for child in root.findall("{*}child"):
-        b = child.attrib["ref"]
-        for parent in child.findall("{*}parent"):
-            a = parent.attrib["ref"]
-            outputs, inputs = files[a, "output"], files[b, "input"]
-            kind = jobs[a].attrib["name"], jobs[b].attrib["name"]
-            pairs = [(f, outputs[f], inputs[f]) for f in sorted(outputs.keys() & inputs.keys())]
-            yield a, b, kind, pairs
+from gcnalns.data.dax_parser import edge_volumes, read_jobs, transfers
 
 
 def compare(edges):
     """Use identical observed edges, estimate missing bytes separately for each side."""
-    observed = defaultdict(list)
-    missing = Counter()
+    edges = list(edges)
+    volumes = edge_volumes(edges)
+    totals = Counter()
+    for v in volumes.values():
+        totals[v.source] += 1
+        totals["estimated_parent"] += v.parent_bytes
+        totals["estimated_child"] += v.child_bytes
+        if v.source == "observed":
+            totals["observed_parent"] += v.parent_bytes
+            totals["observed_child"] += v.child_bytes
     conflicts = []
-    for a, b, kind, pairs in edges:
-        if not pairs or any(min(o, i) < 0 for _, o, i in pairs):
-            missing[kind] += 1
+    for a, b, _, pairs in edges:
+        if volumes[a, b].source != "observed":
             continue
         for name, o, i in pairs:
             if o != i:
                 if not o:
                     raise ValueError("Undefined child/parent ratio")
                 conflicts.append((a, b, name, o, i, i / o))
-        observed[kind].append((sum(o for _, o, _ in pairs), sum(i for _, _, i in pairs)))
-    all_edges = [e for group in observed.values() for e in group]
-    if not all_edges:
-        raise ValueError("No observed edges. Fixed fallback needs explicit configuration.")
-    totals = Counter()
-    for k, n in missing.items():
-        totals["type_median" if k in observed else "dag_median"] += n
-    for index, side in enumerate(("parent", "child")):
-        known = sum(e[index] for e in all_edges)
-        fill = sum(n * median(e[index] for e in observed.get(k, all_edges))
-                   for k, n in missing.items())
-        totals[f"observed_{side}"] = known
-        totals[f"estimated_{side}"] = known + fill
     return totals, conflicts
 
 
@@ -80,12 +48,14 @@ def summarize(label, rows):
         result[f"{scope}_child_MB"] = child / 1e6
         result[f"{scope}_parent_MB"] = parent / 1e6
         result[f"{scope}_change_pct"] = 100 * (parent - child) / child if child else None
-    result.update(type_median=sums["type_median"], dag_median=sums["dag_median"])
+    result.update(type_median=sums["type_median"], dag_median=sums["dag_median"],
+                  control_edges=sums["control"], observed_edges=sums["observed"])
     return result
 
 
 def audit(raw, out):
     groups = defaultdict(list)
+    controls = []
     with (out / "dax_preflight.csv").open(encoding="utf-8") as f:
         manifest = list(csv.DictReader(f))
     for entry in manifest:
@@ -94,7 +64,16 @@ def audit(raw, out):
         if hashlib.sha256(data).hexdigest() != entry["sha256"]:
             raise ValueError(f"Source changed: {path}")
         root = ET.fromstring(data)
-        row = compare(transfers(read_jobs(root), root))
+        jobs = read_jobs(root)
+        edges = list(transfers(jobs, root))
+        row = compare(edges)
+        if len(edges) != int(entry["edges"]) or row[0]["control"] != int(entry["no_shared_file_edges"]):
+            raise ValueError(f"Dependency counts changed: {path}")
+        for a, b, kind, pairs in edges:
+            if not pairs:
+                outputs = jobs[a].findall(".//{*}uses[@link='output']")
+                inputs = jobs[b].findall(".//{*}uses[@link='input']")
+                controls.append((path.name, a, b, *kind, len(outputs), len(inputs), 0))
         if len(row[1]) != int(entry["size_conflicts"]):
             raise ValueError(f"Conflict count changed: {path}")
         family = path.stem.split("_")[0]
@@ -102,6 +81,11 @@ def audit(raw, out):
         for key in (path.name, family, "ALL"):
             groups[key].append(row)
     table = [summarize(k, groups[k]) for k in sorted(groups, key=lambda k: (k.endswith(".xml"), k))]
+    with (out / "dax_control_edges.csv").open("w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["file", "parent", "child", "parent_type", "child_type",
+                         "parent_outputs", "child_inputs", "transfer_bytes"])
+        writer.writerows(controls)
     with (out / "dax_conflicts.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(table[0]))
         writer.writeheader()

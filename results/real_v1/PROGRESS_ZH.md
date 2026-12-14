@@ -55,11 +55,56 @@ Alibaba 的两个原始压缩包均与[官方 SHA-256](https://github.com/alibab
 IMPORT_INSTALLING 有 5 条，均在同一台机器。此处仅为元数据预检，未计算窗口或修改分层。
 P2 预检时 src 代码指纹与 P1 相同。未创建测试集或运行调度实验。
 
-## P2 通信量冲突审计（触发 10% 暂停条件）
+## P2 更新 · 无共享文件的依赖按 0 字节计量（现行规则）
 
-本次只比较两种计量方法，未改写原文件或生成调度实例。项目根目录运行
-`python tools/audit_dax_conflicts.py`，先验证 20 个文件与预检表的 SHA-256 及冲突数。
-汇总见 `results/real_v1/dax_conflicts.csv`，含单文件、工作流族和总体。
+已确认方案 A。主口径采用父输出大小，保留 CyberShake 子输入大小敏感性对照。
+对所有工作流逐条检查父输出与子输入文件名的交集。交集为空时，保留调度先后约束，
+按控制依赖计 0 字节，不作为补全记录或中位数样本。0 字节描述 DAX 声明的数据量，
+无法据此断定实际压缩程序没有读文件，也未修改调度器的固定链路时延。
+
+4 个 CyberShake 文件共有 8 个 ZipPSA / ZipSeis 任务。每个任务只声明一个 ZIP 输出，
+没有任何 input 记录，因此大小写、路径和前缀变化都不能产生匹配。1,154 条依赖均已核对，
+每条父端只有一个输出，子端没有输入。原始 XML 样本和行号见 `results/real_v1/cybershake_uses.md`，
+逐边记录见 `results/real_v1/dax_control_edges.csv`。
+
+| 类型或变化率 | 30 | 50 | 100 | 1000 | 合计 |
+|---|---:|---:|---:|---:|---:|
+| PeakValCalcOkaya → ZipPSA | 13 | 22 | 45 | 497 | 577 |
+| SeismogramSynthesis → ZipSeis | 13 | 22 | 45 | 497 | 577 |
+| 父输出相对子输入 | +3.14% | +17.59% | −4.16% | +14.22% | +12.62% |
+
+全库 9,365 条依赖全部保留，8,116 条有有效共享文件，1,154 条按控制依赖处理，
+95 条负值边取同类型中位数（Epigenomics_997）。整图中位数与固定值均未用到。
+两种口径都按此规则计算，变化率的分母为子输入总量。
+
+| 工作流 | 控制边 | 子输入 MB | 父输出 MB | 变化 |
+|---|---:|---:|---:|---:|
+| Montage | 0 | 16,941.52 | 17,015.94 | +0.439% |
+| CyberShake | 1,154 | 269,649.97 | 303,666.46 | +12.615% |
+| Epigenomics | 0 | 9,440.53 | 9,440.53 | 0% |
+| LIGO | 0 | 464.34 | 464.38 | +0.009% |
+| SIPHT | 0 | 1,882.19 | 1,882.48 | +0.015% |
+| 合计 | 1,154 | 298,378.55 | 332,469.80 | +11.426% |
+
+CyberShake 仍有 1,118 对同名文件大小不一致，全部位于 ExtractSGT → SeismogramSynthesis。
+父输出比子输入累计多 34,016,491,616 字节。仍超过 10% 暂停阈值，未启动 P3。
+
+复算命令（仓库根目录，PowerShell）
+
+```powershell
+$env:PYTHONPATH="src"
+python tools/audit_dax_conflicts.py
+```
+
+Linux 下运行 `PYTHONPATH=src python tools/audit_dax_conflicts.py`。
+当前结果见 `results/real_v1/dax_conflicts.csv`，上一版中位数假设保留在提交 `6ad1b1af`。
+
+边数据解析移入 `src/gcnalns/data/dax_parser.py`，86 项测试通过，合成实例字节基线未变。
+本次 `code_sha256 = 6dc1a81912f48b50551d5ff0a7a6017a58031907b9fd49be0adb995339d454d1`。
+
+## P2 初次通信量冲突审计（历史口径，控制边中位数规则已撤销）
+
+初次只比较两种计量方法，未改写原文件或生成调度实例。已核验 20 个文件的 SHA-256 及冲突数。
 逐对清单见 `results/real_v1/dax_conflict_pairs.csv`。
 
 - 每条依赖只取父输出与子输入的同名文件。每对冲突记录计算子字节数 / 父字节数，
