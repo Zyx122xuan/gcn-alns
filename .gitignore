@@ -7,3 +7,5 @@ __pycache__/
 *.pt
 .DS_Store
 paper/
+/data/raw/
+/data/real/*machine_windows.*
