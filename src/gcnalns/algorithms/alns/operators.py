@@ -71,6 +71,13 @@ def high_risk_removal(instance, sol, cfg, rng, gcn_score=None):
 
 def congested_node_removal(instance, sol, cfg, rng, gcn_score=None):
     q = _q(instance, cfg, rng)
+    removed = congested_tasks(instance, sol, q)
+    _strip(sol, removed)
+    return removed
+
+
+def congested_tasks(instance, sol, q):
+    """Same congestion ordering for actual removal and equal-size comparisons."""
     load = {k: 0 for k in instance.continuum.nodes}
     for i, repl in sol.placement.items():
         for k in repl:
@@ -85,8 +92,18 @@ def congested_node_removal(instance, sol, cfg, rng, gcn_score=None):
                 break
         if len(removed) >= q:
             break
-    _strip(sol, removed)
     return removed
+
+
+def worst_node_removal(instance, sol, cfg, rng, base, result, factory, ablation):
+    from .worst_node import worst_node, rank_candidates
+    node = worst_node(sol, result)
+    if node is None:
+        return congested_node_removal(instance, sol, cfg, rng), None, 0
+    ranked = rank_candidates(instance, sol, base, result, node, factory, cfg, ablation)
+    removed = [entry.task for entry in ranked[:_q(instance, cfg, rng)]]
+    _strip(sol, removed)
+    return removed, node, len(ranked)
 
 
 def over_backup_removal(instance, sol, cfg, rng, gcn_score=None):

@@ -26,7 +26,7 @@ from ...data.links import get_factory
 from ..base import Scheduler
 from ..baselines import CriticalityHybrid
 from .insertion import Repairer
-from .operators import DESTROY_OPS, REPAIR_OPS
+from .operators import DESTROY_OPS, REPAIR_OPS, worst_node_removal
 
 
 def deployment_key(sol: Solution):
@@ -202,6 +202,16 @@ class ALNS(Scheduler):
         return cand
 
     # -- main loop ----------------------------------------------------------
+    def _destroy(self, name, instance, cand, factory, gcn_score):
+        if name == "worst_node":
+            base = compute_schedule(instance, cand, factory, self.cfg)
+            result = self._verify_deployment(instance, cand, factory, base)
+            removed, node, count = worst_node_removal(
+                instance, cand, self.cfg, self.rng, base, result, factory, self.ablation)
+            self.last_worst_node = (node, count)
+            return removed
+        return DESTROY_OPS[name](instance, cand, self.cfg, self.rng, gcn_score)
+
     def schedule(self, instance: Instance) -> Solution:
         self.verification_hits = self.verification_misses = 0
         if self.cfg.get("alns.verification_cache", False):
@@ -245,6 +255,8 @@ class ALNS(Scheduler):
         d_names = [n for n in DESTROY_OPS if n != "low_gcn"]
         if gcn_score is not None and self.ablation.get("gcn_destroy", True):
             d_names.append("low_gcn")
+        if self.cfg.get("alns.worst_node_removal", False):
+            d_names.append("worst_node")
         r_names = list(REPAIR_OPS)
         dw = {n: 1.0 for n in d_names}
         rw = {n: 1.0 for n in r_names}
@@ -273,7 +285,7 @@ class ALNS(Scheduler):
                                 ablation=self.ablation, gcn_mode=gcn_mode)
 
             cand = cur.clone()
-            removed = DESTROY_OPS[d_name](instance, cand, self.cfg, self.rng, gcn_score)
+            removed = self._destroy(d_name, instance, cand, factory, gcn_score)
             REPAIR_OPS[r_name](instance, cand, removed, repairer, self.m_max)
             total_eval += repairer.n_eval
             total_prune += repairer.n_pruned
