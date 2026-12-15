@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "source": "339cf3943b61647a5d3bf3afced8e11e90551b7c3593110c1b14402ca53b651b",
+    "baseline": "8b6c7eb131b64e4132a5dc72be7215d9adb5da4ce0fd29e5646e64d2c570eab9",
+    "model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "inputs": "537544621e3741f31e08942e85765750f48cffb4e5cde80e7d46c3958c035054",
+    "plan": "5ef84c9dfe7d394da075d78db7c4513317462a2989d086a1fd4696ad23186256",
+    "script": "0a927465fa9f078f9765eecfaa972134125446910bfaf0b9dc4267ff2181a886",
+    "helpers": [
+      "0a44ac276e89b107b910f045b0567e9e97bd6428174ab2fb11c36c8f8f73432b",
+      "b39046afa78d79b7b660a732bca2950f2ab3a3c2cf5f597926786921960752df"
+    ],
+    "cache": true,
+    "workers": 28,
+    "methods": [
+      "ALNS",
+      "GCN-ALNS",
+      "Gate"
+    ]
+  },
+  "commit": "8b5155a14de8917b32f39014ec2555764f6b385b"
+}
