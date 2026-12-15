@@ -317,11 +317,11 @@ class ALNS(Scheduler):
             else:
                 no_improve += 1
 
-            # exact-verify only promising candidates (cheap estimate feasible &
-            # cheaper than incumbent) -> confirm feasible incumbent
+            # The quick cost excludes recovery. It can screen a proposal, but
+            # only a strictly lower verified total may replace the incumbent.
             if cest_feas and ccost < best_feasible_cost - 1e-9:
                 cres, cost_exact = self._full_eval(instance, cand, factory)
-                if cres.feasible:
+                if cres.feasible and cost_exact < best_feasible_cost:
                     best_feasible = cand.clone()
                     best_feasible_cost = cost_exact
                     conv_iter = it
@@ -353,7 +353,7 @@ class ALNS(Scheduler):
                     no_improve = 0
                     if ef and c < best_feasible_cost - 1e-9:
                         r2, ce = self._full_eval(instance, cur, factory)
-                        if r2.feasible:
+                        if r2.feasible and ce < best_feasible_cost:
                             best_feasible = cur.clone()
                             best_feasible_cost = ce
                             conv_iter = it
