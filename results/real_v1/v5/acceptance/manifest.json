@@ -1,0 +1,22 @@
+{
+  "spec": {
+    "source": "8b6c7eb131b64e4132a5dc72be7215d9adb5da4ce0fd29e5646e64d2c570eab9",
+    "inputs": "d74d64f04f1631d038ad337e0722b0ee56f9fe4758362b1960c291923b2643d3",
+    "model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "script": "0a44ac276e89b107b910f045b0567e9e97bd6428174ab2fb11c36c8f8f73432b",
+    "helpers": "b39046afa78d79b7b660a732bca2950f2ab3a3c2cf5f597926786921960752df",
+    "workers": 28,
+    "stage": "acceptance",
+    "cache": true,
+    "iterations": 1000,
+    "reps": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "commit": "da998f1f455f3e7ed03581f49d5cfa4b0bc38d91"
+}
