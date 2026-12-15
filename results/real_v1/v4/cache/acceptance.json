@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "algorithm": "ALNS",
+      "pairs": 675,
+      "passes": 494,
+      "seconds_off": 20.206828683703034,
+      "seconds_on": 8.785394117480868,
+      "speedup": 2.3000480585721474,
+      "median_speedup": 2.345669736939812,
+      "hits": 313047,
+      "misses": 162899,
+      "hit_rate": 0.6577363818584461
+    },
+    {
+      "algorithm": "GCN-ALNS",
+      "pairs": 675,
+      "passes": 483,
+      "seconds_off": 19.215125895112028,
+      "seconds_on": 8.994480501629015,
+      "speedup": 2.1363241480852535,
+      "median_speedup": 2.198131454166116,
+      "hits": 288372,
+      "misses": 164610,
+      "hit_rate": 0.6366080771421381
+    }
+  ],
+  "seconds": 2438.9264991283417,
+  "pairs": 1350,
+  "mismatches": 0,
+  "source": "e81f4c8bd742cf8de555fd851e4b33ee3799be4eaf3217b5643b5e6e215cf8a0",
+  "pairs_sha256": "c6745e4246ce685098617f23ba48757af5fd5d6dde7aff10c912bc615aab89c8"
+}

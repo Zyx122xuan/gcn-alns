@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "stage": "cache",
+    "source": "e81f4c8bd742cf8de555fd851e4b33ee3799be4eaf3217b5643b5e6e215cf8a0",
+    "inputs": "a36097884a5dce89792d11ebfc2f3e1f45790f61e296255c6c6eb3c3b7a25bc1",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "v3_model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+    "workers": 16,
+    "repeats": 5,
+    "max_iter": 1000,
+    "split": "val",
+    "script": "e390157b0e8eb22fc4fd67a5c321b23d73ade4042340e14e27ce10b809d16f87"
+  },
+  "git": "cc03fd330b06fd271a0bd59c086d05e8ffc7cb0f",
+  "started": 1797311957.7779095
+}
