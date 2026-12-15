@@ -1,0 +1,29 @@
+{
+  "spec": {
+    "source": "774efde051a4d1d30cbec1ce9e3cdcce49142012e6367eed3a7651ecd3313885",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+    "script": "9c0cde0efc73b599cbc4fc85908efc387780006544a8b6c9c7f9cebabee7f12c",
+    "inputs": "114b58f7692a55b00302a2c84bf7c94824159f77e86e4c8eb00f0852ebe050f3",
+    "workers": 28,
+    "normal": 1000,
+    "long": 10000,
+    "long_restarts": 33,
+    "long_offsets": [
+      10001,
+      10002,
+      10003,
+      10004,
+      10005
+    ],
+    "cache": true,
+    "checkpoints": [
+      100,
+      200,
+      500,
+      1000
+    ]
+  },
+  "git": "d41788b88a83d951024da756e4ff0bf5003fef81",
+  "start": 1797328602.7215939
+}

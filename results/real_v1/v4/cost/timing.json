@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "iid": "cost_synthetic_Montage_medium_low_tight",
+      "method": "GCN-ALNS",
+      "steps": 100,
+      "init": 2.1106614000163972,
+      "loop": 7.838298799993936,
+      "final": 0.5275628999806941,
+      "total": 10.476523099991027,
+      "hits": 43,
+      "misses": 14
+    },
+    {
+      "iid": "cost_synthetic_Montage_medium_low_tight",
+      "method": "ALNS",
+      "steps": 100,
+      "init": 1.123844999994617,
+      "loop": 10.472873499966227,
+      "final": 0.5522540000383742,
+      "total": 12.148972499999218,
+      "hits": 41,
+      "misses": 19
+    },
+    {
+      "iid": "cost_synthetic_Epigenomics_medium_high_medium",
+      "method": "ALNS",
+      "steps": 100,
+      "init": 0.9891208999906667,
+      "loop": 13.367429000034463,
+      "final": 0.787506399967242,
+      "total": 15.144056299992371,
+      "hits": 9,
+      "misses": 17
+    },
+    {
+      "iid": "cost_synthetic_Epigenomics_medium_high_medium",
+      "method": "GCN-ALNS",
+      "steps": 100,
+      "init": 2.1316664000041783,
+      "loop": 18.696068199991714,
+      "final": 0.7794691000017338,
+      "total": 21.607203699997626,
+      "hits": 20,
+      "misses": 24
+    },
+    {
+      "iid": "cost_synthetic_CyberShake_medium_medium_loose",
+      "method": "ALNS",
+      "steps": 100,
+      "init": 1.1020048000500537,
+      "loop": 20.348761799978092,
+      "final": 0.7818996999994852,
+      "total": 22.23266630002763,
+      "hits": 22,
+      "misses": 27
+    },
+    {
+      "iid": "cost_synthetic_CyberShake_medium_medium_loose",
+      "method": "GCN-ALNS",
+      "steps": 100,
+      "init": 2.18746960000135,
+      "loop": 28.25433810002869,
+      "final": 0.7561229999992065,
+      "total": 31.197930700029247,
+      "hits": 30,
+      "misses": 39
+    },
+    {
+      "iid": "cost_synthetic_Montage_large_low_tight",
+      "method": "ALNS",
+      "steps": 50,
+      "init": 41.23837829998229,
+      "loop": 160.21443709998857,
+      "final": 36.60936070000753,
+      "total": 238.0621760999784,
+      "hits": 11,
+      "misses": 5
+    },
+    {
+      "iid": "cost_synthetic_CyberShake_large_medium_loose",
+      "method": "ALNS",
+      "steps": 50,
+      "init": 61.11133059998974,
+      "loop": 128.11657309997827,
+      "final": 57.987612100027036,
+      "total": 247.21551579999505,
+      "hits": 13,
+      "misses": 3
+    },
+    {
+      "iid": "cost_synthetic_CyberShake_large_medium_loose",
+      "method": "GCN-ALNS",
+      "steps": 50,
+      "init": 75.47443520004163,
+      "loop": 131.17751169996336,
+      "final": 56.939307300024666,
+      "total": 263.59125420002965,
+      "hits": 10,
+      "misses": 3
+    },
+    {
+      "iid": "cost_synthetic_Epigenomics_large_high_medium",
+      "method": "GCN-ALNS",
+      "steps": 50,
+      "init": 70.88032140000723,
+      "loop": 187.37179689999903,
+      "final": 55.689200400025584,
+      "total": 313.94131870003184,
+      "hits": 12,
+      "misses": 4
+    },
+    {
+      "iid": "cost_synthetic_Montage_large_low_tight",
+      "method": "GCN-ALNS",
+      "steps": 50,
+      "init": 52.97902269999031,
+      "loop": 226.12745599995833,
+      "final": 37.42886810004711,
+      "total": 316.53534679999575,
+      "hits": 11,
+      "misses": 7
+    },
+    {
+      "iid": "cost_synthetic_Epigenomics_large_high_medium",
+      "method": "ALNS",
+      "steps": 50,
+      "init": 57.87568050000118,
+      "loop": 291.4309409999987,
+      "final": 56.36496440001065,
+      "total": 405.67158590001054,
+      "hits": 14,
+      "misses": 6
+    }
+  ]
+}
