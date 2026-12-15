@@ -179,6 +179,8 @@ def status(stage,**kwargs):
 
 
 def run():
+    if (ROOT/"redesign"/"PAUSED.md").exists():
+        raise SystemExit("Paused for redesign. Do not resume without a new decision.")
     stage="preflight"
     try:
         status(stage)
