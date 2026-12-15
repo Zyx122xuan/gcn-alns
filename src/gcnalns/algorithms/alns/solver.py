@@ -11,11 +11,13 @@ from __future__ import annotations
 
 import math
 import time
+from dataclasses import replace
 
 import numpy as np
 
 from ...config import Config
 from ...core.cost import compute_cost
+from ...core.fault_set import build_fault_set
 from ...core.model import Instance, Solution
 from ...core.protection import check_protection_policy, forced_protection_mode
 from ...core.recovery import effective_budget, estimate_rmax, verify
@@ -25,6 +27,11 @@ from ..base import Scheduler
 from ..baselines import CriticalityHybrid
 from .insertion import Repairer
 from .operators import DESTROY_OPS, REPAIR_OPS
+
+
+def deployment_key(sol: Solution):
+    """Task order is immaterial. Replica order, absent modes and empty lists are not."""
+    return tuple((i, tuple(sol.placement[i]), sol.mode.get(i)) for i in sorted(sol.placement))
 
 
 class ALNS(Scheduler):
@@ -55,6 +62,9 @@ class ALNS(Scheduler):
             self.restarts = 0
         self.rng = np.random.default_rng(cfg.get("seeds.alns", 2026) + seed)
         self._gcn_score = None  # set by GCN-ALNS subclass
+        self._verification_cache = None
+        self.verification_hits = 0
+        self.verification_misses = 0
 
     # -- objective ----------------------------------------------------------
     def _quick_eval(self, instance, sol, factory):
@@ -90,9 +100,36 @@ class ALNS(Scheduler):
             return obj
         return viol + 1e-4 * cost
 
+    def _verify_deployment(self, instance, sol, factory, sched):
+        cache = self._verification_cache
+        if cache is not None:
+            key = deployment_key(sol)
+            if self._order_sensitive_resources:
+                # Fractional CPU/memory sums may depend on dictionary iteration order.
+                key = (key, tuple(sol.placement))
+            entry = cache.get(key)
+            if entry is not None:
+                self.verification_hits += 1
+                order, result = entry
+                if order == tuple(sol.placement):
+                    return result
+                # Repair can reinsert the same tasks in a different dict order.
+                # Match verify's floating point additions exactly, including on Python 3.12.
+                total = 0.0
+                for fault in build_fault_set(instance, sol, sched):
+                    delta = result.per_fault[fault.label()]
+                    total += 0.0 if delta == math.inf else delta
+                avg = total / result.n_faults if result.n_faults else 0.0
+                return replace(result, avg_recovery=avg, recovery_cost=avg)
+        self.verification_misses += 1
+        res = verify(instance, sol, factory, self.cfg, sched, ablation=self.ablation)
+        if cache is not None:
+            cache[key] = (tuple(sol.placement), res)
+        return res
+
     def _full_eval(self, instance, sol, factory):
         sched = compute_schedule(instance, sol, factory, self.cfg)
-        res = verify(instance, sol, factory, self.cfg, sched, ablation=self.ablation)
+        res = self._verify_deployment(instance, sol, factory, sched)
         bd = compute_cost(instance, sol, sched, factory, self.cfg,
                           recovery_cost=res.recovery_cost)
         return res, bd.total
@@ -166,6 +203,19 @@ class ALNS(Scheduler):
 
     # -- main loop ----------------------------------------------------------
     def schedule(self, instance: Instance) -> Solution:
+        self.verification_hits = self.verification_misses = 0
+        if self.cfg.get("alns.verification_cache", False):
+            self._verification_cache = {}
+            self._order_sensitive_resources = any(
+                not float(x).is_integer() for task in instance.workflow.tasks.values()
+                for x in (task.resource, task.mem))
+        try:
+            return self._search(instance)
+        finally:
+            # The evaluator always verifies the returned solution independently.
+            self._verification_cache = None
+
+    def _search(self, instance: Instance) -> Solution:
         t0 = time.perf_counter()
         factory = get_factory(instance, self.cfg)
 
