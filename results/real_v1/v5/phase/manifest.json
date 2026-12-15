@@ -1,0 +1,27 @@
+{
+  "spec": {
+    "source": "e238b29dbd8c2261db0399b169e18bfcdfa0f9f8a150b703a35a89c3d2bf86fd",
+    "model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "inputs": "537544621e3741f31e08942e85765750f48cffb4e5cde80e7d46c3958c035054",
+    "plan": "30c09422844da9d4dafb983575f4df9aab39ff02f87888f54e49f567ea284406",
+    "script": "4276a32eeab0ce3816103e32f6b7589d8a031a83652ad06f82269a46a5aa2fcd",
+    "columns": [
+      "cur",
+      "cand",
+      "best",
+      "best_feasible",
+      "rng",
+      "state"
+    ],
+    "helpers": [
+      "0a927465fa9f078f9765eecfaa972134125446910bfaf0b9dc4267ff2181a886",
+      "0a44ac276e89b107b910f045b0567e9e97bd6428174ab2fb11c36c8f8f73432b",
+      "b39046afa78d79b7b660a732bca2950f2ab3a3c2cf5f597926786921960752df"
+    ],
+    "prior": "4e23e75d7b10fe3731b697a3b4acdf1b79fc725740777f1a2b158f7d28630339",
+    "cache": true,
+    "workers": 28
+  },
+  "commit": "d3b6984b0c5823697be36efa284eb172c5c2eb1d"
+}

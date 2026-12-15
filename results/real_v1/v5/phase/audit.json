@@ -1,0 +1,16 @@
+{
+  "pairs": 975,
+  "checks": 195384,
+  "confirmed": 828,
+  "initialized": 440,
+  "never": 147,
+  "guided_runs": 828,
+  "runs": 2925,
+  "replayed": 1950,
+  "wall_s": {
+    "paired": 2508.806207100046,
+    "v3": 1422.9665409000008
+  },
+  "process_h": 28.362801876111575,
+  "checkpoint_s": 75.12654867424862
+}
