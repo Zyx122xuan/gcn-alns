@@ -1,0 +1,114 @@
+{
+  "totals": {
+    "plain": 542,
+    "enhanced": 538,
+    "oracle": 537
+  },
+  "pairs": {
+    "plain": {
+      "wins": 25,
+      "losses": 30,
+      "both": 512,
+      "neither": 108,
+      "net": -5,
+      "diff_pp": -0.7407407407407408
+    },
+    "enhanced": {
+      "wins": 22,
+      "losses": 23,
+      "both": 515,
+      "neither": 115,
+      "net": -1,
+      "diff_pp": -0.14814814814814814
+    }
+  },
+  "proceed": false,
+  "unchanged_runs": 169,
+  "hourly": [
+    {
+      "load": "high",
+      "hour": 107,
+      "enhanced": 167,
+      "oracle": 163,
+      "plain": 168
+    },
+    {
+      "load": "low",
+      "hour": 90,
+      "enhanced": 177,
+      "oracle": 187,
+      "plain": 185
+    },
+    {
+      "load": "medium",
+      "hour": 72,
+      "enhanced": 194,
+      "oracle": 187,
+      "plain": 189
+    }
+  ],
+  "order_counts": [
+    [
+      225,
+      225,
+      225
+    ],
+    [
+      225,
+      225,
+      225
+    ],
+    [
+      225,
+      225,
+      225
+    ]
+  ],
+  "ordinary_s": 10.86223254578102,
+  "wall_s": 1414.154916199972,
+  "time": {
+    "enhanced": {
+      "total": 7318.79175100039,
+      "mean": 10.842654445926504,
+      "median": 9.876667900010943,
+      "branches": 0.0,
+      "main_misses": 153302
+    },
+    "oracle": {
+      "total": 9207.687282600149,
+      "mean": 13.641018196444666,
+      "median": 12.0786884999834,
+      "branches": 1875.6803141979617,
+      "main_misses": 156785
+    },
+    "plain": {
+      "total": 5574.192617798399,
+      "mean": 8.258063137479109,
+      "median": 7.344338800001424,
+      "branches": 0.0,
+      "main_misses": 151908
+    }
+  },
+  "counts": {
+    "steps": 671383,
+    "worst": 98406,
+    "events": 45471,
+    "unique": 0,
+    "duplicate": 0,
+    "late": 20,
+    "infinite": 0,
+    "fallback": 23793,
+    "singleton": 7589,
+    "fixed_set": 21533,
+    "queries": 243189,
+    "extra_hits": 188492,
+    "extra_misses": 54697,
+    "invalid": 0,
+    "changed_first": 15052,
+    "changed_set": 7871,
+    "single": 12236,
+    "multi": 33235,
+    "changed_single": 3985,
+    "changed_multi": 3886
+  }
+}

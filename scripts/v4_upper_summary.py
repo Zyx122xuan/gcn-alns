@@ -49,6 +49,9 @@ def read(stage):
                     assert key not in seen
                     seen.add(key)
                     b = state["branches"]
+                    hosts = {i for i, nodes, _ in state["initial"]["key"] if state["node"] in nodes}
+                    assert len(b) == min(6, len(hosts)) and all(x["task"] in hosts for x in b)
+                    assert all(x["v"] == max(0., x["r"] - x["b"]) for x in [state["initial"]] + b)
                     values = [x["v"] if x["valid"] else math.inf for x in b]
                     assert 2 <= len(b) <= 6 and len({x["task"] for x in b}) == len(b)
                     j = winner(values)
@@ -61,6 +64,8 @@ def read(stage):
                         node=state["node"], original=b[0]["task"], best=b[j]["task"], best_rank=j+1,
                         v_before=state["initial"]["v"], v_first=values[0], v_best=values[j], delta=diff,
                         different=max(values) > min(values)+EPS, better=j>0,
+                        raw_different=max(values)>min(values), raw_better=min(values)<values[0],
+                        raw_delta=values[0]-min(values) if math.isfinite(values[0]) else None,
                         gain=min(values)+EPS < state["initial"]["v"], first_ok=b[0]["feasible"],
                         best_ok=b[j]["feasible"], rescued=b[j]["feasible"] and not b[0]["feasible"],
                         actionable=state["q"]<len(b), changes_set=j>=state["q"],
@@ -91,7 +96,7 @@ def offline(s, runs):
               "multi":s[s.q>1], "actionable":s[s.actionable]}
     result = {}
     for name, group in groups.items():
-        fields = ("k","different","better","rescued","gain","first_ok","best_ok","actionable",
+        fields = ("k","different","better","raw_different","raw_better","rescued","gain","first_ok","best_ok","actionable",
                   "changes_set","unchanged","zero","hit")
         result[name] = dict(n=len(group), **{k:int(group[k].sum()) for k in fields},
                             delta=distribution(group.delta), positive=distribution(group.loc[group.better, "delta"]))
@@ -121,7 +126,12 @@ def paired(runs):
     assert (oracle.queries.between(2*oracle.events,6*oracle.events)).all()
     assert (oracle.single + oracle.multi == oracle.events).all()
     assert (oracle.changed_single + oracle.changed_multi == oracle.changed_set).all()
+    fixed = oracle[oracle.changed_set == 0].set_index(["iid","rep"])
+    enhanced = runs[runs.method=="enhanced"].set_index(["iid","rep"]).loc[fixed.index]
+    for col in ("solution", "feasible", "cost", "rmax", "hits", "misses"):
+        assert fixed[col].equals(enhanced[col])
     return dict(totals=totals, pairs=pairs, proceed=passes(**totals),
+                unchanged_runs=len(fixed),
                 hourly=group.reset_index().to_dict(orient="records"),
                 order_counts=runs.groupby(["method","seq"]).size().unstack().values.tolist(),
                 ordinary_s=float((oracle.seconds-oracle.extra_s).mean()))

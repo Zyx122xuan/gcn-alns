@@ -1,0 +1,20 @@
+{
+  "spec": {
+    "stage": "online",
+    "script": "528aeba961ba3f64328c331ed9f3b3a6c1201aa833145008ce760b4922f8b438",
+    "source": "774efde051a4d1d30cbec1ce9e3cdcce49142012e6367eed3a7651ecd3313885",
+    "train": "da112a67fcea91defe40e1186e90c3e87e76e2eb4c0424852d70b90b1f89a303",
+    "hours": {
+      "low": 90,
+      "medium": 72,
+      "high": 107
+    },
+    "inputs": "6af39c0bb4f4adbd764f4de99b8ad632b026b343e872353061a24d8ac2691c62",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "workers": 16,
+    "plan": "e683c8d5dc673fc72492512f070273c5ab9ed200aff3715b9dcd313c7afea470",
+    "reps": 5
+  },
+  "git": "c163576846feaf1735305251121d941acf441788",
+  "start": 1797326025.2394798
+}
