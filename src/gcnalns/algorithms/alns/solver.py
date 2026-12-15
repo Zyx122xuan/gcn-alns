@@ -62,6 +62,7 @@ class ALNS(Scheduler):
             self.restarts = 0
         self.rng = np.random.default_rng(cfg.get("seeds.alns", 2026) + seed)
         self._gcn_score = None  # set by GCN-ALNS subclass
+        self.slack_gate = self.use_gcn and cfg.get("alns.slack_gate", False)
         self._verification_cache = None
         self.verification_hits = 0
         self.verification_misses = 0
@@ -140,6 +141,9 @@ class ALNS(Scheduler):
     def _gcn_mode_hook(self, instance, factory):
         return None  # overridden by GCN-ALNS (learned FT-mode head)
 
+    def _suppress_gcn(self, instance, budget):
+        return self.slack_gate and budget < instance.recovery_window
+
     # -- initial / restart solutions ----------------------------------------
     def _candidate_inits(self, instance, factory, gcn_score, gcn_mode):
         """Candidate warm-start solutions. Base ALNS offers the criticality
@@ -195,6 +199,12 @@ class ALNS(Scheduler):
             cand.mode.pop(i, None)
         sched = compute_schedule(instance, base, factory, self.cfg)
         budget = max(effective_budget(instance, min(sched.cmax, instance.deadline)), 0.0)
+        # The triggering round may already have withheld both hooks. A restart
+        # from a different base can further restrict, but never restore, them.
+        if self._suppress_gcn(instance, budget):
+            gcn_score = gcn_mode = None
+        if self.slack_gate and gcn_score is None:
+            self.gated_restarts += 1
         repairer = Repairer(instance, factory, self.cfg, budget, gcn_score,
                             ablation=self.ablation, gcn_mode=gcn_mode)
         from .operators import repair_insert
@@ -214,6 +224,8 @@ class ALNS(Scheduler):
 
     def schedule(self, instance: Instance) -> Solution:
         self.verification_hits = self.verification_misses = 0
+        self.compressed_steps = self.gated_steps = self.gated_restarts = 0
+        self.greedy_suppressed = False
         if self.cfg.get("alns.verification_cache", False):
             self._verification_cache = {}
             self._order_sensitive_resources = any(
@@ -257,6 +269,7 @@ class ALNS(Scheduler):
             d_names.append("low_gcn")
         if self.cfg.get("alns.worst_node_removal", False):
             d_names.append("worst_node")
+        plain_names = [n for n in d_names if n != "low_gcn"]
         r_names = list(REPAIR_OPS)
         dw = {n: 1.0 for n in d_names}
         rw = {n: 1.0 for n in r_names}
@@ -277,15 +290,19 @@ class ALNS(Scheduler):
             cur_val = self._search_objective(cur_pen, cur_viol, cur_cost, have_feasible)
             best_val = self._search_objective(best_pen, best_viol, best_cost, have_feasible)
 
-            d_name = self._roulette(d_names, dw)
+            budget = max(effective_budget(instance, min(cur_cbase, instance.deadline)), 0.0)
+            self.compressed_steps += int(budget < instance.recovery_window)
+            suppressed = self._suppress_gcn(instance, budget)
+            self.gated_steps += int(suppressed)
+            step_score, step_mode = (None, None) if suppressed else (gcn_score, gcn_mode)
+            d_name = self._roulette(plain_names if suppressed else d_names, dw)
             r_name = self._roulette(r_names, rw)
 
-            budget = max(effective_budget(instance, min(cur_cbase, instance.deadline)), 0.0)
-            repairer = Repairer(instance, factory, self.cfg, budget, gcn_score,
-                                ablation=self.ablation, gcn_mode=gcn_mode)
+            repairer = Repairer(instance, factory, self.cfg, budget, step_score,
+                                ablation=self.ablation, gcn_mode=step_mode)
 
             cand = cur.clone()
-            removed = self._destroy(d_name, instance, cand, factory, gcn_score)
+            removed = self._destroy(d_name, instance, cand, factory, step_score)
             REPAIR_OPS[r_name](instance, cand, removed, repairer, self.m_max)
             total_eval += repairer.n_eval
             total_prune += repairer.n_pruned
@@ -346,7 +363,7 @@ class ALNS(Scheduler):
                     restarts_left -= 1
                     base_kick = best_feasible if best_feasible is not None else best
                     cur = self._restart_solution(instance, factory, base_kick,
-                                                 gcn_score, gcn_mode)
+                                                 step_score, step_mode)
                     o, c, s, er, rf, ef, v = self._quick_eval(instance, cur, factory)
                     cur_pen, cur_cost, cur_viol, cur_cbase = o, c, v, s.cmax
                     T = self.T0

@@ -111,6 +111,9 @@ class GCNALNS(ALNS):
         except Exception:
             cbase = instance.deadline
         budget = max(effective_budget(instance, cbase), 0.0)
+        if self._suppress_gcn(instance, budget):
+            self.greedy_suppressed = True
+            return None
         repairer = Repairer(instance, factory, self.cfg, budget, gcn_score,
                             ablation=self.ablation, gcn_mode=gcn_mode)
         removed = list(instance.workflow.tasks.keys())
