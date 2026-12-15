@@ -63,6 +63,9 @@ class ALNS(Scheduler):
         self.rng = np.random.default_rng(cfg.get("seeds.alns", 2026) + seed)
         self._gcn_score = None  # set by GCN-ALNS subclass
         self.slack_gate = self.use_gcn and cfg.get("alns.slack_gate", False)
+        self.phase_gcn = self.use_gcn and cfg.get("alns.phase_gcn", False)
+        if self.phase_gcn and self.slack_gate:
+            raise ValueError("phase_gcn and slack_gate are separate policies")
         self._verification_cache = None
         self.verification_hits = 0
         self.verification_misses = 0
@@ -226,6 +229,8 @@ class ALNS(Scheduler):
         self.verification_hits = self.verification_misses = 0
         self.compressed_steps = self.gated_steps = self.gated_restarts = 0
         self.greedy_suppressed = False
+        self.phase_start = None
+        self.guided_steps = 0
         if self.cfg.get("alns.verification_cache", False):
             self._verification_cache = {}
             self._order_sensitive_resources = any(
@@ -241,9 +246,12 @@ class ALNS(Scheduler):
         t0 = time.perf_counter()
         factory = get_factory(instance, self.cfg)
 
-        # GCN hooks first so they can inform the warm-start (A1) and destroy (A3).
-        gcn_score = self._gcn_hook(instance, factory)
-        gcn_mode = self._gcn_mode_hook(instance, factory)
+        # The phase policy starts with the exact plain-ALNS warm start. In
+        # particular no model or features are constructed on this path.
+        gcn_score = gcn_mode = None
+        if not self.phase_gcn:
+            gcn_score = self._gcn_hook(instance, factory)
+            gcn_mode = self._gcn_mode_hook(instance, factory)
 
         cur = self._initial_solution(instance, factory, gcn_score, gcn_mode)
         obj, cost, sched, est_r, r_eff, est_feas, viol = self._quick_eval(
@@ -290,11 +298,24 @@ class ALNS(Scheduler):
             cur_val = self._search_objective(cur_pen, cur_viol, cur_cost, have_feasible)
             best_val = self._search_objective(best_pen, best_viol, best_cost, have_feasible)
 
+            # Only at a round boundary: a restart on the discovery step must
+            # still use the same repair as plain ALNS.
+            if self.phase_gcn and have_feasible and self.phase_start is None:
+                self.phase_start = it + 1
+                gcn_score, gcn_mode = self._phase_hooks(instance, factory)
+                if gcn_score is not None and self.ablation.get("gcn_destroy", True):
+                    # Preserve learned weights and any partial segment.
+                    d_names.insert(len(d_names) - int("worst_node" in d_names), "low_gcn")
+                    dw["low_gcn"] = 1.0
+                    dscore["low_gcn"] = 0.0
+                    dcount["low_gcn"] = 0
+
             budget = max(effective_budget(instance, min(cur_cbase, instance.deadline)), 0.0)
             self.compressed_steps += int(budget < instance.recovery_window)
             suppressed = self._suppress_gcn(instance, budget)
             self.gated_steps += int(suppressed)
             step_score, step_mode = (None, None) if suppressed else (gcn_score, gcn_mode)
+            self.guided_steps += int(step_score is not None)
             d_name = self._roulette(plain_names if suppressed else d_names, dw)
             r_name = self._roulette(r_names, rw)
 

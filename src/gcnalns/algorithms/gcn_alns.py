@@ -78,6 +78,13 @@ class GCNALNS(ALNS):
         self._ensure_hooks(instance, factory)
         return self._score_hook
 
+    def _phase_hooks(self, instance, factory):
+        # Initializing the CPU model before restoring its weights draws from
+        # Torch's global generator. Keep that draw local to activation.
+        import torch
+        with torch.random.fork_rng(devices=[]):
+            return self._gcn_hook(instance, factory), self._gcn_mode_hook(instance, factory)
+
     def _gcn_mode_hook(self, instance, factory):
         # requires the learned guidance on, the mode switch on, and a model that
         # actually has a trained mode head (old checkpoints degrade gracefully).
