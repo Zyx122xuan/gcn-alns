@@ -1,0 +1,16 @@
+iid,workflow,load,sla,reference,returned_ref,long_feasible,best_seed,first_k
+cost_synthetic_CyberShake_medium_high_tight,CyberShake,high,tight,434.337290525,434.337290525,5,12028,449.637915938
+cost_synthetic_CyberShake_medium_low_medium,CyberShake,low,medium,428.519584046,428.519584046,5,12028,434.06385581
+cost_synthetic_CyberShake_medium_medium_loose,CyberShake,medium,loose,442.007670177,442.007670177,5,12030,442.418889521
+cost_synthetic_Epigenomics_medium_high_medium,Epigenomics,high,medium,363.123626116,363.123626116,5,12031,363.123626116
+cost_synthetic_Epigenomics_medium_low_loose,Epigenomics,low,loose,353.220600032,353.865682925,5,12030,353.220600032
+cost_synthetic_Epigenomics_medium_medium_tight,Epigenomics,medium,tight,417.834498775,417.834498775,5,12028,428.307110394
+cost_synthetic_LIGO_medium_high_loose,LIGO,high,loose,432.740211755,432.740211755,5,12027,438.060803128
+cost_synthetic_LIGO_medium_low_tight,LIGO,low,tight,375.820320536,375.820320536,5,12028,382.718482475
+cost_synthetic_LIGO_medium_medium_medium,LIGO,medium,medium,377.006735826,377.182118799,5,12030,381.488345894
+cost_synthetic_Montage_medium_high_loose,Montage,high,loose,219.185484615,219.185484615,5,12027,219.185484615
+cost_synthetic_Montage_medium_low_tight,Montage,low,tight,297.356429906,297.356429906,5,12029,307.672020594
+cost_synthetic_Montage_medium_medium_medium,Montage,medium,medium,309.571681003,309.571681003,5,12029,333.282252572
+cost_synthetic_SIPHT_medium_high_tight,SIPHT,high,tight,407.193960317,407.193960317,5,12028,454.407582217
+cost_synthetic_SIPHT_medium_low_medium,SIPHT,low,medium,340.024558434,340.024558434,5,12030,340.26911143
+cost_synthetic_SIPHT_medium_medium_loose,SIPHT,medium,loose,341.801371048,341.801371048,5,12027,342.537229713

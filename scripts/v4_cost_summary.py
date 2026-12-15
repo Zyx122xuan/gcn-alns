@@ -56,6 +56,7 @@ def read_runs(validation_only=False):
         for prefix in ("","best_"):
             dep = d.pop(prefix+"deployment")
             d[prefix+"placement_id"] = content_hash([dep["placement"],dep["mode"]])
+            d[prefix+"extra_replicas"] = sum(len(nodes)-1 for nodes in dep["placement"].values())
         d.pop("improvements")
         d.pop("path")
         data.append(d)
@@ -248,6 +249,31 @@ def all_tables(data):
                         mean_loss=avg(lost),median_loss=lost.median(),max_loss=lost.max(),final_only=int(s.final_only.sum()),
                         hits=s.hits.sum(),misses=s.misses.sum(),avg_s=s.seconds.mean(),process_h=s.seconds.sum()/3600))
     export(summary,"summary")
+    attribution, teachers = [], []
+    for group,s in dev.groupby("group"):
+        a,g = [s[(s.method==m)&s.feasible].set_index(KEYS) for m in METHODS[:2]]
+        both = a.index.intersection(g.index)
+        a,g = a.loc[both],g.loc[both]
+        for idx,block in [("all",a), *list(a.groupby(["workflow","sla"]))]:
+            b = g.loc[block.index]
+            delta = 100*(b.cost/block.cost-1)
+            row = dict(group=group,workflow="all" if idx=="all" else idx[0],
+                       sla="all" if idx=="all" else idx[1], pairs=len(block),
+                       alns_extra=block.extra_replicas.mean(),gcn_extra=b.extra_replicas.mean(),
+                       relative=delta.mean(), winning_instances=int((delta.groupby(level=0).mean()<0).sum()),
+                       instances=block.index.get_level_values(0).nunique())
+            for k in PARTS:
+                row[k]=avg((b[k]-block[k])/block.cost*100)
+            assert np.isclose(sum(row[k] for k in PARTS),row["relative"],atol=1e-8)
+            attribution.append(row)
+        ref = pd.read_csv(TABLES/(group+"_reference.csv"))
+        for dim,key,x in cuts(ref):
+            gain=(100*(1-x.reference/x.first_k)).dropna()
+            teachers.append(dict(group=group,dimension=dim,level=key,instances=len(x),
+                            covered_1000=x.first_k.count(),covered_10000=x.reference.count(),
+                            pct_saved=avg(gain),median=gain.median(),over_5=int((gain>5).sum())))
+    export(attribution,"attribution")
+    export(teachers,"teacher")
     prior=pd.read_csv(ROOT.parent/"upper"/"online"/"runs.csv",float_precision="round_trip")
     comp=data[(data.group=="small") & (data.method==ALNS)].merge(prior[prior.method=="plain"],
            on=KEYS,validate="1:1",suffixes=("","_prev"))

@@ -1,0 +1,13 @@
+{
+  "agreement": 1350,
+  "final_pairs": 460,
+  "alns_earlier": 73,
+  "gcn_earlier": 125,
+  "same": 262,
+  "mean_first_diff": -3.0304347826086957,
+  "median_first_diff": 0.0,
+  "only_gcn": 23,
+  "only_alns": 34,
+  "final_only": 0,
+  "early_stops": 145
+}
