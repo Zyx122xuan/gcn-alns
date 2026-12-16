@@ -71,6 +71,8 @@ def prune(s,instance,factory,sol,cost,stats):
 
 class IncumbentPruning:
     def schedule(self,instance):
+        # R2 is a historical standalone comparator, never combined with R1.
+        self.r1_enabled=False
         self.pruning=PruneStats()
         return super().schedule(instance)
 

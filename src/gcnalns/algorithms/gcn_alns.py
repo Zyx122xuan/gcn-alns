@@ -83,7 +83,9 @@ class GCNALNS(ALNS):
         # Torch's global generator. Keep that draw local to activation.
         import torch
         with torch.random.fork_rng(devices=[]):
-            return self._gcn_hook(instance, factory), self._gcn_mode_hook(instance, factory)
+            score = self._gcn_hook(instance, factory)
+            mode = self._gcn_mode_hook(instance, factory) if self.phase_entry == "P3" else None
+            return score, mode
 
     def _gcn_mode_hook(self, instance, factory):
         # requires the learned guidance on, the mode switch on, and a model that

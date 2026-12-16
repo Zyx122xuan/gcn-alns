@@ -14,7 +14,8 @@ from test_v4_cache import fixture_data
 ])
 def test_exact_cost_drives_both_updates(monkeypatch,prices,winner):
     cfg,inst,sol = fixture_data()
-    cfg["alns"].update(max_iter=1,no_improve_stop=1,restarts=1)
+    # The three mock prices cover only initial, candidate and restart.
+    cfg["alns"].update(max_iter=1,no_improve_stop=1,restarts=1,r1=False)
     alg = solver.ALNS(cfg)
     sol.meta["from"]="initial"
     monkeypatch.setattr(alg,"_initial_solution",lambda *args: sol)

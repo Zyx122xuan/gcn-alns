@@ -12,7 +12,8 @@ from test_v4_cache import fixture_data
 @pytest.mark.parametrize("first,activation",[(0,1),(1,2),(2,3),(3,None),(None,None)])
 def test_phase_only_activates_next_round(monkeypatch,first,activation):
     cfg,inst,sol=fixture_data()
-    cfg["alns"].update(phase_gcn=True,max_iter=3,no_improve_stop=100)
+    # This simulated verifier is defined only for search rounds.
+    cfg["alns"].update(phase_gcn=True,max_iter=3,no_improve_stop=100,r1=False)
     s=GCNALNS(cfg)
     used,offers,step,repairs=[],[],[],[]
     score=lambda *a:1.
@@ -53,7 +54,7 @@ def test_phase_only_activates_next_round(monkeypatch,first,activation):
 @pytest.mark.parametrize("found_at_restart",[False,True])
 def test_first_step_restart_stays_plain(monkeypatch,found_at_restart):
     cfg,inst,sol=fixture_data()
-    cfg["alns"].update(phase_gcn=True,max_iter=2,no_improve_stop=1,restarts=2)
+    cfg["alns"].update(phase_gcn=True,max_iter=2,no_improve_stop=1,restarts=2,r1=False)
     s=GCNALNS(cfg)
     calls=[]
     score=lambda *a:0.

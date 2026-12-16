@@ -26,6 +26,7 @@ from ...data.links import get_factory
 from ..base import Scheduler
 from ..baselines import CriticalityHybrid
 from .insertion import Repairer
+from .pruning import R1Stats, prune_replicas
 from .operators import DESTROY_OPS, REPAIR_OPS, worst_node_removal
 
 
@@ -64,6 +65,15 @@ class ALNS(Scheduler):
         self._gcn_score = None  # set by GCN-ALNS subclass
         self.slack_gate = self.use_gcn and cfg.get("alns.slack_gate", False)
         self.phase_gcn = self.use_gcn and cfg.get("alns.phase_gcn", False)
+        self.r1_enabled = bool(cfg.get("alns.r1", True))
+        self.phase_entry = cfg.get("alns.phase_entry", "P3") if self.phase_gcn else "P3"
+        if self.phase_entry not in ("P1", "P2", "P3"):
+            raise ValueError("alns.phase_entry must be P1, P2 or P3")
+        if self.phase_entry != "P3":
+            self.ablation = dict(self.ablation, gcn_destroy=False)
+            if self.phase_entry == "P1":
+                # The replica selector checks gcn_mode before using the score.
+                self.ablation["gcn_mode"] = False
         if self.phase_gcn and self.slack_gate:
             raise ValueError("phase_gcn and slack_gate are separate policies")
         self._verification_cache = None
@@ -188,6 +198,8 @@ class ALNS(Scheduler):
     def _restart_solution(self, instance, factory, base, gcn_score, gcn_mode):
         """Diversify on stagnation (B2): a large-kick destroy of the current
         best, repaired with the GCN-guided insertion operator."""
+        if self.phase_entry != "P3":
+            gcn_score = gcn_mode = None
         cand = base.clone()
         n = instance.workflow.num_tasks
         q = max(1, int(round(0.5 * n)))
@@ -226,6 +238,7 @@ class ALNS(Scheduler):
         return DESTROY_OPS[name](instance, cand, self.cfg, self.rng, gcn_score)
 
     def schedule(self, instance: Instance) -> Solution:
+        self.r1_stats = R1Stats()
         self.verification_hits = self.verification_misses = 0
         self.compressed_steps = self.gated_steps = self.gated_restarts = 0
         self.greedy_suppressed = False
@@ -237,10 +250,25 @@ class ALNS(Scheduler):
                 not float(x).is_integer() for task in instance.workflow.tasks.values()
                 for x in (task.resource, task.mem))
         try:
-            return self._search(instance)
+            out = self._search(instance)
+            if self.r1_enabled and out.meta.get("found_feasible", False):
+                t = time.perf_counter()
+                out = self._postprocess(instance, out)
+                self.r1_stats.seconds = time.perf_counter() - t
+                self.runtime += self.r1_stats.seconds
+            return out
         finally:
             # The evaluator always verifies the returned solution independently.
             self._verification_cache = None
+
+    def _postprocess(self, instance, out):
+        if not any(len(v) > 1 for v in out.placement.values()):
+            return out
+        factory = get_factory(instance, self.cfg)
+        result, cost = self._full_eval(instance, out, factory)
+        if not result.feasible:
+            raise RuntimeError("R1 received an unverified incumbent")
+        return prune_replicas(self, instance, factory, out, cost, self.r1_stats)[0]
 
     def _search(self, instance: Instance) -> Solution:
         t0 = time.perf_counter()
