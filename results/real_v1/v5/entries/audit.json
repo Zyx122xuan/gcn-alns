@@ -1,0 +1,14 @@
+{
+  "pairs": 975,
+  "checks_per_arm": 195384,
+  "off_replays": 1950,
+  "r1_replays": 1950,
+  "new_runs": 1950,
+  "feasible": 828,
+  "mismatches": 0,
+  "analysis": "9f36d4e4a1b78c0154eff2bfb1c086c466c1604aa70c9707509833289122307f",
+  "wall_s": {
+    "regression": 2349.4836457000347,
+    "split": 2355.6461133999983
+  }
+}
