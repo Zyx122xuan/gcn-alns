@@ -312,3 +312,9 @@ small tight 的可行次数从 v3 的 114 增至 121，ALNS 为 125，分母 225
 采用 R1 作为 ALNS 系列的默认后处理，R2 仅作探索记录。[预注册](v5/entries/PLAN_ZH.md)提交 `b58d66b7`，实现 `cbc510e0`。关闭 R1 的 1,950 条回归及对应 R1 回放均逐条复现，随后 P1、P2 各 975 次与 ALNS 的切换前轨迹和可行性全部一致。[主配置](v5/entries/P3_R1.yaml)与[论文无 R1 消融](v5/entries/P3_no_R1.yaml)只差一个开关。
 
 [入口选择简报](v5/entries/BRIEF_ZH.md)记录合成 medium 成本节省 P1 0.493%、P2 0.562%、P3 1.330%。入围门槛 1.130%，仅 P3 达标。真实 small 上 P3 相对 ALNS+R1 的成本差为 +0.319%，区间跨零。P3+R1 作为后续基线，旧 v6 保持暂停，未启动新神谕。后续按工作流单列，尤其关注 CyberShake 和合成 medium 的通信。CCR 仍待最终方法冻结。未使用原测试集或 test2。
+
+## P3 补充消融和真实 medium 开发检查
+
+[预注册](v5/supplement/PLAN_ZH.md)提交 `5a8bfe24`。[简报](v5/supplement/BRIEF_ZH.md)记录消融 975 组与真实 medium 675 组全部通过切换前逐步核对及可行性配对。合成 medium 的 P2+L 对 P2 成本下降 0.731%，通信贡献 −0.738 个百分点。P2+S 对 P2 为 +0.004%。保留 P3+R1，不再选型。
+
+[五张真实 medium DAX](v5/supplement/real_medium/BUILD_ZH.md)使用训练窗口、全新资源快照与种子，属于开发数据。后续测试引用相同 DAX 须披露图层面的重叠。P3 与 ALNS 均为 475/675 可行，P3 成本差 +0.486% [−0.028%, +1.022%]，快照复核同样跨零。tight、SIPHT 及 LIGO loose 的分组区间下界为正，前两项主要来自额外副本计算费。131 项相关测试通过。未训练、未调整源码、未使用原测试实例或 test2，旧 v6 继续暂停，未启动新神谕或 CCR 缩放。

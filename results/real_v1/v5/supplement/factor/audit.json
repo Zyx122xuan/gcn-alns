@@ -1,0 +1,10 @@
+{
+  "pairs": 975,
+  "feasible": 828,
+  "checks_per_arm": 195384,
+  "mismatches": 0,
+  "wall_s": 3626.784239200002,
+  "p3_replayed": 975,
+  "script": "7cf8e820d05e14de18ebc2b0a0cd1c09c97609f1afa0e458395dcfa2d16e7ce4",
+  "formal_runs": 4875
+}

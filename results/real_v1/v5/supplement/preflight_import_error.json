@@ -1,0 +1,7 @@
+{
+  "iid": "v5_LIGO_medium_low_tight_3",
+  "stage": "factor",
+  "rep": 2,
+  "method": "P2+S",
+  "reason": "Traceback (most recent call last):\n  File \"D:\\zyx\\gcn-alns\\scripts\\v5_supplement.py\", line 182, in worker\n    row,_=solve(e,r,m,ref)\n          ^^^^^^^^^^^^^^^^\n  File \"D:\\zyx\\gcn-alns\\scripts\\v5_supplement.py\", line 137, in solve\n    sol=s.schedule(inst)\n        ^^^^^^^^^^^^^^^^\n  File \"D:\\zyx\\gcn-alns\\src\\gcnalns\\algorithms\\alns\\solver.py\", line 253, in schedule\n    out = self._search(instance)\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\zyx\\gcn-alns\\scripts\\v5_supplement.py\", line 132, in before_post\n    assert deployment_key(out)==a.key\n           ^^^^^^^^^^^^^^\nNameError: name 'deployment_key' is not defined\n"
+}
