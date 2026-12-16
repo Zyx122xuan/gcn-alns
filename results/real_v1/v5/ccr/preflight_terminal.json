@@ -1,0 +1,6 @@
+{
+  "iid": "v5_SIPHT_medium_medium_tight_1__c10x",
+  "stage": "baseline",
+  "r": 2,
+  "reason": "Traceback (most recent call last):\n  File \"D:\\zyx\\gcn-alns\\scripts\\ccr_run.py\", line 81, in worker\n    a,trace=st.solve(e,r,BASE)\n            ^^^^^^^^^^^^^^^^^^\n  File \"D:\\zyx\\gcn-alns\\scripts\\v5_supplement.py\", line 146, in solve\n    assert 900<=a.step<=1000 and final[\"feasible\"]==bool(a.costs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}
