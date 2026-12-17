@@ -6,3 +6,6 @@ data/protocols/real_v1/**/*.json -text
 data/protocols/real_v1_gcn2/**/*.json -text
 results/real_v1/p6/PLAN2_ZH.md text eol=lf
 results/real_v1/p6/v2/** -text
+scripts/gcn4_*.py text eol=lf
+results/real_v1/v5/gcn4/*.json -text
+results/real_v1/v5/gcn4/*.csv -text
