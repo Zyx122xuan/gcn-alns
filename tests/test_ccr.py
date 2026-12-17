@@ -1,5 +1,8 @@
 """All reporting tests use invented costs. No holdout instance is opened."""
 from pathlib import Path
+import os
+import subprocess
+import sys
 import numpy as np
 import pandas as pd
 import pytest
@@ -43,8 +46,17 @@ def test_cluster_and_sign():
     assert z.pct==3 and z.used==2 and z.both==9
 
 
-def test_full_report(tmp_path,monkeypatch):
-    monkeypatch.setattr(report,"OUT",Path(tmp_path))
+def test_full_report(tmp_path):
+    # Match the standalone reporting process. On Windows, mixing the training
+    # and plotting stacks can abort the interpreter on the first BLAS call.
+    root=Path(__file__).resolve().parents[1]
+    env=dict(os.environ,PYTHONPATH=os.pathsep.join([str(root),str(root/"src"),os.getenv("PYTHONPATH","")]))
+    subprocess.run([sys.executable,str(Path(__file__).resolve()),str(tmp_path)],check=True,cwd=root,env=env)
+    assert (tmp_path/"CCR.png").is_file()
+
+
+def _full_report(tmp_path):
+    report.OUT=tmp_path
     rows=[]
     for g in stats.GROUPS:
         for i in range(3):
@@ -65,3 +77,7 @@ def test_full_report(tmp_path,monkeypatch):
     report.tables(methods,pairs,matched,b)
     report.figure(points,pairs)
     assert (tmp_path/"CCR.png").is_file()
+
+
+if __name__=="__main__":
+    _full_report(Path(sys.argv[1]))

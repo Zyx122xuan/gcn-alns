@@ -1,0 +1,17 @@
+{
+  "analysis": "272e0ed838ad7cbe9f8e896d2ced773b06b21e3993a5b0dc218a5b759bad3ff0",
+  "data": "a1b75979f5bda921cb42d2a0d774dbd989677454de04386531c4ba72ad2e6721",
+  "source": "60160a00fb3e3799c5e8a01bb2ba9537d8278a774bf8d991f13e00fbd6afd297",
+  "tables": {
+    "methods": "91f9280fae092459dc8fff7e9e3e204596416b686a9c1b7e2a15bef8df69d33a",
+    "pairs": "7d5800037f4124328b6c4d15bfb1cb4d5ab5915164800a8e9279cadd552c0e0e",
+    "matched": "0ce759b999a08ce6c76aadf20aaa371713da15cd4f052292f30190ba16cca9ed",
+    "points": "d18d204196b03b09e4ce89ce05249b850f961e59467328af0ea1ebe9eb74f7b8",
+    "bins": "0b34d22678781b0a29fa7dc4a25de8c8679b585c0a849ea10696f7e43f133bb0",
+    "balanced": "f53aefbfc550f6a444c117e71e03aa26b71a73e119fe21eb6e3624e7d837cdce",
+    "tight": "1afecf06b5b023b16c5dbe71ca12d1cfc7e4cdfbda31680ae563490b37d042e2"
+  },
+  "pairs": 8355,
+  "prefix": 2735498,
+  "mismatch": 0
+}

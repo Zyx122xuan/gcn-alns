@@ -165,7 +165,7 @@ def collect(entries,meta,stage):
     assert g[["first","feasible","offset","checks","prefix"]].nunique(dropna=False).eq(1).all().all()
     assert (df.rep+df.group.map({"small":0,"real_medium":4000000,"medium60":100})==df.offset).all()
     assert df.rep.between(0,4).all()
-    assert df.loc[df.first.notna(),"feasible"].all()
+    assert df.loc[df["first"].notna(),"feasible"].all()
     df["terminal_only"]=df.feasible & df["first"].isna()
     only=df[df.terminal_only]
     assert only.guided.eq(0).all() and only.groupby(["iid","rep"]).solution.nunique().eq(1).all()
@@ -190,7 +190,7 @@ def collect(entries,meta,stage):
 def main(stage):
     assert stage in ("baseline","guided")
     entries,meta=design()
-    patch_lock=OUT/"observer_lock.json"
+    patch_lock=OUT/"observer_lock_v2.json"
     audit=dict(execute=file_hash(__file__),note=file_hash(OUT/"AUDIT_NOTE_ZH.md"),previous=file_hash(OUT/"retained.json"))
     if not patch_lock.exists():
         write_manifest(audit,patch_lock)
