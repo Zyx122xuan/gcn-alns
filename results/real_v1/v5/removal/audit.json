@@ -1,0 +1,15 @@
+{
+  "groups": 2925,
+  "methods": 5,
+  "checks_per_arm": 1048043,
+  "new_checks": 3117451,
+  "reused": 6150,
+  "new": 8475,
+  "feasible": 1957,
+  "terminal_only": 1,
+  "mismatches": 0,
+  "runs": "dc778b379ea20e4fc9990c0b69dd73f79d8226a4631d41ccc580b5a7772e2f53",
+  "manifest": "e5d11ead9a91e0195261da97081057f13e97de5ed1892e3a0334f37f1eed3012",
+  "wall_s": 33697.204117999994,
+  "analysis": "4af6d32f9bd6846163e194a70bc97542127c37ffeb61f291c70b70f88de7c9cc"
+}

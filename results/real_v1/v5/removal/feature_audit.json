@@ -1,0 +1,13 @@
+{
+  "teacher": "4a19d2a3fc6e9b09363ee15165e5033e75ec8b0ba3d302a42e72a4dc57e3857b",
+  "ids": "44ccedfd973b0744328294be2c1a8e2eb5972c0be55a1f8c546e40adfaa35923",
+  "n": 646,
+  "model": "6d6f21c78f9dcf79a3dd9ff61939842b4fd4762f00dd90c7fd48f849243f81e5",
+  "script": "1753606779cd37cc9176a6bf93836516b57729f48d188fa32edbf0fcc8d9c079",
+  "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+  "tables": {
+    "features": "cb6deaa95a53cbc031f7b0641a4af9c4ccca2e7fb09ea9df161ec326138fec9a",
+    "domains": "2c7d28a5156dc7a4f0ce40845cf754ae047483a66e83554d9721a24c6b0d72dd",
+    "shifts": "b6e8e94b40a4d604fc995d73fd075313f27de841ed68fe27a905f7fb22665ddb"
+  }
+}

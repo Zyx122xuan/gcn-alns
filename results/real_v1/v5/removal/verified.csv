@@ -1,0 +1,7 @@
+group,tag,pairs,checks,feasible,terminal_only
+medium60,c1,300,23186,286,0
+medium60,c10x,300,94295,219,1
+medium60,raw,300,26678,286,0
+real_medium,c1,675,253656,435,0
+real_medium,c10x,675,429907,256,0
+real_medium,raw,675,220321,475,0
