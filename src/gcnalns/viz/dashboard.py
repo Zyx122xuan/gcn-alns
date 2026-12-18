@@ -35,7 +35,7 @@ WORKFLOW_ORDER = ["Montage", "CyberShake", "Epigenomics", "LIGO", "SIPHT"]
 ALGO_ORDER = [
     "HEFT", "PEFT", "No-FT", "Reactive-Only", "Full-Proactive",
     "Critical-Path Backup", "Criticality-Based Hybrid", "Reliability-Aware",
-    "RECR-D", "HFWPF", "GA-Placement", "RA-MOMA",
+    "RECR-D", "HFWPF", "Standard-GA", "RA-MOMA",
     "ALNS", "GCN-ALNS",
     "GCN-ALNS (A2-off)", "GCN-ALNS (A2-on)",
 ]

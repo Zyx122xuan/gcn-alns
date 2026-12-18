@@ -1,15 +1,4 @@
-"""GA-Placement -- a standard genetic algorithm placement baseline.
-
-Stand-in for:
-    M. Xu, Y. Mei, S. Zhu, B. Zhang, T. Xiang, F. Zhang, M. Zhang, "Genetic
-    Programming for Dynamic Workflow Scheduling in Fog Computing," IEEE
-    Transactions on Services Computing, 16(4):2657-2671, 2023.
-    DOI: 10.1109/TSC.2023.3249160 (CCF-B). Code: github.com/MengXu95/Fog-Computing
-
-MTGP's original problem (dynamic arrivals, makespan minimisation, no
-fault-tolerance / SLA feasibility) is not directly comparable to our static
-fault-tolerant placement. Following the handoff, we instead provide a standard
-GA as an *evolutionary-metaheuristic reference* against ALNS / GCN-ALNS:
+"""Standard-GA is a standard genetic algorithm for static task placement.
 
 * Individual: per task a (node choice, active/passive bit).
 * Decode: primary node from the gene; active tasks get fault-domain-isolated
@@ -38,12 +27,13 @@ from ..core.schedule_eval import compute_schedule
 from ..data.links import get_factory
 
 
-class GAPlacement(Scheduler):
-    name = "GA-Placement"
+class StandardGA(Scheduler):
+    name = "Standard-GA"
 
     def __init__(self, cfg, seed: int = 0):
         super().__init__(cfg, seed)
-        g = cfg["reproductions"]["ga_placement"]
+        # Frozen RC-ALNS v1 YAML retains its original, checksum-bound key.
+        g = cfg.get("reproductions.standard_ga") or cfg["reproductions"]["ga_placement"]
         self.pop_size = int(g["pop_size"])
         self.generations = int(g["generations"])
         self.cx_rate = float(g["crossover_rate"])
@@ -86,7 +76,7 @@ class GAPlacement(Scheduler):
         return obj, feasible
 
     # -- GA driver ----------------------------------------------------------
-    def schedule(self, instance: Instance) -> Solution:
+    def schedule(self, instance: Instance, *, on_generation=None) -> Solution:
         t0 = time.perf_counter()
         cfg = self.cfg
         factory = get_factory(instance, cfg)
@@ -117,6 +107,8 @@ class GAPlacement(Scheduler):
         best_obj = float(objs[best_idx])
         best_feas = fits[best_idx][1]
         best_gen = 0
+        if on_generation is not None:
+            on_generation(0, best, best_gen)
 
         for gen in range(1, self.generations + 1):
             new_pop = self._elites(pop, objs)
@@ -139,6 +131,8 @@ class GAPlacement(Scheduler):
             if (cand_feas and not best_feas) or \
                (cand_feas == best_feas and objs[gi] < best_obj - 1e-9):
                 best, best_obj, best_feas, best_gen = pop[gi], float(objs[gi]), cand_feas, gen
+            if on_generation is not None:
+                on_generation(gen, best, best_gen)
 
         sol = self._decode(instance, best[0], best[1])
         sol.order = topo_node_order(instance, sol, self.cfg)

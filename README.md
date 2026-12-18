@@ -11,6 +11,22 @@ placement, and the post-fault dynamic rescheduling policy, so that the
 worst-case recovery delay of any controllable single-point fault never exceeds
 the SLA effective recovery budget `Delta_bar(chi)`, while minimizing total cost.
 
+## Budget v2 development panel
+
+The frozen main method is **RC-ALNS**. **Standard-GA** is the standard genetic
+algorithm baseline configured by `reproductions.standard_ga`. The frozen v1
+YAML retains its original key for checksum compatibility. **RA-MOMA-exact**
+uses the shared verifier for recovery risk and feasibility. The main table
+reports the raw and `+RA` baselines. The appendix adds `+RA+R1`.
+
+Run the serial development panel from the repository root with `src` on
+`PYTHONPATH` and one BLAS thread. Use an empty output directory for a new run.
+
+```powershell
+python -m gcnalns.experiments.run_budget_v2 --out results/budget_v2_repeat
+python -m gcnalns.experiments.budget_report --out results/budget_v2_repeat
+```
+
 ## Layout
 
 ```

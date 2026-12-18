@@ -61,7 +61,7 @@ def print_table(title, groups, order=None):
 main = load("main_small") + load("main_medium") + load("main_large")
 ALGO_ORDER = ["HEFT","PEFT","No-FT","Reactive-Only","Full-Proactive",
               "Critical-Path Backup","Criticality-Based Hybrid","Reliability-Aware",
-              "ALNS","GCN-ALNS","RECR-D","HFWPF","GA-Placement","RA-MOMA"]
+              "ALNS","GCN-ALNS","RECR-D","HFWPF","Standard-GA","RA-MOMA"]
 print("\n########## MAIN (small+medium+large, new cost model) ##########")
 print(f"total records: {len(main)}")
 print_table("By algorithm (three-scale global)", agg_by(main, lambda r: r["algorithm"]), ALGO_ORDER)

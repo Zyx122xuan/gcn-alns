@@ -16,12 +16,13 @@ def footprint(instance: Instance, sol: Solution) -> tuple[dict[int, float], dict
 
 
 def add_active_replicas(instance: Instance, sol: Solution, tasks: set[int],
-                        m: int, cfg: Config) -> None:
+                        m: int, cfg: Config, *, finish_time=None) -> None:
     """Promote ``tasks`` to active backup with up to ``m`` total replicas.
 
     Extra replicas are placed on nodes in *distinct* fault domains, preferring
     reliable, high-capacity nodes, respecting remaining capacity. Tasks that
-    cannot satisfy fault-domain isolation stay passive.
+    cannot satisfy fault-domain isolation stay passive. RA alone supplies
+    finish_time(task, node) to select by EFT among these same eligible nodes.
     """
     used_cpu, used_mem = footprint(instance, sol)
     nodes = instance.continuum.nodes
@@ -44,8 +45,11 @@ def add_active_replicas(instance: Instance, sol: Solution, tasks: set[int],
                 break
             # prefer fast yet uncongested nodes so the backup is a real
             # alternative (close finish time to the primary), tie-break low failure
-            k = max(cands, key=lambda k: (nodes[k].compute / (1.0 + used_cpu[k]),
-                                          -nodes[k].failure_rate))
+            if finish_time is None:
+                k = max(cands, key=lambda k: (nodes[k].compute / (1.0 + used_cpu[k]),
+                                              -nodes[k].failure_rate))
+            else:
+                k = min(cands, key=lambda k: (finish_time(i, k), k))
             chosen.append(k)
             domains.add(nodes[k].fault_domain)
             used_cpu[k] += task.resource

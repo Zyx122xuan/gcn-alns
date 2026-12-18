@@ -30,6 +30,9 @@ def get_scheduler(name: str):
     """Return the Scheduler class for ``name`` (incl. ALNS / GCN-ALNS)."""
     if name in _BASE:
         return _BASE[name]
+    if name.endswith(("+RA", "+RA+R1")):
+        from .ra_repair import repair_scheduler
+        return repair_scheduler(name)
     if name == "ALNS":
         from .alns.solver import ALNS
         return ALNS
@@ -47,9 +50,12 @@ def get_scheduler(name: str):
     if name == "HFWPF":
         from ..reproductions.hfwpf import HFWPF
         return HFWPF
-    if name == "GA-Placement":
-        from ..reproductions.ga_placement import GAPlacement
-        return GAPlacement
+    if name == "Standard-GA":
+        from ..reproductions.ga_placement import StandardGA
+        return StandardGA
+    if name == "RA-MOMA-exact":
+        from ..reproductions.ra_moma_exact import RAMOMAExact
+        return RAMOMAExact
     if name == "RA-MOMA":
         from ..reproductions.ra_moma import RAMOMA
         return RAMOMA

@@ -37,14 +37,16 @@ from ..utils.provenance import (
 )
 
 # Algorithms whose output depends on the random seed -> repeated.
-STOCHASTIC = {"RC-ALNS", "ALNS", "GCN-ALNS", "GA-Placement", "RA-MOMA"}
+STOCHASTIC = {"RC-ALNS", "ALNS", "GCN-ALNS", "Standard-GA", "RA-MOMA", "RA-MOMA-exact"}
+STOCHASTIC.update(base + suffix for base in ("Standard-GA", "RA-MOMA")
+                  for suffix in ("+RA", "+RA+R1"))
 
 _BASELINES = [
     "HEFT", "PEFT", "No-FT", "Reactive-Only", "Full-Proactive",
     "Critical-Path Backup", "Criticality-Based Hybrid", "Reliability-Aware",
-    "RECR-D", "HFWPF", "GA-Placement", "RA-MOMA",
+    "RECR-D", "HFWPF", "Standard-GA", "RA-MOMA",
 ]
-DEFAULT_ALGORITHMS = _BASELINES + ["RC-ALNS"]
+DEFAULT_ALGORITHMS = _BASELINES + ["RA-MOMA-exact", "RC-ALNS"]
 # Explicit historical catalogues must keep their registered workload counts.
 LEGACY_V1_ALGORITHMS = _BASELINES + ["ALNS", "GCN-ALNS"]
 

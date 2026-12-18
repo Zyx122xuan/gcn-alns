@@ -1,6 +1,6 @@
 # External baseline reproductions
 
-Static, fault-tolerant adaptations of three CCF-B scheduling papers, evaluated
+Static scheduling adaptations and a standard genetic algorithm, evaluated
 under the **same `core.recovery.verify` gate** as GCN-ALNS / ALNS / the built-in
 baselines. Each baseline only reproduces the paper's **node-selection +
 fault-tolerance decision logic**, producing a `Solution(placement, mode)` that
@@ -15,7 +15,7 @@ pipeline.
 
 All parameters live in `config/default.yaml` under `reproductions:`; nothing is
 hard-coded. Register/run via `algorithms/registry.py` (`RECR-D`, `HFWPF`,
-`GA-Placement`) and `experiments/run_main.py`.
+`Standard-GA`, `RA-MOMA`, `RA-MOMA-exact`) and `experiments/run_main.py`.
 
 ---
 
@@ -59,16 +59,10 @@ DOI:10.1109/TSC.2025.3635177.
 | `Tboot=15s` | Framework has no VM boot; `t_boot=0` (configurable). |
 | Execution-time **uncertainty** (the paper's core), online re-execution, slack back-fill, replication->resubmission down-switch, elastic VM supply | **Removed** -> deterministic one-shot schedule + our recovery verifier. **This削弱s HFWPF's relative advantage vs GCN-ALNS by design; state this in the report.** |
 
-## GA-Placement (`ga_placement.py`)
+## Standard-GA (`ga_placement.py`)
 
-Stand-in for M. Xu et al., *"Genetic Programming for Dynamic Workflow Scheduling
-in Fog Computing,"* IEEE TSC 16(4):2657-2671, 2023.
-DOI:10.1109/TSC.2023.3249160. Code: github.com/MengXu95/Fog-Computing.
-
-MTGP's original problem (dynamic arrivals, makespan minimisation, **no
-fault-tolerance / no SLA feasibility**) is not directly comparable. Per the
-handoff (option A), we provide a **standard GA** as an *evolutionary-metaheuristic
-reference* against ALNS / GCN-ALNS, **not** a GP hyper-heuristic reproduction.
+Standard-GA uses a fixed-length placement chromosome. Its settings are in
+`reproductions.standard_ga`.
 
 | Element | Design |
 |---|---|
@@ -76,9 +70,6 @@ reference* against ALNS / GCN-ALNS, **not** a GP hyper-heuristic reproduction.
 | Decode | primary node from gene; active tasks get fault-domain-isolated replicas via `add_active_replicas`. |
 | Fitness | our `compute_cost` total + deadline/recovery penalties with the fast `estimate_rmax` gate (same quick objective ALNS uses); final incumbent judged by exact `verify`. |
 | Operators | tournament selection, uniform crossover, per-gene mutation, elitism; optional greedy-EFT seed. |
-
-Report wording: *"standard GA represents evolutionary metaheuristics; MTGP's
-original dynamic-makespan problem cannot be compared directly."*
 
 ## RA-MOMA (`ra_moma.py`)
 
@@ -118,3 +109,11 @@ min-cost SLA-feasible schedule under our recovery gate."*
 * Fault primitives: replication -> active backup; resubmission/re-execution -> passive.
 * Objective: each method outputs `placement + mode`; **our** `verify` judges
   feasibility and **our** `compute_cost` scores it.
+
+### RA-MOMA-exact
+
+This variant keeps RA-MOMA's cost objective, operators and incumbent rule.
+It uses the shared exact recovery verifier for risk and feasibility, with
+the same per-run verification cache as RC-ALNS.
+
+The name Standard-GA reflects the implemented genetic algorithm and avoids attributing it to a genetic programming paper.

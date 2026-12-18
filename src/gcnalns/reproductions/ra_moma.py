@@ -99,7 +99,7 @@ class RAMOMA(Scheduler):
         return obj, feasible, dead_viol + rec_viol, bd.total
 
     # -------------------------------------------------------------- GA driver
-    def schedule(self, instance: Instance) -> Solution:
+    def schedule(self, instance: Instance, *, on_generation=None) -> Solution:
         t0 = time.perf_counter()
         cfg = self.cfg
         self.instance = instance
@@ -127,6 +127,8 @@ class RAMOMA(Scheduler):
         evals = [self._eval(ind) for ind in pop]      # (obj, feas, viol, cost)
 
         best, best_cost, best_feas, best_gen = self._pick_incumbent(pop, evals, 0)
+        if on_generation is not None:
+            on_generation(0, best, best_gen)
 
         for gen in range(1, self.generations + 1):
             offspring: list = []
@@ -148,6 +150,8 @@ class RAMOMA(Scheduler):
             pop, evals = self._environmental_select(combined, combined_ev)
             best, best_cost, best_feas, best_gen = self._pick_incumbent(
                 pop, evals, gen, best, best_cost, best_feas, best_gen)
+            if on_generation is not None:
+                on_generation(gen, best, best_gen)
 
         sol = self._decode(best[0], best[1])
         sol.order = topo_node_order(instance, sol, self.cfg)

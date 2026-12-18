@@ -233,7 +233,7 @@ baselines:
   reliability_high_crit_quantile: 0.70
 
 # ---- External paper-reproduction baselines (see src/gcnalns/reproductions) ---
-# Static, fault-tolerant-scheduling adaptations of 3 CCF-B papers, all evaluated
+# Static scheduling baselines and the Standard-GA reference, all evaluated
 # under the SAME core.recovery.verify gate. Parameters here only; see the package
 # README for the cropping/adaptation notes.
 reproductions:
@@ -254,9 +254,8 @@ reproductions:
     db: 0.5                  # sub-deadline balance factor (as RECR-D)
     t_boot: 0.0              # Tboot: framework has no VM boot -> 0 (paper uses 15s)
     cap_bias: 0.3            # placement capacity bias strength (active->small, passive->large)
-  # GA placement: standard genetic algorithm as an evolutionary-metaheuristic
-  # reference (MTGP's original dynamic-makespan problem is not directly comparable).
-  ga_placement:
+  # Standard-GA: evolutionary placement reference
+  standard_ga:
     pop_size: 40
     generations: 60
     crossover_rate: 0.9

@@ -6,7 +6,7 @@ from pathlib import Path
 CSV = Path("results/csv")
 ORDER = ["GCN-ALNS", "ALNS", "HEFT", "No-FT", "PEFT", "Reactive-Only",
          "Reliability-Aware", "Critical-Path Backup", "Criticality-Based Hybrid",
-         "Full-Proactive", "RECR-D", "HFWPF", "GA-Placement", "RA-MOMA"]
+         "Full-Proactive", "RECR-D", "HFWPF", "Standard-GA", "RA-MOMA"]
 
 
 def rows(name):

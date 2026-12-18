@@ -4,7 +4,7 @@ import csv
 
 d = list(csv.DictReader(open("results/csv/summary_by_algo_scale.csv",
                              encoding="utf-8-sig")))
-ALGOS = ["RECR-D", "HFWPF", "GA-Placement", "RA-MOMA", "HEFT", "ALNS", "GCN-ALNS"]
+ALGOS = ["RECR-D", "HFWPF", "Standard-GA", "RA-MOMA", "HEFT", "ALNS", "GCN-ALNS"]
 HDR = ("scale", "algo", "feas", "cost_all", "cost_feas", "safety", "bkp_ratio")
 print("".join(f"{h:>12}" for h in HDR))
 for sc in ("small", "medium", "large"):
