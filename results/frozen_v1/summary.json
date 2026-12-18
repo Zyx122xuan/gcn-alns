@@ -1,0 +1,116 @@
+{
+  "code": {
+    "sha256": "6331e959a954387ce550d7847868a9ef609a4d37cb1d5a2d0d207deeac54d4f3",
+    "git_commit": "fd5a1681693f8767b5059478948f1ce80a09f3cc",
+    "files": {
+      "src/gcnalns/__init__.py": "8a1d4b9d3a9e1e7f695f86fe852c586b641486e254306846bcc619a2e3b7b131",
+      "src/gcnalns/algorithms/__init__.py": "314438df460487f70b0864cb7f26fe08ddd942da909eca2ae34a08482c81f7fc",
+      "src/gcnalns/algorithms/alns/__init__.py": "ca4bcc649e3e746b9cdc341fbdbade03430ca9430d44aeb4fb200c48ea63a0c6",
+      "src/gcnalns/algorithms/alns/insertion.py": "2aac67a67b901515800a0bd45b909cae523253fb412a65459a46b5dedec8dbfe",
+      "src/gcnalns/algorithms/alns/operators.py": "e9aed75afbf14fdb91b093bd6186879bf1f175ecd131471c5a2fe4f42d2c82a9",
+      "src/gcnalns/algorithms/alns/pruning.py": "61615d37910f74724c769446e955b6a01ff97e015202a847dc88ab52810c4712",
+      "src/gcnalns/algorithms/alns/solver.py": "8b8c4be21151ce92b76b4ba25070594bd42e7f5675df65c7bad28c33285b79cd",
+      "src/gcnalns/algorithms/alns/worst_node.py": "63f1245e8851870527c2cc09093ba6132f017845d16c52f57f831f5401b81333",
+      "src/gcnalns/algorithms/base.py": "06c43d04d98bac750c61213e32f353443176d882a8bce7d28f5ac2183e1d57dd",
+      "src/gcnalns/algorithms/baselines.py": "c68fa6c6f7df33f4b8c94b6075e4da147083ee1197a4c93d29e6de7dac66c0f9",
+      "src/gcnalns/algorithms/gcn_alns.py": "f0323fa3ccef14a954f4dca179c0bc36391148eaf7e9bc5cb80445532ce13697",
+      "src/gcnalns/algorithms/heft.py": "9e7b4adfdcc9f68127373aba75a148bd1c2beea37d8b434144c91a5d35d865e9",
+      "src/gcnalns/algorithms/rc_alns.py": "acefd41a545ca4295eaee4e47dfe3524038b32e6ffa8e37bd7c2abcebefa34da",
+      "src/gcnalns/algorithms/registry.py": "9db369ca4af3c74c0a74c18f55b7d9d89edaf12c354047ae6f79ccee91f84166",
+      "src/gcnalns/algorithms/replicas.py": "bc07a6c42bd34139428054759c190b8a1b13e6003c05adbc557dc8c10f8284a5",
+      "src/gcnalns/config.py": "e1a44fedde4f24bb997188d216415fbb7fcc899aaf1cc7f7b3d82dfb6143762f",
+      "src/gcnalns/core/__init__.py": "81d7b2c2cad1d9ff7db7f1fed5f34395dbb5cb1b684bbe6304fe4c99989c2b3d",
+      "src/gcnalns/core/cost.py": "3eb52e1940308213bcd27c594f31017b31d377861701dc7f7dde696f70dcafc7",
+      "src/gcnalns/core/dag.py": "8e2372fcdec21ff321cbf32bd71d967a50cca463644ca7a34de6b229ba62e442",
+      "src/gcnalns/core/fault_set.py": "a3b069df9e105b4d0f48bacc6a4df53619508267f8526ddc473fa3b91bab0f81",
+      "src/gcnalns/core/model.py": "381dc73492a683a1e371f66549d704c811d69dd14e96bd0e00d908a2289052b0",
+      "src/gcnalns/core/protection.py": "bac8d85dcf75cee270ef7b338668657f90408d7c3a40acfde5d8db05bd073a65",
+      "src/gcnalns/core/recovery.py": "7b71f7730101a0a082f2b4726840936c9d95e7e29230a795a4c44c1f1449c373",
+      "src/gcnalns/core/schedule_eval.py": "e864f19f8198472e52eaa996e1a965aaad3b2fcb884d96c3ebe82fe3b8af1f1d",
+      "src/gcnalns/data/__init__.py": "010d74c4e7c5f509338f781104fdec8a1c71e1702692e49e39429004f6ceaf6b",
+      "src/gcnalns/data/alibaba_parser.py": "88b63d1079eb786434b56c91e0ea537441cf7d131c000ae35686da66604cb4c0",
+      "src/gcnalns/data/alibaba_snapshot.py": "8093becb0972f8d21ef0cfebd1e61ecc89361407fbdaa10411d52955280098d8",
+      "src/gcnalns/data/dax_parser.py": "e0ec93d75699a928297b9bbe06013224c0ea048c4e48725299219a5578078a88",
+      "src/gcnalns/data/instance_builder.py": "a14b3b47f5beb3c56caaa987a25d7e97bb2948a0987747d145f4faccd6ae6f7b",
+      "src/gcnalns/data/layering.py": "e80d8757b2e7c1fc22604cf01dcd073d1b7656c286cb6d50f779d67e552a2bea",
+      "src/gcnalns/data/links.py": "916189bf03ce2514cf29754bd1f4087da03c1516e7551498d7025f2310a7382b",
+      "src/gcnalns/data/pegasus_parser.py": "ec920ca1e84dfb7f2c45badf105d3bae8ce8db28da1c7402fe4c269d84366469",
+      "src/gcnalns/data/protocol.py": "77555b85a8bcf64b27b3d38b14bcdaf7772e823b4aa4b85917b7c50f84bb6a89",
+      "src/gcnalns/data/real_inputs.py": "404b72f897c4ef7c9b80b438f084ad97034b23abb5809883be185d88d160f08e",
+      "src/gcnalns/data/sla.py": "2fc3be0fb713f9f4b8ac7fe9d851892cece6d5d3c39621e506e7a82fbc79eaf9",
+      "src/gcnalns/data/synthetic.py": "d2ff13977feeecff3bb8e775769307f0c4c4c9c2f2d97a194c0cc4092155db15",
+      "src/gcnalns/eval/__init__.py": "0414de015ed5ecd79f786466583c091a9fd3b23a84997a723787fce709d8817f",
+      "src/gcnalns/eval/aggregate.py": "835bb52899293c336b3ab32130591e72d25cce59368df7841330c9ba0c13c98e",
+      "src/gcnalns/eval/metrics.py": "a1714cae07960047456e169afc3588dbac74bd638fe0fcbfa94a31000df6c383",
+      "src/gcnalns/experiments/__init__.py": "2a170984d5547dc3ba6dabd8ee1481db4de400c74fc0ccacf8d98f47ba9ec48c",
+      "src/gcnalns/experiments/run_ablation.py": "7a93f4503ba8febc93cf42ff39b74e897e2af25952e79a1b0ff0423e485b02c7",
+      "src/gcnalns/experiments/run_budget.py": "b6a6030cff9a9ca0c2f21dc8bb1d3d3e8037c9e524e717c359cea2161c369772",
+      "src/gcnalns/experiments/run_main.py": "5d480b77d3f45ace1e7bcd9d43994f579a2110bbfd4da62294dcacf306697f2f",
+      "src/gcnalns/experiments/run_model_ab.py": "b4cc241d7451852d7a76eed0ac38be526106bdbaaf9bbb5035269cf1816c214e",
+      "src/gcnalns/experiments/run_scalability.py": "a15ac8638f4e1a9b73bdb7415c6275c50492815abe47f73e51e68777e0f7c147",
+      "src/gcnalns/experiments/run_sensitivity.py": "30dbf36c6f1b0808e1dc548eb00155a3d998ce6ca24c073a842f68d58a6a7c39",
+      "src/gcnalns/experiments/runner.py": "bd658c629b697b1b95141a2c557fd1ccfc245bb603cc5d96c4b9f95c37526895",
+      "src/gcnalns/gcn/__init__.py": "056c6c5b8e77eeae0ee42d40d5578f6ff1de31e64fec406eff60272877940d62",
+      "src/gcnalns/gcn/dataset.py": "c09959e8720aca9980f8f8daf532f3aaca98af83ab20162dffaef4b6ab169660",
+      "src/gcnalns/gcn/features.py": "62782761cfd6a28dff25c86ff50c0eb07fa5d73be0b2df5909265312689ab0aa",
+      "src/gcnalns/gcn/infer.py": "18fca008f5081c506af7c1ac3909533b31e0bfdfbdaf2badc4f2766d90cca6c9",
+      "src/gcnalns/gcn/model.py": "05c0c9da127cf351d455e39da583f2391104598c62de1a270f29e8dba3d7c4a2",
+      "src/gcnalns/gcn/samples.py": "441d29086791d405eb6166bbe0a4ea9423673fbaa207667a986df7a80412a4b5",
+      "src/gcnalns/gcn/train.py": "da42f6e1eb6450b2a31c94740f9d3fd132c30861b90924f04c2f50e7db6abf4c",
+      "src/gcnalns/reproductions/__init__.py": "20de90ecbe0631ab163585748a8ae0dfd869ac9265571a83a6f7cfdd86e75fc6",
+      "src/gcnalns/reproductions/_shared.py": "e44a6978339b683d813051733961c617574930061e91ed26246f515d6d71aa4f",
+      "src/gcnalns/reproductions/ga_placement.py": "107babeeb1a5826e3a4e6e17928851dbd126246c6a30a625f00093cc23688736",
+      "src/gcnalns/reproductions/hfwpf.py": "126918c59e821ec20aedd7b6b4f7b4328765a0d77196f98edcc270421e9561b7",
+      "src/gcnalns/reproductions/ra_moma.py": "7be2b63c6f0b2c75522e54924e39fea44980bd48f9a78d7600a0fde65ab8f914",
+      "src/gcnalns/reproductions/recr_d.py": "6204bb780ac2722c1775b04afbe208da0e79e89052046e73baaf374efb3b3e57",
+      "src/gcnalns/utils/__init__.py": "0383c9f84553ba554e35f7b1ace86f5029b14b49c09f8987638bc39a4bb872ba",
+      "src/gcnalns/utils/io.py": "a82a13a70303bfa0128d797539270aeee9d11e3e25698222e5020ae50e91c8ab",
+      "src/gcnalns/utils/provenance.py": "b121f5f7f47364ffef7a48d9941621c65ab11424618a0a427d273b21a8383fc5",
+      "src/gcnalns/utils/seeding.py": "39a8afa0c7febac23d0427469adcae878383c8a01210d8745d891c6476247c28",
+      "src/gcnalns/viz/__init__.py": "19863f7f38a2a730e586e5e7376f9bf55cab76def31044445992e0a5b8f6708e",
+      "src/gcnalns/viz/dashboard.py": "b9242aba4609b02fbd35f237e86affd22e1a3e9e5a9db76a483a9579c0a7eb82",
+      "src/gcnalns/viz/plots.py": "524f00093b39b445b752d3c08caa1ae8d64efbb694b75a40aeb269b8e82a0a1a"
+    }
+  },
+  "workers": 28,
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:36:12) [MSC v.1944 64 bit (AMD64)]",
+  "inputs": "537544621e3741f31e08942e85765750f48cffb4e5cde80e7d46c3958c035054",
+  "ablation_diffs": {
+    "no_r1": {
+      "alns.r1": [
+        true,
+        false
+      ]
+    },
+    "no_cache": {
+      "alns.verification_cache": [
+        true,
+        false
+      ]
+    },
+    "no_recpen": {
+      "alns.recovery_penalty_weight": [
+        100.0,
+        0
+      ]
+    }
+  },
+  "A": 975,
+  "B": 195,
+  "A_groups": {
+    "medium60": 300,
+    "small": 675
+  },
+  "B_groups": {
+    "medium60": 60,
+    "small": 135
+  },
+  "C": {
+    "paired_A_seconds": 6828.174367701053,
+    "paired_B_seconds": 24257.311628500232,
+    "total_ratio": 3.552532539772753,
+    "median_ratio": 2.76255815341509
+  },
+  "c_base_reference": "compute_schedule on saved v5 deployment with p6/v3/fixed.yaml",
+  "elapsed_seconds": 1995.6124392000493
+}

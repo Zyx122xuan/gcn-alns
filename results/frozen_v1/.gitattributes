@@ -1,0 +1,3 @@
+runs.csv -text
+summary.json -text whitespace=cr-at-eol
+SHA256SUMS text eol=lf
