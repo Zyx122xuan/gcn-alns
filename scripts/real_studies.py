@@ -8,7 +8,7 @@ import pandas as pd
 from gcnalns.config import Config,load_config
 from scripts.real_protocol3 import load_v3,V3
 from scripts.real_runner3 import run_panel,frozen
-from gcnalns.experiments.runner import DEFAULT_ALGORITHMS, STOCHASTIC, run_experiment
+from gcnalns.experiments.runner import LEGACY_V1_ALGORITHMS as DEFAULT_ALGORITHMS, STOCHASTIC, run_experiment
 from gcnalns.experiments.run_ablation import VARIANTS
 from gcnalns.utils.io import load_json
 from gcnalns.utils.provenance import file_hash,write_manifest,code_version

@@ -6,7 +6,7 @@ from pathlib import Path
 import time
 from gcnalns.config import load_config,_coerce_inf
 from gcnalns.experiments.runner import (_run_one,_worker_init,_load_existing,_record_key,
-                                        STOCHASTIC,DEFAULT_ALGORITHMS,run_experiment)
+                                        STOCHASTIC,LEGACY_V1_ALGORITHMS as DEFAULT_ALGORITHMS,run_experiment)
 from gcnalns.utils.io import save_json,load_json,_NpEncoder
 from gcnalns.utils.provenance import content_hash,code_version,file_hash,write_manifest
 from gcnalns.data.protocol import load_protocol

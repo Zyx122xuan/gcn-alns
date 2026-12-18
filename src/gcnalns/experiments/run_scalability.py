@@ -25,7 +25,7 @@ from ..utils.io import save_json
 from .runner import add_instance_source_args, run_experiment
 
 SCALABILITY_ALGORITHMS = [
-    "HEFT", "Criticality-Based Hybrid", "ALNS", "GCN-ALNS",
+    "HEFT", "Criticality-Based Hybrid", "ALNS",
 ]
 
 
@@ -61,6 +61,7 @@ def main() -> None:
     add_instance_source_args(ap, default=("data/instances_scal",))
     ap.add_argument("--out", default="results")
     ap.add_argument("--config", default=None)
+    ap.add_argument("--algorithms", nargs="+", default=SCALABILITY_ALGORITHMS)
     ap.add_argument("--generate", action="store_true")
     ap.add_argument("--scales", nargs="*", default=["small", "medium", "large"])
     ap.add_argument("--repeats", type=int, default=None)
@@ -78,7 +79,7 @@ def main() -> None:
         instances = generate_scalability_instances(gen_dir, cfg, args.scales)
 
     run_experiment(instances, args.out, cfg,
-                   algorithms=SCALABILITY_ALGORITHMS, repeats=args.repeats,
+                   algorithms=args.algorithms, repeats=args.repeats,
                    tag="scalability", workers=args.workers, max_iter=args.max_iter,
                    protocol_path=args.protocol, split=args.split,
                    instance_scales=args.instance_scales)

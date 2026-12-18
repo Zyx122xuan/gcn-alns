@@ -18,6 +18,7 @@ import yaml
 # Repository root = three levels up from this file (src/gcnalns/config.py).
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG_PATH = REPO_ROOT / "config" / "default.yaml"
+FROZEN_CONFIG_PATH = REPO_ROOT / "config" / "frozen" / "rc_alns_v1.yaml"
 
 
 def _coerce_inf(obj: Any) -> Any:

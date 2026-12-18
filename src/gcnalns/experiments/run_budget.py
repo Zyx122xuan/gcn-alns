@@ -1,8 +1,6 @@
 """Convergence / limited-budget experiment (addresses issue #1).
 
-Runs ALNS and GCN-ALNS under a sweep of iteration budgets so the GCN's faster
-convergence (reaching feasibility / lower cost with fewer iterations) becomes
-visible. Each budget ``n`` is tagged ``budget_<n>``; the resulting runs feed the
+Runs explicitly selected algorithms under a sweep of iteration budgets. Each budget ``n`` is tagged ``budget_<n>``; the resulting runs feed the
 ``fig_budget_convergence`` figure (feasible ratio + feasible cost vs. budget).
 
 CLI::
@@ -18,7 +16,7 @@ from ..config import load_config
 from .runner import add_instance_source_args, experiment_source, run_experiment
 
 DEFAULT_BUDGETS = [50, 100, 200, 500, 1000]
-BUDGET_ALGORITHMS = ["ALNS", "GCN-ALNS"]
+BUDGET_ALGORITHMS = ["ALNS"]
 
 
 def main() -> None:

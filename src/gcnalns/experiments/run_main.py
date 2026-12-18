@@ -1,4 +1,4 @@
-"""Main comparison experiment (Spec sec.19): all baselines + ALNS + GCN-ALNS.
+"""Main comparison experiment (Spec sec.19): baselines and RC-ALNS.
 
 CLI::
 

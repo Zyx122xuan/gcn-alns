@@ -33,6 +33,9 @@ def get_scheduler(name: str):
     if name == "ALNS":
         from .alns.solver import ALNS
         return ALNS
+    if name == "RC-ALNS":
+        from .rc_alns import RCALNS
+        return RCALNS
     if name == "GCN-ALNS":
         from .gcn_alns import GCNALNS
         return GCNALNS

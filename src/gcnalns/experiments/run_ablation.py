@@ -22,7 +22,7 @@ All switches are now wired into the ALNS core / operators / verifier
 
 CLI::
 
-    python -m gcnalns.experiments.run_ablation --instances data/instances --out results
+    python -m gcnalns.experiments.run_ablation --algorithm GCN-ALNS --instances data/instances --out results
 """
 from __future__ import annotations
 
@@ -62,6 +62,8 @@ def main() -> None:
                     help="GCN model checkpoint (default: cfg gcn.model_path)")
     ap.add_argument("--variants", nargs="+", default=None,
                     help="subset of variant names to run (default: all)")
+    ap.add_argument("--algorithm", choices=["GCN-ALNS"], required=True,
+                    help="explicit opt-in for this historical GCN experiment")
     args = ap.parse_args()
 
     cfg = load_config(args.config)

@@ -13,7 +13,7 @@ and ``model_ab_alns`` so distinct checkpoint versions never share a resume key.
 
 CLI::
 
-    python -m gcnalns.experiments.run_model_ab --instances data/instances/small \
+    python -m gcnalns.experiments.run_model_ab --algorithm GCN-ALNS --instances data/instances/small \
         --out results --workers 8 --repeats 10 --max-iter 1000
 """
 from __future__ import annotations
@@ -39,6 +39,8 @@ def main() -> None:
                     default="results/gcn_model_a2.pt")
     ap.add_argument("--with-alns", dest="with_alns", action="store_true",
                     help="also run a plain ALNS reference")
+    ap.add_argument("--algorithm", choices=["GCN-ALNS"], required=True,
+                    help="explicit opt-in for this historical GCN experiment")
     args = ap.parse_args()
 
     cfg = load_config(args.config)

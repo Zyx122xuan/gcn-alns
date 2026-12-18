@@ -2,7 +2,7 @@
 
 Sweeps a dotted config key over a list of values, re-running the chosen
 algorithms for each value (tagged with the parameter value). Default sweeps the
-recovery-penalty weight and the GCN insertion-cost weight ``w6`` for GCN-ALNS.
+recovery-penalty weight for ALNS.
 
 CLI::
 
@@ -14,7 +14,7 @@ from __future__ import annotations
 import argparse
 import copy
 
-from ..config import Config, load_config
+from ..config import Config, FROZEN_CONFIG_PATH, load_config
 from .runner import add_instance_source_args, run_experiment
 
 
@@ -57,7 +57,7 @@ def main() -> None:
     ap.add_argument("--max-iter", dest="max_iter", type=int, default=None)
     args = ap.parse_args()
 
-    cfg = load_config(args.config)
+    cfg = load_config(args.config or FROZEN_CONFIG_PATH)
     instances = None if args.protocol else args.instances
     source = dict(protocol_path=args.protocol, split=args.split,
                   instance_scales=args.instance_scales)
@@ -65,12 +65,8 @@ def main() -> None:
         sweep(instances, args.out, cfg, args.param, args.values,
               args.algorithms, args.repeats, args.workers, args.max_iter, **source)
     else:
-        # default: two representative sweeps
         sweep(instances, args.out, cfg, "alns.recovery_penalty_weight",
-              [10.0, 50.0, 100.0, 200.0], ["ALNS"], args.repeats,
-              args.workers, args.max_iter, **source)
-        sweep(instances, args.out, cfg, "insert_cost.w6",
-              [0.0, 0.5, 1.0, 2.0], ["GCN-ALNS"], args.repeats,
+              [10.0, 50.0, 100.0, 200.0], args.algorithms, args.repeats,
               args.workers, args.max_iter, **source)
 
 

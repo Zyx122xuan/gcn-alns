@@ -24,7 +24,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from ..algorithms.registry import get_scheduler
-from ..config import Config, load_config
+from ..config import Config, FROZEN_CONFIG_PATH, load_config
 from ..data.instance_builder import load_instance
 from ..data.links import get_factory
 from ..data.protocol import load_protocol
@@ -37,14 +37,16 @@ from ..utils.provenance import (
 )
 
 # Algorithms whose output depends on the random seed -> repeated.
-STOCHASTIC = {"ALNS", "GCN-ALNS", "GA-Placement", "RA-MOMA"}
+STOCHASTIC = {"RC-ALNS", "ALNS", "GCN-ALNS", "GA-Placement", "RA-MOMA"}
 
-DEFAULT_ALGORITHMS = [
+_BASELINES = [
     "HEFT", "PEFT", "No-FT", "Reactive-Only", "Full-Proactive",
     "Critical-Path Backup", "Criticality-Based Hybrid", "Reliability-Aware",
     "RECR-D", "HFWPF", "GA-Placement", "RA-MOMA",
-    "ALNS", "GCN-ALNS",
 ]
+DEFAULT_ALGORITHMS = _BASELINES + ["RC-ALNS"]
+# Explicit historical catalogues must keep their registered workload counts.
+LEGACY_V1_ALGORITHMS = _BASELINES + ["ALNS", "GCN-ALNS"]
 
 
 def make_scheduler(name: str, cfg: Config, seed: int = 0,
@@ -53,7 +55,7 @@ def make_scheduler(name: str, cfg: Config, seed: int = 0,
     cls = get_scheduler(name)
     if name == "GCN-ALNS":
         return cls(cfg, seed=seed, ablation=ablation, model_path=model_path)
-    if name == "ALNS":
+    if name in {"ALNS", "RC-ALNS"}:
         return cls(cfg, seed=seed, ablation=ablation)
     return cls(cfg, seed=seed)
 
@@ -66,15 +68,10 @@ def _default_workers() -> int:
 # Worker (must be top-level for the spawn start method on Windows)
 # ---------------------------------------------------------------------------
 def _worker_init() -> None:
-    """Limit per-worker BLAS / torch threads to avoid oversubscription."""
+    """Limit per-worker BLAS threads to avoid oversubscription."""
     for var in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS",
                 "NUMEXPR_NUM_THREADS"):
         os.environ[var] = "1"
-    try:  # torch may be absent for baseline-only runs
-        import torch
-        torch.set_num_threads(1)
-    except Exception:
-        pass
 
 
 def _run_one(task: tuple) -> dict:
@@ -82,8 +79,11 @@ def _run_one(task: tuple) -> dict:
     name, label, inst_path, rep, ablation, model_path, cfg_data, tag, context = task
     if file_hash(inst_path) != context["instance_sha256"]:
         raise ValueError(f"Instance changed after experiment preflight: {inst_path}")
-    if name == "GCN-ALNS" and file_hash(model_path) != context["model_sha256"]:
-        raise ValueError("GCN checkpoint changed after experiment preflight")
+    if name == "GCN-ALNS":
+        if file_hash(model_path) != context["model_sha256"]:
+            raise ValueError("GCN checkpoint changed after experiment preflight")
+        import torch
+        torch.set_num_threads(1)
     cfg = Config(cfg_data)
     inst = load_instance(inst_path, cfg)
     factory = get_factory(inst, cfg)
@@ -264,6 +264,13 @@ def run_experiment(instances_dir, out_dir, cfg: Config,
     Returns the list of per-run metric records.
     """
     algorithms = algorithms or list(DEFAULT_ALGORITHMS)
+    if "RC-ALNS" in algorithms:
+        # Resolve before loading instances, evaluating or fingerprinting the run.
+        frozen = load_config(FROZEN_CONFIG_PATH)
+        if (cfg.data not in (load_config().data, frozen.data) or ablation
+                or max_iter not in (None, frozen.get("alns.max_iter"))):
+            raise ValueError("Use ALNS with a frozen variant for parameter overrides")
+        cfg = frozen
     repeats = repeats if repeats is not None else int(cfg.get("alns.repeats", 10))
     workers = workers if workers is not None else _default_workers()
     if not tag or Path(tag).name != tag or tag in {".", ".."}:

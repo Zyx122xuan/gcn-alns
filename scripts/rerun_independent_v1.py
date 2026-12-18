@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from gcnalns.config import load_config
 from gcnalns.data.protocol import load_protocol
 from gcnalns.experiments.run_ablation import VARIANTS
-from gcnalns.experiments.runner import DEFAULT_ALGORITHMS, STOCHASTIC
+from gcnalns.experiments.runner import LEGACY_V1_ALGORITHMS as DEFAULT_ALGORITHMS, STOCHASTIC
 from gcnalns.utils.provenance import code_version, content_hash, file_hash, json_safe, write_manifest
 
 TEACHER_UNUSED_EDITS = {
@@ -316,7 +316,7 @@ class Pipeline:
         for variant in VARIANTS:
             tag = "ablation_" + variant.replace("/", "").replace(" ", "_")
             out = self.root / "test"
-            self.stage(tag, [sys.executable, "-u", "-m", "gcnalns.experiments.run_ablation",
+            self.stage(tag, [sys.executable, "-u", "-m", "gcnalns.experiments.run_ablation", "--algorithm", "GCN-ALNS",
                        "--protocol", self.protocol_path, "--split", "test",
                        "--instance-scales", "small", "medium", "--out", out,
                        "--config", selected_config, "--model-path", selected_model,
@@ -348,6 +348,7 @@ def main():
     ap.add_argument("--large-workers", type=int, default=12)
     ap.add_argument("--device", default="auto")
     ap.add_argument("--prepare-only", action="store_true")
+    ap.add_argument("--algorithm", choices=["GCN-ALNS"], required=True)
     args = ap.parse_args()
     root = Path(args.root).resolve()
     root.mkdir(parents=True, exist_ok=True)
