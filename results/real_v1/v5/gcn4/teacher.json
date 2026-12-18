@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "plan": "6c8f49e2219dc130713d7ab76cdd10da00805c378ef7262e6ece593b43040a41",
+    "source": "4d0e485114281fbf2e62e78d11664ec6f06bfff590052ec174f7e861e5453fc5",
+    "config": "e120f0b8acd4a53ed875af97c457e090082c0fdd6ae6a56bdd1adf85b4a21b67",
+    "script": "6f9223a770b4b6af4be9ee65be10841135b6d7c6a9608280193e9b869410fbeb",
+    "parents": "29b2a89b7e5abdd92755c47efbe9476244da88f4ad7fc86117e4507840bf8f5a",
+    "alns_iter": 1000
+  },
+  "counts": [
+    {
+      "role": "train",
+      "tag": "raw",
+      "inputs": 540,
+      "valid": 426,
+      "positives": 12098
+    },
+    {
+      "role": "train",
+      "tag": "c10",
+      "inputs": 540,
+      "valid": 450,
+      "positives": 12740
+    },
+    {
+      "role": "train",
+      "tag": "c1",
+      "inputs": 540,
+      "valid": 411,
+      "positives": 11392
+    },
+    {
+      "role": "train",
+      "tag": "c10x",
+      "inputs": 540,
+      "valid": 284,
+      "positives": 7656
+    },
+    {
+      "role": "val",
+      "tag": "raw",
+      "inputs": 135,
+      "valid": 112,
+      "positives": 3178
+    },
+    {
+      "role": "val",
+      "tag": "c10",
+      "inputs": 135,
+      "valid": 112,
+      "positives": 3183
+    },
+    {
+      "role": "val",
+      "tag": "c1",
+      "inputs": 135,
+      "valid": 103,
+      "positives": 2858
+    },
+    {
+      "role": "val",
+      "tag": "c10x",
+      "inputs": 135,
+      "valid": 79,
+      "positives": 2107
+    }
+  ],
+  "sha256": "e7ecd77ebe137479d888733e441d333b18b60186ce78f6c12f81745cb0701578",
+  "inputs": "fdf9194953a2774379970f33471bfd4509b0a8d24f343649a5cc1a1e1587955e",
+  "seconds": 1929.096078157425,
+  "workers": 26,
+  "started": 1797528990.0693493
+}

@@ -1,0 +1,26 @@
+{
+  "model": "be587136d8d8ca078968b1f3e19b2b43162ba420da1c9c873cc839f83b4662a9",
+  "stats": {
+    "log_fee_ratio": {
+      "n": 2148100,
+      "mean": 1.4785045853907675,
+      "variance": 4.41520655341187
+    },
+    "log_ccr": {
+      "n": 1571,
+      "mean": -0.7678474858284241,
+      "variance": 1.9904735206441755
+    }
+  },
+  "epochs": 100,
+  "updates": 156400,
+  "seconds": 1374.857534646988,
+  "train": 1571,
+  "validation": 406,
+  "heldout": {
+    "top1_hit_rate": 0.6347036070882432,
+    "pairwise_auc": 0.932695720282459,
+    "n_tasks_scored": 11117
+  },
+  "provenance": "a9a74f9896e7d9e403fada25cec8d1be8f300f1bd9cb82927f70483e611eb9a8"
+}

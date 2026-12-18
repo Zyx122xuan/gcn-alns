@@ -1,0 +1,16 @@
+{
+  "pairs": 2925,
+  "records": 17550,
+  "reused": 8775,
+  "new": 8775,
+  "feasible": 1957,
+  "terminal_only": 1,
+  "new_checks": 3144129,
+  "mismatches": 0,
+  "seconds": {
+    "worst": 12206.229565620422,
+    "model": 21380.052146434784
+  },
+  "runs": "50414b073e3ef6ff9f904691fec0162dee9e6345f7c9320a9e588c37428476ef",
+  "report": "1c5b7c507b009bef452b0117dbd84649b3955eb0f28c4ac2cfdf033e84d014b7"
+}

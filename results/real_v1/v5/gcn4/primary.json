@@ -1,0 +1,11 @@
+{
+  "method": "P2+L(v4)",
+  "base": "P2+Lw",
+  "estimate": 3.9554395874085624,
+  "low": 2.2241029192711643,
+  "high": 5.958306929669246,
+  "decision": "GCN 没有超过启发式",
+  "instances": 170,
+  "bootstrap": 20000,
+  "seed": 2026
+}
