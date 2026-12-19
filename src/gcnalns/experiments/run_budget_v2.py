@@ -6,14 +6,20 @@ The three cutoffs use prefixes of a single trajectory for each instance/seed.
 from __future__ import annotations
 
 import argparse
+import json
+import multiprocessing as mp
+import os
 import time
+import traceback
 from pathlib import Path
 
 from ..algorithms.base import topo_node_order
 from ..algorithms.ra_repair import CONSTRUCTIVE, EVOLUTIONARY, after_r1, ra_repair
 from ..algorithms.registry import get_scheduler
+from ..config import FROZEN_CONFIG_PATH, load_config
 from ..reproductions.ra_moma_exact import RAMOMAExact
-from .budget_panel import Clock, Cutoff, OUT, RATES, check, exact, fresh, journal
+from ..utils.provenance import json_safe
+from .budget_panel import Clock, Cutoff, OUT, RATES, check, exact, fresh, journal, panel
 from .budget_rc import run_rc
 
 EXTRA_RA_CPU = 1.0
@@ -174,12 +180,63 @@ def run_exact(case, cfg):
     return dict(rows=rows)
 
 
+def _exact_worker(case):
+    # Each trajectory stays wholly within one worker, including its private
+    # process CPU clock, random stream, verification cache and final check.
+    data = {k: v for k, v in case.items() if k not in ("path", "reference")}
+    data.update(run_exact(case, load_config(FROZEN_CONFIG_PATH)))
+    return data
+
+
+def finish_exact(out, workers):
+    """Retain the closed serial prefix and append the remaining cases separately."""
+    stop = out / "STOP.json"
+    check(not stop.exists(), "stopped")
+    for key in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+        os.environ[key] = "1"
+    cases = panel()
+    prefix = out / "exact.jsonl"
+    done = 0
+    if prefix.exists():
+        for i, line in enumerate(prefix.read_text(encoding="utf8").splitlines()):
+            e = json.loads(line)
+            check(e["iid"] == cases[i]["iid"] and e["sha"] == cases[i]["sha"]
+                  and [(r["method"], r["rep"], r["c"]) for r in e["rows"]] ==
+                  [("RA-MOMA-exact", rep, c) for rep in range(3) for c in RATES],
+                  "incomplete serial prefix", i)
+            done += 1
+    todo = sorted(cases[done:], key=lambda e: -e["n"])
+    check(todo and 1 < workers <= len(todo), "invalid batch size")
+    start = time.perf_counter()
+    print("serial", done, "remaining", len(todo), "workers", workers, flush=True)
+    with (out/"exact_parallel.jsonl").open("x", encoding="utf8", newline="\n") as f:
+        try:
+            with mp.Pool(workers) as pool:
+                for i, data in enumerate(pool.imap_unordered(_exact_worker, todo), done+1):
+                    data["workers"] = workers
+                    f.write(json.dumps(json_safe(data), allow_nan=False, separators=(",", ":"))+"\n")
+                    f.flush()
+                    print("exact", i, data["iid"], round(time.perf_counter()-start, 1), flush=True)
+        except BaseException:
+            with stop.open("x", encoding="utf8") as fh:
+                json.dump(dict(stage="exact_parallel", error=traceback.format_exc()), fh)
+            raise
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     stages = dict(rc=run_rc, constructive=run_constructive, search=run_search, exact=run_exact)
     parser.add_argument("--stage", choices=("all", *stages), default="all")
     parser.add_argument("--out", type=Path, default=OUT)
+    parser.add_argument("--workers", type=int, default=1,
+                        help="independent exact instances only, one process per trajectory")
     args = parser.parse_args()
+    if args.workers != 1:
+        if args.stage != "exact" or args.workers < 2:
+            parser.error("multiple workers require --stage exact")
+        args.out.mkdir(parents=True, exist_ok=True)
+        finish_exact(args.out, args.workers)
+        return
     for stage, fn in stages.items():
         if args.stage in ("all", stage):
             journal(stage, fn, args.out)

@@ -194,3 +194,36 @@ def test_exact_budget_interrupt_clears_cache(case):
     with pytest.raises(Cutoff):
         solver.schedule(inst, on_generation=interrupt)
     assert solver.verifier._verification_cache is None
+
+
+def test_serial_and_parallel_reports_share_only_the_panel(tmp_path, monkeypatch):
+    import json
+    from gcnalns.experiments import budget_report as report
+
+    cases = [dict(iid=i, sha=i, group="small", workflow="unit", sla="tight", n=10)
+             for i in ("first", "second", "third")]
+    refs = {i: {"offset": i} for i in range(3)}
+    monkeypatch.setattr(report, "panel", lambda: [dict(c, reference=refs) for c in cases])
+    monkeypatch.setattr(report, "METHODS", ["RC-ALNS", "RA-MOMA-exact"])
+
+    def sample(case, method, **extra):
+        rows = [dict(method=method, offset=i, rep=i, c=c, budget=c*10)
+                for i in range(3) for c in report.RATES]
+        return json.dumps(dict(case, rows=rows, **extra)) + "\n"
+
+    for stage in ("search", "constructive"):
+        (tmp_path / (stage + ".jsonl")).write_text(
+            "".join(json.dumps(dict(c, rows=[])) + "\n" for c in cases))
+    (tmp_path / "rc.jsonl").write_text("".join(
+        sample(c, "RC-ALNS", curves=[dict(rep=i) for i in range(3)]) for c in cases))
+    (tmp_path / "exact.jsonl").write_text(sample(cases[0], "RA-MOMA-exact"))
+    parallel = tmp_path / "exact_parallel.jsonl"
+    parallel.write_text("".join(sample(c, "RA-MOMA-exact", workers=2)
+                                for c in reversed(cases[1:])))
+    rows, index, curves, _ = report.records(tmp_path)
+    assert (len(rows), len(curves)) == (54, 9)
+    assert [index[c["iid"], "RA-MOMA-exact", 0, .1]["workers"] for c in cases] == [1, 2, 2]
+    with parallel.open("a") as f:
+        f.write(sample(cases[0], "RA-MOMA-exact", workers=2))
+    with pytest.raises(RuntimeError, match="first"):
+        report.records(tmp_path)

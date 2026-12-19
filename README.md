@@ -27,6 +27,13 @@ python -m gcnalns.experiments.run_budget_v2 --out results/budget_v2_repeat
 python -m gcnalns.experiments.budget_report --out results/budget_v2_repeat
 ```
 
+For the development pilot only, the `exact` stage also supports independent
+workers. Run `--stage rc`, `--stage constructive` and `--stage search` serially,
+then `--stage exact --workers 24` with the same output directory before reporting.
+A closed serial prefix of complete instances in `exact.jsonl` is retained.
+Workers write through the parent to `exact_parallel.jsonl`. Each trajectory
+uses one process CPU clock. The report separates batches by worker count.
+
 ## Layout
 
 ```

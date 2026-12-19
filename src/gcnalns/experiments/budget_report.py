@@ -22,26 +22,34 @@ METHODS = [RC, "RA-MOMA-exact"] + [m+s for s in ("", "+RA", "+RA+R1") for m in B
 BOOT = 20_000
 
 
+def entries(out, stage):
+    paths = [out / (stage+".jsonl")]
+    if stage == "exact" and (out/"exact_parallel.jsonl").exists():
+        paths = [p for p in paths if p.exists()] + [out/"exact_parallel.jsonl"]
+    for path in paths:
+        with path.open(encoding="utf8") as f:
+            for line in f:
+                yield json.loads(line)
+
+
 def records(out):
     cases = {e["iid"]: e for e in panel()}
     rows, curves = [], []
     for stage in ("rc", "constructive", "search", "exact"):
         seen = set()
-        with (out / (stage+".jsonl")).open(encoding="utf8") as f:
-            for line in f:
-                entry = json.loads(line)
-                iid = entry["iid"]
-                info = {k: entry[k] for k in ("iid", "sha", "group", "sla", "workflow", "n")}
-                check(iid not in seen and all(cases[iid][k] == v for k, v in info.items()), stage, iid)
-                seen.add(iid)
-                if stage == "rc":
-                    check(sorted(x["rep"] for x in entry["curves"]) == [0, 1, 2], iid)
-                    curves.extend(dict(info, **x) for x in entry["curves"])
-                for row in entry["rows"]:
-                    if row["rep"] is not None:
-                        check(row["offset"] == int(cases[iid]["reference"][row["rep"]]["offset"])
-                              and row["budget"] == round(row["c"]*entry["n"], 9), iid)
-                    rows.append(dict(info, **row))
+        for entry in entries(out, stage):
+            iid = entry["iid"]
+            info = {k: entry[k] for k in ("iid", "sha", "group", "sla", "workflow", "n")}
+            check(iid not in seen and all(cases[iid][k] == v for k, v in info.items()), stage, iid)
+            seen.add(iid)
+            if stage == "rc":
+                check(sorted(x["rep"] for x in entry["curves"]) == [0, 1, 2], iid)
+                curves.extend(dict(info, **x) for x in entry["curves"])
+            for row in entry["rows"]:
+                if row["rep"] is not None:
+                    check(row["offset"] == int(cases[iid]["reference"][row["rep"]]["offset"])
+                          and row["budget"] == round(row["c"]*entry["n"], 9), iid)
+                rows.append(dict(info, workers=entry.get("workers", 1), **row))
         check(seen == cases.keys(), stage, len(seen))
     index = {(x["iid"], x["method"], x["rep"], x["c"]): x for x in rows}
     expected = {(iid, m, r, c) for iid in cases for m in METHODS
@@ -97,8 +105,9 @@ def paired(a, b, w):
     good = np.isfinite(pct)
     use = int(good.sum())
     values = np.nan_to_num(np.column_stack((pct, diff, feas_delta)))
-    draws = w @ values
-    denom = w @ good.astype(float)
+    # As in v5, avoid loading another threaded BLAS runtime during pytest.
+    draws = np.einsum("ij,jk->ik", w, values, optimize=False)
+    denom = w[:, good].sum(axis=1)
     ok = denom > 0
     summary = dict(both=both, used=use, valid_draws=int(ok.sum()))
     for j, label in enumerate(("pct", "absolute", "feasibility_pp")):
@@ -142,6 +151,8 @@ def calibration(curves):
     first = [x["events"][0][0]/x["n"] for x in valid]
     last = [x["events"][-1][0]/x["n"] for x in valid]
     data = dict(runs=len(curves), successes=len(valid), by_c={})
+    data["first_cpu_median"] = float(np.median([x["events"][0][0] for x in valid])) if valid else None
+    data["first_by_0.01"] = sum(v <= .01 for v in first)
     for label, series in (("first_per_task", first), ("last_per_task", last)):
         data[label] = [float(v) for v in np.percentile(series, [10, 50, 90])] if series else []
     for c in RATES:
@@ -189,6 +200,21 @@ def main(out):
     rows, index, curves, cases = records(out)
     summary = dict(samples=len(rows), step_cpu=STEP, rates=RATES, extra_ra_cap=EXTRA_RA_CPU,
                    bootstrap=BOOT, seed=2026, calibration={}, groups=summarize(index, cases))
+    summary["exact_batches"] = {
+        w: {c: metrics([r for r in rows if r["method"] == "RA-MOMA-exact"
+                        and r["workers"] == w and r["c"] == c]) for c in RATES}
+        for w in sorted({r["workers"] for r in rows if r["method"] == "RA-MOMA-exact"})}
+    # Only RA-MOMA-exact switched concurrency. Contrast methods on identical
+    # cases within each batch, never as an unpaired serial/parallel speedup.
+    for workers, batch in summary["exact_batches"].items():
+        ids = sorted(i for i in cases if index[i, "RA-MOMA-exact", 0, RATES[0]]["workers"] == workers)
+        w = weights(len(ids))
+        for c in RATES:
+            same = {name: [index[i, name, r, c] for i in ids for r in range(3)]
+                    for name in (RC, "RA-MOMA", "RA-MOMA+RA", "RA-MOMA-exact")}
+            batch[c]["same_cases"] = {name: metrics(values) for name, values in same.items()}
+            batch[c]["rc_minus_exact"] = paired(same[RC], same["RA-MOMA-exact"], w)
+            batch[c]["incomplete_initial"] = sum(x["generation"] == -1 for x in same["RA-MOMA-exact"])
     for g in ("all", "small", "medium60"):
         summary["calibration"][g] = calibration(
             [x for x in curves if g == "all" or x["group"] == g])
@@ -200,6 +226,23 @@ def main(out):
     write_curves(out/"anytime.csv", curves, index)
     with (out/"summary.json").open("x", encoding="utf8", newline="\n") as f:
         json.dump(json_safe(summary), f, ensure_ascii=False, indent=2, allow_nan=False)
+    with (out/"groups.csv").open("x", encoding="utf8", newline="") as f:
+        fields = ["stratum", "c", "method", "n", "feasible", "rate", "cost_feasible",
+                  "r_max_feasible", "extra_feasible", "cpu", "wall", "final_cpu", "final_wall",
+                  "extra_ra_cpu", "already_feasible", "repaired", "deadline", "no_candidate",
+                  "budget", "both", "used", "pct", "pct_lo", "pct_hi", "feasibility_pp"]
+        writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\n", extrasaction="ignore")
+        writer.writeheader()
+        for group, rates in summary["groups"].items():
+            for c, data in rates.items():
+                for method, stats in data["methods"].items():
+                    row = dict(stats, stratum=group, c=c, method=method)
+                    if "stops" in stats:
+                        for key in ("already_feasible", "deadline", "no_candidate", "budget"):
+                            row[key] = stats["stops"].get(key, 0)
+                        row["repaired"] = stats["stops"].get("feasible", 0)
+                    row.update(data["rc_minus_baseline"].get(method, {}))
+                    writer.writerow(row)
     print(summary["calibration"])
 
 
