@@ -1,0 +1,21 @@
+{
+  "prep_wall": 23.37747099995613,
+  "wall": 11023.910855000024,
+  "panel_sha": "f8550ba40aa7fe84ed14a789fb556882a482e3a675384864774eba61c3467e65",
+  "script_sha": "f3e86c3e52027a23296f8330648f2ee31ecef2ef7309dfad58392c21e5f34cc0",
+  "jobs": 18,
+  "errors": 0,
+  "workers": 26,
+  "physical": 32,
+  "threads": 1,
+  "seed": 2026,
+  "offset": 400,
+  "python": "3.12.4",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "pyarrow": "14.0.2",
+  "calibration": "c51d8435c593c6d767c7e83518caba8fcf1cd140bc888fc84a6c50c81aca719f",
+  "config": "334a74a6c31819d71f889eb124bb5ab4c7c60ff981532d69c70dd244e4ef9376",
+  "lock": "05e94396ad4b6533de00a81f2cca54198752373e9e9cafacf9707a0e99713da6",
+  "windows": "25729416af7d8183710fbacd44caeb0dadae405ca1a5afcf91193310b19faeea"
+}
