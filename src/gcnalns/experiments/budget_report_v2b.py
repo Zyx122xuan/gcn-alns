@@ -169,6 +169,8 @@ def replay_stats(cases):
     csv_file(OUT / "event_timing.csv", per_event)
     drift = np.asarray([r["cpu_relative"] for r in first])
     return dict(passed=len(first), complete=sum(r["first_complete"] for r in first),
+                differing_lengths=sum(r["old_count"] != r["new_count"] for r in first),
+                changed_feasibility=sum(x["feasibility_changed"] for x in jumps if x["kind"] == "cutoff"),
                 truncated=truncated, p90_relative=float(np.percentile(drift, 90)),
                 max_relative=float(drift.max()), median_abs_relative=float(np.median(abs(drift))),
                 p90_abs_relative=float(np.percentile(abs(drift), 90)),
@@ -290,6 +292,10 @@ def brief(summary):
         return overall[c]["methods"][m]
     p("# RC-ALNS-B 固定预算开发简报")
     p("")
+    high = method(B, 2.)
+    small, medium = (s[g][2.]["paired"][H2] for g in ("small", "medium60"))
+    p(f"**开发侧主要发现**　最高档中，RC-ALNS-B 有 {high['feasible']}/{high['n']} 条可行，比 RA-MOMA-exact 多 {high['feasible']-method(H2,2.)['feasible']} 条。两者共同可行时的总体成本差区间包含零。分规模看，真实 small 可行率接近，RC-ALNS-B 成本高 {small['pct']:.2f}%，合成 medium 可行率相差 {medium['feasibility_pp']:.1f} 个百分点，RC-ALNS-B 成本低 {-medium['pct']:.2f}%。总体优势对正式面板构成敏感。")
+    p("")
     p("真实 small 135 例、合成 medium 60 例，共 585 条搜索轨迹。偏移分别为 0–2、100–102。三档均取自同一条轨迹，c 表示每个任务的 CPU 秒。除 RC-ALNS-B 外，全部方法复用 3096d5ec 的开发记录。[逐次数据](combined.csv) · [组别统计](groups.csv) · [跨轮最优曲线](anytime.csv) · [完整启动日志](state_audit/shuffled/panel/rounds.jsonl)")
     p("")
     p("## 首轮核验")
@@ -300,6 +306,8 @@ def brief(summary):
     p(f"历史清单 14 项哈希通过。{a['passed']} 条首轮通过改进序列核验，共比较 {a['events']} 次改进。两边自然终止时核对完整序列，遇到截断则逐位核对公共前缀，单侧截断只允许截断侧较短。历史 v2 有 5 条截断，旧日志没有步号。新日志之间另核对步号。{a['complete']} 条自然终止轨迹另核验最终部署、可行性、精确总成本与主副本计算、备份计算、通信、预留和恢复五个分项。")
     p("")
     p("**截断长度差异**。下表时间差为后者减前者，单位为 CPU 秒。列出受影响的预算系数。诊断用的上次中止轨迹按已保存事件重建截止点，不与补跑结果拼接。")
+    p("")
+    p(f"最终样本中有 {a['differing_lengths']} 条与 v2 改进次数不同。LIGO 补跑有 11 次改进，与 v2 的三档结果一致。上次中止的 7 次改进均与补跑的前 7 次成本、步号一致，最高档成本受截断影响，可行性未变。所有样本共 {a['changed_feasibility']} 个首轮预算截止点的可行性因计时跨界改变。")
     p("")
     table(["实例","rep","记录","改进次数","末次公共改进时间差","改变截止点 c"],
           [[x["iid"],x["rep"],x["comparison"],f"{x['before']} → {x['after']}",
@@ -375,13 +383,17 @@ def brief(summary):
     p("")
     p("**H2(b)** 对 RA-MOMA-exact，每实例内三档可行率差等权平均后，合并区间下限大于 0 才通过。该指标是三个离散档的平均表现，未按不等距的 CPU 时间积分。")
     p("")
+    p("方案 (a) 分别约束最高档和中档，需先确定最高档可接受的损失。方案 (b) 用一个指标概括三档表现，低档优势可能抵消最高档劣势。两者仅择一预注册。")
+    p("")
     power = summary["power"]
     d = power["development"]
     p(f"开发侧 H2(b) 差值 {d['mean']:+.2f} 个百分点，区间 [{d['ci'][0]:+.2f}, {d['ci'][1]:+.2f}]。以下用 20,000 个模拟面板估算通过比例，每次以实例为单位保留各预算联合分布，按上述样本量有放回抽取，用均值减 1.96 倍标准误近似下限。真实 medium 暂无本次开发观测，以两个已有组分别代替。结果依赖代理分布，未计开发选择偏差，不构成保证。")
     p("")
     table(["真实 medium 的代理","H2(a) −3","H2(a) −5","H2(b)"],
-          [[name]+[f"{power[key][x]:.1f}%" for x in ("a3","a5","b")]
+          [[name]+[f"{power[key][x]:.2f}%" for x in ("a3","a5","b")]
            for key,name in (("small_proxy","真实 small"),("medium_proxy","合成 medium"))])
+    p("100.00% 表示该代理情景下 20,000 次模拟中未观察到失败。两个代理均沿用开发侧的可行率差，无法覆盖真实 medium 出现反向差异的风险。")
+    p("")
     p(f"按实测 CPU 汇总并假定真实 medium 与合成 medium 耗时相同，约需 {times['cpu_hours']:.1f} CPU 小时。并发 {cal['workers']} 时理想墙钟 {times['ideal_hours']:.1f} 小时，按 80% 利用率约 {times['scenario_hours']:.1f} 小时。不含新机器校准、输入加载和汇总。")
     return "\n".join(out)+"\n"
 

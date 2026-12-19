@@ -1,0 +1,13 @@
+iid,rep,first_complete,old_complete,first_cpu_end,old_cpu_end,cpu_relative,flag_cpu,matched_ticks,matches,events,old_count,new_count,median,maximum,median_abs,max_abs
+train_LIGO_small_high_r4_tight_draw1_real,1,True,True,4.96875,4.515625,0.10034602076124566,True,601,3,0,0,0,,,,
+train_Epigenomics_small_low_r4_tight_draw1_real,0,True,True,4.1875,3.640625,0.15021459227467804,True,469,3,11,11,11,0.078125,0.546875,0.078125,0.546875
+train_Epigenomics_small_high_r4_tight_draw1_real,0,True,True,1.71875,1.484375,0.1578947368421053,True,481,3,0,0,0,,,,
+train_Epigenomics_small_low_r4_tight_draw1_real,2,True,True,3.109375,2.8125,0.10555555555555562,True,481,3,0,0,0,,,,
+train_Montage_small_high_r5_medium_draw2_real,2,True,True,7.765625,6.75,0.15046296296296302,True,499,3,6,6,6,0.0,0.171875,0.015625,0.171875
+train_Epigenomics_small_high_r4_loose_real,2,True,True,4.625,4.0,0.15625,True,474,3,6,6,6,0.296875,0.59375,0.296875,0.59375
+train_SIPHT_small_low_r3_tight_draw2_real,2,True,True,6.390625,5.796875,0.10242587601078168,True,569,2,26,26,26,0.0,0.59375,0.0,0.59375
+train_CyberShake_small_high_r5_loose_draw1_real,2,True,True,6.515625,7.265625,-0.10322580645161294,True,596,3,14,14,14,-0.0390625,0.0,0.0390625,0.109375
+train_Epigenomics_small_high_r4_medium_real,0,True,True,8.03125,7.125,0.1271929824561404,True,481,3,0,0,0,,,,
+train_Epigenomics_small_high_r4_tight_draw1_real,1,True,True,1.65625,1.5,0.10416666666666674,True,481,3,0,0,0,,,,
+train_Epigenomics_small_high_r4_medium_draw2_real,1,True,True,4.875,4.359375,0.11827956989247301,True,480,3,4,4,4,-0.015625,0.0,0.015625,0.015625
+v5_SIPHT_medium_high_tight_0,1,True,True,144.015625,129.0625,0.11585956416464893,True,2001,3,0,0,0,,,,
