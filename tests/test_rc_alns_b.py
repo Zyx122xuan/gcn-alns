@@ -94,24 +94,30 @@ def test_calibration_uses_paired_absolute_deviations():
         assert result["cpu_per_iter"] > .25
 
 
-def test_timing_crossing_and_cpu_flag():
-    from gcnalns.experiments.run_budget_v2b import compare_events, crossing
-    log = dict(first_cpu_end=13., old_cpu_end=10.)
-    compare_events(log, [[2.1875, 12.], [4.05, 11.]], [[2.234375, 12., 5], [4., 11., 8]])
-    crossing(log, "tick", 2.2, [True, 15.], [True, 18.])
-    crossing(log, "cutoff", 4., [], [])
-    assert log["flag_cpu"] and [x["event"] for x in log["crossings"]] == [1, 2]
-    with pytest.raises(RuntimeError, match="without crossing"):
-        crossing(log, "tick", 3., [], [])
+def test_drift_and_crossings_never_block():
+    from gcnalns.experiments.run_budget_v2b import compare_events, sample_states
+    log = dict(first_cpu_end=23., old_cpu_end=10.)
+    compare_events(log, [[2., 12.], [4., 11.]], [[18., 12., 5], [19., 11., 8]])
+    sample_states(log, [(4., "cutoff", (True, 11.), (False, None)),
+                        (18., "tick", (True, 11.), (True, 12.)),
+                        (19., "tick", (True, 11.), (True, 11.))])
+    assert log["flag_cpu"] and log["matched_ticks"] == 1
+    assert [(r["historical_state"], r["current_state"]) for r in log["crossings"]] == [(2, 0), (2, 1)]
+    assert log["crossings"][0]["feasibility_changed"] and log["crossings"][1]["cost_changed"]
 
 
-def test_reject_cost_changes_and_excessive_drift():
-    from gcnalns.experiments.run_budget_v2b import compare_events, crossing
+def test_reject_cost_changes_and_state_regression():
+    from gcnalns.experiments.run_budget_v2b import compare_events, sample_states, sequence
     log = dict(first_cpu_end=5., old_cpu_end=5.)
     with pytest.raises(RuntimeError, match="event count"):
         compare_events(log, [[1., 1.]], [])
     with pytest.raises(RuntimeError, match="event cost"):
         compare_events(log, [[1., 1.]], [[1., 1.0000000000000002, 1]])
     compare_events(log, [[1., 2.], [1.1, 1.]], [[1.09, 2., 1], [1.205, 1., 2]])
-    with pytest.raises(RuntimeError, match="unexplained crossing"):
-        crossing(log, "tick", 1.1, [True, 1.], [True, 2.])
+    with pytest.raises(RuntimeError, match="unknown state"):
+        sample_states(log, [(1., "tick", (True, 1.5), (False, None))])
+    with pytest.raises(RuntimeError, match="regression"):
+        sample_states(log, [(1., "tick", (True, 2.), (True, 1.)),
+                            (2., "cutoff", (True, 1.), (True, 2.))])
+    assert sequence([[1., 2., 5]]) == sequence([[20., 2., 5]])
+    assert sequence([[1., 2., 5]]) != sequence([[1., 2., 6]])

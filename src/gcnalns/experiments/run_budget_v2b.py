@@ -11,7 +11,7 @@ from ..config import REPO_ROOT
 from ..utils.provenance import content_hash, file_hash
 from .budget_panel import OUT as OLD, RATES, STEP, check, exact, fresh, panel
 
-OUT = REPO_ROOT / "results/budget_v2b_dev/event_audit_v2"
+OUT = REPO_ROOT / "results/budget_v2b_dev/state_audit"
 MANIFEST = "71327dea9d9bb247752601c3a024c9c7441f75942029193f1d31985573646d75"
 
 
@@ -79,28 +79,40 @@ def compare_events(log, old, new):
     log["flag_cpu"] = abs(log["cpu_relative"]) > .10
 
 
-def crossing(log, kind, t, before, after):
-    # Every intervening improvement must cross the boundary in the right
-    # direction. Equal timestamps belong to the earlier prefix (inclusive).
-    old, new = log["old_events"], log["new_events"]
-    check(kind in ("tick", "cutoff"), kind)
-    left = sum(e[0] <= t for e in old)
-    right = sum(e[0] <= t for e in new)
-    log["checking"] = dict(kind=kind, cpu=t, historical=before, actual=after)
-    check(left != right, "different result without crossing", kind, t)
-    for idx in range(min(left, right), max(left, right)):
-        a, b = old[idx][0], new[idx][0]
-        allowed = max(.1, .05*a)
-        row = dict(kind=kind, cpu=t, event=idx+1, old_cpu=a, new_cpu=b, delta=b-a,
-                   limit=allowed, step=new[idx][2], cost=old[idx][1])
-        log["checking"]["event"] = row
-        check((a <= t) != (b <= t) and abs(b-a) <= allowed,
-              "unexplained crossing", kind, t, row)
-        log["crossings"].append(row)
-    del log["checking"]
+def sequence(events):
+    return [(float(cost).hex(), step) for _, cost, step in events]
 
 
-def audit(record, inst, cfg, ref, old, ticks, log):
+def state(states, feasible, cost, previous, t, source):
+    # An infeasible natural fallback is also state zero, even if it has a price.
+    number = states.get(float(cost).hex()) if feasible and cost is not None else (
+        0 if not feasible else None)
+    check(number is not None, "unknown state", source, t, feasible, cost)
+    check(number >= previous, "state regression", source, t, previous, number)
+    return number
+
+
+def sample_states(log, samples):
+    costs = [None] + [e[1] for e in log["old_events"]]
+    states = {float(cost).hex(): j for j, cost in enumerate(costs[1:], 1)}
+    check(len(states) == len(costs)-1 and all(a > b for a, b in zip(costs[1:], costs[2:])),
+          "invalid improvement sequence")
+    left = right = 0
+    for t, kind, before, after in sorted(samples, key=lambda s: s[0]):
+        left = state(states, *before, left, t, "v2")
+        right = state(states, *after, right, t, "v2b")
+        if left != right:
+            log["crossings"].append(dict(kind=kind, cpu=t, historical_state=left,
+                                         current_state=right, historical_cost=costs[left],
+                                         current_cost=costs[right], feasibility_changed=bool(left)!=bool(right),
+                                         cost_changed=costs[left] != costs[right]))
+        elif kind == "tick":
+            log["matched_ticks"] += 1
+        else:
+            log["matched_cutoffs"].append(t)
+
+
+def audit(record, inst, cfg, ref, old, ticks, log, expected_steps=None):
     rep = int(ref["rep"])
     historic = old["curves"][rep]
     check(historic["rep"] == rep, "curve rep")
@@ -111,28 +123,31 @@ def audit(record, inst, cfg, ref, old, ticks, log):
         log["final"] = check_final(inst, record.final, cfg, ref)
     compare_events(log, [[e[0], e[2]] for e in historic["events"]],
                    [[e[0], e[2], e[4]] for e in record.events])
+    if expected_steps is not None:
+        check(sequence(log["new_events"]) == expected_steps,
+              "first-round cost or step sequence", expected_steps, sequence(log["new_events"]))
+    samples = []
+    deployments = {float(e[2]).hex(): content_hash({k: getattr(e[3], k)
+                   for k in ("placement", "mode", "order")}) for e in record.events}
     for c in RATES:
         row, = [r for r in old["rows"] if r["rep"] == rep and r["c"] == c]
         check(row["offset"] == record.seed, "seed offset")
         t = row["budget"]
         got = evaluate(inst, cfg, record.at(t), record.final if record.end <= t else None)
-        keys = ("solution", "cost", "feasible")
-        before, after = [[data[key] for key in keys] for data in (row, got)]
-        if content_hash(before) != content_hash(after):
-            crossing(log, "cutoff", t, before, after)
-        else:
-            log["matched_cutoffs"].append(c)
+        for point in (row, got):
+            if point["feasible"]:
+                check(deployments.get(float(point["cost"]).hex()) == point["solution"],
+                      "unknown deployment state", c, point["cost"])
+        samples.append((t, "cutoff", (row["feasible"], row["cost"]), (got["feasible"], got["cost"])))
     check(len(ticks) == round(old["n"] * RATES[-1] / STEP) + 1, "checkpoint count")
     for j, row in enumerate(ticks):
         cpu = round(j * STEP, 9)
         check(float(row["cpu"]) == cpu, "CPU grid", j)
         event = record.at(cpu)
-        before = [bool(int(row["feasible"])), float(row["best_cost"]) if row["best_cost"] else None]
-        after = [event is not None, event[2] if event else None]
-        if content_hash(before) != content_hash(after):
-            crossing(log, "tick", cpu, before, after)
-        else:
-            log["matched_ticks"] += 1
+        before = (bool(int(row["feasible"])), float(row["best_cost"]) if row["best_cost"] else None)
+        after = (event is not None, event[2] if event else None)
+        samples.append((cpu, "tick", before, after))
+    sample_states(log, samples)
 
 
 def jobs():
@@ -153,13 +168,14 @@ def jobs():
 
 def run_one(job):
     from bisect import bisect_right
-    case, rep, old, ticks = job
+    case, rep, old, ticks, expected = job
     ref = case["reference"][rep]
     log = dict(iid=case["iid"], rep=rep, offset=int(ref["offset"]))
     try:
         inst = fresh(case)
         solver = RCALNSBudget(seed=log["offset"])
-        solver.schedule(inst, audit_first=lambda r: audit(r, inst, solver.cfg, ref, old, ticks, log))
+        solver.schedule(inst, audit_first=lambda r: audit(
+            r, inst, solver.cfg, ref, old, ticks, log, expected))
         info = {k: case[k] for k in ("iid", "sha", "group", "sla", "workflow", "n")}
         history = []
         for r in solver.rounds:
@@ -169,23 +185,31 @@ def run_one(job):
                                 events=[dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4])
                                         for e in r.events]))
         rows = []
+        global_events = []
+        for r in solver.rounds:
+            for e in r.events:
+                if not global_events or e[2] < global_events[-1][2]:
+                    global_events.append(e)
+        states = {float(e[2]).hex(): i for i, e in enumerate(global_events, 1)}
+        previous = 0
         for c, t in zip(RATES, solver.clock.limits):
             k, event = best_at(solver.rounds, t)
             cpu, wall = solver.clock.times[t]
             result = evaluate(inst, solver.cfg, event)
+            previous = state(states, result["feasible"], result["cost"], previous, t, "RC-ALNS-B")
             rows.append(dict(info, method=solver.name, rep=rep, offset=solver.seed, c=c,
                              budget=t, cpu=cpu, wall=wall, rounds=sum(r.start < t for r in solver.rounds),
                              iterations=bisect_right(solver.iterations, t),
                              full_verifications=bisect_right(solver.misses, t),
                              cache_hits=bisect_right(solver.hits, t),
                              final_verifications=int(event is not None),
-                             best_round=k, **result))
+                             best_round=k, state=previous, **result))
         return dict(log, rounds=history, rows=rows)
     except Exception as exc:
         return dict(log, error=str(exc))
 
 
-def batch(folder, items, workers):
+def batch(folder, items, workers, references):
     import multiprocessing as mp
     from contextlib import nullcontext
     folder.mkdir()
@@ -193,12 +217,14 @@ def batch(folder, items, workers):
             (folder / "rounds.jsonl").open("x", encoding="utf8", newline="\n") as journal, \
             (mp.Pool(workers) if workers > 1 else nullcontext()) as pool:
         writer, observations = None, {}
-        stream = pool.imap_unordered(run_one, items) if pool else map(run_one, items)
+        tasks = [(*job, references.get((job[0]["iid"], job[1]))) for job in items]
+        stream = pool.imap_unordered(run_one, tasks) if pool else map(run_one, tasks)
         for result in stream:
             if "error" in result:
                 raise RuntimeError(dict(result, stage=folder.name, workers=workers,
                                         completed=len(observations)))
             rows = result.pop("rows")
+            references[result["iid"], result["rep"]] = sequence(result["new_events"])
             for row in rows:
                 row["workers"] = workers
                 if writer is None:
@@ -247,7 +273,7 @@ def write_json(path, obj):
         json.dump(obj, f, indent=2, allow_nan=False, ensure_ascii=False)
 
 
-def calibrate(root, items, machine):
+def calibrate(root, items, machine, references):
     import socket
     key = content_hash([socket.gethostname(), machine["physical_cores"]])
     saved = REPO_ROOT / "results" / ("budget_cpu_" + key[:16] + ".json")
@@ -258,10 +284,10 @@ def calibrate(root, items, machine):
     sample = items[:24]  # RC-ALNS-B is the only eligible method in this development run.
     report = dict(machine, machine=key, attempts=[], sample=[[x["iid"], r] for x, r, _, _ in sample])
     write_json(root / "sample.json", report)
-    serial = batch(root / "serial", sample, 1)
+    serial = batch(root / "serial", sample, 1, references)
     workers = machine["target"]
     while workers > 1:
-        parallel = batch(root / f"workers_{workers}", sample, workers)
+        parallel = batch(root / f"workers_{workers}", sample, workers, references)
         stats = deviations(serial, parallel)
         report["attempts"].append(dict(workers=workers, active=min(workers, len(sample)), stats=stats))
         if all(max(s["cpu_per_iter"], s["iterations"]) <= .1 for s in stats):
@@ -284,9 +310,17 @@ def main():
     print(machine, flush=True)
     try:
         items = jobs()
-        calibration = calibrate(root, items, machine)
+        references = {}
+        prior = OUT.parent / "event_audit_v2"
+        for path in (prior / "shuffled/serial/rounds.jsonl", prior / "STOP.json"):
+            if path.exists():
+                with path.open(encoding="utf8") as f:
+                    for obs in ([json.load(f)] if path.suffix == ".json" else map(json.loads, f)):
+                        if "new_events" in obs:
+                            references[obs["iid"], obs["rep"]] = sequence(obs["new_events"])
+        calibration = calibrate(root, items, machine, references)
         write_json(root / "calibration.json", calibration)
-        batch(root / "panel", items, calibration["workers"])
+        batch(root / "panel", items, calibration["workers"], references)
     except Exception as exc:
         details = exc.args[0] if exc.args and isinstance(exc.args[0], dict) else dict(error=str(exc))
         log = dict(machine, **details)
