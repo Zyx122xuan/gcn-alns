@@ -7,8 +7,13 @@ from .budget_panel import Clock, Cutoff, RATES, check, exact, fresh, journal
 
 
 class ObservedRC(RCALNS):
+    def _search(self, instance):
+        self.event_step = 0
+        return super()._search(instance)
+
     def _destroy(self, *args):
         self.clock.read()
+        self.event_step += 1
         return super()._destroy(*args)
 
     def _full_eval(self, instance, sol, factory):
@@ -17,7 +22,8 @@ class ObservedRC(RCALNS):
         cpu, wall = self.clock.read(stop=False)
         if cpu <= self.clock.limits[-1] and result.feasible and (
                 not self.events or price < self.events[-1][2]):
-            self.events.append((cpu, wall, price, sol.clone()))
+            # Initialization is step zero. R1 keeps the final search step.
+            self.events.append((cpu, wall, price, sol.clone(), self.event_step))
         if cpu >= self.clock.limits[-1]:
             raise Cutoff
         return result, price
@@ -43,7 +49,7 @@ def run_rc(case, cfg):
             if s.events:
                 check(s.events[-1][2] == float(ref["cost"]), "frozen total", rep)
         curves.append(dict(rep=rep, end=end, completed=final is not None,
-                           events=[e[:3] for e in s.events]))
+                           events=[(*e[:3], e[4]) for e in s.events]))
         for c, limit in zip(RATES, clock.limits):
             cpu, wall = clock.times[limit]
             best = next((event for event in reversed(s.events) if event[0] <= limit), None)

@@ -11,7 +11,7 @@ from ..config import REPO_ROOT
 from ..utils.provenance import content_hash, file_hash
 from .budget_panel import OUT as OLD, RATES, STEP, check, exact, fresh, panel
 
-OUT = REPO_ROOT / "results/budget_v2b_dev"
+OUT = REPO_ROOT / "results/budget_v2b_dev/event_audit_v2"
 MANIFEST = "71327dea9d9bb247752601c3a024c9c7441f75942029193f1d31985573646d75"
 
 
@@ -34,27 +34,94 @@ def evaluate(inst, cfg, event, fallback=None):
     return result
 
 
+def check_final(inst, sol, cfg, ref):
+    from ..core.cost import compute_cost
+    from ..core.recovery import verify
+    from ..core.schedule_eval import compute_schedule, exec_time
+    from ..data.links import get_factory
+
+    dep = {k: getattr(sol, k) for k in ("placement", "mode", "order", "meta")}
+    check(content_hash(dep) == ref["solution"], "frozen final deployment")
+    factory = get_factory(inst, cfg)
+    base = compute_schedule(inst, sol, factory, cfg)
+    res = verify(inst, sol, factory, cfg, base)
+    check(str(bool(res.feasible)) == ref["feasible"], "frozen final feasibility")
+    bd = compute_cost(inst, sol, base, factory, cfg, recovery_cost=res.recovery_cost)
+    # Match scripts/verify_frozen.py: independent left-to-right sums by replica position.
+    primary = backup = 0.
+    for task, nodes in sol.placement.items():
+        for pos, node in enumerate(nodes):
+            price = inst.continuum.nodes[node].cost_coef * exec_time(inst, task, node)
+            if pos:
+                backup += price
+            else:
+                primary += price
+    parts = dict(primary=primary, backup=backup, comm=bd.comm, reserve=bd.reserve,
+                 recovery=bd.recovery, cost=bd.total)
+    for key, value in parts.items():
+        check(float(value).hex() == float(ref[key]).hex(), "frozen final", key, ref[key], value)
+    return dict(parts, feasible=bool(res.feasible), solution=ref["solution"])
+
+
+def compare_events(log, old, new):
+    from statistics import median
+    log.update(old_events=old, new_events=new, crossings=[], matched_cutoffs=[], matched_ticks=0)
+    check(len(old) == len(new), "event count", len(old), len(new))
+    deltas = []
+    for index, (a, b) in enumerate(zip(old, new), 1):
+        check(float(a[1]).hex() == float(b[1]).hex(), "event cost", index, a[1], b[1])
+        deltas.append(b[0] - a[0])
+    log["deltas"] = deltas
+    log["event_timing"] = dict(median=median(deltas), maximum=max(deltas),
+                               median_abs=median(map(abs, deltas)),
+                               max_abs=max(map(abs, deltas))) if deltas else None
+    log["cpu_relative"] = log["first_cpu_end"] / log["old_cpu_end"] - 1
+    log["flag_cpu"] = abs(log["cpu_relative"]) > .10
+
+
+def crossing(log, kind, t, before, after):
+    # Every intervening improvement must cross the boundary in the right
+    # direction. Equal timestamps belong to the earlier prefix (inclusive).
+    old, new = log["old_events"], log["new_events"]
+    check(kind in ("tick", "cutoff"), kind)
+    left = sum(e[0] <= t for e in old)
+    right = sum(e[0] <= t for e in new)
+    log["checking"] = dict(kind=kind, cpu=t, historical=before, actual=after)
+    check(left != right, "different result without crossing", kind, t)
+    for idx in range(min(left, right), max(left, right)):
+        a, b = old[idx][0], new[idx][0]
+        allowed = max(.1, .05*a)
+        row = dict(kind=kind, cpu=t, event=idx+1, old_cpu=a, new_cpu=b, delta=b-a,
+                   limit=allowed, step=new[idx][2], cost=old[idx][1])
+        log["checking"]["event"] = row
+        check((a <= t) != (b <= t) and abs(b-a) <= allowed,
+              "unexplained crossing", kind, t, row)
+        log["crossings"].append(row)
+    del log["checking"]
+
+
 def audit(record, inst, cfg, ref, old, ticks, log):
     rep = int(ref["rep"])
-    events = record.events
     historic = old["curves"][rep]
     check(historic["rep"] == rep, "curve rep")
     log.update(first_cpu_end=record.end, old_cpu_end=historic["end"],
-               old_events=[[t, cost] for t, _, cost in historic["events"]],
-               new_events=[[t, cost] for t, _, cost, _ in events],
-               matched_cutoffs=[], matched_ticks=0)
+               old_complete=historic["completed"], first_complete=record.final is not None,
+               iterations=record.iterations, full_verifications=record.misses, cache_hits=record.hits)
     if record.final is not None:
-        dep = {k: getattr(record.final, k) for k in ("placement", "mode", "order", "meta")}
-        check(content_hash(dep) == ref["solution"], "frozen final deployment")
+        log["final"] = check_final(inst, record.final, cfg, ref)
+    compare_events(log, [[e[0], e[2]] for e in historic["events"]],
+                   [[e[0], e[2], e[4]] for e in record.events])
     for c in RATES:
         row, = [r for r in old["rows"] if r["rep"] == rep and r["c"] == c]
         check(row["offset"] == record.seed, "seed offset")
         t = row["budget"]
         got = evaluate(inst, cfg, record.at(t), record.final if record.end <= t else None)
-        for key in ("solution", "cost", "feasible"):
-            check(content_hash(got[key]) == content_hash(row[key]),
-                  "first round", c, key, "historical", row[key], "actual", got[key])
-        log["matched_cutoffs"].append(c)
+        keys = ("solution", "cost", "feasible")
+        before, after = [[data[key] for key in keys] for data in (row, got)]
+        if content_hash(before) != content_hash(after):
+            crossing(log, "cutoff", t, before, after)
+        else:
+            log["matched_cutoffs"].append(c)
     check(len(ticks) == round(old["n"] * RATES[-1] / STEP) + 1, "checkpoint count")
     for j, row in enumerate(ticks):
         cpu = round(j * STEP, 9)
@@ -63,9 +130,9 @@ def audit(record, inst, cfg, ref, old, ticks, log):
         before = [bool(int(row["feasible"])), float(row["best_cost"]) if row["best_cost"] else None]
         after = [event is not None, event[2] if event else None]
         if content_hash(before) != content_hash(after):
-            log.update(checkpoint_cpu=cpu, historical=before, actual=after)
-            raise RuntimeError("first-round anytime checkpoint", cpu, "historical", before, "actual", after)
-        log["matched_ticks"] += 1
+            crossing(log, "tick", cpu, before, after)
+        else:
+            log["matched_ticks"] += 1
 
 
 def jobs():
@@ -99,7 +166,8 @@ def run_one(job):
             history.append(dict(k=r.k, seed=r.seed, start=r.start, end=r.end,
                                 complete=r.final is not None, feasible=bool(r.events),
                                 iterations=r.iterations, hits=r.hits, misses=r.misses,
-                                events=[e[:3] for e in r.events]))
+                                events=[dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4])
+                                        for e in r.events]))
         rows = []
         for c, t in zip(RATES, solver.clock.limits):
             k, event = best_at(solver.rounds, t)
@@ -223,7 +291,9 @@ def main():
         details = exc.args[0] if exc.args and isinstance(exc.args[0], dict) else dict(error=str(exc))
         log = dict(machine, **details)
         write_json(OUT / "STOP.json", log)
-        print(json.dumps(log, allow_nan=False), flush=True)
+        print(json.dumps({k: v for k, v in log.items() if k not in
+                          ("old_events", "new_events", "deltas", "crossings")}, allow_nan=False),
+              flush=True)
         raise SystemExit(1) from exc
 
 

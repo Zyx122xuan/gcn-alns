@@ -39,7 +39,7 @@ class TimedExact(RAMOMAExact):
         return ev
 
 
-def search(inst, solver):
+def search(inst, solver, event_log=None):
     """Observe only the original, fully selected generation incumbents."""
     events = []
     clock = Clock(inst.workflow.num_tasks)
@@ -66,6 +66,21 @@ def search(inst, solver):
     except Cutoff:
         final = None
     end, _ = clock.finish()
+    if event_log is not None:
+        # Reconstruct event costs outside the timed search. This never feeds
+        # the exact gate back into the original estimated-fitness selectors.
+        previous = None
+        initial = solver.initial if isinstance(solver, TimedExact) else []
+        for cpu, gen, best_gen, genes in initial + events:
+            if genes is previous:
+                continue
+            previous = genes
+            winner = (solver._decode(inst, *genes) if solver.name == "Standard-GA"
+                      else solver._decode(*genes))
+            winner.order = topo_node_order(inst, winner, solver.cfg)
+            post = exact(inst, winner, solver.cfg)
+            event_log.append(dict(cpu=cpu, generation=gen, best_generation=best_gen,
+                                  cost=post["cost"], feasible=post["feasible"]))
     for c, limit in zip(RATES, clock.limits):
         cpu, wall = clock.times[limit]
         event = next((e for e in reversed(events) if e[0] <= limit), None)
@@ -139,14 +154,16 @@ def run_constructive(case, cfg):
 
 
 def run_search(case, cfg):
-    rows = []
+    rows, curves = [], []
     for method in EVOLUTIONARY:
         for rep, ref in sorted(case["reference"].items()):
             offset = int(ref["offset"])
             inst = fresh(case)
             solver = get_scheduler(method)(cfg, seed=offset)
             finished = None
-            for sol, timing in search(inst, solver):
+            events = []
+            curves.append(dict(method=method, rep=rep, events=events))
+            for sol, timing in search(inst, solver, events):
                 # If the original run AND the complete RA pass ended before the
                 # smaller cutoff, later cutoffs have exactly the same endpoint.
                 if finished is None:
@@ -159,16 +176,18 @@ def run_search(case, cfg):
                     for row in batch[1:]:
                         row["ra_limit"] = timing["budget"] - timing["search_cpu"]
                 rows.extend(batch)
-    return dict(rows=rows)
+    return dict(rows=rows, curves=curves)
 
 
 def run_exact(case, cfg):
-    rows = []
+    rows, curves = [], []
     for rep, ref in sorted(case["reference"].items()):
         offset = int(ref["offset"])
         inst = fresh(case)
         solver = TimedExact(cfg, seed=offset)
-        for sol, timing in search(inst, solver):
+        events = []
+        curves.append(dict(method=solver.name, rep=rep, events=events))
+        for sol, timing in search(inst, solver, events):
             post = exact(inst, sol, cfg)
             if timing["completed"]:
                 check(post["feasible"] == sol.meta["found_feasible"], "exact incumbent", inst.iid)
@@ -177,7 +196,7 @@ def run_exact(case, cfg):
         check(solver.verifier._verification_cache is None, "exact cache scope")
         rows[-1].update(cache_hits=solver.verifier.verification_hits,
                         cache_misses=solver.verifier.verification_misses)
-    return dict(rows=rows)
+    return dict(rows=rows, curves=curves)
 
 
 def _exact_worker(case):

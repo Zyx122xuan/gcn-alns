@@ -1,6 +1,7 @@
 """Budget wrapper invariants on generated fixtures only."""
 from dataclasses import asdict
 from types import SimpleNamespace
+import pytest
 
 from test_frozen_method import tiny
 
@@ -39,7 +40,8 @@ def test_cache_independence():
             hits += solver.verification_hits
             result = exact(inst, final, solver.cfg)
             history.append(content_hash([asdict(final), result["feasible"], result["cost"],
-                                         [(e[2], asdict(e[3])) for e in solver.events]]))
+                                         [(e[2], asdict(e[3]), e[4]) for e in solver.events]]))
+            assert all(0 <= e[4] <= len(solver.iterations) for e in solver.events)
         return history, hits
 
     shared, h = run(True)
@@ -90,3 +92,26 @@ def test_calibration_uses_paired_absolute_deviations():
     for result in deviations(baseline, measured):
         assert result["iterations"] == .25
         assert result["cpu_per_iter"] > .25
+
+
+def test_timing_crossing_and_cpu_flag():
+    from gcnalns.experiments.run_budget_v2b import compare_events, crossing
+    log = dict(first_cpu_end=13., old_cpu_end=10.)
+    compare_events(log, [[2.1875, 12.], [4.05, 11.]], [[2.234375, 12., 5], [4., 11., 8]])
+    crossing(log, "tick", 2.2, [True, 15.], [True, 18.])
+    crossing(log, "cutoff", 4., [], [])
+    assert log["flag_cpu"] and [x["event"] for x in log["crossings"]] == [1, 2]
+    with pytest.raises(RuntimeError, match="without crossing"):
+        crossing(log, "tick", 3., [], [])
+
+
+def test_reject_cost_changes_and_excessive_drift():
+    from gcnalns.experiments.run_budget_v2b import compare_events, crossing
+    log = dict(first_cpu_end=5., old_cpu_end=5.)
+    with pytest.raises(RuntimeError, match="event count"):
+        compare_events(log, [[1., 1.]], [])
+    with pytest.raises(RuntimeError, match="event cost"):
+        compare_events(log, [[1., 1.]], [[1., 1.0000000000000002, 1]])
+    compare_events(log, [[1., 2.], [1.1, 1.]], [[1.09, 2., 1], [1.205, 1., 2]])
+    with pytest.raises(RuntimeError, match="unexplained crossing"):
+        crossing(log, "tick", 1.1, [True, 1.], [True, 2.])
