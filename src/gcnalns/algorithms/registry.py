@@ -39,6 +39,9 @@ def get_scheduler(name: str):
     if name == "RC-ALNS":
         from .rc_alns import RCALNS
         return RCALNS
+    if name == "RC-ALNS-B":
+        from .rc_alns_b import RCALNSBudget
+        return RCALNSBudget
     if name == "GCN-ALNS":
         from .gcn_alns import GCNALNS
         return GCNALNS

@@ -37,7 +37,7 @@ from ..utils.provenance import (
 )
 
 # Algorithms whose output depends on the random seed -> repeated.
-STOCHASTIC = {"RC-ALNS", "ALNS", "GCN-ALNS", "Standard-GA", "RA-MOMA", "RA-MOMA-exact"}
+STOCHASTIC = {"RC-ALNS", "RC-ALNS-B", "ALNS", "GCN-ALNS", "Standard-GA", "RA-MOMA", "RA-MOMA-exact"}
 STOCHASTIC.update(base + suffix for base in ("Standard-GA", "RA-MOMA")
                   for suffix in ("+RA", "+RA+R1"))
 
@@ -57,7 +57,7 @@ def make_scheduler(name: str, cfg: Config, seed: int = 0,
     cls = get_scheduler(name)
     if name == "GCN-ALNS":
         return cls(cfg, seed=seed, ablation=ablation, model_path=model_path)
-    if name in {"ALNS", "RC-ALNS"}:
+    if name in {"ALNS", "RC-ALNS", "RC-ALNS-B"}:
         return cls(cfg, seed=seed, ablation=ablation)
     return cls(cfg, seed=seed)
 
@@ -266,7 +266,7 @@ def run_experiment(instances_dir, out_dir, cfg: Config,
     Returns the list of per-run metric records.
     """
     algorithms = algorithms or list(DEFAULT_ALGORITHMS)
-    if "RC-ALNS" in algorithms:
+    if "RC-ALNS" in algorithms or "RC-ALNS-B" in algorithms:
         # Resolve before loading instances, evaluating or fingerprinting the run.
         frozen = load_config(FROZEN_CONFIG_PATH)
         if (cfg.data not in (load_config().data, frozen.data) or ablation
