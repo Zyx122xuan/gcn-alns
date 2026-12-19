@@ -31,6 +31,9 @@ def test_cache_independence():
             solver.events, solver.clock, solver.shared = [], Clock(1000), cache
             final = solver.schedule(inst)
             assert solver._verification_cache is None
+            assert 0 < len(solver.iterations) <= solver.max_iter
+            assert len(solver.miss_times) == solver.verification_misses
+            assert len(solver.hit_times) == solver.verification_hits
             if share:
                 cache = solver.shared
             hits += solver.verification_hits
@@ -75,3 +78,15 @@ def test_late_exact_result_does_not_count(monkeypatch):
     inst = SimpleNamespace(iid="unit", workflow=SimpleNamespace(num_tasks=1))
     assert scheduler.schedule(inst) is None
     assert not scheduler.feasible and scheduler.best_round is None
+
+
+def test_calibration_uses_paired_absolute_deviations():
+    from gcnalns.experiments.run_budget_v2b import deviations
+
+    def sample(n):
+        return [dict(cpu=10., iterations=n)] * 3
+    baseline = {"a": sample(100), "b": sample(100)}
+    measured = {"b": sample(125), "a": sample(75)}
+    for result in deviations(baseline, measured):
+        assert result["iterations"] == .25
+        assert result["cpu_per_iter"] > .25
