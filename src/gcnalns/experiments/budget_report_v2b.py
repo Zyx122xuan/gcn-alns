@@ -30,9 +30,20 @@ def csv_file(dest, rows, fields=None):
         writer.writerows(rows)
 
 
+def batches():
+    yield ROOT / "panel"
+    if (ROOT / "supplement").is_dir():
+        yield ROOT / "supplement"
+
+
+def records(folder, filename):
+    with (folder / filename).open(encoding="utf8") as f:
+        yield from csv.DictReader(f) if filename.endswith(".csv") else map(json.loads, f)
+
+
 def new_runs():
-    with (ROOT / "panel/runs.csv").open(encoding="utf8") as f:
-        for r in csv.DictReader(f):
+    for folder in batches():
+        for r in records(folder, "runs.csv"):
             # Keep opaque IDs, labels and SHA-256 strings as text.
             for k, v in r.items():
                 if k in ("iid", "sha", "group", "sla", "workflow", "method", "solution"):
@@ -103,16 +114,41 @@ def table(index, ids):
     return data
 
 
-def replay_stats(folder):
+def truncation(key, label, a, b, n):
+    common = min(len(a), len(b))
+    affected = []
+    for c in RATES:
+        t = round(c*n, 9)
+        if sum(e[0] <= t for e in a) != sum(e[0] <= t for e in b):
+            affected.append(str(c))
+    return dict(key, comparison=label, before=len(a), after=len(b),
+                last_common_delta=b[common-1][0]-a[common-1][0] if common else None,
+                changed_cutoffs=", ".join(affected) or "无")
+
+
+def replay_stats(cases):
     first, jumps, deltas = [], [], []
     events = defaultdict(list)
-    with (folder / "rounds.jsonl").open(encoding="utf8") as f:
-        for entry in map(json.loads, f):
+    truncated = []
+    prior = json.loads((AUDIT / "STOP.json").read_bytes()) if (AUDIT / "STOP.json").exists() else {}
+    for folder in batches():
+        for entry in records(folder, "rounds.jsonl"):
             key = dict(iid=entry["iid"], rep=entry["rep"])
+            old, new = entry["old_events"], entry["new_events"]
+            n = cases[entry["iid"]]["n"]
+            if len(old) != len(new):
+                truncated.append(truncation(key, "v2 → 本轮", old, new, n))
+            if all(prior.get(k) == v for k, v in key.items()):
+                stopped = prior["new_events"]
+                if len(old) != len(stopped):
+                    truncated.append(truncation(key, "v2 → 上次中止", old, stopped, n))
+                if len(stopped) != len(new):
+                    truncated.append(truncation(key, "上次中止 → 补跑", stopped, new, n))
             first.append(dict(key, **{k: entry[k] for k in
                               ("first_complete", "old_complete", "first_cpu_end", "old_cpu_end",
                                "cpu_relative", "flag_cpu", "matched_ticks")},
                               matches=len(entry["matched_cutoffs"]), events=len(entry["deltas"]),
+                              old_count=len(old), new_count=len(new),
                               **(entry["event_timing"] or {})))
             jumps.extend(dict(key, **x) for x in entry["crossings"])
             deltas.extend(entry["deltas"])
@@ -120,6 +156,8 @@ def replay_stats(folder):
                 events[pos].append(delta)
     check(len(first) == 585, "first rounds")
     csv_file(OUT / "audit.csv", first)
+    csv_file(OUT / "truncations.csv", truncated, fields=[
+        "iid", "rep", "comparison", "before", "after", "last_common_delta", "changed_cutoffs"])
     csv_file(OUT / "crossings.csv", jumps)
     csv_file(OUT / "cpu_over_10pct.csv", [r for r in first if r["flag_cpu"]] or [],
              fields=list(first[0]))
@@ -129,7 +167,11 @@ def replay_stats(folder):
         per_event.append(dict(event=i, n=len(values), minimum=min(values), p10=p10,
                               median=p50, p90=p90, maximum=max(values), max_abs=max(map(abs, values))))
     csv_file(OUT / "event_timing.csv", per_event)
+    drift = np.asarray([r["cpu_relative"] for r in first])
     return dict(passed=len(first), complete=sum(r["first_complete"] for r in first),
+                truncated=truncated, p90_relative=float(np.percentile(drift, 90)),
+                max_relative=float(drift.max()), median_abs_relative=float(np.median(abs(drift))),
+                p90_abs_relative=float(np.percentile(abs(drift), 90)),
                 events=len(deltas), median_delta=median(deltas), max_delta=max(deltas),
                 median_abs=median(map(abs, deltas)), max_abs=max(map(abs, deltas)),
                 median_relative=median(r["cpu_relative"] for r in first),
@@ -142,8 +184,8 @@ def replay_stats(folder):
 def anytime(index):
     """Rebuild the best-over-starts trajectory on the v2 grid, checking all cutoffs."""
     by_time = {}
-    with (ROOT / "panel/rounds.jsonl").open(encoding="utf8") as f:
-        for run in map(json.loads, f):
+    for folder in batches():
+        for run in records(folder, "rounds.jsonl"):
             events = []
             for r in run["rounds"]:
                 for e in r["events"]:
@@ -252,11 +294,22 @@ def brief(summary):
     p("")
     p("## 首轮核验")
     p("")
-    p("本报告仅使用 state_audit/shuffled/panel 中的正式开发试跑记录。根目录 runs.csv、rounds.jsonl、STOP.json、shuffled 和 event_audit_v2 均属早期试跑，因并发规则或计时核验规则调整而中止，原样保留。最终逐次数据请使用 combined.csv。")
+    p("26 进程批次已完成的 582 条保持原样并核对哈希。[补跑日志](state_audit/shuffled/supplement/rounds.jsonl)仅含缺失的 3 条，实际并发 3。根目录 runs.csv、rounds.jsonl、STOP.json、shuffled 和 event_audit_v2 均属早期试跑。上次中止的单条记录只用于诊断，不进入统计。最终逐次数据请使用 combined.csv。")
     p("")
     a = summary["audit"]
-    p(f"历史清单 14 项哈希通过。{a['passed']} 条首轮保存的成本改进序列逐位一致，共 {a['events']} 次。{a['complete']} 条自然终止轨迹另核验最终部署、可行性、精确总成本与主副本计算、备份计算、通信、预留和恢复五个分项。历史有 5 条因最高预算截断，只能对照其已存事件。")
+    p(f"历史清单 14 项哈希通过。{a['passed']} 条首轮通过改进序列核验，共比较 {a['events']} 次改进。两边自然终止时核对完整序列，遇到截断则逐位核对公共前缀，单侧截断只允许截断侧较短。历史 v2 有 5 条截断，旧日志没有步号。新日志之间另核对步号。{a['complete']} 条自然终止轨迹另核验最终部署、可行性、精确总成本与主副本计算、备份计算、通信、预留和恢复五个分项。")
     p("")
+    p("**截断长度差异**。下表时间差为后者减前者，单位为 CPU 秒。列出受影响的预算系数。诊断用的上次中止轨迹按已保存事件重建截止点，不与补跑结果拼接。")
+    p("")
+    table(["实例","rep","记录","改进次数","末次公共改进时间差","改变截止点 c"],
+          [[x["iid"],x["rep"],x["comparison"],f"{x['before']} → {x['after']}",
+            f"{x['last_common_delta']:+.6f}" if x["last_common_delta"] is not None else "—",
+            x["changed_cutoffs"]] for x in a["truncated"]])
+    p("**首轮 CPU 漂移**。相对漂移为本次耗时除以历史耗时再减一，包括截断轨迹。")
+    p("")
+    table(["统计量","中位数","P90","最大值"],
+          [[label]+[f"{a[k+suffix]:+.3%}" for k in ("median","p90","max")]
+           for label,suffix in (("相对漂移","_relative"),("相对漂移绝对值","_abs_relative"))])
     p(f"事件 CPU 秒新减旧的中位数 {a['median_delta']:+.6f}、最大值 {a['max_delta']:+.6f}，绝对差中位数 {a['median_abs']:.6f}、最大值 {a['max_abs']:.6f}。首轮总 CPU 相对偏差中位数 {100*a['median_relative']:+.2f}%，绝对偏差最大值 {100*a['max_abs_relative']:.2f}%，其中 {a['flagged']} 条超过 10%。见 [首轮明细](audit.csv)。")
     p("")
     p(f"逐点核查得到 {a['crossings'].get('tick',0)} 个采样点与 {a['crossings'].get('cutoff',0)} 个预算截止点跨界。按严格改进的成本确定状态，0 表示尚未可行。新旧状态均在各自时间轴上单调不退，计时偏差不用于判定失败。见 [跨界事件](crossings.csv)、[按事件序号统计](event_timing.csv) 和 [总 CPU 偏差超过 10% 的轨迹](cpu_over_10pct.csv)。步号 0 是初始化，R1 记末次迭代，同一步内依事件顺序区分。")
@@ -335,12 +388,16 @@ def brief(summary):
 
 def main():
     verify_inputs()
-    check(not (AUDIT / "STOP.json").exists(), "stopped")
+    if (AUDIT / "STOP.json").exists():
+        from .finish_budget_v2b import retained
+        retained()
+        check((ROOT / "supplement").is_dir() and not
+              (ROOT / "supplement/STOP.json").exists(), "supplement required")
     rows, index, cases = combined()
     calibration = json.loads((ROOT / "calibration.json").read_bytes())
     anytime(index)
     summary = dict(samples=len(rows), seed=2026, bootstrap=20_000,
-                   calibration=calibration, audit=replay_stats(ROOT / "panel"),
+                   calibration=calibration, audit=replay_stats(cases),
                    groups={name: table(index, ids) for name, ids in groups(cases)},
                    power=h2_scenarios(index, cases),
                    projection=projection(rows, cases, calibration["workers"]))
@@ -356,7 +413,9 @@ def main():
     with (OUT / "BRIEF_ZH.md").open("x", encoding="utf8", newline="\n") as f:
         f.write(brief(summary))
     paths = [OUT / name for name in ("BRIEF_ZH.md", "summary.json", "combined.csv", "groups.csv", "anytime.csv",
-             "audit.csv", "event_timing.csv", "crossings.csv", "cpu_over_10pct.csv")]
+             "audit.csv", "event_timing.csv", "crossings.csv", "cpu_over_10pct.csv", "truncations.csv")]
+    if (AUDIT / "STOP.json").exists():
+        paths.append(AUDIT / "STOP.json")
     paths.extend(path for path in ROOT.rglob("*") if path.is_file())
     paths.extend(OUT / name for name in ("runs.csv", "rounds.jsonl", "STOP.json"))
     for previous in ("shuffled", "event_audit_v2"):

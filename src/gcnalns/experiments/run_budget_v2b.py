@@ -63,10 +63,19 @@ def check_final(inst, sol, cfg, ref):
     return dict(parts, feasible=bool(res.feasible), solution=ref["solution"])
 
 
+def prefix_length(old, new, old_complete, new_complete):
+    # Only a censored run may end before the other one's last improvement.
+    n = min(len(old), len(new))
+    check((not old_complete or len(old) >= len(new)) and
+          (not new_complete or len(new) >= len(old)), "event count", len(old), len(new))
+    return n
+
+
 def compare_events(log, old, new):
     from statistics import median
     log.update(old_events=old, new_events=new, crossings=[], matched_cutoffs=[], matched_ticks=0)
-    check(len(old) == len(new), "event count", len(old), len(new))
+    log["common"] = prefix_length(old, new, log.get("old_complete", True),
+                                  log.get("first_complete", True))
     deltas = []
     for index, (a, b) in enumerate(zip(old, new), 1):
         check(float(a[1]).hex() == float(b[1]).hex(), "event cost", index, a[1], b[1])
@@ -83,6 +92,16 @@ def sequence(events):
     return [(float(cost).hex(), step) for _, cost, step in events]
 
 
+def compare_steps(reference, log):
+    old, complete = reference
+    new = log["new_events"]
+    n = prefix_length(old, new, complete, log["first_complete"])
+    check(sequence(old[:n]) == sequence(new[:n]), "first-round cost or step sequence",
+          sequence(old[:n]), sequence(new[:n]))
+    log["step_check"] = dict(previous=len(old), current=len(new), common=n,
+                             last_delta=new[n-1][0]-old[n-1][0] if n else None)
+
+
 def state(states, feasible, cost, previous, t, source):
     # An infeasible natural fallback is also state zero, even if it has a price.
     number = states.get(float(cost).hex()) if feasible and cost is not None else (
@@ -93,7 +112,7 @@ def state(states, feasible, cost, previous, t, source):
 
 
 def sample_states(log, samples):
-    costs = [None] + [e[1] for e in log["old_events"]]
+    costs = [None] + [e[1] for e in log["old_events"][:log["common"]]]
     states = {float(cost).hex(): j for j, cost in enumerate(costs[1:], 1)}
     check(len(states) == len(costs)-1 and all(a > b for a, b in zip(costs[1:], costs[2:])),
           "invalid improvement sequence")
@@ -124,8 +143,7 @@ def audit(record, inst, cfg, ref, old, ticks, log, expected_steps=None):
     compare_events(log, [[e[0], e[2]] for e in historic["events"]],
                    [[e[0], e[2], e[4]] for e in record.events])
     if expected_steps is not None:
-        check(sequence(log["new_events"]) == expected_steps,
-              "first-round cost or step sequence", expected_steps, sequence(log["new_events"]))
+        compare_steps(expected_steps, log)
     samples = []
     deployments = {float(e[2]).hex(): content_hash({k: getattr(e[3], k)
                    for k in ("placement", "mode", "order")}) for e in record.events}
@@ -224,7 +242,7 @@ def batch(folder, items, workers, references):
                 raise RuntimeError(dict(result, stage=folder.name, workers=workers,
                                         completed=len(observations)))
             rows = result.pop("rows")
-            references[result["iid"], result["rep"]] = sequence(result["new_events"])
+            references[result["iid"], result["rep"]] = (result["new_events"], result["first_complete"])
             for row in rows:
                 row["workers"] = workers
                 if writer is None:
@@ -317,7 +335,7 @@ def main():
                 with path.open(encoding="utf8") as f:
                     for obs in ([json.load(f)] if path.suffix == ".json" else map(json.loads, f)):
                         if "new_events" in obs:
-                            references[obs["iid"], obs["rep"]] = sequence(obs["new_events"])
+                            references[obs["iid"], obs["rep"]] = (obs["new_events"], obs["first_complete"])
         calibration = calibrate(root, items, machine, references)
         write_json(root / "calibration.json", calibration)
         batch(root / "panel", items, calibration["workers"], references)

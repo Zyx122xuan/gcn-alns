@@ -121,3 +121,29 @@ def test_reject_cost_changes_and_state_regression():
                             (2., "cutoff", (True, 1.), (True, 2.))])
     assert sequence([[1., 2., 5]]) == sequence([[20., 2., 5]])
     assert sequence([[1., 2., 5]]) != sequence([[1., 2., 6]])
+
+
+@pytest.mark.parametrize("complete,allowed", [
+    ((False, False), True), ((False, True), True),
+    ((True, False), False), ((True, True), False),
+])
+def test_shorter_run_must_be_truncated(complete, allowed):
+    from gcnalns.experiments.run_budget_v2b import prefix_length
+    a, b = complete
+    if allowed:
+        assert prefix_length([1], [1, 2], a, b) == 1
+        assert prefix_length([1, 2], [1], b, a) == 1
+    else:
+        with pytest.raises(RuntimeError, match="event count"):
+            prefix_length([1], [1, 2], a, b)
+
+
+def test_prefix_step_and_state_validation():
+    from gcnalns.experiments.run_budget_v2b import compare_events, compare_steps, sample_states
+    log = dict(first_cpu_end=5., old_cpu_end=5., old_complete=False, first_complete=False)
+    compare_events(log, [[1., 2.], [4., 1.]], [[3., 2., 6]])
+    compare_steps(([[1., 2., 6], [4., 1., 8]], False), log)
+    with pytest.raises(RuntimeError, match="step sequence"):
+        compare_steps(([[1., 2., 5]], False), log)
+    with pytest.raises(RuntimeError, match="unknown state"):
+        sample_states(log, [(5., "cutoff", (True, 1.), (True, 2.))])
