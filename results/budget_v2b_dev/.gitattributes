@@ -1,0 +1,5 @@
+*.csv text eol=lf
+*.json -text whitespace=cr-at-eol
+*.jsonl text eol=lf
+*.md text eol=lf
+SHA256SUMS text eol=lf
