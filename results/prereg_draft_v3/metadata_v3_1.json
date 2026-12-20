@@ -1,0 +1,116 @@
+{
+  "builder": {
+    "original_revision": "5ca0755d0af939d2d323ab09bdec8d072246367e",
+    "reader_revision": "d12e858547496bad596377854e0b582b04e471ff",
+    "files": {
+      "scripts/v5_medium.py": "b443af98342b92d5f556efc3c2c58193ca17d89d602bda2dd9f415662110426e",
+      "scripts/v5_real_medium.py": "b2c3a8790e55fdd5f6e80be3e4f66696e2c7458630a9045695b017d1df39726b",
+      "src/gcnalns/algorithms/heft.py": "6c1d2794c476737648061c3458c643e2117469d2129dfa4498c402271a9f6104",
+      "src/gcnalns/config.py": "800f956b87bb437e0f10ba0a195e8c3e41b4581844835b8f637e2800cc1a6971",
+      "src/gcnalns/core/dag.py": "bc0b20ed67636859699420348bc637f84f8530df2619a139c889ca2d4da08459",
+      "src/gcnalns/core/model.py": "64ae3725ce4c71f93b8299d51a4a863a7d0577e04d9fb5bc52abc9d0fc208de6",
+      "src/gcnalns/core/schedule_eval.py": "b75f2d214c45dbd12ba32b7d7cd0027970a4a1c4bcbf2c3aa04a691fd6aca704",
+      "src/gcnalns/data/dax_parser.py": "e0ec93d75699a928297b9bbe06013224c0ea048c4e48725299219a5578078a88",
+      "src/gcnalns/data/instance_builder.py": "a14b3b47f5beb3c56caaa987a25d7e97bb2948a0987747d145f4faccd6ae6f7b",
+      "src/gcnalns/data/layering.py": "9191cffc20904c68419cc8260b2329528253be4f13797ff620e391b2f237745f",
+      "src/gcnalns/data/links.py": "e890f7e67a8eb3dcccde91b39958cf2d29b30a94afdadf6a8214e80c997362f2",
+      "src/gcnalns/data/real_inputs.py": "404b72f897c4ef7c9b80b438f084ad97034b23abb5809883be185d88d160f08e",
+      "src/gcnalns/data/sla.py": "1778265fabaf58ee9341ead858027fd48636f61c0c82ebb93c09ac39350a4a56",
+      "src/gcnalns/data/synthetic.py": "5672a31b3a69f8a7d312151c848188f76138debef40a4218a7863fd8a43d4487",
+      "src/gcnalns/utils/provenance.py": "b121f5f7f47364ffef7a48d9941621c65ab11424618a0a427d273b21a8383fc5",
+      "tools/prepare_real.py": "180c9b116cdb0a24b7aaf771fa2d56bae1d8052903a96e2925beff8bc644f821",
+      "src/gcnalns/data/formal_pools.py": "85da3db868dd94b60810d8088a27b42df5804138f1ed3223fd848f7026867ae5"
+    },
+    "fingerprint": "2862837fcad00dfa2e2524ec3042275b84ca040440594fb09a82b0783258ed54"
+  },
+  "runner": {
+    "revision": "d12e858547496bad596377854e0b582b04e471ff",
+    "path": "scripts/run_formal.py",
+    "sha256": "ee472e030af6ff6084d503557a6b6d9cd7733c888e76e5fe605dd45d440b9c5a"
+  },
+  "windows": {
+    "tiers": {
+      "low": {
+        "candidates": [
+          138,
+          143,
+          166
+        ],
+        "selected": [
+          138,
+          143,
+          166
+        ]
+      },
+      "medium": {
+        "candidates": [
+          133,
+          158,
+          159,
+          160,
+          161,
+          180
+        ],
+        "selected": [
+          133,
+          159,
+          180
+        ]
+      },
+      "high": {
+        "candidates": [
+          177,
+          178,
+          179,
+          181,
+          188
+        ],
+        "selected": [
+          177,
+          179,
+          188
+        ]
+      }
+    },
+    "distances": {
+      "train_val": 2,
+      "preview": 59,
+      "original": 2,
+      "second": 2
+    },
+    "intersections": {
+      "train_val": [],
+      "preview": [],
+      "original": [],
+      "second": []
+    },
+    "p4_samples": 108,
+    "p4_overlap": 0,
+    "adjacent": [
+      [
+        179,
+        180
+      ]
+    ],
+    "train": {
+      "0": {
+        "rows": 2076,
+        "columns": 18,
+        "bytes": 323640,
+        "sha256": "1db0cdb4329fc376593f104263efe16744fdab4501b4a19610ccd386f1946c08"
+      },
+      "6": {
+        "rows": 2179,
+        "columns": 18,
+        "bytes": 341600,
+        "sha256": "884c4cd1fec40e5d77a77511b380687c5d8fd824a203836e8b2510009f657a7a"
+      },
+      "7": {
+        "rows": 2255,
+        "columns": 18,
+        "bytes": 357840,
+        "sha256": "efc96f8b681c3b3f66c848bd052ab42c0d8417881b0275c10a578347b4b95344"
+      }
+    }
+  }
+}
