@@ -1,0 +1,10 @@
+{
+  "workers": 26,
+  "threads": 1,
+  "offset": 400,
+  "wall": 2065.5514879999682,
+  "tasks": 33,
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "config": "642454667a31f47283babe89d61251406ad1504a3d1b35f882aca6a4a8cda068",
+  "frozen": "334a74a6c31819d71f889eb124bb5ab4c7c60ff981532d69c70dd244e4ef9376"
+}
