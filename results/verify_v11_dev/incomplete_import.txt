@@ -1,0 +1,22 @@
+multiprocessing.pool.RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "D:\zyx\gcn-alns\results\verify_v11_dev\trajectory.py", line 147, in one
+    t.rc(inst,conf)
+  File "D:\zyx\gcn-alns\results\verify_v11_dev\trajectory.py", line 98, in rc
+    s=_Start(conf,seed)
+      ^^^^^^
+NameError: name '_Start' is not defined
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\results\verify_v11_dev\regress.py", line 119, in run
+    for block in pool.imap_unordered(worker,jobs):
+  File "E:\software\Anaconda\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+NameError: name '_Start' is not defined

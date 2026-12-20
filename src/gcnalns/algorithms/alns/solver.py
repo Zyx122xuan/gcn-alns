@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import math
 import time
+from collections import OrderedDict
 from dataclasses import replace
 
 import numpy as np
@@ -33,6 +34,14 @@ from .operators import DESTROY_OPS, REPAIR_OPS, worst_node_removal
 def deployment_key(sol: Solution):
     """Task order is immaterial. Replica order, absent modes and empty lists are not."""
     return tuple((i, tuple(sol.placement[i]), sol.mode.get(i)) for i in sorted(sol.placement))
+
+
+class _ScreenCache(dict):
+    """RC-ALNS-B already shares this object for exactly one run."""
+
+    def __init__(self):
+        super().__init__()
+        self.pool = OrderedDict()
 
 
 class ALNS(Scheduler):
@@ -77,6 +86,7 @@ class ALNS(Scheduler):
         if self.phase_gcn and self.slack_gate:
             raise ValueError("phase_gcn and slack_gate are separate policies")
         self._verification_cache = None
+        self._uncached_pool = None
         self.verification_hits = 0
         self.verification_misses = 0
 
@@ -114,7 +124,7 @@ class ALNS(Scheduler):
             return obj
         return viol + 1e-4 * cost
 
-    def _verify_deployment(self, instance, sol, factory, sched):
+    def _verify_deployment(self, instance, sol, factory, sched, *, pool=None):
         cache = self._verification_cache
         if cache is not None:
             key = deployment_key(sol)
@@ -122,10 +132,12 @@ class ALNS(Scheduler):
                 # Fractional CPU/memory sums may depend on dictionary iteration order.
                 key = (key, tuple(sol.placement))
             entry = cache.get(key)
-            if entry is not None:
+            # A partial rejection cannot serve a request for exact risk or cost.
+            if entry is not None and (pool is not None or
+                                      not getattr(entry[1], "feasibility_only", False)):
                 self.verification_hits += 1
                 order, result = entry
-                if order == tuple(sol.placement):
+                if order == tuple(sol.placement) or getattr(result, "feasibility_only", False):
                     return result
                 # Repair can reinsert the same tasks in a different dict order.
                 # Match verify's floating point additions exactly, including on Python 3.12.
@@ -136,14 +148,21 @@ class ALNS(Scheduler):
                 avg = total / result.n_faults if result.n_faults else 0.0
                 return replace(result, avg_recovery=avg, recovery_cost=avg)
         self.verification_misses += 1
-        res = verify(instance, sol, factory, self.cfg, sched, ablation=self.ablation)
+        options = {} if pool is None else dict(feasibility_only=True, pool=pool)
+        res = verify(instance, sol, factory, self.cfg, sched, ablation=self.ablation, **options)
         if cache is not None:
             cache[key] = (tuple(sol.placement), res)
         return res
 
     def _full_eval(self, instance, sol, factory):
         sched = compute_schedule(instance, sol, factory, self.cfg)
-        res = self._verify_deployment(instance, sol, factory, sched)
+        pool = getattr(self._verification_cache, "pool", self._uncached_pool)
+        if pool is None:
+            res = self._verify_deployment(instance, sol, factory, sched)
+        else:
+            res = self._verify_deployment(instance, sol, factory, sched, pool=pool)
+            if getattr(res, "feasibility_only", False):
+                return res, None
         bd = compute_cost(instance, sol, sched, factory, self.cfg,
                           recovery_cost=res.recovery_cost)
         return res, bd.total
@@ -244,11 +263,14 @@ class ALNS(Scheduler):
         self.greedy_suppressed = False
         self.phase_start = None
         self.guided_steps = 0
+        early = self.cfg.get("verifier_impl") == "v1.1" and self.cfg.get("verifier_e1")
         if self.cfg.get("alns.verification_cache", False):
-            self._verification_cache = {}
+            self._verification_cache = _ScreenCache() if early else {}
             self._order_sensitive_resources = any(
                 not float(x).is_integer() for task in instance.workflow.tasks.values()
                 for x in (task.resource, task.mem))
+        elif early:
+            self._uncached_pool = OrderedDict()
         try:
             out = self._search(instance)
             if self.r1_enabled and out.meta.get("found_feasible", False):
@@ -260,6 +282,7 @@ class ALNS(Scheduler):
         finally:
             # The evaluator always verifies the returned solution independently.
             self._verification_cache = None
+            self._uncached_pool = None
 
     def _postprocess(self, instance, out):
         if not any(len(v) > 1 for v in out.placement.values()):

@@ -26,6 +26,7 @@ Recovery semantics:
 from __future__ import annotations
 
 import math
+from collections import OrderedDict
 from dataclasses import dataclass, field
 
 from ..config import Config
@@ -34,6 +35,7 @@ from .dag import schedule_order
 from .fault_set import Fault, build_fault_set
 from .model import Instance, Solution
 from .protection import check_protection_policy
+from .verify_v11 import Rejected
 from .schedule_eval import (
     ScheduleResult,
     check_resource_feasibility,
@@ -296,8 +298,8 @@ def estimate_rmax(instance: Instance, solution: Solution, sched: ScheduleResult,
     return est
 
 
-def _accelerated(instance, solution, factory, cfg, base, ablation, faults):
-    from .verify_v11 import LinkReplay
+def _accelerated(instance, solution, factory, cfg, base, ablation, faults, pool, r_eff):
+    from .verify_v11 import LinkReplay, priority, scenario_key
 
     order = schedule_order(instance.workflow, cfg)
     # A missing task can invoke dynamic rescheduling even on a link fault.
@@ -305,8 +307,10 @@ def _accelerated(instance, solution, factory, cfg, base, ablation, faults):
                    len(set(solution.replicas(i))) == solution.num_replicas(i)
                    for i in order)
     links = None
-    ends = []
-    for fault in faults:
+    ends = [None] * len(faults)
+    indices = range(len(faults)) if pool is None else priority(solution, faults, pool)
+    for pos in indices:
+        fault = faults[pos]
         if fault.kind == "link" and complete:
             if links is None:
                 links = LinkReplay(instance, solution, base, factory, cfg, order)
@@ -314,18 +318,28 @@ def _accelerated(instance, solution, factory, cfg, base, ablation, faults):
         else:
             end = simulate_fault(instance, solution, base, fault, factory, cfg,
                                  ablation=ablation, order=order)
-        ends.append(end)
+        if pool is not None:
+            delay = INF if end == INF else max(0.0, end - base.cmax)
+            if delay > r_eff + 1e-9:
+                key = scenario_key(solution, fault)
+                pool[key] = None
+                pool.move_to_end(key, last=False)
+                return None
+        ends[pos] = end
     return ends
 
 
 def verify(instance: Instance, solution: Solution, factory: LinkFactory,
            cfg: Config, base: ScheduleResult | None = None,
-           ablation: dict | None = None) -> RecoveryResult:
+           ablation: dict | None = None, *, feasibility_only: bool = False,
+           pool: OrderedDict | None = None) -> RecoveryResult | Rejected:
     """Run full recovery verification over the controllable fault set.
 
     ``ablation`` is consulted only for the *Dynamic Resched* switch so the
     quick search evaluation and the final verification agree; all other
-    feasibility logic is identical for every method.
+    feasibility logic is identical for every method. Only an explicit v1.1
+    feasibility request can return Rejected. Success always yields the full
+    result. A caller supplying a pool owns its lifetime for this instance.
     """
     accelerated = cfg.get("verifier_impl", "v1") == "v1.1"
     if accelerated:
@@ -346,7 +360,13 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     r_max = 0.0
     sum_r = 0.0
     if accelerated:
-        ends = _accelerated(instance, solution, factory, cfg, base, ablation, faults)
+        if feasibility_only and pool is None:
+            pool = OrderedDict()
+        ends = _accelerated(instance, solution, factory, cfg, base, ablation, faults,
+                            pool if feasibility_only else None, res.r_eff)
+        if ends is None:
+            return Rejected()
+    # Preserve floating-point addition order even when E1 visited nodes first.
     for pos, fault in enumerate(faults):
         c_omega = ends[pos] if accelerated else simulate_fault(
             instance, solution, base, fault, factory, cfg, ablation=ablation)

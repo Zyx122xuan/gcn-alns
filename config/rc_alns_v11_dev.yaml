@@ -1,6 +1,6 @@
 # Development only. Algorithm parameters follow frozen v1.
 verifier_impl: v1.1
-verifier_e1: false
+verifier_e1: true
 # ---- Standard / base compute reference --------------------------------------
 # f_std: standard node compute capability used to convert Pegasus job runtime
 # into workload p_i = runtime_i * f_std (units: MI when runtime in s, f_std in MI/s).

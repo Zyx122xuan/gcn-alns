@@ -1,0 +1,13 @@
+iid,seq,partial,feasible,misses,pool,equal
+dev100_CyberShake_high_h6_loose_real,0,False,True,1,0,True
+dev100_CyberShake_high_h6_loose_real,5,True,False,2,1,True
+dev100_CyberShake_high_h6_loose_real,6,False,True,1,1,True
+dev100_CyberShake_high_h6_loose_real,11,False,True,1,1,True
+dev100_CyberShake_high_h6_loose_real,12,False,True,1,1,True
+dev100_CyberShake_high_h6_loose_real,14,False,True,1,1,True
+dev100_CyberShake_high_h6_loose_real,18,False,True,1,1,True
+dev100_CyberShake_high_h6_loose_real,19,False,True,1,1,True
+dev100_CyberShake_high_h6_loose_real,22,True,False,2,1,True
+dev100_CyberShake_high_h6_loose_real,32,True,False,2,1,True
+dev100_CyberShake_high_h6_loose_real,40,True,False,2,1,True
+dev100_CyberShake_high_h6_loose_real,41,True,False,2,1,True

@@ -1,0 +1,6 @@
+iid,group,method,offset,records,step,quick,request,improve,round,individual,generation,RA,R1,final,v1,v11,equal
+train_Epigenomics_small_high_r4_loose_draw2_real,small,RA-MOMA-exact,300,4313,0,0,0,0,0,4250,61,0,0,1,04b0eec23ba55e455edde0ca9b0921a4912e43e57ebff149262a7da13652f952,04b0eec23ba55e455edde0ca9b0921a4912e43e57ebff149262a7da13652f952,True
+train_LIGO_small_high_r4_tight_draw2_real,small,RA-MOMA-exact,300,4313,0,0,0,0,0,4250,61,0,0,1,d061a7276b0b5f7e990cbd108b8aea2ed8630a3f8b4fc203af978e970e8ed147,d061a7276b0b5f7e990cbd108b8aea2ed8630a3f8b4fc203af978e970e8ed147,True
+train_SIPHT_small_high_r3_medium_draw2_real,small,RA-MOMA-exact,300,4313,0,0,0,0,0,4250,61,0,0,1,415f549699abc30265feaa3c1fe9b79815a4fe396f350ec131446368b6533d12,415f549699abc30265feaa3c1fe9b79815a4fe396f350ec131446368b6533d12,True
+train_LIGO_small_medium_r4_tight_real,small,RA-MOMA-exact,300,4313,0,0,0,0,0,4250,61,0,0,1,92fe439ad920dc761f85fbf1927e8353c6e658e12868b789cd096f0c553710b4,92fe439ad920dc761f85fbf1927e8353c6e658e12868b789cd096f0c553710b4,True
+train_SIPHT_small_high_r3_tight_draw2_real,small,RA-MOMA-exact,300,4313,0,0,0,0,0,4250,61,0,0,1,16e4bd8d5fc1449277067e0f436fbbf249db03ada91b582aff3394c840ba1467,16e4bd8d5fc1449277067e0f436fbbf249db03ada91b582aff3394c840ba1467,True

@@ -27,6 +27,41 @@ class IndexedWorkflow(Workflow):
         return self.succ.get(tid, []).copy()
 
 
+class Rejected:
+    """Negative certificate only. No fabricated makespan, price or fault map."""
+
+    feasible = False
+    feasibility_only = True
+
+
+def scenario_key(solution, fault):
+    if fault.kind == "node":
+        return ("node", fault.k)
+    a = solution.placement[fault.i].index(fault.k)
+    if fault.kind == "task":
+        return ("task", fault.i, a)
+    b = solution.placement[fault.j].index(fault.l)
+    return ("link", fault.i, fault.j, a, b)
+
+
+def priority(solution, faults, pool):
+    """Yield indices, so repeated edges and the original reduction order survive."""
+    used = set()
+    if pool:
+        positions = {scenario_key(solution, f): i for i, f in enumerate(faults)}
+        for key in pool:
+            if key in positions:
+                i = positions[key]
+                used.add(i)
+                yield i
+                if len(used) == 10:
+                    break
+    for kind in ("node", "task", "link"):
+        for i, f in enumerate(faults):
+            if f.kind == kind and i not in used:
+                yield i
+
+
 def indexed(instance):
     wf = instance.workflow
     view = IndexedWorkflow(wf.name, wf.tasks, wf.edges, wf.data)

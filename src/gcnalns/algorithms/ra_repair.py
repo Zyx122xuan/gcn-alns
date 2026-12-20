@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import time
+from collections import OrderedDict
 from dataclasses import dataclass
 
 from ..config import Config
@@ -37,9 +38,14 @@ class RepairResult:
     changes: list
 
 
-def _evaluate(inst, sol, factory, cfg):
+def _evaluate(inst, sol, factory, cfg, *, trial_pool=None):
     base = compute_schedule(inst, sol, factory, cfg)
-    result = verify(inst, sol, factory, cfg, base)
+    if trial_pool is None:
+        result = verify(inst, sol, factory, cfg, base)
+    else:
+        result = verify(inst, sol, factory, cfg, base, feasibility_only=True, pool=trial_pool)
+        if getattr(result, "feasibility_only", False):
+            return base, result, None
     price = compute_cost(inst, sol, base, factory, cfg, recovery_cost=result.recovery_cost)
     return base, result, price.total
 
@@ -145,10 +151,12 @@ class _ExactTrials:
 
     def __init__(self, cfg):
         self.cfg = cfg
+        early = cfg.get("verifier_impl") == "v1.1" and cfg.get("verifier_e1")
+        self.pool = OrderedDict() if early else None
 
     def _full_eval(self, instance, trial, factory):
         self.verification_misses += 1
-        _, result, cost = _evaluate(instance, trial, factory, self.cfg)
+        _, result, cost = _evaluate(instance, trial, factory, self.cfg, trial_pool=self.pool)
         return result, cost
 
 
