@@ -1,0 +1,97 @@
+{
+  "jobs": 328,
+  "crashes": 0,
+  "failed": 0,
+  "rows": 2244,
+  "cpu": 36132.03125,
+  "process_cpu": 36428.3125,
+  "parent_cpu": 3.890625,
+  "wall": 2748.4986651999643,
+  "workers": 26,
+  "comparison": {
+    "RC-ALNS-B": {
+      "pairs": 0,
+      "deployment": 0,
+      "feasible": 0,
+      "cost_pairs": 0,
+      "cost": 0
+    },
+    "RA-MOMA-exact": {
+      "pairs": 0,
+      "deployment": 0,
+      "feasible": 0,
+      "cost_pairs": 0,
+      "cost": 0
+    },
+    "Reactive-Only+RA": {
+      "pairs": 0,
+      "deployment": 0,
+      "feasible": 0,
+      "cost_pairs": 0,
+      "cost": 0
+    },
+    "deterministic_extra": {
+      "pairs": 135,
+      "deployment": 135,
+      "feasible": 135,
+      "cost_pairs": 135,
+      "cost": 135
+    },
+    "G_offsets": [
+      300,
+      301,
+      302
+    ]
+  },
+  "groups": {
+    "real_medium": {
+      "jobs": 100,
+      "rows": 720,
+      "cpu": 6723.53125,
+      "method_cpu": 6719.453125,
+      "v3": 6872.917283950619,
+      "dev": 6872.917283950619
+    },
+    "small": {
+      "jobs": 100,
+      "rows": 720,
+      "cpu": 1731.328125,
+      "method_cpu": 1727.625,
+      "v3": 3257.13241271918,
+      "dev": 1762.6834233539093
+    },
+    "medium60": {
+      "jobs": 100,
+      "rows": 720,
+      "cpu": 6640.453125,
+      "method_cpu": 6636.4375,
+      "v3": 6885.190031828706,
+      "dev": 6885.190031828706
+    },
+    "real_large": {
+      "jobs": 14,
+      "rows": 42,
+      "cpu": 13204.125,
+      "method_cpu": 13203.265625,
+      "v3": 13383.039448591937,
+      "dev": 13383.039448591937
+    },
+    "synthetic_large": {
+      "jobs": 14,
+      "rows": 42,
+      "cpu": 7832.59375,
+      "method_cpu": 7831.859375,
+      "v3": 6463.937261015517,
+      "dev": 6463.937261015517
+    }
+  },
+  "v3": 36862.216438105956,
+  "dev": 35367.76744874069,
+  "method_cpu": 36118.640625,
+  "verified": 2244,
+  "with_deployment": 2208,
+  "extra_grants": 48,
+  "empty_exact": 0,
+  "rc_full": 21143,
+  "rc_early": 142870
+}
