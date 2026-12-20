@@ -1,0 +1,7 @@
+iid,panel,feasible_methods
+dev100_LIGO_low_h90_medium_real,v2c,RA-MOMA-exact|Reactive-Only+RA
+train_CyberShake_small_high_r5_tight_draw2_real,v2b,PEFT+RA|PEFT+RA+R1|RA-MOMA-exact|Standard-GA|Standard-GA+RA|Standard-GA+RA+R1
+train_Epigenomics_small_high_r4_tight_draw1_real,v2b,RA-MOMA-exact|Standard-GA+RA|Standard-GA+RA+R1
+train_Epigenomics_small_high_r4_tight_draw2_real,v2b,RA-MOMA-exact|Standard-GA|Standard-GA+RA|Standard-GA+RA+R1
+train_Epigenomics_small_medium_r4_medium_draw2_real,v2b,RA-MOMA-exact
+train_LIGO_small_medium_r4_tight_draw1_real,v2b,RA-MOMA-exact|Standard-GA+RA|Standard-GA+RA+R1

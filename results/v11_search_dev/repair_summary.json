@@ -1,0 +1,41 @@
+{
+  "all": {
+    "n": 36,
+    "feasible": 3,
+    "cpu": 1.2421875,
+    "paired": 2,
+    "pct": 0.4985421197774009,
+    "change": -4.9927822389153125
+  },
+  "initial": {
+    "n": 12,
+    "feasible": 3,
+    "cpu": 1.25,
+    "paired": 2,
+    "pct": 0.4985421197774009,
+    "change": -4.9927822389153125
+  },
+  "current": {
+    "n": 12,
+    "feasible": 0,
+    "cpu": 1.390625,
+    "paired": 0,
+    "pct": null,
+    "change": null
+  },
+  "cheapest": {
+    "n": 12,
+    "feasible": 0,
+    "cpu": 0.8125,
+    "paired": 0,
+    "pct": null,
+    "change": null
+  },
+  "early": 30981,
+  "repeated": 30872,
+  "types": {
+    "node": 30949,
+    "task": 32
+  },
+  "median_error": -197.32035441211065
+}

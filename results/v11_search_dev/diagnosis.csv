@@ -1,0 +1,13 @@
+iid,early,node,task,link,keys,repeated,max_key,max_hits,optimistic,estimate_pass,median_error,cheapest_seq
+devlarge_CyberShake_medium_h7_tight_real,125,125,0,0,5,120,node:62,60,125,125,-49.97001938697778,32
+devlarge_LIGO_medium_h33_medium_real,368,368,0,0,11,357,node:13,143,368,368,-448.2571968613705,205
+CyberShake_large_medium_tight_r0,105,105,0,0,7,98,node:346,45,105,105,-6.914899577585587,42
+dev100_Epigenomics_high_h6_tight_real,362,362,0,0,7,355,node:7,126,362,362,-5643.459739738227,242
+dev100_LIGO_medium_h33_tight_real,1653,1653,0,0,5,1648,node:16,1027,1653,1653,-254.25092598187894,464
+dev100_Epigenomics_medium_h72_medium_real,1222,1222,0,0,9,1213,node:82,501,1222,1222,-5416.0527443779765,1109
+dev100_LIGO_low_h90_medium_real,4618,4586,32,0,27,4591,node:90,2231,4618,4618,-255.310853104542,3416
+train_CyberShake_small_high_r5_tight_draw2_real,7140,7140,0,0,2,7138,node:5,5088,7140,7140,-51.90615515159545,1380
+train_LIGO_small_medium_r4_tight_draw1_real,6843,6843,0,0,17,6826,node:7,2052,6843,6843,-119.74952457763209,2109
+train_Epigenomics_small_high_r4_tight_draw1_real,576,576,0,0,8,568,node:0,486,576,576,-684.0985480860854,460
+train_Epigenomics_small_high_r4_tight_draw2_real,795,795,0,0,2,793,node:1,728,795,795,-847.630540435818,36
+train_Epigenomics_small_medium_r4_medium_draw2_real,7174,7174,0,0,9,7165,node:27,4043,7174,7174,-283.17766417616645,6975
