@@ -52,7 +52,7 @@ READER = "src/gcnalns/data/formal_pools.py"
 DEV = Path("results/formal_dry_dev")
 FORMAL = Path("results/formal_panel")
 SEARCH = (vc.RC, vc.EXACT, *ra_repair.EVOLUTIONARY)
-CONSTRUCT = ra_repair.CONSTRUCTIVE
+CONSTRUCT = (*ra_repair.CONSTRUCTIVE, "Full-Proactive")
 OFFSETS = (200, 201, 202)
 GROUPS = ("small", "real_medium", "medium60", "real_large", "synthetic_large")
 FAMILIES = ("Montage", "CyberShake", "Epigenomics", "LIGO", "SIPHT")
@@ -66,7 +66,10 @@ COLUMNS = """method c budget iterations generation initial_evals initial_complet
     primary backup comm reserve recovery final_cpu final_wall search_cpu search_wall
     search_overrun completed shared_from_c ra_limit ra_reason ra_calls ra_accepted ra_cpu
     ra_wall extra_granted extra_ra_cpu extra_ra_wall ra_overrun r1_cpu r1_wall r1_removed
-    r1_calls best_round rounds best_generation""".split()
+    r1_calls best_round rounds best_generation
+    deployment_id deadline r_eff margin worst_kind worst_key scenario_stats active passive replicas
+    full_cpu full_scenarios early_cpu final_verify_cpu final_scenarios
+    first_cpu first_confirmed_cpu improvements event_source""".split()
 
 
 def require(ok, *why):
@@ -201,11 +204,50 @@ def labels(job):
         return [base+"+RA"]
     return [base,base+"+RA",base+"+RA+R1"]
 
+class Calls:
+    """Observe only the verifier boundary. Preserve call order, including overruns."""
+    def __init__(self):
+        self.log = []
+
+    def wrap(self, verify):
+        def measured(*args, **kwargs):
+            start = time.process_time()
+            result = verify(*args, **kwargs)
+            cpu = time.process_time() - start
+            early = bool(getattr(result, "feasibility_only", False))
+            self.log.append((cpu, early, None if early else result.n_faults))
+            return result
+        return measured
+
+    def attach(self, row, start=0):
+        n = row["full_verifications"] + row["early_rejections"]
+        part = self.log[start:start+n]
+        require(len(part)==n and sum(x[1] for x in part)==row["early_rejections"], "verify log")
+        row.update(full_cpu=sum(t for t,e,_ in part if not e),
+                   full_scenarios=sum(k for _,e,k in part if not e),
+                   early_cpu=sum(t for t,e,_ in part if e))
+
+
+def curve(rows, events, source):
+    best = []
+    for e in events:
+        if e.get("feasible", True) and (not best or e["cost"] < best[-1]["cost"]):
+            best.append(e)
+    for row in rows:
+        prefix = [e for e in best if e["cpu"] <= row["budget"]]
+        row.update(improvements=prefix, event_source=source,
+                   first_cpu=prefix[0]["cpu"] if prefix else None,
+                   first_confirmed_cpu=prefix[0].get("confirmed_cpu", prefix[0]["cpu"])
+                   if prefix else None)
+
+
 class Finals:
     """Observe the existing cache-free exact assessment; never rescore a search state."""
     def __init__(self):
         self.deployments = {}
         self.parts = []
+        self.calls = Calls()
+        self.diagnostics = Calls()
 
     def __call__(self, inst, sol, cfg):
         original = bp.compute_cost
@@ -214,7 +256,14 @@ class Finals:
             cost = original(*args, **kwargs)
             seen.append(cost)
             return cost
-        with patch.object(bp, "compute_cost", observe):
+        verified = []
+        timer = Calls()
+        measured = timer.wrap(bp.verify)
+        def capture(*args, **kwargs):
+            result = measured(*args, **kwargs)
+            verified.append(result)
+            return result
+        with patch.object(bp, "compute_cost", observe), patch.object(bp, "verify", capture):
             result = bp.exact(inst,sol,cfg)
         bd, = seen
         primary = backup = 0.
@@ -226,11 +275,25 @@ class Finals:
                 else:
                     primary += value
         key = result["solution"]
-        self.deployments[key] = {k:getattr(sol,k) for k in ("placement","mode","order")}
+        deployment = {k:getattr(sol,k) for k in ("placement","mode","order")}
+        # Keep insertion order even if equal canonical hashes are returned twice.
+        if key in self.deployments and encode(self.deployments[key]) != encode(deployment):
+            key += "-" + sha(encode(deployment))
+        self.deployments[key] = deployment
+        v, = verified
+        worst = min(v.per_fault, key=lambda label: (-v.per_fault[label], label))
+        active = sum(sol.is_active(i) for i in inst.workflow.tasks)
+        stats = {k:dict(count=len(values), maximum=max(values,default=None))
+                 for k,values in v.by_kind.items()}
+        details = dict(deployment_id=key, deadline=inst.deadline, r_eff=v.r_eff, margin=v.margin,
+                       worst_key=worst, worst_kind=worst.split("(")[0], scenario_stats=stats,
+                       active=active, passive=inst.workflow.num_tasks-active,
+                       replicas=sum(map(len, sol.placement.values())),
+                       final_verify_cpu=timer.log[0][0], final_scenarios=v.n_faults)
         # Same hash can have different dictionary iteration order. Attach
         # breakdowns by assessment sequence, not by the canonical hash.
         self.parts.append((result, dict(primary=primary,backup=backup,comm=bd.comm,
-                                               reserve=bd.reserve,recovery=bd.recovery)))
+                                               reserve=bd.reserve,recovery=bd.recovery, **details)))
         return result
 
     def attach(self, batch):
@@ -245,7 +308,7 @@ class Finals:
 
 
 def rc(inst, cfg, offset, finals):
-    original = alns.verify
+    original = finals.calls.wrap(alns.verify)
     flags = []
     def observed(*args, **kwargs):
         result = original(*args, **kwargs)
@@ -275,23 +338,45 @@ def rc(inst, cfg, offset, finals):
         best = next((e for e in reversed(events) if e["cpu"]<=row["budget"]),None)
         require((best["cost"] if best else None)==row["cost"], "RC incumbent")
         row.update(method=vc.RC,early_rejections=early,full_verifications=misses-early)
+        finals.calls.attach(row)
+    curve(rows,events,"verified_incumbent")
     return rows,hist
 
 
 def exact_moma(inst,cfg,offset,finals):
-    picks = []
+    picks, events = [], []
+    # The selector uses cost without recovery. Observe the exact total separately,
+    # including cache hits and evaluated individuals outside a completed generation.
+    verify_deployment = alns.ALNS._verify_deployment
+    last = []
+    def capture(*args, **kwargs):
+        result = verify_deployment(*args, **kwargs)
+        last[:] = [result.recovery_cost]
+        return result
     class Observed(vc.CountedExact):
+        def _eval(self, ind):
+            value = super()._eval(ind)
+            if value[1]:
+                total = value[3] + cfg["cost"]["recovery_cost_weight"] * last[0]
+                if not events or total < events[-1]["cost"]:
+                    events.append(dict(cpu=self.counts[-1][0],evaluation=len(self.counts),cost=total))
+            return value
+
         def _pick_incumbent(self,*args,**kwargs):
             answer = super()._pick_incumbent(*args,**kwargs)
             picks.append((time.process_time()-self.clock.start, len(self.counts),
                           self.initializing,*answer[1:]))
             return answer
-    with patch.object(probe,"CountedExact",Observed), patch.object(probe,"exact",finals):
+    with (patch.object(probe,"CountedExact",Observed), patch.object(probe,"exact",finals),
+          patch.object(alns.ALNS,"_verify_deployment",capture),
+          patch.object(alns,"verify",finals.calls.wrap(alns.verify))):
         rows,hist = probe.moma(inst,cfg,offset)
     finals.attach(rows)
+    curve(rows,events,"verified_individual")
     hist["picks_cpu_eval_initial_objective_feasible_bestgen"] = picks
     for row in rows:
         row.update(method=vc.EXACT,early_rejections=0)
+        finals.calls.attach(row)
         require(0<=row["initial_evals"]<=50 and row["initial_complete"]==(row["generation"]>=0),
                 "population")
         if not row["initial_evals"]:
@@ -304,9 +389,12 @@ def baseline(job,inst,cfg,finals):
     curves,rows = [],[]
     if job["case"]["group"].endswith("_large"):
         label = base+"+RA"
-        solver = get_scheduler(label)(cfg)
+        # Extend the factory allowlist only while constructing this wrapper.
+        with patch.object(ra_repair,"CONSTRUCTIVE",CONSTRUCT):
+            solver = get_scheduler(label)(cfg)
         t,w = time.process_time(),time.perf_counter()
-        sol = solver.schedule(inst)
+        with patch.object(ra_repair,"verify",finals.calls.wrap(ra_repair.verify)):
+            sol = solver.schedule(inst)
         cpu,wall = time.process_time()-t,time.perf_counter()-w
         repair = solver.repair
         post = finals(inst,sol,cfg)
@@ -317,6 +405,7 @@ def baseline(job,inst,cfg,finals):
                    ra_cpu=repair.cpu_seconds,ra_wall=repair.wall_seconds,completed=True,
                    full_verifications=repair.verify_calls,early_rejections=0,**post)
         finals.attach([row])
+        finals.calls.attach(row)
         return [dict(row,c=c,shared_from_c=RATES[0] if c!=RATES[0] else None)
                 for c in RATES], dict(repair=repair.changes)
 
@@ -327,13 +416,31 @@ def baseline(job,inst,cfg,finals):
         pairs = [(sol,dict(c=RATES[0],budget=None,search_cpu=time.process_time()-t,
                            search_wall=time.perf_counter()-w,search_overrun=0.,completed=True))]
     else:
-        pairs = v2.search(inst,get_scheduler(base)(cfg,seed=offset),curves)
+        solver = get_scheduler(base)(cfg,seed=offset)
+        # v2.search already fully verifies changed generation winners after search.
+        # Preserve both their discovery time and actual confirmation time.
+        times = []
+        def diagnostic(*args):
+            with patch.object(bp,"verify",finals.diagnostics.wrap(bp.verify)):
+                result = bp.exact(*args)
+            times.append(time.process_time() - origin[0])
+            return result
+        origin = []
+        def observe_clock(*args):
+            clock = bp.Clock(*args)
+            origin.append(clock.start)
+            return clock
+        def searched():
+            with patch.object(v2,"Clock",observe_clock), patch.object(v2,"exact",diagnostic):
+                yield from v2.search(inst,solver,curves)
+        pairs = searched()
 
     finished = None
     for sol,timing in pairs:
         if finished is None:
             trials = []
-            original = ra_repair.verify
+            start = len(finals.calls.log)
+            original = finals.calls.wrap(ra_repair.verify)
             def measured(*args,**kwargs):
                 result = original(*args,**kwargs)
                 trials.append(bool(getattr(result,"feasibility_only",False)))
@@ -348,6 +455,7 @@ def baseline(job,inst,cfg,finals):
                 r.update(iterations=max(0,r.get("generation",0)),cache_hits=0,
                          full_verifications=r.get("ra_calls",0)+r.get("r1_calls",0)-early,
                          early_rejections=early)
+                finals.calls.attach(r,start)
             if (timing["completed"] and not batch[1]["extra_granted"] and
                     batch[1]["ra_reason"]!="budget" and batch[1]["ra_overrun"]==0):
                 finished = batch
@@ -358,6 +466,10 @@ def baseline(job,inst,cfg,finals):
         rows.extend(batch)
     if offset is None:
         rows = [dict(r,c=c,shared_from_c=RATES[0] if c!=RATES[0] else None) for c in RATES for r in rows]
+    else:
+        for event,t in zip(curves,times,strict=True):
+            event["confirmed_cpu"] = t
+        curve(rows,curves,"generation_winner_verified_after_search")
     return rows, dict(events=curves)
 
 
@@ -413,6 +525,8 @@ def trajectory(job):
         rows,hist = exact_moma(inst,cfg,job["offset"],finals)
     else:
         rows,hist = baseline(job,inst,cfg,finals)
+    hist.update(verify_cpu_early_scenarios=finals.calls.log,
+                diagnostic_cpu_early_scenarios=finals.diagnostics.log)
     return dict(method_cpu=time.process_time()-start,rows=decorate(job,rows),history=hist,
                 deployments=finals.deployments)
 
@@ -503,7 +617,7 @@ def main():
     cases,identity=locked(args.lock)
     jobs=dispatch(cases)
     dev=identity["kind"]=="development"
-    require(len(jobs)==(328 if dev else 5520),"trajectory count")
+    require(len(jobs)==(345 if dev else 5805),"trajectory count")
     execute(jobs,DEV/"run" if dev else Path("results/formal_execution"),identity)
 
 
