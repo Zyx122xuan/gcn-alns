@@ -242,11 +242,17 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
             continue
 
         # choose placement for a removed task
-        cands = [k for k in instance.continuum.nodes
-                 if repairer.feasible_node(i, k, used_cpu, used_mem, where, finish, node_free)]
-        if not cands:
-            cands = [min(node_free, key=lambda k: node_free[k])]
-        scores = score_fn(repairer, i, cands, where, finish, node_free, used_cpu)
+        # Screening and scoring see exactly the same predecessor assignments
+        # and finish times. Release these values before any placement update.
+        repairer.screened_inputs = {}
+        try:
+            cands = [k for k in instance.continuum.nodes
+                     if repairer.feasible_node(i, k, used_cpu, used_mem, where, finish, node_free)]
+            if not cands:
+                cands = [min(node_free, key=lambda k: node_free[k])]
+            scores = score_fn(repairer, i, cands, where, finish, node_free, used_cpu)
+        finally:
+            repairer.screened_inputs = None
         best_k = min(cands, key=lambda k: scores[k])
 
         # mode decision: passive unless estimated recovery risk exceeds budget.

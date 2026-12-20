@@ -46,6 +46,7 @@ class Repairer:
         # counters for pruning ratio
         self.n_eval = 0
         self.n_pruned = 0
+        self.screened_inputs = None
 
     # -- per-candidate quantities -------------------------------------------
     def _comm_in(self, i: int, k: int, where: dict[int, int],
@@ -56,6 +57,10 @@ class Repairer:
         caller only needs ``comm_in`` (e.g. slack-based ``rec_risk``), and
         ``ready`` is returned as 0.0 to avoid a misleading empty-dict argument.
         """
+        if self.screened_inputs is not None and finish is not None:
+            known = self.screened_inputs.get((i, k))
+            if known is not None:
+                return known
         ready = 0.0
         comm = 0.0
         for p in self.pred[i]:
@@ -67,6 +72,8 @@ class Repairer:
             comm += cd
             if finish is not None:
                 ready = max(ready, finish.get(p, 0.0) + cd)
+        if self.screened_inputs is not None and finish is not None:
+            self.screened_inputs[i, k] = ready, comm
         return ready, comm
 
     def _pfail(self, i: int, k: int) -> float:

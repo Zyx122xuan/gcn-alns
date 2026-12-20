@@ -1,0 +1,11 @@
+{
+  "pair_checks": 2340,
+  "archive": 3458,
+  "archive_scenarios": 1023859,
+  "sample": 6400,
+  "sample_scenarios": 907513,
+  "frozen2": 975,
+  "construct": 240,
+  "trajectory": 360,
+  "records": 493984
+}

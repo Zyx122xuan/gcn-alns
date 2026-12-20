@@ -78,6 +78,40 @@ class Link:
     cost_coef: float = 0.0     # rho_kl unit data transfer cost ($/MB)
 
 
+def _edge_change(method):
+    def change(self, *args, **kwargs):
+        self.tables = self.topo = None
+        return method(self, *args, **kwargs)
+    return change
+
+
+class _EdgeList(list):
+    """Ordered pairs with derived data invalidated by list edits."""
+
+    tables = topo = None
+    __setitem__ = _edge_change(list.__setitem__)
+    __delitem__ = _edge_change(list.__delitem__)
+    __iadd__ = _edge_change(list.__iadd__)
+    __imul__ = _edge_change(list.__imul__)
+    append = _edge_change(list.append)
+    extend = _edge_change(list.extend)
+    insert = _edge_change(list.insert)
+    remove = _edge_change(list.remove)
+    pop = _edge_change(list.pop)
+    clear = _edge_change(list.clear)
+    reverse = _edge_change(list.reverse)
+    sort = _edge_change(list.sort)
+
+    def adjacency(self):
+        if self.tables is None:
+            pred, succ = {}, {}
+            for i, j in self:
+                pred.setdefault(j, []).append(i)
+                succ.setdefault(i, []).append(j)
+            self.tables = pred, succ
+        return self.tables
+
+
 @dataclass
 class Workflow:
     """DAG workflow G_A = (T, A)."""
@@ -87,11 +121,17 @@ class Workflow:
     edges: list[tuple[int, int]]                 # (i, j) dependency edges
     data: dict[tuple[int, int], float]           # d_ij communication volume (MB)
 
+    def _indexed_edges(self):
+        # A replacement edge list must not inherit the previous graph's index.
+        if not isinstance(self.edges, _EdgeList):
+            self.edges = _EdgeList(self.edges)
+        return self.edges
+
     def successors(self, tid: int) -> list[int]:
-        return [j for (i, j) in self.edges if i == tid]
+        return list(self._indexed_edges().adjacency()[1].get(tid, ()))
 
     def predecessors(self, tid: int) -> list[int]:
-        return [i for (i, j) in self.edges if j == tid]
+        return list(self._indexed_edges().adjacency()[0].get(tid, ()))
 
     @property
     def num_tasks(self) -> int:

@@ -10,10 +10,19 @@ generated lazily on demand and cached. ``build_links`` returns a
 """
 from __future__ import annotations
 
+from functools import lru_cache
+
 import numpy as np
 
 from ..config import Config
 from ..core.model import Continuum, Link, Node
+
+
+@lru_cache(maxsize=131072)
+def pair_factors(seed, a, b, low, high):
+    """Only the two immutable perturbations are shared across factories."""
+    rng = np.random.default_rng((seed, a, b))
+    return float(rng.uniform(low, high)), float(rng.uniform(low, high))
 
 
 class LinkFactory:
@@ -38,10 +47,7 @@ class LinkFactory:
     def _perturb(self, k: int, l: int) -> tuple[float, float]:
         # Stable per-pair RNG keyed by sorted node ids + global seed.
         a, b = sorted([k, l])
-        rng = np.random.default_rng((self.seed, a, b))
-        eta = float(rng.uniform(self.low, self.high))   # bandwidth factor
-        xi = float(rng.uniform(self.low, self.high))    # latency factor
-        return eta, xi
+        return pair_factors(self.seed, a, b, self.low, self.high)
 
     def get(self, k: int, l: int) -> Link | None:
         if k == l:

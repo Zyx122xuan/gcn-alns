@@ -16,6 +16,10 @@ from .model import Continuum, Workflow
 
 def topological_order(wf: Workflow) -> list[int]:
     """Kahn's algorithm; raises on cycles."""
+    edges = wf._indexed_edges()
+    tasks = tuple(wf.tasks)
+    if edges.topo is not None and edges.topo[0] == tasks:
+        return list(edges.topo[1])
     indeg = {t: 0 for t in wf.tasks}
     for (_, j) in wf.edges:
         indeg[j] += 1
@@ -31,6 +35,8 @@ def topological_order(wf: Workflow) -> list[int]:
                 queue.append(v)
     if len(order) != len(wf.tasks):
         raise ValueError("workflow graph contains a cycle")
+    # schedule_order sorts the returned list in place using current ranks.
+    edges.topo = tasks, tuple(order)
     return order
 
 

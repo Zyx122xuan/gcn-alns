@@ -1,0 +1,1840 @@
+iid,scale,file,line,function,calls,self_s,cum_s
+dev100_SIPHT_medium_h72_medium_real,medium,copyreg.py,98,__newobj__,7,1.09e-05,1.81e-05
+dev100_SIPHT_medium_h72_medium_real,medium,contextlib.py,65,_recreate_cm,9428,0.0010694,0.0010694
+dev100_SIPHT_medium_h72_medium_real,medium,contextlib.py,78,inner,9428,0.0160326,0.13474170000000002
+dev100_SIPHT_medium_h72_medium_real,medium,__init__.py,183,dumps,6,4.3400000000000005e-05,0.00017680000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,encoder.py,183,encode,6,3.09e-05,0.0001237
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,3763,_ureduce,7,3.62e-05,0.0013959
+dev100_SIPHT_medium_h72_medium_real,medium,encoder.py,205,iterencode,6,8.54e-05,8.54e-05
+dev100_SIPHT_medium_h72_medium_real,medium,arraysetops.py,138,unique,7,3.04e-05,0.0002402
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4730,_get_indexes,7,0.000146,0.0003019
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,101,_mean,42,0.0002886,0.0012336
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,484,__new__,27696,0.012821200000000001,0.0216159
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,67,_count_reduce_items,42,0.00019360000000000002,0.0002154
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,118,deepcopy,4970,0.004834300000000001,0.010263600000000001
+dev100_SIPHT_medium_h72_medium_real,medium,pathlib.py,524,__hash__,7,3.1000000000000004e-06,3.1000000000000004e-06
+dev100_SIPHT_medium_h72_medium_real,medium,encoder.py,105,__init__,6,9.7e-06,9.7e-06
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,71,_wrapreduction,4920,0.0156555,0.0498641
+dev100_SIPHT_medium_h72_medium_real,medium,dataclasses.py,1540,replace,1924,0.0190133,0.0283931
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,247,_reconstruct,7,6.900000000000001e-05,0.0100982
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,94,_quick_eval,6945,0.0750572,20.1391926
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,127,_verify_deployment,5326,0.0618753,56.329819500000006
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,60,_average_link,14,0.0063571,0.0815013
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,51,__init__,7,9.800000000000001e-05,0.0011710000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,_ufunc_config.py,33,seterr,18856,0.0209445,0.0468562
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,157,_full_eval,5326,0.039213200000000004,65.44427370000001
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,259,schedule,7,0.0015969,194.58167880000002
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,193,_initial_solution,7,0.0002402,1.7572937000000002
+dev100_SIPHT_medium_h72_medium_real,medium,arraysetops.py,323,_unique1d,7,0.0001253,0.0002021
+dev100_SIPHT_medium_h72_medium_real,medium,schedule_eval.py,46,compute_schedule,12271,4.5454184,21.0445594
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,540,_init,1,3.47e-05,0.0001071
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,307,_get_machar,1,1.08e-05,2.2700000000000003e-05
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,296,_search,7,0.3428156,193.42747340000003
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4765,_quantile,7,0.00028040000000000004,0.0012915000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,301,_accelerated,1924,0.0753543,54.44242070000001
+dev100_SIPHT_medium_h72_medium_real,medium,replicas.py,8,footprint,287,0.013827200000000001,0.013943200000000001
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,52,get,17369532,9.5881723,17.677407600000002
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,106,_choose_recovery_node,42725,8.611947200000001,46.207520300000006
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,28,__init__,6924,0.23250300000000002,1.5045967
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,351,_downgrade_passive,1535,0.0376582,0.061205800000000005
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,88,_rec_cost,6358184,14.1136268,33.8406468
+dev100_SIPHT_medium_h72_medium_real,medium,schedule_eval.py,115,check_resource_feasibility,27,0.0027968000000000003,0.0036935
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,217,_deepcopy_dict,490,0.0016262000000000002,0.009940300000000001
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,231,_keep_alive,728,0.000373,0.000593
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,472,_update_weights,276,0.0010090000000000001,0.0013388
+dev100_SIPHT_medium_h72_medium_real,medium,dataclasses.py,1296,_is_dataclass_instance,1924,0.0022181,0.0033615000000000003
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,191,_deepcopy_list,231,0.00039180000000000004,0.0015115
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,172,_deepcopy_atomic,4242,0.00035630000000000004,0.00035630000000000004
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,467,_roulette,13848,0.1006958,0.8329591000000001
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,34,deployment_key,5326,0.09165190000000001,0.41917150000000003
+dev100_SIPHT_medium_h72_medium_real,medium,copy.py,252,<genexpr>,14,7.6e-06,2.9800000000000003e-05
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,36,<genexpr>,521948,0.2124116,0.283426
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,180,_candidate_inits,7,0.0113542,1.7057614
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,287,_postprocess,6,9.530000000000001e-05,1.1440963000000002
+dev100_SIPHT_medium_h72_medium_real,medium,budget_panel.py,95,read,17591,0.0467293,0.0868241
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,249,_destroy,6924,0.013907200000000002,0.5730731
+dev100_SIPHT_medium_h72_medium_real,medium,numerictypes.py,357,issubdtype,13869,0.030126100000000003,0.072151
+dev100_SIPHT_medium_h72_medium_real,medium,numeric.py,274,full,4899,0.0204574,0.024281200000000003
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,269,<genexpr>,1365,0.0005534,0.0007509000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,numerictypes.py,229,obj2sctype,1,3.1000000000000004e-06,5e-06
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,118,_search_objective,20772,0.0037844000000000003,0.0039062000000000003
+dev100_SIPHT_medium_h72_medium_real,medium,_ufunc_config.py,132,geterr,18856,0.0140891,0.0163048
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,176,_suppress_gcn,6924,0.0016682,0.0016682
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,42,__init__,7,3.96e-05,3.96e-05
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,288,<genexpr>,536,0.00011140000000000001,0.0001575
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,50,<lambda>,3423324,0.4146958,0.4146958
+dev100_SIPHT_medium_h72_medium_real,medium,multiarray.py,153,concatenate,18842,0.0025487,0.0025487
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,2322,any,7,1.1700000000000001e-05,6.64e-05
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,2421,all,14,3.5900000000000005e-05,0.000273
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,55,_any,28,1.1900000000000001e-05,6.82e-05
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,2979,prod,4899,0.0092493,0.0588216
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,61,_all,14,1.1400000000000001e-05,0.0001155
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,173,_gcn_mode_hook,7,8.000000000000001e-07,8.000000000000001e-07
+dev100_SIPHT_medium_h72_medium_real,medium,solver.py,170,_gcn_hook,7,1.3e-06,1.3e-06
+dev100_SIPHT_medium_h72_medium_real,medium,multiarray.py,1080,copyto,4899,0.0008524,0.0008524
+dev100_SIPHT_medium_h72_medium_real,medium,_ufunc_config.py,430,__enter__,9428,0.009104300000000001,0.0338706
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,111,_float_to_str,1,1.3500000000000001e-05,1.65e-05
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,62,smallest_subnormal,2,4.800000000000001e-06,1.9900000000000003e-05
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,3385,mean,42,0.00021960000000000003,0.0014532000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,39,_amax,42,1.46e-05,9.94e-05
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,43,_amin,42,1.84e-05,0.00014470000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,_methods.py,47,_sum,13848,0.0092741,0.1034404
+dev100_SIPHT_medium_h72_medium_real,medium,numerictypes.py,283,issubclass_,27738,0.023792900000000002,0.040130900000000004
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,86,_str_smallest_subnormal,1,1.9e-06,2.3100000000000002e-05
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,91,_float_to_float,2,3.5000000000000004e-06,1.5100000000000001e-05
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,2317,_any_dispatcher,7,1.7e-06,1.7e-06
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,2416,_all_dispatcher,14,3.3e-06,3.3e-06
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,2974,_prod_dispatcher,4899,0.0008985000000000001,0.0008985000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,fromnumeric.py,3380,_mean_dispatcher,42,1e-05,1e-05
+dev100_SIPHT_medium_h72_medium_real,medium,_ufunc_config.py,435,__exit__,9428,0.006569500000000001,0.0286594
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4619,_get_gamma,7,3.6e-05,4.2300000000000005e-05
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4641,_lerp,7,0.0001461,0.0001487
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4697,_quantile_ureduce_func,7,3.24e-05,0.0013548000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,24,_fr1,2,4.6e-06,8.200000000000001e-06
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,16,_fr0,1,1.3e-06,2.4000000000000003e-06
+dev100_SIPHT_medium_h72_medium_real,medium,getlimits.py,101,_float_conv,2,1.3e-06,3.4e-06
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4292,quantile,7,5.61e-05,0.0020287
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4565,_quantile_is_valid,7,0.0002634,0.0005397
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,110,<lambda>,7,3.6400000000000004e-05,3.6400000000000004e-05
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,111,<lambda>,7,1.6000000000000001e-06,1.6000000000000001e-06
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4287,_quantile_dispatcher,7,1.7e-06,1.7e-06
+dev100_SIPHT_medium_h72_medium_real,medium,function_base.py,4547,_quantile_unchecked,7,2.78e-05,0.0014237000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,arraysetops.py,125,_unpack_tuple,7,4.6e-06,6.300000000000001e-06
+dev100_SIPHT_medium_h72_medium_real,medium,arraysetops.py,133,_unique_dispatcher,7,2.0000000000000003e-06,2.0000000000000003e-06
+dev100_SIPHT_medium_h72_medium_real,medium,config.py,44,get,44237,0.0751769,0.113405
+dev100_SIPHT_medium_h72_medium_real,medium,cost.py,36,total,13924,0.006138500000000001,0.006138500000000001
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,149,enqueue,3569,0.0017206,0.0028443
+dev100_SIPHT_medium_h72_medium_real,medium,provenance.py,14,json_safe,30,4.3400000000000005e-05,7.000000000000001e-05
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,43,_search,7,5.94e-05,193.43497200000002
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,209,clone,7300,0.3951018,0.40468760000000004
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,114,end,8004,0.0629069,0.16474380000000002
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,37,scenario_key,418613,0.2197619,0.2903549
+dev100_SIPHT_medium_h72_medium_real,medium,fault_set.py,28,label,13962,0.007342400000000001,0.007342400000000001
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,140,propagate,2696,0.0180686,0.1927202
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,187,_apply_place,671628,1.8605748000000002,5.5490931
+dev100_SIPHT_medium_h72_medium_real,medium,pruning.py,21,prune_replicas,4,0.0001672,1.1334233
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,117,insert_scores,19161,5.4123739,39.2355478
+dev100_SIPHT_medium_h72_medium_real,medium,baselines.py,116,schedule,7,0.0005472000000000001,1.0106891
+dev100_SIPHT_medium_h72_medium_real,medium,schedule_eval.py,88,_compute_sched_slack,12271,4.011254500000001,9.5596172
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,68,_fault_time,6480,0.037642800000000004,0.0415738
+dev100_SIPHT_medium_h72_medium_real,medium,cost.py,54,compute_cost,6979,1.3989348000000001,2.8408938000000004
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,263,estimate_rmax,6945,1.9905926,5.2214003
+dev100_SIPHT_medium_h72_medium_real,medium,replicas.py,18,add_active_replicas,287,0.0540189,0.12109320000000001
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,151,_choose_active_replicas,2431,0.1646033,2.0076303
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,78,__init__,27,0.0069960000000000005,0.030494700000000003
+dev100_SIPHT_medium_h72_medium_real,medium,budget_rc.py,19,_full_eval,5327,0.0756174,65.5825784
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,52,_comm_in,10358895,13.364793500000001,31.2179907
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,331,_enhance_active,471,0.4343502,0.7631497
+dev100_SIPHT_medium_h72_medium_real,medium,fault_set.py,38,build_fault_set,1924,0.5082591000000001,1.1902432
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,17,topological_order,35306,0.0996588,0.12101440000000001
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,160,feasible_node,5962825,14.0045529,47.7216095
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,31,_full_eval,5327,0.0248044,65.61258740000001
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,47,priority,9203,0.15714450000000002,0.4473075
+dev100_SIPHT_medium_h72_medium_real,medium,heft.py,129,schedule,7,0.00019930000000000002,0.6836698
+dev100_SIPHT_medium_h72_medium_real,medium,heft.py,55,_greedy_eft_place,14,0.35019120000000004,1.553053
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,83,compute_structural,14,0.0069251,0.10302520000000001
+dev100_SIPHT_medium_h72_medium_real,medium,protection.py,21,check_protection_policy,5968,0.0049994,0.0065452
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,332,verify,1924,0.05835510000000001,55.825532200000005
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,195,_repair_core,6924,3.6222696,102.425048
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns.py,11,__init__,7,0.0002617,0.0117249
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,79,congested_tasks,619,0.027748000000000002,0.0605983
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,136,simulate_fault,6480,2.3482191,53.0890009
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,94,insert_cost_components,2610846,9.2008524,24.605877000000003
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,84,schedule,1,0.0026265000000000004,194.5970292
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,21,pair_factors,9407,0.010418100000000001,0.314468
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,141,_norm,42,0.00029850000000000005,0.0006186000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,301,_score_cost,10423,0.36090550000000005,0.5797141
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,39,random_removal,2099,0.029440900000000002,0.21737640000000003
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,43,_key,193089,0.08006300000000001,0.1299139
+dev100_SIPHT_medium_h72_medium_real,medium,<string>,2,__init__,7314,0.0052675000000000005,0.0052675000000000005
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,84,rec_risk,3723376,2.8273048000000003,4.402877500000001
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,172,input_ready,673557,0.9237061000000001,2.7327727000000004
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,27,_q,6924,0.0254121,0.1217932
+dev100_SIPHT_medium_h72_medium_real,medium,config.py,41,__getitem__,9003355,1.23437,1.23437
+dev100_SIPHT_medium_h72_medium_real,medium,config.py,53,data,28,1e-05,1e-05
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,111,<lambda>,8004,0.0025791,0.0025791
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,203,num_replicas,186628,0.07707810000000001,0.12042610000000001
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,206,is_active,2658849,0.9071302000000001,1.3006769
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,82,get_factory,25,4.85e-05,0.0001392
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,133,<genexpr>,2842,0.0006361,0.0019370000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,105,adjacency,3729941,0.5532355,0.5532355
+dev100_SIPHT_medium_h72_medium_real,medium,base.py,30,topo_node_order,7235,0.43877380000000005,1.1357835
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,109,over_backup_removal,3336,0.0653174,0.1669478
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,59,res_cpu,12628634,1.6842441000000001,1.6842441000000001
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,64,res_mem,12617059,1.637826,1.637826
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,114,<genexpr>,2842,0.0006209000000000001,0.0019626
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,200,replicas,5756681,1.5848369,2.4254208
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,123,<genexpr>,1862,0.0005125,0.0017611
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,288,<genexpr>,8376,0.00237,0.00237
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,136,nz,15665076,2.4986775000000003,2.4986775000000003
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,31,__init__,25,7.97e-05,9.070000000000001e-05
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,65,indexed,1924,0.0501433,0.10378820000000001
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,60,risk,40255,0.026228300000000003,0.0392071
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,217,<lambda>,590498,0.0788095,0.0788095
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,94,avg_comm,4578,0.0021273,0.0038912
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,23,predecessors,7034360,3.3424322,5.4446452
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,26,successors,2619,0.0018434,0.003076
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,110,winner,7970,0.0042021,0.011366600000000001
+dev100_SIPHT_medium_h72_medium_real,medium,replicas.py,49,<lambda>,89413,0.0168178,0.0168178
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,72,congested_node_removal,619,0.0022352,0.0792925
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,68,at,7,1.23e-05,2.1400000000000002e-05
+dev100_SIPHT_medium_h72_medium_real,medium,schedule_eval.py,77,<lambda>,1193798,0.24978460000000002,0.24978460000000002
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,136,num_tasks,6925,0.0030740000000000003,0.0046854
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,107,<lambda>,2619,0.0002631,0.0002631
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,68,<genexpr>,211640,0.024455800000000003,0.024455800000000003
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,166,<genexpr>,8047,0.0011272,0.0011272
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,133,<genexpr>,15780042,1.6913088,1.6913088
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,134,<genexpr>,15780042,1.6619076000000002,1.6619076000000002
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,289,_score_insert,19161,0.1884993,39.4240471
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,307,repair_insert,1478,0.010811300000000001,30.1147266
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,311,repair_min_recdelay,1478,0.0096834,14.6089169
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,315,repair_min_cost,1962,0.013309000000000001,17.206035800000002
+dev100_SIPHT_medium_h72_medium_real,medium,budget_rc.py,10,_search,7,0.007418500000000001,193.43489190000003
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,73,comm_delay,18629132,7.787977400000001,25.449413500000002
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,124,_indexed_edges,3765247,0.8690213000000001,1.2263534
+dev100_SIPHT_medium_h72_medium_real,medium,schedule_eval.py,42,exec_time,27853090,5.9963002,5.9963002
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,33,_strip,6924,0.0185325,0.0331974
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,187,<lambda>,200290,0.0734755,0.1006494
+dev100_SIPHT_medium_h72_medium_real,medium,budget_panel.py,105,finish,1,4.800000000000001e-06,8.3e-06
+dev100_SIPHT_medium_h72_medium_real,medium,links.py,47,_perturb,193089,0.1401167,0.5014434
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,130,successors,1191645,1.067781,1.8055754000000002
+dev100_SIPHT_medium_h72_medium_real,medium,model.py,133,predecessors,2538296,2.1451994,3.7874133000000003
+dev100_SIPHT_medium_h72_medium_real,medium,protection.py,12,forced_protection_mode,15165,0.0036387000000000004,0.0036387000000000004
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,293,_score_recdelay,7818,0.5435181,2.1963141
+dev100_SIPHT_medium_h72_medium_real,medium,budget_rc.py,14,_destroy,6924,0.020707200000000002,0.6194419
+dev100_SIPHT_medium_h72_medium_real,medium,pruning.py,27,<genexpr>,14,0.00014360000000000002,0.00014560000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,48,criticality_removal,455,0.0019375000000000002,0.0318374
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,57,high_risk_removal,415,0.0017318000000000001,0.0637118
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,74,<genexpr>,8,1.13e-05,3.27e-05
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,14,round_seed,6,3.83e-05,0.0005223000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,43,schedule_order,35292,0.08240990000000001,1.3941774
+dev100_SIPHT_medium_h72_medium_real,medium,dag.py,56,_average_compute,14,0.000248,0.0010397000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,306,<genexpr>,188552,0.20524450000000002,0.4913133
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,11,adjacency,1,7.38e-05,0.00013780000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,provenance.py,27,content_hash,6,7.900000000000001e-05,0.00048400000000000006
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,104,<genexpr>,5790067,2.2867461000000002,3.6721595000000002
+dev100_SIPHT_medium_h72_medium_real,medium,budget_panel.py,89,__init__,1,8.5e-06,1.9e-05
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,79,_pfail,2610846,1.5554226,2.5928791
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,23,_destroy,6924,0.028951300000000003,0.659985
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,69,<genexpr>,7,5.1e-06,5.1e-06
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,72,best_at,1,4.000000000000001e-06,5.13e-05
+dev100_SIPHT_medium_h72_medium_real,medium,insertion.py,201,<lambda>,673807,0.0871972,0.0871972
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,85,<lambda>,92850,0.0073118,0.0073118
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,256,<lambda>,4955823,0.3962647,0.3962647
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,252,<lambda>,136800,0.010996200000000001,0.010996200000000001
+dev100_SIPHT_medium_h72_medium_real,medium,recovery.py,258,effective_budget,15793,0.0086919,0.014382800000000001
+dev100_SIPHT_medium_h72_medium_real,medium,verify_v11.py,165,<genexpr>,2696,0.0007125,0.0007125
+dev100_SIPHT_medium_h72_medium_real,medium,base.py,17,__init__,21,2.9900000000000002e-05,2.9900000000000002e-05
+dev100_SIPHT_medium_h72_medium_real,medium,baselines.py,38,<lambda>,679,9.16e-05,9.16e-05
+dev100_SIPHT_medium_h72_medium_real,medium,baselines.py,36,_ranku_order,7,1e-05,0.0002741
+dev100_SIPHT_medium_h72_medium_real,medium,heft.py,134,<lambda>,679,9.750000000000001e-05,9.750000000000001e-05
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,51,<lambda>,44135,0.007229800000000001,0.007229800000000001
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,112,<lambda>,2,2.2e-06,2.2e-06
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,319,repair_active_enhance,471,0.0048258,12.0618659
+dev100_SIPHT_medium_h72_medium_real,medium,operators.py,325,repair_passive_downgrade,1535,0.013257000000000001,29.3097448
+dev100_SIPHT_medium_h72_medium_real,medium,rc_alns_b.py,75,<lambda>,7,1.6000000000000001e-06,1.6000000000000001e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method _abc._abc_instancecheck>,9428,0.0029987,0.0029987
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method _heapq.heappush>,2655,0.0005,0.0005
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method _heapq.heappop>,5351,0.0012503,0.0012503
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,5.8700000000000004e-05,5.8700000000000004e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method math.ceil>,6924,0.0039855,0.0039855
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method math.exp>,9015811,1.5571533000000002,1.5571533000000002
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method time.process_time>,29841,0.032672400000000004,0.032672400000000004
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method time.perf_counter>,17653,0.005143,0.005143
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'get' of 'dict' objects>,128359767,21.442693700000003,21.442693700000003
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'setdefault' of 'dict' objects>,30330,0.0141659,0.0141659
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'pop' of 'dict' objects>,74818,0.0146715,0.0146715
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'keys' of 'dict' objects>,4989,0.0019648,0.0019648
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'items' of 'dict' objects>,691744,0.156086,0.156086
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'values' of 'dict' objects>,25343,0.008587800000000001,0.008587800000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'update' of 'dict' objects>,14,1.67e-05,1.67e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'is_integer' of 'float' objects>,1358,0.0001975,0.0001975
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'copy' of 'list' objects>,7036979,1.0300165000000001,1.0300165000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'append' of 'list' objects>,2494826,0.4671328,0.4671328
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'extend' of 'list' objects>,21,0.0002023,0.0002023
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'pop' of 'list' objects>,8,4.000000000000001e-06,4.000000000000001e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'index' of 'list' objects>,515481,0.0705987,0.0705987
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'sort' of 'list' objects>,38628,0.6858580000000001,1.100556
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'move_to_end' of 'collections.OrderedDict' objects>,1897,0.0024857,0.0024857
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'add' of 'set' objects>,8015,0.0026736000000000004,0.0026736000000000004
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'update' of 'set' objects>,186628,0.039623900000000004,0.039623900000000004
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method '__reduce_ex__' of 'object' objects>,7,4.94e-05,4.94e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'encode' of 'str' objects>,6,2.04e-05,2.04e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'split' of 'str' objects>,44237,0.027860700000000002,0.027860700000000002
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'join' of 'str' objects>,6,5e-06,5e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'rpartition' of 'str' objects>,20491,0.012028500000000001,0.012028500000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'strip' of 'str' objects>,7,2.7e-06,2.7e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.all>,1924,0.0279094,0.5192227
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.any>,13,0.00023850000000000002,0.0011469000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.getattr>,28068,0.0223934,0.0224086
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.hasattr>,1973,0.0011752000000000002,0.0011752000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.id>,6433,0.0007019000000000001,0.0007019000000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.isinstance>,3851961,0.3677917,0.3677917
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.issubclass>,41700,0.0182625,0.0182625
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.len>,462820,0.051741,0.051741
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.max>,46768022,12.088990500000001,13.872632300000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.min>,22504245,8.4103943,10.9293057
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.next>,2703,0.0010282000000000002,0.0017458
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.round>,3,5.3e-06,5.3e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.setattr>,9,3.3e-06,3.3e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.sorted>,397756,0.19491640000000002,0.2516329
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method builtins.sum>,2610846,1.5338964000000002,5.2060559
+dev100_SIPHT_medium_h72_medium_real,medium,<frozen importlib._bootstrap>,645,parent,20491,0.0164539,0.0284824
+dev100_SIPHT_medium_h72_medium_real,medium,<frozen abc>,117,__instancecheck__,9428,0.004358900000000001,0.007357600000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method __new__ of type object at 0x00007FF9C9A17A20>,8,8.5e-06,8.5e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'tobytes' of 'numpy.generic' objects>,1,2.4000000000000003e-06,2.4000000000000003e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'all' of 'numpy.generic' objects>,14,5.53e-05,0.0001708
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'any' of 'numpy.generic' objects>,28,6.92e-05,0.0001374
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'newbyteorder' of 'numpy.generic' objects>,1,7.3e-06,7.3e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'astype' of 'numpy.ndarray' objects>,14,2.58e-05,2.58e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'copy' of 'numpy.ndarray' objects>,3,4.7e-06,4.7e-06
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'flatten' of 'numpy.ndarray' objects>,14,3.71e-05,3.71e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'max' of 'numpy.ndarray' objects>,42,3.16e-05,0.000131
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'min' of 'numpy.ndarray' objects>,42,4.44e-05,0.00018910000000000002
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'partition' of 'numpy.ndarray' objects>,7,4.94e-05,4.94e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'ravel' of 'numpy.ndarray' objects>,14,1.01e-05,1.01e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'reshape' of 'numpy.ndarray' objects>,7,1.55e-05,1.55e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'sort' of 'numpy.ndarray' objects>,7,6.0100000000000004e-05,6.0100000000000004e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'sum' of 'numpy.ndarray' objects>,13848,0.0188633,0.1223037
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method numpy.array>,13900,0.0517917,0.0517917
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method numpy.asanyarray>,126,0.0003995,0.0003995
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method numpy.empty>,4906,0.0029811,0.0029811
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,42,2.18e-05,2.18e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method numpy.seterrobj>,18856,0.0065639,0.0065639
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method numpy.geterrobj>,37712,0.005258700000000001,0.005258700000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'reduce' of 'numpy.ufunc' objects>,18915,0.11607440000000001,0.11607440000000001
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<numpy.random._generator.default_rng>,9428,0.120771,0.26541780000000004
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'random' of 'numpy.random._generator.Generator' objects>,6526,0.038899800000000005,0.038899800000000005
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'integers' of 'numpy.random._generator.Generator' objects>,6924,0.0673929,0.0673929
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'choice' of 'numpy.random._generator.Generator' objects>,18747,0.5633427000000001,0.7410048
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,18814,0.0408021,0.0408021
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<function SeedSequence.generate_state at 0x000001F46A226F20>,9428,0.055109700000000005,0.055109700000000005
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<method 'hexdigest' of '_hashlib.HASH' objects>,6,3.49e-05,3.49e-05
+dev100_SIPHT_medium_h72_medium_real,medium,~,0,<built-in method _hashlib.openssl_sha256>,6,0.00010290000000000001,0.00010290000000000001
+dev100_Montage_low_h90_tight_real,medium,copyreg.py,98,__newobj__,6,1.2400000000000002e-05,1.98e-05
+dev100_Montage_low_h90_tight_real,medium,contextlib.py,65,_recreate_cm,7167,0.0008436,0.0008436
+dev100_Montage_low_h90_tight_real,medium,contextlib.py,78,inner,7167,0.0118125,0.1004527
+dev100_Montage_low_h90_tight_real,medium,__init__.py,183,dumps,5,3.86e-05,0.000151
+dev100_Montage_low_h90_tight_real,medium,encoder.py,183,encode,5,2.71e-05,0.00010300000000000001
+dev100_Montage_low_h90_tight_real,medium,solver.py,259,schedule,6,0.0001243,200.45122800000001
+dev100_Montage_low_h90_tight_real,medium,arraysetops.py,138,unique,6,3.15e-05,0.0002336
+dev100_Montage_low_h90_tight_real,medium,dag.py,60,_average_link,12,0.0054513,0.07035720000000001
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4730,_get_indexes,6,0.0001306,0.000253
+dev100_Montage_low_h90_tight_real,medium,solver.py,296,_search,6,0.2735808,200.4449667
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,71,_wrapreduction,3178,0.0081372,0.025757000000000002
+dev100_Montage_low_h90_tight_real,medium,encoder.py,205,iterencode,5,6.93e-05,6.93e-05
+dev100_Montage_low_h90_tight_real,medium,solver.py,51,__init__,6,8.89e-05,0.0009897
+dev100_Montage_low_h90_tight_real,medium,pathlib.py,524,__hash__,6,1.9e-06,1.9e-06
+dev100_Montage_low_h90_tight_real,medium,encoder.py,105,__init__,5,9.4e-06,9.4e-06
+dev100_Montage_low_h90_tight_real,medium,dataclasses.py,1540,replace,772,0.0081616,0.012310300000000001
+dev100_Montage_low_h90_tight_real,medium,copy.py,247,_reconstruct,6,5.83e-05,0.0087046
+dev100_Montage_low_h90_tight_real,medium,copy.py,118,deepcopy,4260,0.0041267000000000005,0.008846300000000001
+dev100_Montage_low_h90_tight_real,medium,solver.py,94,_quick_eval,5184,0.0608922,23.2900847
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,307,_get_machar,1,1.15e-05,2.4200000000000002e-05
+dev100_Montage_low_h90_tight_real,medium,_methods.py,101,_mean,36,0.00025990000000000003,0.001083
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,484,__new__,20636,0.0093599,0.016518
+dev100_Montage_low_h90_tight_real,medium,solver.py,157,_full_eval,2974,0.0255433,42.492435900000004
+dev100_Montage_low_h90_tight_real,medium,_ufunc_config.py,33,seterr,14334,0.0158117,0.0350786
+dev100_Montage_low_h90_tight_real,medium,_methods.py,67,_count_reduce_items,36,0.0001788,0.0001986
+dev100_Montage_low_h90_tight_real,medium,solver.py,193,_initial_solution,6,0.0002795,2.0403019000000002
+dev100_Montage_low_h90_tight_real,medium,solver.py,217,_restart_solution,7,0.00046060000000000003,1.6077396000000002
+dev100_Montage_low_h90_tight_real,medium,solver.py,127,_verify_deployment,2974,0.0351155,34.4409009
+dev100_Montage_low_h90_tight_real,medium,operators.py,151,_choose_active_replicas,2901,0.191371,7.0479308000000005
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,78,__init__,29,0.008131000000000001,0.044799500000000006
+dev100_Montage_low_h90_tight_real,medium,replicas.py,18,add_active_replicas,388,0.3117585,0.6466574
+dev100_Montage_low_h90_tight_real,medium,function_base.py,3763,_ureduce,6,3.2800000000000004e-05,0.0012503
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,540,_init,1,3.4200000000000005e-05,0.0001099
+dev100_Montage_low_h90_tight_real,medium,dag.py,17,topological_order,24853,0.07309510000000001,0.0883434
+dev100_Montage_low_h90_tight_real,medium,insertion.py,160,feasible_node,4709645,11.2371519,70.6873688
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,31,_full_eval,2974,0.014483000000000001,42.5896361
+dev100_Montage_low_h90_tight_real,medium,protection.py,21,check_protection_policy,3872,0.0032674,0.0042658
+dev100_Montage_low_h90_tight_real,medium,operators.py,195,_repair_core,5166,2.8195593000000003,127.5288127
+dev100_Montage_low_h90_tight_real,medium,recovery.py,301,_accelerated,764,0.0624615,33.187296700000005
+dev100_Montage_low_h90_tight_real,medium,arraysetops.py,323,_unique1d,6,0.00012350000000000002,0.0001941
+dev100_Montage_low_h90_tight_real,medium,replicas.py,8,footprint,388,0.0192158,0.019370400000000003
+dev100_Montage_low_h90_tight_real,medium,recovery.py,106,_choose_recovery_node,14170,3.0129743,23.0386527
+dev100_Montage_low_h90_tight_real,medium,links.py,52,get,28528806,14.7842084,27.232212800000003
+dev100_Montage_low_h90_tight_real,medium,insertion.py,28,__init__,5166,0.1768848,1.1345284
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4765,_quantile,6,0.000265,0.0011591000000000001
+dev100_Montage_low_h90_tight_real,medium,copy.py,217,_deepcopy_dict,420,0.0014232000000000001,0.0085637
+dev100_Montage_low_h90_tight_real,medium,copy.py,231,_keep_alive,624,0.00031800000000000003,0.0005074000000000001
+dev100_Montage_low_h90_tight_real,medium,solver.py,472,_update_weights,206,0.0008474000000000001,0.0010766
+dev100_Montage_low_h90_tight_real,medium,dataclasses.py,1296,_is_dataclass_instance,772,0.001007,0.0015094000000000002
+dev100_Montage_low_h90_tight_real,medium,copy.py,191,_deepcopy_list,198,0.00033640000000000005,0.0013075
+dev100_Montage_low_h90_tight_real,medium,copy.py,172,_deepcopy_atomic,3636,0.00031590000000000003,0.00031590000000000003
+dev100_Montage_low_h90_tight_real,medium,solver.py,467,_roulette,10318,0.0789784,0.6469856
+dev100_Montage_low_h90_tight_real,medium,solver.py,34,deployment_key,2974,0.0518701,0.2400953
+dev100_Montage_low_h90_tight_real,medium,copy.py,252,<genexpr>,12,6.5000000000000004e-06,2.6900000000000003e-05
+dev100_Montage_low_h90_tight_real,medium,solver.py,36,<genexpr>,300374,0.12215020000000001,0.1626005
+dev100_Montage_low_h90_tight_real,medium,solver.py,180,_candidate_inits,6,0.009280700000000001,1.9654141
+dev100_Montage_low_h90_tight_real,medium,solver.py,287,_postprocess,5,2.46e-05,0.0002566
+dev100_Montage_low_h90_tight_real,medium,budget_panel.py,95,read,11119,0.0306936,0.0564708
+dev100_Montage_low_h90_tight_real,medium,solver.py,249,_destroy,5159,0.0114932,0.46255090000000004
+dev100_Montage_low_h90_tight_real,medium,numerictypes.py,357,issubdtype,10336,0.0234374,0.055848300000000003
+dev100_Montage_low_h90_tight_real,medium,numeric.py,274,full,3160,0.010182700000000001,0.012251600000000001
+dev100_Montage_low_h90_tight_real,medium,solver.py,269,<genexpr>,1206,0.00048800000000000004,0.0006626000000000001
+dev100_Montage_low_h90_tight_real,medium,numerictypes.py,229,obj2sctype,1,3.1000000000000004e-06,4.5e-06
+dev100_Montage_low_h90_tight_real,medium,solver.py,118,_search_objective,15477,0.0026363000000000003,0.0026363000000000003
+dev100_Montage_low_h90_tight_real,medium,_ufunc_config.py,132,geterr,14334,0.010387200000000001,0.012068800000000001
+dev100_Montage_low_h90_tight_real,medium,solver.py,176,_suppress_gcn,5166,0.0011787,0.0011787
+dev100_Montage_low_h90_tight_real,medium,solver.py,42,__init__,6,2.57e-05,2.57e-05
+dev100_Montage_low_h90_tight_real,medium,solver.py,288,<genexpr>,505,0.00010690000000000001,0.00014910000000000002
+dev100_Montage_low_h90_tight_real,medium,dag.py,50,<lambda>,2484100,0.310164,0.310164
+dev100_Montage_low_h90_tight_real,medium,multiarray.py,153,concatenate,14322,0.0020454,0.0020454
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,2322,any,6,9.600000000000001e-06,5.4900000000000006e-05
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,2421,all,12,3.09e-05,0.0002748
+dev100_Montage_low_h90_tight_real,medium,_methods.py,55,_any,24,1.13e-05,5.75e-05
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,2979,prod,3160,0.004889,0.030356800000000003
+dev100_Montage_low_h90_tight_real,medium,_methods.py,61,_all,12,1.0500000000000001e-05,0.0001315
+dev100_Montage_low_h90_tight_real,medium,solver.py,173,_gcn_mode_hook,6,7.000000000000001e-07,7.000000000000001e-07
+dev100_Montage_low_h90_tight_real,medium,solver.py,170,_gcn_hook,6,8.000000000000001e-07,8.000000000000001e-07
+dev100_Montage_low_h90_tight_real,medium,multiarray.py,1080,copyto,3160,0.0004981,0.0004981
+dev100_Montage_low_h90_tight_real,medium,_ufunc_config.py,430,__enter__,7167,0.006699,0.0252325
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,111,_float_to_str,1,1.3500000000000001e-05,1.66e-05
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,62,smallest_subnormal,2,4.800000000000001e-06,2.11e-05
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,3385,mean,36,0.00019590000000000002,0.0012789000000000001
+dev100_Montage_low_h90_tight_real,medium,_methods.py,39,_amax,36,1.39e-05,8.82e-05
+dev100_Montage_low_h90_tight_real,medium,_methods.py,43,_amin,36,1.5700000000000002e-05,0.0001397
+dev100_Montage_low_h90_tight_real,medium,_methods.py,47,_sum,10318,0.0070775000000000005,0.08134870000000001
+dev100_Montage_low_h90_tight_real,medium,numerictypes.py,283,issubclass_,20672,0.018297900000000002,0.0309565
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,86,_str_smallest_subnormal,1,2.4000000000000003e-06,2.3800000000000003e-05
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,91,_float_to_float,2,3.2000000000000003e-06,1.63e-05
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,2317,_any_dispatcher,6,1.4000000000000001e-06,1.4000000000000001e-06
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,2416,_all_dispatcher,12,3e-06,3e-06
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,2974,_prod_dispatcher,3160,0.0005781,0.0005781
+dev100_Montage_low_h90_tight_real,medium,fromnumeric.py,3380,_mean_dispatcher,36,8.000000000000001e-06,8.000000000000001e-06
+dev100_Montage_low_h90_tight_real,medium,_ufunc_config.py,435,__exit__,7167,0.004904400000000001,0.0214495
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4619,_get_gamma,6,3.12e-05,3.6400000000000004e-05
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4641,_lerp,6,0.00011960000000000001,0.00012150000000000001
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4697,_quantile_ureduce_func,6,2.9100000000000003e-05,0.0012136
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,24,_fr1,2,5.1e-06,9.4e-06
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,16,_fr0,1,1.4000000000000001e-06,2.4000000000000003e-06
+dev100_Montage_low_h90_tight_real,medium,getlimits.py,101,_float_conv,2,1.2000000000000002e-06,3.7e-06
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4292,quantile,6,5.22e-05,0.00184
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4565,_quantile_is_valid,6,0.00022620000000000002,0.000504
+dev100_Montage_low_h90_tight_real,medium,function_base.py,110,<lambda>,6,3.44e-05,3.44e-05
+dev100_Montage_low_h90_tight_real,medium,function_base.py,111,<lambda>,6,1.2000000000000002e-06,1.2000000000000002e-06
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4287,_quantile_dispatcher,6,1.3e-06,1.3e-06
+dev100_Montage_low_h90_tight_real,medium,function_base.py,4547,_quantile_unchecked,6,2.46e-05,0.0012749
+dev100_Montage_low_h90_tight_real,medium,arraysetops.py,125,_unpack_tuple,6,5.1e-06,6.900000000000001e-06
+dev100_Montage_low_h90_tight_real,medium,arraysetops.py,133,_unique_dispatcher,6,1.6000000000000001e-06,1.6000000000000001e-06
+dev100_Montage_low_h90_tight_real,medium,config.py,44,get,30853,0.054129000000000004,0.0811196
+dev100_Montage_low_h90_tight_real,medium,cost.py,36,total,10440,0.0049050000000000005,0.0049050000000000005
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,149,enqueue,30480,0.011391,0.018036700000000003
+dev100_Montage_low_h90_tight_real,medium,recovery.py,88,_rec_cost,2114906,7.031701600000001,18.7173211
+dev100_Montage_low_h90_tight_real,medium,schedule_eval.py,115,check_resource_feasibility,29,0.0030356000000000003,0.004031900000000001
+dev100_Montage_low_h90_tight_real,medium,operators.py,351,_downgrade_passive,1235,0.0326151,0.0532945
+dev100_Montage_low_h90_tight_real,medium,provenance.py,14,json_safe,25,3.83e-05,6.03e-05
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,43,_search,6,5.1000000000000006e-05,200.44997
+dev100_Montage_low_h90_tight_real,medium,insertion.py,117,insert_scores,17350,5.100226800000001,42.548290800000004
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,37,scenario_key,263879,0.1475335,0.20175800000000002
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,114,end,26388,0.33101200000000003,0.8895385
+dev100_Montage_low_h90_tight_real,medium,recovery.py,263,estimate_rmax,5184,2.1519522,5.850122900000001
+dev100_Montage_low_h90_tight_real,medium,schedule_eval.py,88,_compute_sched_slack,8165,4.0110872,9.9154931
+dev100_Montage_low_h90_tight_real,medium,baselines.py,116,schedule,6,0.0005309000000000001,1.0999445
+dev100_Montage_low_h90_tight_real,medium,cost.py,54,compute_cost,5256,1.6489057,3.3322917000000003
+dev100_Montage_low_h90_tight_real,medium,recovery.py,68,_fault_time,6178,0.027282900000000002,0.029650500000000003
+dev100_Montage_low_h90_tight_real,medium,operators.py,331,_enhance_active,777,0.7574102,2.0103295
+dev100_Montage_low_h90_tight_real,medium,fault_set.py,38,build_fault_set,772,0.3586994,0.8200705
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,140,propagate,6361,0.06863870000000001,1.0187773
+dev100_Montage_low_h90_tight_real,medium,insertion.py,187,_apply_place,516600,1.4568349,6.505263500000001
+dev100_Montage_low_h90_tight_real,medium,model.py,209,clone,5310,0.2930823,0.298733
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,47,priority,12568,0.0991501,0.3011746
+dev100_Montage_low_h90_tight_real,medium,heft.py,129,schedule,6,0.0002087,0.8561384000000001
+dev100_Montage_low_h90_tight_real,medium,dag.py,83,compute_structural,12,0.0068736000000000005,0.0963943
+dev100_Montage_low_h90_tight_real,medium,fault_set.py,28,label,23733,0.0135838,0.0135838
+dev100_Montage_low_h90_tight_real,medium,budget_rc.py,19,_full_eval,2974,0.043013100000000005,42.5724412
+dev100_Montage_low_h90_tight_real,medium,insertion.py,52,_comm_in,8520515,23.1121316,60.1770427
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,84,schedule,1,0.0019865,200.4640999
+dev100_Montage_low_h90_tight_real,medium,operators.py,79,congested_tasks,588,0.0339486,0.0687929
+dev100_Montage_low_h90_tight_real,medium,rc_alns.py,11,__init__,6,0.0002267,0.0100858
+dev100_Montage_low_h90_tight_real,medium,recovery.py,332,verify,764,0.039085600000000005,34.1403624
+dev100_Montage_low_h90_tight_real,medium,schedule_eval.py,46,compute_schedule,8165,4.7562417,22.068737000000002
+dev100_Montage_low_h90_tight_real,medium,recovery.py,136,simulate_fault,6178,2.2180649000000003,31.5091469
+dev100_Montage_low_h90_tight_real,medium,insertion.py,94,insert_cost_components,2465417,8.686218700000001,28.723397700000003
+dev100_Montage_low_h90_tight_real,medium,heft.py,55,_greedy_eft_place,12,0.48301980000000005,1.8258436
+dev100_Montage_low_h90_tight_real,medium,links.py,21,pair_factors,7149,0.0078114000000000005,0.23430130000000002
+dev100_Montage_low_h90_tight_real,medium,dag.py,141,_norm,36,0.0002661,0.0005638
+dev100_Montage_low_h90_tight_real,medium,operators.py,301,_score_cost,5583,0.18427480000000002,0.2968678
+dev100_Montage_low_h90_tight_real,medium,operators.py,39,random_removal,753,0.010853100000000001,0.082167
+dev100_Montage_low_h90_tight_real,medium,links.py,43,_key,123093,0.051730000000000005,0.08388680000000001
+dev100_Montage_low_h90_tight_real,medium,<string>,2,__init__,5322,0.0025808000000000003,0.0025808000000000003
+dev100_Montage_low_h90_tight_real,medium,insertion.py,84,rec_risk,3292365,2.5074813000000002,3.9288476
+dev100_Montage_low_h90_tight_real,medium,recovery.py,172,input_ready,628777,1.4777115,4.495342
+dev100_Montage_low_h90_tight_real,medium,operators.py,27,_q,5159,0.018653600000000003,0.09612000000000001
+dev100_Montage_low_h90_tight_real,medium,config.py,41,__getitem__,4607338,0.6809502000000001,0.6809502000000001
+dev100_Montage_low_h90_tight_real,medium,config.py,53,data,24,9e-06,9e-06
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,111,<lambda>,26388,0.0057545,0.0057545
+dev100_Montage_low_h90_tight_real,medium,model.py,203,num_replicas,76400,0.0314397,0.0491913
+dev100_Montage_low_h90_tight_real,medium,model.py,206,is_active,2193761,0.7675682,1.0996398
+dev100_Montage_low_h90_tight_real,medium,links.py,82,get_factory,18,3.49e-05,0.00010200000000000001
+dev100_Montage_low_h90_tight_real,medium,dag.py,133,<genexpr>,3984,0.0010396000000000001,0.0033703
+dev100_Montage_low_h90_tight_real,medium,model.py,105,adjacency,2671600,0.40093700000000004,0.40093700000000004
+dev100_Montage_low_h90_tight_real,medium,base.py,30,topo_node_order,5568,0.3314945,0.8992533
+dev100_Montage_low_h90_tight_real,medium,operators.py,109,over_backup_removal,2413,0.0476612,0.12390440000000001
+dev100_Montage_low_h90_tight_real,medium,model.py,59,res_cpu,7558813,1.0565654,1.0565654
+dev100_Montage_low_h90_tight_real,medium,model.py,64,res_mem,7558813,0.9892184,0.9892184
+dev100_Montage_low_h90_tight_real,medium,dag.py,114,<genexpr>,3984,0.0009916,0.0033899000000000004
+dev100_Montage_low_h90_tight_real,medium,model.py,200,replicas,6527040,1.7473837,2.6875624
+dev100_Montage_low_h90_tight_real,medium,dag.py,123,<genexpr>,3804,0.0009589,0.0032251000000000003
+dev100_Montage_low_h90_tight_real,medium,recovery.py,288,<genexpr>,17046,0.0037884000000000004,0.0037884000000000004
+dev100_Montage_low_h90_tight_real,medium,insertion.py,136,nz,14792502,2.4025448000000003,2.4025448000000003
+dev100_Montage_low_h90_tight_real,medium,links.py,31,__init__,18,5.910000000000001e-05,6.71e-05
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,65,indexed,764,0.035248600000000005,0.07296330000000001
+dev100_Montage_low_h90_tight_real,medium,operators.py,60,risk,68100,0.043654700000000005,0.0650463
+dev100_Montage_low_h90_tight_real,medium,recovery.py,217,<lambda>,604009,0.08301940000000001,0.08301940000000001
+dev100_Montage_low_h90_tight_real,medium,dag.py,94,avg_comm,8388,0.0037916000000000004,0.0069952
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,23,predecessors,2746583,1.3768980000000002,2.2769734
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,26,successors,2900,0.0024789,0.0038765
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,110,winner,26387,0.014310600000000001,0.035731
+dev100_Montage_low_h90_tight_real,medium,replicas.py,49,<lambda>,549912,0.1025813,0.1025813
+dev100_Montage_low_h90_tight_real,medium,operators.py,72,congested_node_removal,588,0.0022947,0.0875297
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,68,at,6,1.2100000000000001e-05,1.9900000000000003e-05
+dev100_Montage_low_h90_tight_real,medium,schedule_eval.py,77,<lambda>,822404,0.18098140000000001,0.18098140000000001
+dev100_Montage_low_h90_tight_real,medium,model.py,136,num_tasks,5167,0.0022749000000000003,0.0034421
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,107,<lambda>,2900,0.0003008,0.0003008
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,68,<genexpr>,178776,0.024998700000000002,0.024998700000000002
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,166,<genexpr>,29848,0.0038554,0.0038554
+dev100_Montage_low_h90_tight_real,medium,insertion.py,133,<genexpr>,14896602,1.5978621000000002,1.5978621000000002
+dev100_Montage_low_h90_tight_real,medium,insertion.py,134,<genexpr>,14896602,1.5691833000000002,1.5691833000000002
+dev100_Montage_low_h90_tight_real,medium,operators.py,289,_score_insert,17350,0.1844108,42.732701600000006
+dev100_Montage_low_h90_tight_real,medium,operators.py,307,repair_insert,1116,0.0088331,33.6440483
+dev100_Montage_low_h90_tight_real,medium,operators.py,311,repair_min_recdelay,988,0.0075152000000000005,18.7513556
+dev100_Montage_low_h90_tight_real,medium,operators.py,315,repair_min_cost,1050,0.0079054,17.761073500000002
+dev100_Montage_low_h90_tight_real,medium,budget_rc.py,10,_search,6,0.0049326000000000005,200.4498993
+dev100_Montage_low_h90_tight_real,medium,links.py,73,comm_delay,29299205,12.3234039,39.5418048
+dev100_Montage_low_h90_tight_real,medium,model.py,124,_indexed_edges,2696453,0.6290986000000001,0.887406
+dev100_Montage_low_h90_tight_real,medium,schedule_eval.py,42,exec_time,20709010,4.590593500000001,4.590593500000001
+dev100_Montage_low_h90_tight_real,medium,operators.py,33,_strip,5159,0.0136822,0.024695900000000003
+dev100_Montage_low_h90_tight_real,medium,operators.py,187,<lambda>,267768,0.0940368,0.1296573
+dev100_Montage_low_h90_tight_real,medium,budget_panel.py,105,finish,1,5e-06,8.8e-06
+dev100_Montage_low_h90_tight_real,medium,links.py,47,_perturb,123093,0.0879033,0.3520576
+dev100_Montage_low_h90_tight_real,medium,model.py,130,successors,817700,0.7093169,1.2133704
+dev100_Montage_low_h90_tight_real,medium,model.py,133,predecessors,1853900,1.5700875,2.7751455000000003
+dev100_Montage_low_h90_tight_real,medium,protection.py,12,forced_protection_mode,12098,0.0029799,0.0029799
+dev100_Montage_low_h90_tight_real,medium,operators.py,293,_score_recdelay,5657,0.37851830000000003,1.5398692
+dev100_Montage_low_h90_tight_real,medium,budget_rc.py,14,_destroy,5159,0.0158213,0.4997435
+dev100_Montage_low_h90_tight_real,medium,operators.py,48,criticality_removal,724,0.0031471000000000003,0.051434400000000005
+dev100_Montage_low_h90_tight_real,medium,operators.py,57,high_risk_removal,681,0.0029441000000000003,0.10602220000000001
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,74,<genexpr>,7,1.01e-05,3e-05
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,14,round_seed,5,3.33e-05,0.0004668
+dev100_Montage_low_h90_tight_real,medium,dag.py,43,schedule_order,24841,0.0594565,1.004882
+dev100_Montage_low_h90_tight_real,medium,dag.py,56,_average_compute,12,0.00022480000000000002,0.0009123
+dev100_Montage_low_h90_tight_real,medium,recovery.py,306,<genexpr>,77164,0.0840017,0.2009794
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,11,adjacency,1,0.0001528,0.0002831
+dev100_Montage_low_h90_tight_real,medium,provenance.py,27,content_hash,5,5.9800000000000003e-05,0.0004335
+dev100_Montage_low_h90_tight_real,medium,insertion.py,104,<genexpr>,10330726,5.0071376,8.3506815
+dev100_Montage_low_h90_tight_real,medium,budget_panel.py,89,__init__,1,8.5e-06,1.88e-05
+dev100_Montage_low_h90_tight_real,medium,insertion.py,79,_pfail,2465417,1.4507078,2.4269013000000004
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,23,_destroy,5159,0.0230074,0.5340940000000001
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,69,<genexpr>,6,4.4e-06,4.4e-06
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,72,best_at,1,4.3e-06,4.85e-05
+dev100_Montage_low_h90_tight_real,medium,insertion.py,201,<lambda>,518505,0.0710241,0.0710241
+dev100_Montage_low_h90_tight_real,medium,operators.py,85,<lambda>,88200,0.0069334,0.0069334
+dev100_Montage_low_h90_tight_real,medium,operators.py,256,<lambda>,3859999,0.3092208,0.3092208
+dev100_Montage_low_h90_tight_real,medium,operators.py,252,<lambda>,186900,0.014899,0.014899
+dev100_Montage_low_h90_tight_real,medium,recovery.py,258,effective_budget,11114,0.0060622,0.0099342
+dev100_Montage_low_h90_tight_real,medium,verify_v11.py,165,<genexpr>,6361,0.0021767,0.0021767
+dev100_Montage_low_h90_tight_real,medium,base.py,17,__init__,18,3.0200000000000002e-05,3.0200000000000002e-05
+dev100_Montage_low_h90_tight_real,medium,baselines.py,38,<lambda>,600,8.44e-05,8.44e-05
+dev100_Montage_low_h90_tight_real,medium,baselines.py,36,_ranku_order,6,8.400000000000001e-06,0.00023960000000000002
+dev100_Montage_low_h90_tight_real,medium,heft.py,134,<lambda>,600,8.230000000000001e-05,8.230000000000001e-05
+dev100_Montage_low_h90_tight_real,medium,operators.py,51,<lambda>,72400,0.012132800000000001,0.012132800000000001
+dev100_Montage_low_h90_tight_real,medium,operators.py,112,<lambda>,25,8.3e-06,8.3e-06
+dev100_Montage_low_h90_tight_real,medium,operators.py,319,repair_active_enhance,777,0.007706200000000001,24.8070394
+dev100_Montage_low_h90_tight_real,medium,operators.py,325,repair_passive_downgrade,1235,0.011132000000000001,34.6720118
+dev100_Montage_low_h90_tight_real,medium,rc_alns_b.py,75,<lambda>,6,1.7e-06,1.7e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method _abc._abc_instancecheck>,7167,0.0022415,0.0022415
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method _heapq.heappush>,17126,0.0029458,0.0029458
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method _heapq.heappop>,23487,0.0059873,0.0059873
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,5.64e-05,5.64e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method math.ceil>,5159,0.0032988,0.0032988
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method math.exp>,4653379,0.8409856,0.8409856
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method time.process_time>,19252,0.0235214,0.0235214
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method time.perf_counter>,11165,0.0033066000000000003,0.0033066000000000003
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'get' of 'dict' objects>,150393650,25.275326000000003,25.275326000000003
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'setdefault' of 'dict' objects>,19880,0.0097835,0.0097835
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'pop' of 'dict' objects>,57192,0.011141700000000001,0.011141700000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'keys' of 'dict' objects>,4189,0.0016713000000000001,0.0016713000000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'items' of 'dict' objects>,665654,0.1482168,0.1482168
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'values' of 'dict' objects>,22289,0.0071374,0.0071374
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'update' of 'dict' objects>,12,1.32e-05,1.32e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'is_integer' of 'float' objects>,1200,0.00017460000000000002,0.00017460000000000002
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'copy' of 'list' objects>,2749483,0.45073650000000004,0.45073650000000004
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'append' of 'list' objects>,2770830,0.5242159000000001,0.5242159000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'extend' of 'list' objects>,18,0.0001179,0.0001179
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'index' of 'list' objects>,401299,0.0542245,0.0542245
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'sort' of 'list' objects>,27254,0.48182590000000003,0.7919982000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'move_to_end' of 'collections.OrderedDict' objects>,735,0.0010184,0.0010184
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'add' of 'set' objects>,27655,0.007208000000000001,0.007208000000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'update' of 'set' objects>,77200,0.016640600000000002,0.016640600000000002
+dev100_Montage_low_h90_tight_real,medium,~,0,<method '__reduce_ex__' of 'object' objects>,6,4.0100000000000006e-05,4.0100000000000006e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'encode' of 'str' objects>,5,2.01e-05,2.01e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'split' of 'str' objects>,30853,0.0196991,0.0196991
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'join' of 'str' objects>,5,4.6e-06,4.6e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'rpartition' of 'str' objects>,15064,0.0089435,0.0089435
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'strip' of 'str' objects>,7,2.8000000000000003e-06,2.8000000000000003e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.all>,764,0.0113107,0.2122901
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.any>,11,0.00022060000000000002,0.0010323
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.getattr>,14761,0.011332400000000001,0.011348700000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.hasattr>,814,0.0005339,0.0005339
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.id>,5514,0.0006083,0.0006083
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.isinstance>,2757533,0.26567660000000004,0.26567660000000004
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.issubclass>,31088,0.014140400000000001,0.014140400000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.len>,284880,0.033394400000000005,0.033394400000000005
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.max>,66091069,16.0757046,17.886531100000003
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.min>,33391408,10.369095300000001,12.6352586
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.next>,6367,0.0024761,0.0046572
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.round>,10,2.9500000000000002e-05,2.9500000000000002e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.setattr>,9,2.6e-06,2.6e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.sorted>,257648,0.15216580000000002,0.2405342
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method builtins.sum>,2465417,2.0409764,10.3916579
+dev100_Montage_low_h90_tight_real,medium,<frozen importlib._bootstrap>,645,parent,15064,0.0123695,0.021313000000000002
+dev100_Montage_low_h90_tight_real,medium,<frozen abc>,117,__instancecheck__,7167,0.0024151000000000003,0.0046566
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method __new__ of type object at 0x00007FF9C9A17A20>,7,9e-06,9e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'tobytes' of 'numpy.generic' objects>,1,2.9e-06,2.9e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'all' of 'numpy.generic' objects>,12,5.61e-05,0.0001876
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'any' of 'numpy.generic' objects>,24,4.9800000000000004e-05,0.0001073
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'newbyteorder' of 'numpy.generic' objects>,1,7.9e-06,7.9e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'astype' of 'numpy.ndarray' objects>,12,2.3e-05,2.3e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'copy' of 'numpy.ndarray' objects>,3,5.3e-06,5.3e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'flatten' of 'numpy.ndarray' objects>,12,3e-05,3e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'max' of 'numpy.ndarray' objects>,36,2.79e-05,0.0001161
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'min' of 'numpy.ndarray' objects>,36,4.19e-05,0.00018160000000000002
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'partition' of 'numpy.ndarray' objects>,6,4.88e-05,4.88e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'ravel' of 'numpy.ndarray' objects>,12,9.100000000000001e-06,9.100000000000001e-06
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'reshape' of 'numpy.ndarray' objects>,6,1.4000000000000001e-05,1.4000000000000001e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'sort' of 'numpy.ndarray' objects>,6,5.58e-05,5.58e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'sum' of 'numpy.ndarray' objects>,10318,0.0145857,0.0959344
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method numpy.array>,10363,0.042495700000000004,0.042495700000000004
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method numpy.asanyarray>,108,0.00034500000000000004,0.00034500000000000004
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method numpy.empty>,3166,0.0015803000000000002,0.0015803000000000002
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,36,1.98e-05,1.98e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method numpy.seterrobj>,14334,0.004883500000000001,0.004883500000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method numpy.geterrobj>,28668,0.0039962,0.0039962
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'reduce' of 'numpy.ufunc' objects>,13622,0.08624230000000001,0.08624230000000001
+dev100_Montage_low_h90_tight_real,medium,~,0,<numpy.random._generator.default_rng>,7167,0.0904891,0.19764240000000002
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'random' of 'numpy.random._generator.Generator' objects>,4956,0.0372144,0.0372144
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'integers' of 'numpy.random._generator.Generator' objects>,5159,0.0552549,0.0552549
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'choice' of 'numpy.random._generator.Generator' objects>,13478,0.41017180000000003,0.5256328
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,14298,0.0307263,0.0307263
+dev100_Montage_low_h90_tight_real,medium,~,0,<function SeedSequence.generate_state at 0x0000018EEE1E6F20>,7167,0.0411146,0.0411146
+dev100_Montage_low_h90_tight_real,medium,~,0,<method 'hexdigest' of '_hashlib.HASH' objects>,5,3.62e-05,3.62e-05
+dev100_Montage_low_h90_tight_real,medium,~,0,<built-in method _hashlib.openssl_sha256>,5,0.0001061,0.0001061
+dev100_LIGO_medium_h72_medium_real,medium,copyreg.py,98,__newobj__,7,1.29e-05,2.2000000000000003e-05
+dev100_LIGO_medium_h72_medium_real,medium,contextlib.py,65,_recreate_cm,8689,0.0010536,0.0010536
+dev100_LIGO_medium_h72_medium_real,medium,arraysetops.py,138,unique,7,3e-05,0.0002544
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,193,_initial_solution,7,0.00024410000000000002,1.3639156000000001
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4730,_get_indexes,7,0.00015130000000000002,0.0002971
+dev100_LIGO_medium_h72_medium_real,medium,encoder.py,205,iterencode,6,8.94e-05,8.94e-05
+dev100_LIGO_medium_h72_medium_real,medium,contextlib.py,78,inner,8689,0.0148911,0.1271399
+dev100_LIGO_medium_h72_medium_real,medium,__init__.py,183,dumps,6,4.4500000000000004e-05,0.00018350000000000002
+dev100_LIGO_medium_h72_medium_real,medium,encoder.py,183,encode,6,3.16e-05,0.0001296
+dev100_LIGO_medium_h72_medium_real,medium,pathlib.py,524,__hash__,7,3e-06,3e-06
+dev100_LIGO_medium_h72_medium_real,medium,encoder.py,105,__init__,6,9.4e-06,9.4e-06
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,118,deepcopy,4970,0.0049023,0.0104011
+dev100_LIGO_medium_h72_medium_real,medium,dataclasses.py,1540,replace,1577,0.017176300000000002,0.0250865
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,247,_reconstruct,7,8.27e-05,0.0102313
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,71,_wrapreduction,4128,0.0124127,0.0400936
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,296,_search,7,0.38433930000000005,204.64688800000002
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,94,_quick_eval,6164,0.07940040000000001,20.6551468
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,307,_get_machar,1,1.01e-05,2.2000000000000003e-05
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,67,_count_reduce_items,42,0.0002032,0.00022720000000000002
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,127,_verify_deployment,3617,0.0517736,17.7565037
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,157,_full_eval,3617,0.0290989,24.896045700000002
+dev100_LIGO_medium_h72_medium_real,medium,_ufunc_config.py,33,seterr,17378,0.0198159,0.044050900000000004
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,259,schedule,7,0.0001393,204.6574813
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,51,__init__,7,9.860000000000001e-05,0.0012811
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,217,_restart_solution,7,0.0005041000000000001,1.2355903000000001
+dev100_LIGO_medium_h72_medium_real,medium,schedule_eval.py,46,compute_schedule,9788,4.1382373,19.472572200000002
+dev100_LIGO_medium_h72_medium_real,medium,arraysetops.py,323,_unique1d,7,0.0001354,0.00021590000000000002
+dev100_LIGO_medium_h72_medium_real,medium,protection.py,21,check_protection_policy,3946,0.0043113000000000005,0.0054019
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,301,_accelerated,1577,0.048409200000000006,15.972871000000001
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,117,insert_scores,31976,8.211153600000001,61.476798900000006
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,78,__init__,6,0.0016073,0.007891
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,151,_choose_active_replicas,3997,0.28945380000000004,4.8866000000000005
+dev100_LIGO_medium_h72_medium_real,medium,replicas.py,18,add_active_replicas,303,0.06456970000000001,0.1423278
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,52,_comm_in,12567848,20.538383900000003,52.5017286
+dev100_LIGO_medium_h72_medium_real,medium,budget_rc.py,19,_full_eval,3617,0.0599207,25.010942500000002
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4765,_quantile,7,0.0003065,0.0013626
+dev100_LIGO_medium_h72_medium_real,medium,schedule_eval.py,88,_compute_sched_slack,9788,3.4831233000000004,8.7102804
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,263,estimate_rmax,6164,1.9867091000000001,5.3912496
+dev100_LIGO_medium_h72_medium_real,medium,cost.py,54,compute_cost,6172,1.4022616,2.8057657000000003
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,68,_fault_time,2888,0.023247700000000003,0.0257064
+dev100_LIGO_medium_h72_medium_real,medium,baselines.py,116,schedule,7,0.0005917,0.7324826000000001
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,484,__new__,24548,0.012744100000000001,0.0211017
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,101,_mean,42,0.0003172,0.001299
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,3763,_ureduce,7,3.91e-05,0.0014697
+dev100_LIGO_medium_h72_medium_real,medium,provenance.py,14,json_safe,30,4.5100000000000005e-05,7.32e-05
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,540,_init,1,3.4500000000000005e-05,0.0001082
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,88,_rec_cost,1237896,3.3850831,8.9193234
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,351,_downgrade_passive,1527,0.051122400000000005,0.0866273
+dev100_LIGO_medium_h72_medium_real,medium,schedule_eval.py,115,check_resource_feasibility,6,0.0006336,0.0008316
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,217,_deepcopy_dict,490,0.0016459,0.0100552
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,231,_keep_alive,728,0.00038050000000000003,0.0006048000000000001
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,472,_update_weights,244,0.0010752000000000001,0.0013549
+dev100_LIGO_medium_h72_medium_real,medium,dataclasses.py,1296,_is_dataclass_instance,1577,0.0020973000000000003,0.0031207
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,191,_deepcopy_list,231,0.0004064,0.0015722000000000002
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,172,_deepcopy_atomic,4242,0.00034740000000000004,0.00034740000000000004
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,467,_roulette,12274,0.11299930000000001,0.9410367000000001
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,34,deployment_key,3617,0.0668692,0.31151090000000003
+dev100_LIGO_medium_h72_medium_real,medium,copy.py,252,<genexpr>,14,6.8e-06,2.85e-05
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,36,<genexpr>,365317,0.16032870000000002,0.2119676
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,180,_candidate_inits,7,0.0049908,1.3114433
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,287,_postprocess,3,1.8200000000000002e-05,0.0001562
+dev100_LIGO_medium_h72_medium_real,medium,budget_panel.py,95,read,13385,0.0427608,0.08278970000000001
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,249,_destroy,6136,0.015530200000000001,0.685324
+dev100_LIGO_medium_h72_medium_real,medium,numerictypes.py,357,issubdtype,12295,0.032692200000000005,0.07945160000000001
+dev100_LIGO_medium_h72_medium_real,medium,numeric.py,274,full,4107,0.0157992,0.0189471
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,269,<genexpr>,1407,0.0005745,0.0007796000000000001
+dev100_LIGO_medium_h72_medium_real,medium,numerictypes.py,229,obj2sctype,1,2.8000000000000003e-06,4.3e-06
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,118,_search_objective,18410,0.010080500000000001,0.0126292
+dev100_LIGO_medium_h72_medium_real,medium,_ufunc_config.py,132,geterr,17378,0.012985600000000002,0.0150655
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,176,_suppress_gcn,6144,0.0016355,0.0016355
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,42,__init__,7,2.71e-05,2.71e-05
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,288,<genexpr>,303,7.15e-05,9.6e-05
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,50,<lambda>,3015800,0.4141366,0.4141366
+dev100_LIGO_medium_h72_medium_real,medium,multiarray.py,153,concatenate,17364,0.0024776,0.0024776
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,2322,any,7,1.06e-05,6.450000000000001e-05
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,2421,all,14,3.91e-05,0.00033150000000000003
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,55,_any,28,1.2400000000000002e-05,6.75e-05
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,2979,prod,4107,0.007742000000000001,0.047489300000000005
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,61,_all,14,1.22e-05,0.00013340000000000002
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,173,_gcn_mode_hook,7,8.000000000000001e-07,8.000000000000001e-07
+dev100_LIGO_medium_h72_medium_real,medium,solver.py,170,_gcn_hook,7,1.2000000000000002e-06,1.2000000000000002e-06
+dev100_LIGO_medium_h72_medium_real,medium,multiarray.py,1080,copyto,4107,0.0006962,0.0006962
+dev100_LIGO_medium_h72_medium_real,medium,_ufunc_config.py,430,__enter__,8689,0.0083602,0.031881
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,111,_float_to_str,1,1.3300000000000001e-05,1.6400000000000002e-05
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,62,smallest_subnormal,2,5.4e-06,2.1000000000000002e-05
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,3385,mean,42,0.0002344,0.0015334
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,39,_amax,42,1.52e-05,9.95e-05
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,43,_amin,42,1.84e-05,0.00015450000000000001
+dev100_LIGO_medium_h72_medium_real,medium,_methods.py,47,_sum,12274,0.0102774,0.1282868
+dev100_LIGO_medium_h72_medium_real,medium,numerictypes.py,283,issubclass_,24590,0.0259471,0.044949600000000006
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,86,_str_smallest_subnormal,1,2.2e-06,2.3500000000000002e-05
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,91,_float_to_float,2,3.1000000000000004e-06,1.56e-05
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,2317,_any_dispatcher,7,1.3e-06,1.3e-06
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,2416,_all_dispatcher,14,3.4e-06,3.4e-06
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,2974,_prod_dispatcher,4107,0.0008306,0.0008306
+dev100_LIGO_medium_h72_medium_real,medium,fromnumeric.py,3380,_mean_dispatcher,42,8.900000000000001e-06,8.900000000000001e-06
+dev100_LIGO_medium_h72_medium_real,medium,_ufunc_config.py,435,__exit__,8689,0.0061660000000000005,0.0266961
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4619,_get_gamma,7,3.5600000000000005e-05,4.0900000000000005e-05
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4641,_lerp,7,0.0001371,0.00013890000000000002
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4697,_quantile_ureduce_func,7,3.29e-05,0.0014262
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,24,_fr1,2,5.2e-06,8.6e-06
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,16,_fr0,1,1.4000000000000001e-06,2.5e-06
+dev100_LIGO_medium_h72_medium_real,medium,getlimits.py,101,_float_conv,2,1.5e-06,3.9e-06
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4292,quantile,7,5.7100000000000006e-05,0.0021725
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4565,_quantile_is_valid,7,0.0002654,0.0006003
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,110,<lambda>,7,3.9e-05,3.9e-05
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,111,<lambda>,7,1.0000000000000002e-06,1.0000000000000002e-06
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4287,_quantile_dispatcher,7,1.6000000000000001e-06,1.6000000000000001e-06
+dev100_LIGO_medium_h72_medium_real,medium,function_base.py,4547,_quantile_unchecked,7,3.46e-05,0.0015043
+dev100_LIGO_medium_h72_medium_real,medium,arraysetops.py,125,_unpack_tuple,7,5.1e-06,7.2000000000000005e-06
+dev100_LIGO_medium_h72_medium_real,medium,arraysetops.py,133,_unique_dispatcher,7,1.9e-06,1.9e-06
+dev100_LIGO_medium_h72_medium_real,medium,config.py,44,get,37947,0.07314290000000001,0.1106077
+dev100_LIGO_medium_h72_medium_real,medium,cost.py,36,total,12336,0.006074100000000001,0.006074100000000001
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,149,enqueue,1850,0.0009968000000000002,0.0016498
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,43,_search,7,6.110000000000001e-05,204.6561575
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,37,scenario_key,446864,0.2305754,0.30565800000000004
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,114,end,2794,0.013533700000000001,0.0342441
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,195,_repair_core,6143,4.2687987000000005,151.5077659
+dev100_LIGO_medium_h72_medium_real,medium,heft.py,55,_greedy_eft_place,14,0.36083030000000005,1.1576362
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,187,_apply_place,614300,1.8318766000000002,5.997004400000001
+dev100_LIGO_medium_h72_medium_real,medium,replicas.py,8,footprint,303,0.0160235,0.0161514
+dev100_LIGO_medium_h72_medium_real,medium,fault_set.py,38,build_fault_set,1577,0.5141389000000001,1.2406808
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,331,_enhance_active,1175,1.1734528,1.9234824000000001
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,140,propagate,675,0.006494300000000001,0.045694500000000006
+dev100_LIGO_medium_h72_medium_real,medium,heft.py,129,schedule,7,0.0002086,0.5739246
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,47,priority,3569,0.1652492,0.4708582
+dev100_LIGO_medium_h72_medium_real,medium,model.py,209,clone,6295,0.4045494,0.4114023
+dev100_LIGO_medium_h72_medium_real,medium,fault_set.py,28,label,3348,0.0017239000000000002,0.0017239000000000002
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,17,topological_order,30172,0.101499,0.1219211
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,160,feasible_node,7291165,18.019821800000003,73.68899830000001
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,31,_full_eval,3617,0.0212357,25.0359319
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,94,insert_cost_components,3761955,13.672792500000002,39.3111544
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,60,_average_link,14,0.0067567,0.08449860000000001
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,332,verify,1577,0.047938800000000004,17.373776200000002
+dev100_LIGO_medium_h72_medium_real,medium,links.py,52,get,17330411,11.0932578,19.4238581
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,106,_choose_recovery_node,8304,1.7965251000000002,11.5007043
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,28,__init__,6144,0.22186080000000002,1.4326253
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,136,simulate_fault,2888,1.0869807,14.873865200000001
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,84,schedule,1,0.0025066000000000003,204.67297620000002
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,83,compute_structural,14,0.0077448000000000005,0.10818570000000001
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,79,congested_tasks,913,0.0772153,0.146426
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns.py,11,__init__,7,0.0002885,0.011999600000000001
+dev100_LIGO_medium_h72_medium_real,medium,links.py,21,pair_factors,8668,0.0100485,0.298634
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,141,_norm,42,0.00032060000000000004,0.0006545
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,301,_score_cost,6231,0.1824107,0.2924048
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,39,random_removal,1300,0.0193661,0.1499513
+dev100_LIGO_medium_h72_medium_real,medium,links.py,43,_key,107030,0.047180400000000004,0.0778911
+dev100_LIGO_medium_h72_medium_real,medium,<string>,2,__init__,6309,0.0029903,0.0029903
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,84,rec_risk,4657375,3.7259673,5.8194508
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,172,input_ready,298280,0.45201090000000005,1.4224781000000002
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,27,_q,6136,0.025808300000000003,0.1327759
+dev100_LIGO_medium_h72_medium_real,medium,config.py,41,__getitem__,5027411,0.7777726,0.7777726
+dev100_LIGO_medium_h72_medium_real,medium,config.py,53,data,28,1.02e-05,1.02e-05
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,111,<lambda>,2794,0.0011269000000000001,0.0011269000000000001
+dev100_LIGO_medium_h72_medium_real,medium,model.py,203,num_replicas,157700,0.0663151,0.10398120000000001
+dev100_LIGO_medium_h72_medium_real,medium,model.py,206,is_active,2140275,0.7529902,1.0809792
+dev100_LIGO_medium_h72_medium_real,medium,links.py,82,get_factory,21,4.2000000000000004e-05,0.00011750000000000001
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,133,<genexpr>,3024,0.0006936,0.0021171000000000002
+dev100_LIGO_medium_h72_medium_real,medium,model.py,105,adjacency,3192600,0.49970800000000004,0.49970800000000004
+dev100_LIGO_medium_h72_medium_real,medium,base.py,30,topo_node_order,6492,0.4264868,1.1460554
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,109,over_backup_removal,2045,0.0441835,0.12061300000000001
+dev100_LIGO_medium_h72_medium_real,medium,model.py,59,res_cpu,8839618,1.2732288,1.2732288
+dev100_LIGO_medium_h72_medium_real,medium,model.py,64,res_mem,8839618,1.2161538,1.2161538
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,114,<genexpr>,3024,0.0006634000000000001,0.0021015
+dev100_LIGO_medium_h72_medium_real,medium,model.py,200,replicas,4879550,1.3655809,2.1067734000000002
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,123,<genexpr>,2744,0.000625,0.0020289
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,288,<genexpr>,16968,0.004839,0.004839
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,136,nz,22571730,3.838614,3.838614
+dev100_LIGO_medium_h72_medium_real,medium,links.py,31,__init__,21,6.69e-05,7.55e-05
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,65,indexed,1577,0.0439039,0.09527200000000001
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,60,risk,87800,0.058765700000000004,0.08758690000000001
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,217,<lambda>,281826,0.0398664,0.0398664
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,94,avg_comm,4998,0.0023172,0.0042655
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,23,predecessors,1536776,0.7953643,1.3287203
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,26,successors,600,0.0003777,0.0006427000000000001
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,110,winner,2794,0.0015236000000000002,0.0043774
+dev100_LIGO_medium_h72_medium_real,medium,replicas.py,49,<lambda>,99657,0.019452,0.019452
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,72,congested_node_removal,913,0.003654,0.17860910000000002
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,68,at,7,1.3500000000000001e-05,2.39e-05
+dev100_LIGO_medium_h72_medium_real,medium,schedule_eval.py,77,<lambda>,986569,0.224585,0.224585
+dev100_LIGO_medium_h72_medium_real,medium,model.py,136,num_tasks,6144,0.0034459,0.0049058
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,107,<lambda>,600,6.26e-05,6.26e-05
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,68,<genexpr>,189240,0.025558400000000002,0.025558400000000002
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,166,<genexpr>,2869,0.0004063,0.0004063
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,133,<genexpr>,22763586,2.5490608000000003,2.5490608000000003
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,134,<genexpr>,22763586,2.4950789,2.4950789
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,289,_score_insert,31976,0.2812333,61.7580322
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,307,repair_insert,1524,0.0147419,44.7223677
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,311,repair_min_recdelay,981,0.0097526,14.593884800000001
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,315,repair_min_cost,936,0.009522000000000001,12.8334997
+dev100_LIGO_medium_h72_medium_real,medium,budget_rc.py,10,_search,7,0.0091851,204.65607310000001
+dev100_LIGO_medium_h72_medium_real,medium,links.py,73,comm_delay,17584247,9.412722500000001,28.819730500000002
+dev100_LIGO_medium_h72_medium_real,medium,model.py,124,_indexed_edges,3222772,0.7750554000000001,1.097213
+dev100_LIGO_medium_h72_medium_real,medium,schedule_eval.py,42,exec_time,25720589,5.917903900000001,5.917903900000001
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,33,_strip,6136,0.022073500000000003,0.040192000000000005
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,187,<lambda>,291228,0.10903230000000001,0.15003560000000002
+dev100_LIGO_medium_h72_medium_real,medium,budget_panel.py,105,finish,1,5e-06,8.5e-06
+dev100_LIGO_medium_h72_medium_real,medium,links.py,47,_perturb,107030,0.0932047,0.4190169
+dev100_LIGO_medium_h72_medium_real,medium,model.py,130,successors,980200,0.9471562,1.5869546
+dev100_LIGO_medium_h72_medium_real,medium,model.py,133,predecessors,2212400,1.9579545,3.4570197
+dev100_LIGO_medium_h72_medium_real,medium,protection.py,12,forced_protection_mode,13359,0.0036036,0.0036036
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,293,_score_recdelay,6537,0.41264320000000004,1.6615739
+dev100_LIGO_medium_h72_medium_real,medium,budget_rc.py,14,_destroy,6137,0.0221026,0.7354981
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,48,criticality_removal,1000,0.0046779000000000005,0.07610230000000001
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,57,high_risk_removal,878,0.0039529000000000005,0.1445181
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,74,<genexpr>,4,1.04e-05,3.43e-05
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,14,round_seed,6,4.4000000000000006e-05,0.0005554000000000001
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,43,schedule_order,30158,0.08119670000000001,1.3307926
+dev100_LIGO_medium_h72_medium_real,medium,dag.py,56,_average_compute,14,0.00024680000000000004,0.0010529
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,306,<genexpr>,159277,0.1782349,0.4262617
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,11,adjacency,1,8.89e-05,0.00015800000000000002
+dev100_LIGO_medium_h72_medium_real,medium,provenance.py,27,content_hash,6,7.09e-05,0.0005114000000000001
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,104,<genexpr>,10085511,4.6928893,7.5922293000000005
+dev100_LIGO_medium_h72_medium_real,medium,budget_panel.py,89,__init__,1,8.900000000000001e-06,1.9200000000000003e-05
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,79,_pfail,3761955,2.3328596000000004,3.9195443
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,23,_destroy,6137,0.0335605,0.785107
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,69,<genexpr>,7,4.3e-06,4.3e-06
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,72,best_at,1,4.6e-06,5.1500000000000005e-05
+dev100_LIGO_medium_h72_medium_real,medium,insertion.py,201,<lambda>,619308,0.08851310000000001,0.08851310000000001
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,85,<lambda>,136950,0.0112686,0.0112686
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,256,<lambda>,5114174,0.43566950000000004,0.43566950000000004
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,252,<lambda>,169950,0.0140494,0.0140494
+dev100_LIGO_medium_h72_medium_real,medium,recovery.py,258,effective_budget,13885,0.0086105,0.013680000000000001
+dev100_LIGO_medium_h72_medium_real,medium,verify_v11.py,165,<genexpr>,675,0.00019700000000000002,0.00019700000000000002
+dev100_LIGO_medium_h72_medium_real,medium,base.py,17,__init__,21,3.21e-05,3.21e-05
+dev100_LIGO_medium_h72_medium_real,medium,baselines.py,38,<lambda>,700,9.11e-05,9.11e-05
+dev100_LIGO_medium_h72_medium_real,medium,baselines.py,36,_ranku_order,7,9.600000000000001e-06,0.0002704
+dev100_LIGO_medium_h72_medium_real,medium,heft.py,134,<lambda>,700,9.120000000000001e-05,9.120000000000001e-05
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,51,<lambda>,100000,0.017211900000000002,0.017211900000000002
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,112,<lambda>,1187,0.00041230000000000005,0.00041230000000000005
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,319,repair_active_enhance,1175,0.013720000000000001,37.161475
+dev100_LIGO_medium_h72_medium_real,medium,operators.py,325,repair_passive_downgrade,1527,0.018553300000000002,44.272938200000006
+dev100_LIGO_medium_h72_medium_real,medium,rc_alns_b.py,75,<lambda>,3,7.000000000000001e-07,7.000000000000001e-07
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method _abc._abc_instancecheck>,8689,0.0029393,0.0029393
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method _heapq.heappush>,1519,0.00029380000000000004,0.00029380000000000004
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method _heapq.heappop>,2194,0.0005541000000000001,0.0005541000000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,5.9600000000000005e-05,5.9600000000000005e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method math.ceil>,6136,0.0041992,0.0041992
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method math.exp>,5092974,0.9803649000000001,0.9803649000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method time.process_time>,23139,0.0361865,0.0361865
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method time.perf_counter>,13433,0.004805,0.004805
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'get' of 'dict' objects>,129940732,22.991636900000003,22.991636900000003
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'setdefault' of 'dict' objects>,23232,0.014342100000000002,0.014342100000000002
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'pop' of 'dict' objects>,89502,0.0182848,0.0182848
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'keys' of 'dict' objects>,5901,0.0025655,0.0025655
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'items' of 'dict' objects>,342698,0.08146300000000001,0.08146300000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'values' of 'dict' objects>,16550,0.0070397,0.0070397
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'update' of 'dict' objects>,14,1.72e-05,1.72e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'is_integer' of 'float' objects>,1400,0.00020510000000000003,0.00020510000000000003
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'copy' of 'list' objects>,1537376,0.2726673,0.2726673
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'append' of 'list' objects>,2298023,0.4519752,0.4519752
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'extend' of 'list' objects>,21,0.000189,0.000189
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'index' of 'list' objects>,519585,0.0750826,0.0750826
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'sort' of 'list' objects>,32203,0.6262541,1.0408030000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'move_to_end' of 'collections.OrderedDict' objects>,1571,0.0021462,0.0021462
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'add' of 'set' objects>,7896,0.0030830000000000002,0.0030830000000000002
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'update' of 'set' objects>,157700,0.0361972,0.0361972
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method '__reduce_ex__' of 'object' objects>,7,5.0600000000000003e-05,5.0600000000000003e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'encode' of 'str' objects>,6,2.37e-05,2.37e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'split' of 'str' objects>,37947,0.028203600000000002,0.028203600000000002
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'join' of 'str' objects>,6,5.8e-06,5.8e-06
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'rpartition' of 'str' objects>,19680,0.013814900000000001,0.013814900000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'strip' of 'str' objects>,7,2.4000000000000003e-06,2.4000000000000003e-06
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.all>,1577,0.0238719,0.4501336
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.any>,10,0.00020600000000000002,0.0010816
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.getattr>,21926,0.0186891,0.0187052
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.hasattr>,1626,0.0010589,0.0010589
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.id>,6433,0.0007063000000000001,0.0007063000000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.isinstance>,3297253,0.331509,0.331509
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.issubclass>,36978,0.0208448,0.0208448
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.len>,603610,0.06795960000000001,0.06795960000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.max>,54153686,15.113911900000002,17.782366500000002
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.min>,21599669,9.2971784,12.652201600000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.next>,682,0.0002703,0.0004716
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.round>,10,2.72e-05,2.72e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.setattr>,9,3.5000000000000004e-06,3.5000000000000004e-06
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.sorted>,227721,0.19361070000000002,0.31476200000000004
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method builtins.sum>,3761955,2.7111468000000003,10.303376100000001
+dev100_LIGO_medium_h72_medium_real,medium,<frozen importlib._bootstrap>,645,parent,19680,0.0179023,0.0317172
+dev100_LIGO_medium_h72_medium_real,medium,<frozen abc>,117,__instancecheck__,8689,0.0043546,0.007293900000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method __new__ of type object at 0x00007FF9C9A17A20>,8,1.0500000000000001e-05,1.0500000000000001e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'tobytes' of 'numpy.generic' objects>,1,2.6e-06,2.6e-06
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'all' of 'numpy.generic' objects>,14,6.170000000000001e-05,0.0001951
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'any' of 'numpy.generic' objects>,28,5.910000000000001e-05,0.00012660000000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'newbyteorder' of 'numpy.generic' objects>,1,7.5e-06,7.5e-06
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'astype' of 'numpy.ndarray' objects>,14,2.8100000000000002e-05,2.8100000000000002e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'copy' of 'numpy.ndarray' objects>,3,4.5e-06,4.5e-06
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'flatten' of 'numpy.ndarray' objects>,14,3.65e-05,3.65e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'max' of 'numpy.ndarray' objects>,42,3.21e-05,0.0001316
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'min' of 'numpy.ndarray' objects>,42,4.78e-05,0.0002023
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'partition' of 'numpy.ndarray' objects>,7,5.31e-05,5.31e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'ravel' of 'numpy.ndarray' objects>,14,1.1700000000000001e-05,1.1700000000000001e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'reshape' of 'numpy.ndarray' objects>,7,1.6000000000000003e-05,1.6000000000000003e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'sort' of 'numpy.ndarray' objects>,7,6.220000000000001e-05,6.220000000000001e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'sum' of 'numpy.ndarray' objects>,12274,0.0205344,0.14882120000000001
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method numpy.array>,12326,0.0661729,0.0661729
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method numpy.asanyarray>,126,0.0004092,0.0004092
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method numpy.empty>,4114,0.0024633000000000003,0.0024633000000000003
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,42,2.4e-05,2.4e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method numpy.seterrobj>,17378,0.0062849,0.0062849
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method numpy.geterrobj>,34756,0.0049645,0.0049645
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'reduce' of 'numpy.ufunc' objects>,16549,0.13566920000000002,0.13566920000000002
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<numpy.random._generator.default_rng>,8689,0.1158609,0.25277120000000003
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'random' of 'numpy.random._generator.Generator' objects>,5323,0.055564800000000004,0.055564800000000004
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'integers' of 'numpy.random._generator.Generator' objects>,6136,0.0771165,0.0771165
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'choice' of 'numpy.random._generator.Generator' objects>,16381,0.589542,0.7572174
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,17336,0.038167700000000006,0.038167700000000006
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<function SeedSequence.generate_state at 0x000001CE68F16F20>,8689,0.0526181,0.0526181
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<method 'hexdigest' of '_hashlib.HASH' objects>,6,4.19e-05,4.19e-05
+dev100_LIGO_medium_h72_medium_real,medium,~,0,<built-in method _hashlib.openssl_sha256>,6,0.00011820000000000001,0.00011820000000000001
+Montage_large_medium_loose_r0,large,copyreg.py,98,__newobj__,2,4.800000000000001e-06,6.7e-06
+Montage_large_medium_loose_r0,large,contextlib.py,65,_recreate_cm,49368,0.005593600000000001,0.005593600000000001
+Montage_large_medium_loose_r0,large,contextlib.py,78,inner,49368,0.0849405,0.7124257
+Montage_large_medium_loose_r0,large,__init__.py,183,dumps,1,9.2e-06,3.55e-05
+Montage_large_medium_loose_r0,large,encoder.py,183,encode,1,7.3e-06,2.3400000000000003e-05
+Montage_large_medium_loose_r0,large,arraysetops.py,138,unique,2,1.04e-05,8.130000000000001e-05
+Montage_large_medium_loose_r0,large,dag.py,60,_average_link,4,0.001986,0.0382967
+Montage_large_medium_loose_r0,large,solver.py,259,schedule,2,4.89e-05,1002.2169875000001
+Montage_large_medium_loose_r0,large,function_base.py,4730,_get_indexes,2,5.0900000000000004e-05,9.99e-05
+Montage_large_medium_loose_r0,large,function_base.py,3763,_ureduce,2,1.23e-05,0.00045680000000000004
+Montage_large_medium_loose_r0,large,copy.py,118,deepcopy,1420,0.0013906,0.0029447
+Montage_large_medium_loose_r0,large,encoder.py,205,iterencode,1,1.4900000000000001e-05,1.4900000000000001e-05
+Montage_large_medium_loose_r0,large,pathlib.py,524,__hash__,2,7.000000000000001e-07,7.000000000000001e-07
+Montage_large_medium_loose_r0,large,encoder.py,105,__init__,1,2.9e-06,2.9e-06
+Montage_large_medium_loose_r0,large,solver.py,127,_verify_deployment,519,0.1184409,639.2399588000001
+Montage_large_medium_loose_r0,large,dataclasses.py,1540,replace,329,0.0053319000000000005,0.0081918
+Montage_large_medium_loose_r0,large,copy.py,247,_reconstruct,2,2.2000000000000003e-05,0.002892
+Montage_large_medium_loose_r0,large,solver.py,94,_quick_eval,1038,0.0367024,17.6861721
+Montage_large_medium_loose_r0,large,_methods.py,67,_count_reduce_items,12,6.91e-05,7.7e-05
+Montage_large_medium_loose_r0,large,fromnumeric.py,71,_wrapreduction,1002,0.002912,0.009593500000000001
+Montage_large_medium_loose_r0,large,dag.py,17,topological_order,4750,0.0475007,0.0516544
+Montage_large_medium_loose_r0,large,insertion.py,160,feasible_node,16863000,40.4118324,148.1778006
+Montage_large_medium_loose_r0,large,rc_alns_b.py,31,_full_eval,519,0.0055744,645.8607437000001
+Montage_large_medium_loose_r0,large,solver.py,51,__init__,2,3.32e-05,0.0002902
+Montage_large_medium_loose_r0,large,solver.py,193,_initial_solution,2,0.00038110000000000005,7.572606
+Montage_large_medium_loose_r0,large,_ufunc_config.py,33,seterr,98736,0.10738710000000001,0.2383424
+Montage_large_medium_loose_r0,large,solver.py,157,_full_eval,519,0.0209699,645.6871246000001
+Montage_large_medium_loose_r0,large,getlimits.py,540,_init,1,3.46e-05,0.00011410000000000001
+Montage_large_medium_loose_r0,large,getlimits.py,307,_get_machar,1,1.1000000000000001e-05,2.3400000000000003e-05
+Montage_large_medium_loose_r0,large,recovery.py,88,_rec_cost,39258982,101.8677275,261.716611
+Montage_large_medium_loose_r0,large,schedule_eval.py,115,check_resource_feasibility,83,0.041520800000000004,0.0520718
+Montage_large_medium_loose_r0,large,operators.py,351,_downgrade_passive,210,0.0200957,0.0340383
+Montage_large_medium_loose_r0,large,solver.py,296,_search,2,0.28321250000000003,1002.2108728000001
+Montage_large_medium_loose_r0,large,insertion.py,187,_apply_place,516000,1.5671804,5.3237945
+Montage_large_medium_loose_r0,large,function_base.py,4765,_quantile,2,9.120000000000001e-05,0.00042140000000000005
+Montage_large_medium_loose_r0,large,insertion.py,94,insert_cost_components,9595972,34.063375900000004,93.4562538
+Montage_large_medium_loose_r0,large,dag.py,83,compute_structural,4,0.0100298,0.0702381
+Montage_large_medium_loose_r0,large,recovery.py,301,_accelerated,83,1.4546265,637.3959093000001
+Montage_large_medium_loose_r0,large,getlimits.py,484,__new__,4128,0.0024058,0.0046096
+Montage_large_medium_loose_r0,large,_methods.py,101,_mean,12,9.970000000000001e-05,0.00047620000000000003
+Montage_large_medium_loose_r0,large,arraysetops.py,323,_unique1d,2,4.36e-05,6.83e-05
+Montage_large_medium_loose_r0,large,schedule_eval.py,46,compute_schedule,1557,3.4141340000000002,15.912087900000001
+Montage_large_medium_loose_r0,large,copy.py,217,_deepcopy_dict,140,0.00045710000000000005,0.0028427
+Montage_large_medium_loose_r0,large,copy.py,231,_keep_alive,208,0.0001089,0.00017460000000000002
+Montage_large_medium_loose_r0,large,solver.py,472,_update_weights,40,0.0002484,0.0003121
+Montage_large_medium_loose_r0,large,dataclasses.py,1296,_is_dataclass_instance,329,0.0006356,0.0009413000000000001
+Montage_large_medium_loose_r0,large,copy.py,191,_deepcopy_list,66,0.0001123,0.00043910000000000005
+Montage_large_medium_loose_r0,large,copy.py,172,_deepcopy_atomic,1212,0.0001006,0.0001006
+Montage_large_medium_loose_r0,large,solver.py,467,_roulette,2064,0.0286623,0.24250950000000002
+Montage_large_medium_loose_r0,large,solver.py,34,deployment_key,519,0.0360935,0.22240040000000003
+Montage_large_medium_loose_r0,large,copy.py,252,<genexpr>,4,2.0000000000000003e-06,8.400000000000001e-06
+Montage_large_medium_loose_r0,large,solver.py,36,<genexpr>,260019,0.12446990000000001,0.16160470000000002
+Montage_large_medium_loose_r0,large,solver.py,180,_candidate_inits,2,0.0164189,7.483587300000001
+Montage_large_medium_loose_r0,large,solver.py,287,_postprocess,1,5.500000000000001e-06,0.0002142
+Montage_large_medium_loose_r0,large,budget_panel.py,95,read,2074,0.0109774,0.0232142
+Montage_large_medium_loose_r0,large,solver.py,249,_destroy,1032,0.0050324,0.34622430000000004
+Montage_large_medium_loose_r0,large,numerictypes.py,357,issubdtype,2070,0.008000100000000001,0.0192832
+Montage_large_medium_loose_r0,large,numeric.py,274,full,996,0.0035392,0.004284700000000001
+Montage_large_medium_loose_r0,large,solver.py,269,<genexpr>,2002,0.0007624000000000001,0.0010371
+Montage_large_medium_loose_r0,large,numerictypes.py,229,obj2sctype,1,3.3e-06,5.2e-06
+Montage_large_medium_loose_r0,large,solver.py,118,_search_objective,3096,0.0005647,0.0005647
+Montage_large_medium_loose_r0,large,_ufunc_config.py,132,geterr,98736,0.07172450000000001,0.0831625
+Montage_large_medium_loose_r0,large,solver.py,176,_suppress_gcn,1032,0.00031,0.00031
+Montage_large_medium_loose_r0,large,solver.py,42,__init__,2,8.400000000000001e-06,8.400000000000001e-06
+Montage_large_medium_loose_r0,large,solver.py,288,<genexpr>,501,0.00011820000000000001,0.0001565
+Montage_large_medium_loose_r0,large,dag.py,50,<lambda>,2373000,0.37920780000000004,0.37920780000000004
+Montage_large_medium_loose_r0,large,multiarray.py,153,concatenate,98732,0.013984900000000001,0.013984900000000001
+Montage_large_medium_loose_r0,large,fromnumeric.py,2322,any,2,3.9e-06,1.9e-05
+Montage_large_medium_loose_r0,large,fromnumeric.py,2421,all,4,1.09e-05,9.76e-05
+Montage_large_medium_loose_r0,large,_methods.py,55,_any,8,3.6000000000000003e-06,2.01e-05
+Montage_large_medium_loose_r0,large,fromnumeric.py,2979,prod,996,0.0017587000000000002,0.0112504
+Montage_large_medium_loose_r0,large,_methods.py,61,_all,4,3.3e-06,4.3700000000000005e-05
+Montage_large_medium_loose_r0,large,solver.py,173,_gcn_mode_hook,2,3.0000000000000004e-07,3.0000000000000004e-07
+Montage_large_medium_loose_r0,large,solver.py,170,_gcn_hook,2,3.0000000000000004e-07,3.0000000000000004e-07
+Montage_large_medium_loose_r0,large,multiarray.py,1080,copyto,996,0.0001584,0.0001584
+Montage_large_medium_loose_r0,large,_ufunc_config.py,430,__enter__,49368,0.07005700000000001,0.1956802
+Montage_large_medium_loose_r0,large,getlimits.py,111,_float_to_str,1,1.4000000000000001e-05,1.73e-05
+Montage_large_medium_loose_r0,large,getlimits.py,62,smallest_subnormal,2,5.2e-06,2.2800000000000002e-05
+Montage_large_medium_loose_r0,large,fromnumeric.py,3385,mean,12,8.04e-05,0.0005566000000000001
+Montage_large_medium_loose_r0,large,_methods.py,39,_amax,12,4.9000000000000005e-06,3.1e-05
+Montage_large_medium_loose_r0,large,_methods.py,43,_amin,12,6.300000000000001e-06,6.97e-05
+Montage_large_medium_loose_r0,large,_methods.py,47,_sum,2064,0.0022835,0.0389394
+Montage_large_medium_loose_r0,large,numerictypes.py,283,issubclass_,4140,0.0064992,0.0110069
+Montage_large_medium_loose_r0,large,getlimits.py,86,_str_smallest_subnormal,1,1.9e-06,2.47e-05
+Montage_large_medium_loose_r0,large,getlimits.py,91,_float_to_float,2,4.000000000000001e-06,1.76e-05
+Montage_large_medium_loose_r0,large,fromnumeric.py,2317,_any_dispatcher,2,4.0000000000000003e-07,4.0000000000000003e-07
+Montage_large_medium_loose_r0,large,fromnumeric.py,2416,_all_dispatcher,4,8.000000000000001e-07,8.000000000000001e-07
+Montage_large_medium_loose_r0,large,fromnumeric.py,2974,_prod_dispatcher,996,0.00017710000000000002,0.00017710000000000002
+Montage_large_medium_loose_r0,large,fromnumeric.py,3380,_mean_dispatcher,12,2.6e-06,2.6e-06
+Montage_large_medium_loose_r0,large,_ufunc_config.py,435,__exit__,49368,0.032906200000000004,0.14562540000000002
+Montage_large_medium_loose_r0,large,function_base.py,4619,_get_gamma,2,1.09e-05,1.27e-05
+Montage_large_medium_loose_r0,large,function_base.py,4641,_lerp,2,4.04e-05,4.1e-05
+Montage_large_medium_loose_r0,large,function_base.py,4697,_quantile_ureduce_func,2,1.23e-05,0.00044300000000000003
+Montage_large_medium_loose_r0,large,getlimits.py,24,_fr1,2,5e-06,9.7e-06
+Montage_large_medium_loose_r0,large,getlimits.py,16,_fr0,1,1.7e-06,2.7e-06
+Montage_large_medium_loose_r0,large,getlimits.py,101,_float_conv,2,1.3e-06,3.9e-06
+Montage_large_medium_loose_r0,large,function_base.py,4292,quantile,2,1.63e-05,0.0006583
+Montage_large_medium_loose_r0,large,function_base.py,4565,_quantile_is_valid,2,7.390000000000001e-05,0.00017230000000000001
+Montage_large_medium_loose_r0,large,function_base.py,110,<lambda>,2,1.2800000000000001e-05,1.2800000000000001e-05
+Montage_large_medium_loose_r0,large,function_base.py,111,<lambda>,2,5.000000000000001e-07,5.000000000000001e-07
+Montage_large_medium_loose_r0,large,function_base.py,4287,_quantile_dispatcher,2,5.000000000000001e-07,5.000000000000001e-07
+Montage_large_medium_loose_r0,large,function_base.py,4547,_quantile_unchecked,2,1.02e-05,0.000467
+Montage_large_medium_loose_r0,large,arraysetops.py,125,_unpack_tuple,2,1.6000000000000001e-06,2.2e-06
+Montage_large_medium_loose_r0,large,arraysetops.py,133,_unique_dispatcher,2,3.0000000000000004e-07,3.0000000000000004e-07
+Montage_large_medium_loose_r0,large,config.py,44,get,5964,0.0170081,0.026997900000000002
+Montage_large_medium_loose_r0,large,cost.py,36,total,2595,0.0015609,0.0015609
+Montage_large_medium_loose_r0,large,verify_v11.py,149,enqueue,750454,0.3093768,0.5017924
+Montage_large_medium_loose_r0,large,provenance.py,14,json_safe,5,9.800000000000001e-06,1.45e-05
+Montage_large_medium_loose_r0,large,rc_alns_b.py,43,_search,2,1.97e-05,1002.2154589
+Montage_large_medium_loose_r0,large,model.py,209,clone,1268,0.8239091000000001,0.8257959
+Montage_large_medium_loose_r0,large,verify_v11.py,114,end,575073,1.5528257,3.4160772
+Montage_large_medium_loose_r0,large,fault_set.py,28,label,421405,0.2094521,0.2094521
+Montage_large_medium_loose_r0,large,replicas.py,8,footprint,2,0.0005023,0.0005028000000000001
+Montage_large_medium_loose_r0,large,insertion.py,28,__init__,1032,0.15860670000000002,1.1111942000000001
+Montage_large_medium_loose_r0,large,links.py,52,get,97671727,68.7216441,117.1151427
+Montage_large_medium_loose_r0,large,recovery.py,106,_choose_recovery_node,78730,56.0702961,341.89994140000005
+Montage_large_medium_loose_r0,large,insertion.py,117,insert_scores,19194,19.3960556,146.56497960000002
+Montage_large_medium_loose_r0,large,schedule_eval.py,88,_compute_sched_slack,1557,2.7078315,7.2376640000000005
+Montage_large_medium_loose_r0,large,cost.py,54,compute_cost,1557,1.7598341000000002,3.5847587
+Montage_large_medium_loose_r0,large,recovery.py,68,_fault_time,50922,0.9285352,0.937767
+Montage_large_medium_loose_r0,large,recovery.py,263,estimate_rmax,1038,1.7425737000000001,4.5704444
+Montage_large_medium_loose_r0,large,baselines.py,116,schedule,2,0.0006899,4.653577100000001
+Montage_large_medium_loose_r0,large,verify_v11.py,78,__init__,83,0.1168305,0.6046772
+Montage_large_medium_loose_r0,large,replicas.py,18,add_active_replicas,2,0.07817890000000001,0.1611295
+Montage_large_medium_loose_r0,large,budget_rc.py,19,_full_eval,519,0.052520700000000003,645.8545297000001
+Montage_large_medium_loose_r0,large,insertion.py,52,_comm_in,30332150,39.318707800000006,96.6202014
+Montage_large_medium_loose_r0,large,verify_v11.py,140,propagate,36368,1.2830116,6.129404900000001
+Montage_large_medium_loose_r0,large,recovery.py,332,verify,83,0.1403972,638.0191181
+Montage_large_medium_loose_r0,large,operators.py,331,_enhance_active,223,5.0091503,5.666180300000001
+Montage_large_medium_loose_r0,large,fault_set.py,38,build_fault_set,329,0.42631430000000003,0.9991357000000001
+Montage_large_medium_loose_r0,large,rc_alns_b.py,84,schedule,1,0.0064302000000000005,1002.227431
+Montage_large_medium_loose_r0,large,rc_alns.py,11,__init__,2,7.31e-05,0.0033153
+Montage_large_medium_loose_r0,large,operators.py,79,congested_tasks,194,0.057345200000000006,0.0979619
+Montage_large_medium_loose_r0,large,heft.py,129,schedule,2,0.0002639,2.8135718
+Montage_large_medium_loose_r0,large,verify_v11.py,47,priority,87373,0.07829190000000001,0.07829190000000001
+Montage_large_medium_loose_r0,large,recovery.py,136,simulate_fault,50922,90.1206734,628.9725605
+Montage_large_medium_loose_r0,large,protection.py,21,check_protection_policy,1121,0.0021004,0.0026586
+Montage_large_medium_loose_r0,large,operators.py,195,_repair_core,1032,7.959680700000001,322.6740131
+Montage_large_medium_loose_r0,large,heft.py,55,_greedy_eft_place,4,1.9598858000000001,7.231674600000001
+Montage_large_medium_loose_r0,large,links.py,21,pair_factors,49362,0.0541325,1.6421825
+Montage_large_medium_loose_r0,large,dag.py,141,_norm,12,0.00011150000000000001,0.0002377
+Montage_large_medium_loose_r0,large,operators.py,301,_score_cost,8065,1.0849908000000001,1.8143300000000002
+Montage_large_medium_loose_r0,large,operators.py,39,random_removal,196,0.006805800000000001,0.0448145
+Montage_large_medium_loose_r0,large,links.py,43,_key,289480,0.1240648,0.2025655
+Montage_large_medium_loose_r0,large,<string>,2,__init__,1272,0.0009750000000000001,0.0009750000000000001
+Montage_large_medium_loose_r0,large,insertion.py,84,rec_risk,12968821,9.9451683,15.721051500000002
+Montage_large_medium_loose_r0,large,recovery.py,172,input_ready,25498230,41.532806300000004,123.9518039
+Montage_large_medium_loose_r0,large,operators.py,27,_q,1032,0.006703700000000001,0.0371441
+Montage_large_medium_loose_r0,large,config.py,41,__getitem__,48910630,7.158173400000001,7.158173400000001
+Montage_large_medium_loose_r0,large,config.py,53,data,8,2.4000000000000003e-06,2.4000000000000003e-06
+Montage_large_medium_loose_r0,large,verify_v11.py,111,<lambda>,575073,0.15758760000000002,0.15758760000000002
+Montage_large_medium_loose_r0,large,model.py,203,num_replicas,41500,0.016416800000000002,0.0257642
+Montage_large_medium_loose_r0,large,model.py,206,is_active,27573368,10.5343257,15.427435000000001
+Montage_large_medium_loose_r0,large,links.py,82,get_factory,6,1.41e-05,3.9e-05
+Montage_large_medium_loose_r0,large,dag.py,133,<genexpr>,3908,0.0010656,0.0033051
+Montage_large_medium_loose_r0,large,model.py,105,adjacency,2598000,0.3687383,0.3687383
+Montage_large_medium_loose_r0,large,base.py,30,topo_node_order,1038,0.4707928,0.9903758
+Montage_large_medium_loose_r0,large,operators.py,109,over_backup_removal,377,0.033924300000000004,0.0713728
+Montage_large_medium_loose_r0,large,model.py,59,res_cpu,57378910,8.1130905,8.1130905
+Montage_large_medium_loose_r0,large,model.py,64,res_mem,57289545,7.599912400000001,7.599912400000001
+Montage_large_medium_loose_r0,large,dag.py,114,<genexpr>,3908,0.0010433,0.0035969
+Montage_large_medium_loose_r0,large,model.py,200,replicas,29925300,9.389638300000001,14.443069000000001
+Montage_large_medium_loose_r0,large,dag.py,123,<genexpr>,4636,0.0009994000000000001,0.0032169000000000004
+Montage_large_medium_loose_r0,large,recovery.py,288,<genexpr>,900,0.0001807,0.0001807
+Montage_large_medium_loose_r0,large,insertion.py,136,nz,57575832,9.2714309,9.2714309
+Montage_large_medium_loose_r0,large,links.py,31,__init__,6,2.19e-05,2.4900000000000002e-05
+Montage_large_medium_loose_r0,large,verify_v11.py,65,indexed,83,0.0094091,0.0212261
+Montage_large_medium_loose_r0,large,operators.py,60,risk,33500,0.0243013,0.0366801
+Montage_large_medium_loose_r0,large,recovery.py,217,<lambda>,25382270,3.4502264,3.4502264
+Montage_large_medium_loose_r0,large,dag.py,94,avg_comm,7920,0.0036751,0.0070106000000000005
+Montage_large_medium_loose_r0,large,verify_v11.py,23,predecessors,64798712,32.767499900000004,55.8437751
+Montage_large_medium_loose_r0,large,verify_v11.py,26,successors,41500,0.0199805,0.036995900000000005
+Montage_large_medium_loose_r0,large,verify_v11.py,110,winner,575073,0.3108048,0.7998489000000001
+Montage_large_medium_loose_r0,large,replicas.py,49,<lambda>,146230,0.0272451,0.0272451
+Montage_large_medium_loose_r0,large,operators.py,72,congested_node_removal,194,0.0016192000000000001,0.11383230000000001
+Montage_large_medium_loose_r0,large,rc_alns_b.py,68,at,2,8.900000000000001e-06,1.3300000000000001e-05
+Montage_large_medium_loose_r0,large,schedule_eval.py,77,<lambda>,778800,0.2012971,0.2012971
+Montage_large_medium_loose_r0,large,model.py,136,num_tasks,1033,0.0007878000000000001,0.0011589
+Montage_large_medium_loose_r0,large,verify_v11.py,107,<lambda>,41500,0.004258700000000001,0.004258700000000001
+Montage_large_medium_loose_r0,large,verify_v11.py,68,<genexpr>,54863,0.0092218,0.0092218
+Montage_large_medium_loose_r0,large,verify_v11.py,166,<genexpr>,569941,0.060240100000000005,0.060240100000000005
+Montage_large_medium_loose_r0,large,insertion.py,133,<genexpr>,57690996,6.2794356,6.2794356
+Montage_large_medium_loose_r0,large,insertion.py,134,<genexpr>,57690996,6.1898157000000005,6.1898157000000005
+Montage_large_medium_loose_r0,large,operators.py,289,_score_insert,19194,0.6200882000000001,147.1850678
+Montage_large_medium_loose_r0,large,operators.py,307,repair_insert,164,0.0063064,76.29113100000001
+Montage_large_medium_loose_r0,large,operators.py,311,repair_min_recdelay,192,0.007160400000000001,38.2148747
+Montage_large_medium_loose_r0,large,operators.py,315,repair_min_cost,243,0.0093294,40.563368100000005
+Montage_large_medium_loose_r0,large,budget_rc.py,10,_search,2,0.0045632,1002.2154360000001
+Montage_large_medium_loose_r0,large,links.py,73,comm_delay,110654810,55.726893100000005,172.83684970000002
+Montage_large_medium_loose_r0,large,model.py,124,_indexed_edges,2602750,0.5615688000000001,0.7983054
+Montage_large_medium_loose_r0,large,schedule_eval.py,42,exec_time,121483960,29.1661053,29.1661053
+Montage_large_medium_loose_r0,large,operators.py,33,_strip,1032,0.0130944,0.024667900000000003
+Montage_large_medium_loose_r0,large,budget_panel.py,105,finish,1,5.2e-06,1.08e-05
+Montage_large_medium_loose_r0,large,links.py,47,_perturb,289480,0.2894177,2.0037697000000003
+Montage_large_medium_loose_r0,large,model.py,130,successors,780500,1.2959853000000001,1.7846224000000002
+Montage_large_medium_loose_r0,large,model.py,133,predecessors,1817500,1.5466175000000002,2.7447497000000003
+Montage_large_medium_loose_r0,large,protection.py,12,forced_protection_mode,2588,0.0010635,0.0010635
+Montage_large_medium_loose_r0,large,operators.py,293,_score_recdelay,6467,1.682344,6.895045100000001
+Montage_large_medium_loose_r0,large,budget_rc.py,14,_destroy,1032,0.005387100000000001,0.35945770000000005
+Montage_large_medium_loose_r0,large,operators.py,48,criticality_removal,198,0.0016493,0.0585624
+Montage_large_medium_loose_r0,large,operators.py,57,high_risk_removal,67,0.0005507,0.0526099
+Montage_large_medium_loose_r0,large,rc_alns_b.py,74,<genexpr>,3,4.6e-06,1.79e-05
+Montage_large_medium_loose_r0,large,rc_alns_b.py,14,round_seed,1,8.200000000000001e-06,0.00011690000000000001
+Montage_large_medium_loose_r0,large,dag.py,43,schedule_order,4746,0.0223962,0.9368278000000001
+Montage_large_medium_loose_r0,large,dag.py,56,_average_compute,4,0.0002288,0.0005547
+Montage_large_medium_loose_r0,large,recovery.py,306,<genexpr>,41583,0.045282100000000006,0.1071566
+Montage_large_medium_loose_r0,large,verify_v11.py,11,adjacency,1,0.00045870000000000004,0.0008355000000000001
+Montage_large_medium_loose_r0,large,provenance.py,27,content_hash,1,2.2000000000000003e-05,0.00010870000000000001
+Montage_large_medium_loose_r0,large,insertion.py,104,<genexpr>,20732073,9.0064132,14.700686500000002
+Montage_large_medium_loose_r0,large,budget_panel.py,89,__init__,1,9.2e-06,2.02e-05
+Montage_large_medium_loose_r0,large,insertion.py,79,_pfail,9595972,5.735056,9.7605603
+Montage_large_medium_loose_r0,large,rc_alns_b.py,23,_destroy,1032,0.0094059,0.37397990000000003
+Montage_large_medium_loose_r0,large,rc_alns_b.py,69,<genexpr>,2,2.2e-06,2.2e-06
+Montage_large_medium_loose_r0,large,rc_alns_b.py,72,best_at,1,4.2000000000000004e-06,3.12e-05
+Montage_large_medium_loose_r0,large,insertion.py,201,<lambda>,516000,0.0705407,0.0705407
+Montage_large_medium_loose_r0,large,operators.py,85,<lambda>,97000,0.007285000000000001,0.007285000000000001
+Montage_large_medium_loose_r0,large,operators.py,256,<lambda>,16847329,1.2943123,1.2943123
+Montage_large_medium_loose_r0,large,recovery.py,258,effective_budget,2153,0.0019022000000000002,0.0027639
+Montage_large_medium_loose_r0,large,verify_v11.py,165,<genexpr>,36368,0.026099300000000002,0.026099300000000002
+Montage_large_medium_loose_r0,large,base.py,17,__init__,6,1.13e-05,1.13e-05
+Montage_large_medium_loose_r0,large,baselines.py,38,<lambda>,1000,0.0001216,0.0001216
+Montage_large_medium_loose_r0,large,baselines.py,36,_ranku_order,2,3.9e-06,0.00031830000000000004
+Montage_large_medium_loose_r0,large,heft.py,134,<lambda>,1000,0.00011970000000000001,0.00011970000000000001
+Montage_large_medium_loose_r0,large,operators.py,51,<lambda>,99000,0.020568100000000002,0.020568100000000002
+Montage_large_medium_loose_r0,large,operators.py,319,repair_active_enhance,223,0.0096743,87.08092520000001
+Montage_large_medium_loose_r0,large,operators.py,325,repair_passive_downgrade,210,0.008739400000000001,86.2651426
+Montage_large_medium_loose_r0,large,rc_alns_b.py,75,<lambda>,2,8.000000000000001e-07,8.000000000000001e-07
+Montage_large_medium_loose_r0,large,~,0,<built-in method _abc._abc_instancecheck>,49368,0.0147656,0.0147656
+Montage_large_medium_loose_r0,large,~,0,<built-in method _heapq.heappush>,497205,0.0902643,0.0902643
+Montage_large_medium_loose_r0,large,~,0,<built-in method _heapq.heappop>,533573,0.153171,0.153171
+Montage_large_medium_loose_r0,large,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,4.43e-05,4.43e-05
+Montage_large_medium_loose_r0,large,~,0,<built-in method math.ceil>,1032,0.0014261,0.0014261
+Montage_large_medium_loose_r0,large,~,0,<built-in method math.exp>,48889417,9.1534856,9.1534856
+Montage_large_medium_loose_r0,large,~,0,<built-in method time.process_time>,3625,0.0111952,0.0111952
+Montage_large_medium_loose_r0,large,~,0,<built-in method time.perf_counter>,2088,0.001252,0.001252
+Montage_large_medium_loose_r0,large,~,0,<method 'get' of 'dict' objects>,551900100,101.1995328,101.1995328
+Montage_large_medium_loose_r0,large,~,0,<method 'setdefault' of 'dict' objects>,5264,0.0048272,0.0048272
+Montage_large_medium_loose_r0,large,~,0,<method 'pop' of 'dict' objects>,67456,0.0115753,0.0115753
+Montage_large_medium_loose_r0,large,~,0,<method 'keys' of 'dict' objects>,898,0.0006255000000000001,0.0006255000000000001
+Montage_large_medium_loose_r0,large,~,0,<method 'items' of 'dict' objects>,25533213,5.4252126,5.4252126
+Montage_large_medium_loose_r0,large,~,0,<method 'values' of 'dict' objects>,89518,0.026667000000000003,0.026667000000000003
+Montage_large_medium_loose_r0,large,~,0,<method 'update' of 'dict' objects>,4,4.3e-06,4.3e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'is_integer' of 'float' objects>,2000,0.0002747,0.0002747
+Montage_large_medium_loose_r0,large,~,0,<method 'copy' of 'list' objects>,64840212,11.8596707,11.8596707
+Montage_large_medium_loose_r0,large,~,0,<method 'append' of 'list' objects>,1983913,0.3733366,0.3733366
+Montage_large_medium_loose_r0,large,~,0,<method 'extend' of 'list' objects>,6,3.6400000000000004e-05,3.6400000000000004e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'sort' of 'list' objects>,5123,0.46223640000000005,0.8414442000000001
+Montage_large_medium_loose_r0,large,~,0,<method 'add' of 'set' objects>,497505,0.1022189,0.1022189
+Montage_large_medium_loose_r0,large,~,0,<method 'update' of 'set' objects>,164500,0.033714600000000004,0.033714600000000004
+Montage_large_medium_loose_r0,large,~,0,<method '__reduce_ex__' of 'object' objects>,2,1.34e-05,1.34e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'encode' of 'str' objects>,1,4.800000000000001e-06,4.800000000000001e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'split' of 'str' objects>,5964,0.008456,0.008456
+Montage_large_medium_loose_r0,large,~,0,<method 'join' of 'str' objects>,1,7.000000000000001e-07,7.000000000000001e-07
+Montage_large_medium_loose_r0,large,~,0,<method 'rpartition' of 'str' objects>,2894,0.0030783000000000004,0.0030783000000000004
+Montage_large_medium_loose_r0,large,~,0,<method 'strip' of 'str' objects>,7,5e-06,5e-06
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.all>,83,0.005268200000000001,0.1124248
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.any>,3,0.00025590000000000004,0.0014495
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.getattr>,5503,0.0051601,0.0051774
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.hasattr>,343,0.0003164,0.0003164
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.id>,1838,0.00020480000000000002,0.00020480000000000002
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.isinstance>,2614629,0.23829670000000003,0.23829670000000003
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.issubclass>,6238,0.0047954,0.0047954
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.len>,227674,0.022063700000000002,0.022063700000000002
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.max>,257659604,66.3815877,72.6646319
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.min>,126608963,50.0553065,61.51203
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.next>,36370,0.013069200000000001,0.0391707
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.round>,3,5.7000000000000005e-06,5.7000000000000005e-06
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.setattr>,9,3.4e-06,3.4e-06
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.sorted>,580654,0.23834760000000002,0.30756150000000004
+Montage_large_medium_loose_r0,large,~,0,<built-in method builtins.sum>,9595972,6.5278698,21.2285563
+Montage_large_medium_loose_r0,large,<frozen importlib._bootstrap>,645,parent,2894,0.0035129000000000002,0.0065912
+Montage_large_medium_loose_r0,large,<frozen abc>,117,__instancecheck__,49368,0.0198387,0.034604300000000005
+Montage_large_medium_loose_r0,large,~,0,<built-in method __new__ of type object at 0x00007FF9C9A17A20>,3,3.4e-06,3.4e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'tobytes' of 'numpy.generic' objects>,1,3.2000000000000003e-06,3.2000000000000003e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'all' of 'numpy.generic' objects>,4,2.2700000000000003e-05,6.64e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'any' of 'numpy.generic' objects>,8,2.3500000000000002e-05,4.36e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'newbyteorder' of 'numpy.generic' objects>,1,7.3e-06,7.3e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'astype' of 'numpy.ndarray' objects>,4,7.3e-06,7.3e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'copy' of 'numpy.ndarray' objects>,3,5.7000000000000005e-06,5.7000000000000005e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'flatten' of 'numpy.ndarray' objects>,4,1.11e-05,1.11e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'max' of 'numpy.ndarray' objects>,12,9.4e-06,4.04e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'min' of 'numpy.ndarray' objects>,12,1.6100000000000002e-05,8.580000000000001e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'partition' of 'numpy.ndarray' objects>,2,2.47e-05,2.47e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'ravel' of 'numpy.ndarray' objects>,4,3e-06,3e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'reshape' of 'numpy.ndarray' objects>,2,4.3e-06,4.3e-06
+Montage_large_medium_loose_r0,large,~,0,<method 'sort' of 'numpy.ndarray' objects>,2,1.95e-05,1.95e-05
+Montage_large_medium_loose_r0,large,~,0,<method 'sum' of 'numpy.ndarray' objects>,2064,0.005231100000000001,0.0441705
+Montage_large_medium_loose_r0,large,~,0,<built-in method numpy.array>,2081,0.020660400000000002,0.020660400000000002
+Montage_large_medium_loose_r0,large,~,0,<built-in method numpy.asanyarray>,36,0.00017900000000000001,0.00017900000000000001
+Montage_large_medium_loose_r0,large,~,0,<built-in method numpy.empty>,998,0.0005902,0.0005902
+Montage_large_medium_loose_r0,large,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,12,7.9e-06,7.9e-06
+Montage_large_medium_loose_r0,large,~,0,<built-in method numpy.seterrobj>,98736,0.0326913,0.0326913
+Montage_large_medium_loose_r0,large,~,0,<built-in method numpy.geterrobj>,197472,0.0265395,0.0265395
+Montage_large_medium_loose_r0,large,~,0,<method 'reduce' of 'numpy.ufunc' objects>,3108,0.0411127,0.0411127
+Montage_large_medium_loose_r0,large,~,0,<numpy.random._generator.default_rng>,49368,0.6164497,1.3774643
+Montage_large_medium_loose_r0,large,~,0,<method 'random' of 'numpy.random._generator.Generator' objects>,963,0.0206653,0.0206653
+Montage_large_medium_loose_r0,large,~,0,<method 'integers' of 'numpy.random._generator.Generator' objects>,1032,0.0228165,0.0228165
+Montage_large_medium_loose_r0,large,~,0,<method 'choice' of 'numpy.random._generator.Generator' objects>,3060,0.16189130000000002,0.20146260000000002
+Montage_large_medium_loose_r0,large,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,98724,0.21118510000000001,0.21118510000000001
+Montage_large_medium_loose_r0,large,~,0,<function SeedSequence.generate_state at 0x000002B870366F20>,49368,0.280586,0.280586
+Montage_large_medium_loose_r0,large,~,0,<method 'hexdigest' of '_hashlib.HASH' objects>,1,7.9e-06,7.9e-06
+Montage_large_medium_loose_r0,large,~,0,<built-in method _hashlib.openssl_sha256>,1,2.4e-05,2.4e-05
+CyberShake_large_medium_tight_r0,large,encoder.py,205,iterencode,1,2.23e-05,2.23e-05
+CyberShake_large_medium_tight_r0,large,copyreg.py,98,__newobj__,2,6e-06,9.800000000000001e-06
+CyberShake_large_medium_tight_r0,large,contextlib.py,65,_recreate_cm,87798,0.0103023,0.0103023
+CyberShake_large_medium_tight_r0,large,contextlib.py,78,inner,87798,0.1494018,1.2869181
+CyberShake_large_medium_tight_r0,large,__init__.py,183,dumps,1,1.3700000000000001e-05,5.39e-05
+CyberShake_large_medium_tight_r0,large,encoder.py,183,encode,1,1.0300000000000001e-05,3.4500000000000005e-05
+CyberShake_large_medium_tight_r0,large,arraysetops.py,138,unique,2,1.29e-05,9.14e-05
+CyberShake_large_medium_tight_r0,large,function_base.py,4730,_get_indexes,2,5.83e-05,0.0001061
+CyberShake_large_medium_tight_r0,large,dataclasses.py,1540,replace,23,0.0002877,0.0004426
+CyberShake_large_medium_tight_r0,large,copy.py,247,_reconstruct,2,2.9100000000000003e-05,0.0029871000000000003
+CyberShake_large_medium_tight_r0,large,function_base.py,4765,_quantile,2,0.0001078,0.00047630000000000003
+CyberShake_large_medium_tight_r0,large,pathlib.py,524,__hash__,2,6.000000000000001e-07,6.000000000000001e-07
+CyberShake_large_medium_tight_r0,large,encoder.py,105,__init__,1,5.7000000000000005e-06,5.7000000000000005e-06
+CyberShake_large_medium_tight_r0,large,copy.py,118,deepcopy,1420,0.0013985,0.0030478000000000002
+CyberShake_large_medium_tight_r0,large,dag.py,60,_average_link,4,0.0019268000000000002,0.0375611
+CyberShake_large_medium_tight_r0,large,solver.py,193,_initial_solution,2,0.000539,9.0172083
+CyberShake_large_medium_tight_r0,large,solver.py,127,_verify_deployment,24,0.0027001,3.2136521
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,71,_wrapreduction,1432,0.0062908,0.0215961
+CyberShake_large_medium_tight_r0,large,solver.py,94,_quick_eval,1678,0.0714372,38.0761762
+CyberShake_large_medium_tight_r0,large,_methods.py,67,_count_reduce_items,12,7.76e-05,8.67e-05
+CyberShake_large_medium_tight_r0,large,solver.py,51,__init__,2,4.0900000000000005e-05,0.0003773
+CyberShake_large_medium_tight_r0,large,solver.py,296,_search,2,0.5153997,1003.0585911000001
+CyberShake_large_medium_tight_r0,large,solver.py,259,schedule,2,5.27e-05,1003.0762625000001
+CyberShake_large_medium_tight_r0,large,_ufunc_config.py,33,seterr,175596,0.1959872,0.43832190000000004
+CyberShake_large_medium_tight_r0,large,solver.py,157,_full_eval,24,0.0007497000000000001,3.5135591
+CyberShake_large_medium_tight_r0,large,solver.py,217,_restart_solution,2,0.0004953000000000001,7.281650300000001
+CyberShake_large_medium_tight_r0,large,getlimits.py,540,_init,1,3.44e-05,0.0001194
+CyberShake_large_medium_tight_r0,large,getlimits.py,307,_get_machar,1,1.1700000000000001e-05,2.4900000000000002e-05
+CyberShake_large_medium_tight_r0,large,arraysetops.py,323,_unique1d,2,4.94e-05,7.55e-05
+CyberShake_large_medium_tight_r0,large,schedule_eval.py,46,compute_schedule,1704,4.706989800000001,23.9684251
+CyberShake_large_medium_tight_r0,large,recovery.py,301,_accelerated,23,0.0053124,3.0554851000000003
+CyberShake_large_medium_tight_r0,large,_methods.py,101,_mean,12,0.00011080000000000001,0.0005363000000000001
+CyberShake_large_medium_tight_r0,large,getlimits.py,484,__new__,6680,0.003967200000000001,0.0073917
+CyberShake_large_medium_tight_r0,large,function_base.py,3763,_ureduce,2,1.3800000000000002e-05,0.0005156000000000001
+CyberShake_large_medium_tight_r0,large,provenance.py,14,json_safe,5,1.06e-05,1.7e-05
+CyberShake_large_medium_tight_r0,large,model.py,209,clone,1698,0.8983916000000001,0.9011053000000001
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,43,_search,2,2.9400000000000003e-05,1003.0748975
+CyberShake_large_medium_tight_r0,large,protection.py,21,check_protection_policy,25,3.8700000000000006e-05,4.9600000000000006e-05
+CyberShake_large_medium_tight_r0,large,copy.py,217,_deepcopy_dict,140,0.0005012,0.0029255
+CyberShake_large_medium_tight_r0,large,copy.py,231,_keep_alive,208,0.00010960000000000001,0.0001834
+CyberShake_large_medium_tight_r0,large,solver.py,472,_update_weights,66,0.00039680000000000005,0.0004753
+CyberShake_large_medium_tight_r0,large,dataclasses.py,1296,_is_dataclass_instance,23,3.2800000000000004e-05,5.31e-05
+CyberShake_large_medium_tight_r0,large,copy.py,191,_deepcopy_list,66,0.0001254,0.00045620000000000003
+CyberShake_large_medium_tight_r0,large,copy.py,172,_deepcopy_atomic,1212,0.0001026,0.0001026
+CyberShake_large_medium_tight_r0,large,solver.py,467,_roulette,3340,0.0434391,0.3770539
+CyberShake_large_medium_tight_r0,large,solver.py,34,deployment_key,24,0.0017265000000000002,0.010140900000000001
+CyberShake_large_medium_tight_r0,large,copy.py,252,<genexpr>,4,2.5e-06,9.100000000000001e-06
+CyberShake_large_medium_tight_r0,large,solver.py,36,<genexpr>,12024,0.0055205,0.007193700000000001
+CyberShake_large_medium_tight_r0,large,solver.py,180,_candidate_inits,2,0.019478600000000002,8.889287900000001
+CyberShake_large_medium_tight_r0,large,budget_panel.py,95,read,1723,0.0090571,0.015481700000000001
+CyberShake_large_medium_tight_r0,large,solver.py,249,_destroy,1670,0.010005,1.1825602000000002
+CyberShake_large_medium_tight_r0,large,numerictypes.py,357,issubdtype,3346,0.0114973,0.0297748
+CyberShake_large_medium_tight_r0,large,numeric.py,274,full,1426,0.0078151,0.009359600000000001
+CyberShake_large_medium_tight_r0,large,solver.py,269,<genexpr>,2002,0.0007989000000000001,0.001072
+CyberShake_large_medium_tight_r0,large,numerictypes.py,229,obj2sctype,1,3e-06,4.800000000000001e-06
+CyberShake_large_medium_tight_r0,large,solver.py,118,_search_objective,5010,0.0034600000000000004,0.004477200000000001
+CyberShake_large_medium_tight_r0,large,_ufunc_config.py,132,geterr,175596,0.1316329,0.152317
+CyberShake_large_medium_tight_r0,large,solver.py,176,_suppress_gcn,1672,0.0005318,0.0005318
+CyberShake_large_medium_tight_r0,large,solver.py,42,__init__,2,1.1700000000000001e-05,1.1700000000000001e-05
+CyberShake_large_medium_tight_r0,large,dag.py,50,<lambda>,3461000,0.6470450000000001,0.6470450000000001
+CyberShake_large_medium_tight_r0,large,multiarray.py,153,concatenate,175592,0.025015000000000003,0.025015000000000003
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,2322,any,2,4.1000000000000006e-06,2.01e-05
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,2421,all,4,1.1900000000000001e-05,0.0001239
+CyberShake_large_medium_tight_r0,large,_methods.py,55,_any,8,4.4e-06,2.1700000000000002e-05
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,2979,prod,1426,0.003772,0.0252401
+CyberShake_large_medium_tight_r0,large,_methods.py,61,_all,4,4.000000000000001e-06,6.37e-05
+CyberShake_large_medium_tight_r0,large,solver.py,173,_gcn_mode_hook,2,3.0000000000000004e-07,3.0000000000000004e-07
+CyberShake_large_medium_tight_r0,large,solver.py,170,_gcn_hook,2,4.0000000000000003e-07,4.0000000000000003e-07
+CyberShake_large_medium_tight_r0,large,multiarray.py,1080,copyto,1426,0.0002524,0.0002524
+CyberShake_large_medium_tight_r0,large,_ufunc_config.py,430,__enter__,87798,0.10977650000000001,0.3422175
+CyberShake_large_medium_tight_r0,large,getlimits.py,111,_float_to_str,1,1.3500000000000001e-05,2.36e-05
+CyberShake_large_medium_tight_r0,large,getlimits.py,62,smallest_subnormal,2,5.1e-06,2.26e-05
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,3385,mean,12,9.22e-05,0.0006285
+CyberShake_large_medium_tight_r0,large,_methods.py,39,_amax,12,4.9000000000000005e-06,3.4e-05
+CyberShake_large_medium_tight_r0,large,_methods.py,43,_amin,12,6.7e-06,8.05e-05
+CyberShake_large_medium_tight_r0,large,_methods.py,47,_sum,3340,0.0036298000000000003,0.062352000000000005
+CyberShake_large_medium_tight_r0,large,numerictypes.py,283,issubclass_,6692,0.0104151,0.0178297
+CyberShake_large_medium_tight_r0,large,getlimits.py,86,_str_smallest_subnormal,1,1.8000000000000001e-06,3.03e-05
+CyberShake_large_medium_tight_r0,large,getlimits.py,91,_float_to_float,2,3.6000000000000003e-06,1.7500000000000002e-05
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,2317,_any_dispatcher,2,4.0000000000000003e-07,4.0000000000000003e-07
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,2416,_all_dispatcher,4,1.6000000000000001e-06,1.6000000000000001e-06
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,2974,_prod_dispatcher,1426,0.00028280000000000004,0.00028280000000000004
+CyberShake_large_medium_tight_r0,large,fromnumeric.py,3380,_mean_dispatcher,12,2.9e-06,2.9e-06
+CyberShake_large_medium_tight_r0,large,_ufunc_config.py,435,__exit__,87798,0.061391,0.2672719
+CyberShake_large_medium_tight_r0,large,function_base.py,4619,_get_gamma,2,1.29e-05,1.48e-05
+CyberShake_large_medium_tight_r0,large,function_base.py,4641,_lerp,2,4.4800000000000005e-05,4.55e-05
+CyberShake_large_medium_tight_r0,large,function_base.py,4697,_quantile_ureduce_func,2,1.3100000000000002e-05,0.0005004
+CyberShake_large_medium_tight_r0,large,getlimits.py,24,_fr1,2,5.8e-06,1.0500000000000001e-05
+CyberShake_large_medium_tight_r0,large,getlimits.py,16,_fr0,1,8.3e-06,9.5e-06
+CyberShake_large_medium_tight_r0,large,getlimits.py,101,_float_conv,2,1.4000000000000001e-06,3.4e-06
+CyberShake_large_medium_tight_r0,large,function_base.py,4292,quantile,2,2.46e-05,0.0007814
+CyberShake_large_medium_tight_r0,large,function_base.py,4565,_quantile_is_valid,2,9.910000000000001e-05,0.0002246
+CyberShake_large_medium_tight_r0,large,function_base.py,110,<lambda>,2,1.55e-05,1.55e-05
+CyberShake_large_medium_tight_r0,large,function_base.py,111,<lambda>,2,4.0000000000000003e-07,4.0000000000000003e-07
+CyberShake_large_medium_tight_r0,large,function_base.py,4287,_quantile_dispatcher,2,8.000000000000001e-07,8.000000000000001e-07
+CyberShake_large_medium_tight_r0,large,function_base.py,4547,_quantile_unchecked,2,1.34e-05,0.0005290000000000001
+CyberShake_large_medium_tight_r0,large,arraysetops.py,125,_unpack_tuple,2,2.0000000000000003e-06,2.6e-06
+CyberShake_large_medium_tight_r0,large,arraysetops.py,133,_unique_dispatcher,2,6.000000000000001e-07,6.000000000000001e-07
+CyberShake_large_medium_tight_r0,large,config.py,44,get,8635,0.0247593,0.0395739
+CyberShake_large_medium_tight_r0,large,cost.py,36,total,3356,0.0019516000000000002,0.0019516000000000002
+CyberShake_large_medium_tight_r0,large,links.py,21,pair_factors,87792,0.10079850000000001,3.099577
+CyberShake_large_medium_tight_r0,large,dag.py,141,_norm,12,0.0001294,0.0002843
+CyberShake_large_medium_tight_r0,large,operators.py,301,_score_cost,9831,1.0648517,1.7759464
+CyberShake_large_medium_tight_r0,large,operators.py,39,random_removal,624,0.0218716,0.1402401
+CyberShake_large_medium_tight_r0,large,links.py,43,_key,344887,0.1588293,0.2622657
+CyberShake_large_medium_tight_r0,large,<string>,2,__init__,1702,0.0013699,0.0013699
+CyberShake_large_medium_tight_r0,large,insertion.py,84,rec_risk,29575208,22.797438900000003,36.0059216
+CyberShake_large_medium_tight_r0,large,recovery.py,172,input_ready,79517,0.1697968,0.5466054
+CyberShake_large_medium_tight_r0,large,operators.py,27,_q,1670,0.011312200000000001,0.0620353
+CyberShake_large_medium_tight_r0,large,config.py,41,__getitem__,26641203,3.8020181,3.8020181
+CyberShake_large_medium_tight_r0,large,config.py,53,data,8,2.4000000000000003e-06,2.4000000000000003e-06
+CyberShake_large_medium_tight_r0,large,model.py,203,num_replicas,11500,0.0045368000000000006,0.007065500000000001
+CyberShake_large_medium_tight_r0,large,model.py,206,is_active,2595000,0.8801866,1.312229
+CyberShake_large_medium_tight_r0,large,links.py,82,get_factory,6,1.7800000000000002e-05,4.7300000000000005e-05
+CyberShake_large_medium_tight_r0,large,dag.py,133,<genexpr>,4764,0.0013908,0.0044632000000000005
+CyberShake_large_medium_tight_r0,large,model.py,105,adjacency,3385000,0.48400930000000003,0.48400930000000003
+CyberShake_large_medium_tight_r0,large,base.py,30,topo_node_order,1847,0.6482651,1.7187395
+CyberShake_large_medium_tight_r0,large,operators.py,109,over_backup_removal,282,0.026036100000000003,0.057867800000000004
+CyberShake_large_medium_tight_r0,large,model.py,59,res_cpu,39219536,5.4845994000000005,5.4845994000000005
+CyberShake_large_medium_tight_r0,large,model.py,64,res_mem,39213083,4.9928172,4.9928172
+CyberShake_large_medium_tight_r0,large,dag.py,114,<genexpr>,4764,0.0012781000000000001,0.004564100000000001
+CyberShake_large_medium_tight_r0,large,model.py,200,replicas,6521500,1.6879519,2.7596805
+CyberShake_large_medium_tight_r0,large,dag.py,123,<genexpr>,5632,0.0013674000000000002,0.0045129
+CyberShake_large_medium_tight_r0,large,recovery.py,288,<genexpr>,29946,0.011704800000000001,0.011704800000000001
+CyberShake_large_medium_tight_r0,large,insertion.py,136,nz,158665296,26.289249700000003,26.289249700000003
+CyberShake_large_medium_tight_r0,large,links.py,31,__init__,6,2.51e-05,2.9500000000000002e-05
+CyberShake_large_medium_tight_r0,large,verify_v11.py,65,indexed,23,0.0033857,0.008759000000000001
+CyberShake_large_medium_tight_r0,large,operators.py,60,risk,82500,0.0606123,0.0912153
+CyberShake_large_medium_tight_r0,large,recovery.py,217,<lambda>,78742,0.0106342,0.0106342
+CyberShake_large_medium_tight_r0,large,budget_rc.py,19,_full_eval,25,0.0039934,3.5181924
+CyberShake_large_medium_tight_r0,large,insertion.py,52,_comm_in,68183980,121.31794550000001,338.7884579
+CyberShake_large_medium_tight_r0,large,cost.py,54,compute_cost,1678,2.3744735,4.746322200000001
+CyberShake_large_medium_tight_r0,large,insertion.py,187,_apply_place,836000,2.9447455000000002,12.829345400000001
+CyberShake_large_medium_tight_r0,large,operators.py,195,_repair_core,1672,18.578436500000002,936.4676348
+CyberShake_large_medium_tight_r0,large,verify_v11.py,37,scenario_key,33744,0.0192103,0.0255634
+CyberShake_large_medium_tight_r0,large,recovery.py,106,_choose_recovery_node,381,0.269635,1.9158179000000002
+CyberShake_large_medium_tight_r0,large,links.py,52,get,77425743,67.82399910000001,107.313996
+CyberShake_large_medium_tight_r0,large,insertion.py,28,__init__,1672,0.2570111,1.8414362000000002
+CyberShake_large_medium_tight_r0,large,insertion.py,117,insert_scores,53759,53.629026200000006,427.8132982
+CyberShake_large_medium_tight_r0,large,replicas.py,18,add_active_replicas,162,0.1501836,0.345289
+CyberShake_large_medium_tight_r0,large,operators.py,151,_choose_active_replicas,4845,1.3586548,32.4221383
+CyberShake_large_medium_tight_r0,large,operators.py,351,_downgrade_passive,395,0.16127090000000002,0.22323900000000002
+CyberShake_large_medium_tight_r0,large,recovery.py,88,_rec_cost,190119,0.5566770000000001,1.5316916
+CyberShake_large_medium_tight_r0,large,recovery.py,68,_fault_time,156,0.0100216,0.010168100000000001
+CyberShake_large_medium_tight_r0,large,recovery.py,263,estimate_rmax,1678,3.3824593000000003,9.6080103
+CyberShake_large_medium_tight_r0,large,schedule_eval.py,88,_compute_sched_slack,1704,3.5217906,10.681756400000001
+CyberShake_large_medium_tight_r0,large,baselines.py,116,schedule,2,0.0007927,5.2834879
+CyberShake_large_medium_tight_r0,large,fault_set.py,38,build_fault_set,23,0.075404,0.13391940000000002
+CyberShake_large_medium_tight_r0,large,operators.py,331,_enhance_active,378,8.8090708,10.844222700000001
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,84,schedule,1,0.0141294,1003.0942139000001
+CyberShake_large_medium_tight_r0,large,dag.py,17,topological_order,6926,0.07748060000000001,0.0843402
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,31,_full_eval,25,0.00026220000000000003,3.5184855
+CyberShake_large_medium_tight_r0,large,insertion.py,160,feasible_node,37769765,92.550814,454.29907340000005
+CyberShake_large_medium_tight_r0,large,replicas.py,8,footprint,162,0.0452055,0.045373800000000006
+CyberShake_large_medium_tight_r0,large,insertion.py,94,insert_cost_components,26444216,96.15990470000001,280.2821326
+CyberShake_large_medium_tight_r0,large,heft.py,129,schedule,2,0.00032290000000000004,3.5862975
+CyberShake_large_medium_tight_r0,large,verify_v11.py,47,priority,156,0.0113062,0.0368635
+CyberShake_large_medium_tight_r0,large,recovery.py,136,simulate_fault,156,0.2788649,2.9770792000000004
+CyberShake_large_medium_tight_r0,large,recovery.py,332,verify,23,0.0021620000000000003,3.2005952000000004
+CyberShake_large_medium_tight_r0,large,dag.py,83,compute_structural,4,0.010388600000000001,0.07415770000000001
+CyberShake_large_medium_tight_r0,large,rc_alns.py,11,__init__,2,8.6e-05,0.0035188000000000003
+CyberShake_large_medium_tight_r0,large,operators.py,79,congested_tasks,383,0.4988194,0.74577
+CyberShake_large_medium_tight_r0,large,heft.py,55,_greedy_eft_place,4,2.3682606,8.629885100000001
+CyberShake_large_medium_tight_r0,large,dag.py,94,avg_comm,10920,0.0050073,0.009503900000000001
+CyberShake_large_medium_tight_r0,large,verify_v11.py,23,predecessors,269636,0.1345076,0.2293862
+CyberShake_large_medium_tight_r0,large,replicas.py,49,<lambda>,259652,0.0490767,0.0490767
+CyberShake_large_medium_tight_r0,large,operators.py,72,congested_node_removal,383,0.0030272000000000003,0.7775033
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,68,at,2,9.600000000000001e-06,1.3000000000000001e-05
+CyberShake_large_medium_tight_r0,large,schedule_eval.py,77,<lambda>,862172,0.2550559,0.2550559
+CyberShake_large_medium_tight_r0,large,model.py,136,num_tasks,1673,0.0011974000000000002,0.001884
+CyberShake_large_medium_tight_r0,large,verify_v11.py,68,<genexpr>,20953,0.0037506,0.0037506
+CyberShake_large_medium_tight_r0,large,insertion.py,133,<genexpr>,158987850,17.3814543,17.3814543
+CyberShake_large_medium_tight_r0,large,insertion.py,134,<genexpr>,158987850,17.1283646,17.1283646
+CyberShake_large_medium_tight_r0,large,operators.py,289,_score_insert,53759,1.8247667,429.6380649
+CyberShake_large_medium_tight_r0,large,operators.py,307,repair_insert,474,0.025091000000000002,298.7164402
+CyberShake_large_medium_tight_r0,large,operators.py,311,repair_min_recdelay,173,0.0085667,58.17500510000001
+CyberShake_large_medium_tight_r0,large,operators.py,315,repair_min_cost,252,0.012829,74.1306607
+CyberShake_large_medium_tight_r0,large,budget_rc.py,10,_search,2,0.0162685,1003.0748596000001
+CyberShake_large_medium_tight_r0,large,links.py,73,comm_delay,78291842,53.29524000000001,160.6040647
+CyberShake_large_medium_tight_r0,large,model.py,124,_indexed_edges,3391926,0.7614524,1.0796792000000002
+CyberShake_large_medium_tight_r0,large,schedule_eval.py,42,exec_time,129392328,29.134258600000003,29.134258600000003
+CyberShake_large_medium_tight_r0,large,operators.py,33,_strip,1670,0.0296216,0.0548277
+CyberShake_large_medium_tight_r0,large,operators.py,187,<lambda>,1360334,0.48122000000000004,0.6643021
+CyberShake_large_medium_tight_r0,large,budget_panel.py,105,finish,1,2.7e-06,6.6e-06
+CyberShake_large_medium_tight_r0,large,links.py,47,_perturb,344887,0.43786260000000005,3.6278422000000004
+CyberShake_large_medium_tight_r0,large,model.py,130,successors,854000,1.8251549,2.3745327
+CyberShake_large_medium_tight_r0,large,model.py,133,predecessors,2531000,2.2306763000000003,3.9799966
+CyberShake_large_medium_tight_r0,large,protection.py,12,forced_protection_mode,3716,0.0018864,0.0018864
+CyberShake_large_medium_tight_r0,large,operators.py,293,_score_recdelay,7223,1.5144489,6.176533900000001
+CyberShake_large_medium_tight_r0,large,budget_rc.py,14,_destroy,1670,0.0100202,1.2073824
+CyberShake_large_medium_tight_r0,large,operators.py,48,criticality_removal,216,0.0017868,0.06595150000000001
+CyberShake_large_medium_tight_r0,large,operators.py,57,high_risk_removal,165,0.0013823000000000002,0.1309925
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,74,<genexpr>,1,4.000000000000001e-06,1.7e-05
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,14,round_seed,1,1.1400000000000001e-05,0.00015360000000000002
+CyberShake_large_medium_tight_r0,large,dag.py,43,schedule_order,6922,0.0365624,1.5667207
+CyberShake_large_medium_tight_r0,large,dag.py,56,_average_compute,4,0.0002838,0.0006949
+CyberShake_large_medium_tight_r0,large,recovery.py,306,<genexpr>,11523,0.012594900000000001,0.029565300000000003
+CyberShake_large_medium_tight_r0,large,verify_v11.py,11,adjacency,1,0.0006574,0.0011649000000000002
+CyberShake_large_medium_tight_r0,large,provenance.py,27,content_hash,1,2.3400000000000003e-05,0.00014220000000000001
+CyberShake_large_medium_tight_r0,large,insertion.py,104,<genexpr>,73806980,35.655035500000004,58.81942170000001
+CyberShake_large_medium_tight_r0,large,budget_panel.py,89,__init__,1,9.2e-06,2.15e-05
+CyberShake_large_medium_tight_r0,large,insertion.py,79,_pfail,26444216,15.715847900000002,26.844194400000003
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,23,_destroy,1670,0.018626200000000002,1.2376184000000001
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,69,<genexpr>,2,7.000000000000001e-07,7.000000000000001e-07
+CyberShake_large_medium_tight_r0,large,rc_alns_b.py,72,best_at,1,3.8e-06,2.72e-05
+CyberShake_large_medium_tight_r0,large,insertion.py,201,<lambda>,845460,0.1284762,0.1284762
+CyberShake_large_medium_tight_r0,large,operators.py,85,<lambda>,191500,0.014203200000000001,0.014203200000000001
+CyberShake_large_medium_tight_r0,large,operators.py,256,<lambda>,33192259,2.5535119,2.5535119
+CyberShake_large_medium_tight_r0,large,operators.py,252,<lambda>,1113500,0.0870596,0.0870596
+CyberShake_large_medium_tight_r0,large,recovery.py,258,effective_budget,3373,0.0028559,0.0041186
+CyberShake_large_medium_tight_r0,large,base.py,17,__init__,6,1.3800000000000002e-05,1.3800000000000002e-05
+CyberShake_large_medium_tight_r0,large,baselines.py,38,<lambda>,1000,0.00012150000000000001,0.00012150000000000001
+CyberShake_large_medium_tight_r0,large,baselines.py,36,_ranku_order,2,5.9e-06,0.000366
+CyberShake_large_medium_tight_r0,large,heft.py,134,<lambda>,1000,0.00011870000000000001,0.00011870000000000001
+CyberShake_large_medium_tight_r0,large,operators.py,51,<lambda>,108000,0.023695200000000003,0.023695200000000003
+CyberShake_large_medium_tight_r0,large,operators.py,112,<lambda>,1641,0.0008491000000000001,0.0008491000000000001
+CyberShake_large_medium_tight_r0,large,operators.py,319,repair_active_enhance,378,0.022553,258.7183978
+CyberShake_large_medium_tight_r0,large,operators.py,325,repair_passive_downgrade,395,0.023184800000000002,257.8868172
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method _abc._abc_instancecheck>,87798,0.0280993,0.0280993
+CyberShake_large_medium_tight_r0,large,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,4.0600000000000004e-05,4.0600000000000004e-05
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method math.ceil>,1670,0.0022018000000000003,0.0022018000000000003
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method math.exp>,26718337,5.1165211,5.1165211
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method time.process_time>,3417,0.012018200000000001,0.012018200000000001
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method time.perf_counter>,1735,0.0013357,0.0013357
+CyberShake_large_medium_tight_r0,large,~,0,<method 'get' of 'dict' objects>,623410493,114.8763816,114.8763816
+CyberShake_large_medium_tight_r0,large,~,0,<method 'setdefault' of 'dict' objects>,4731,0.0037879000000000003,0.0037879000000000003
+CyberShake_large_medium_tight_r0,large,~,0,<method 'pop' of 'dict' objects>,141630,0.025380700000000003,0.025380700000000003
+CyberShake_large_medium_tight_r0,large,~,0,<method 'keys' of 'dict' objects>,1784,0.0012112000000000002,0.0012112000000000002
+CyberShake_large_medium_tight_r0,large,~,0,<method 'items' of 'dict' objects>,96861,0.0247723,0.0247723
+CyberShake_large_medium_tight_r0,large,~,0,<method 'values' of 'dict' objects>,1918,0.0015433,0.0015433
+CyberShake_large_medium_tight_r0,large,~,0,<method 'update' of 'dict' objects>,4,6.1e-06,6.1e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'is_integer' of 'float' objects>,2000,0.0002731,0.0002731
+CyberShake_large_medium_tight_r0,large,~,0,<method 'copy' of 'list' objects>,269636,0.049228600000000004,0.049228600000000004
+CyberShake_large_medium_tight_r0,large,~,0,<method 'append' of 'list' objects>,2548993,0.4739303,0.4739303
+CyberShake_large_medium_tight_r0,large,~,0,<method 'extend' of 'list' objects>,6,4.07e-05,4.07e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'index' of 'list' objects>,46944,0.0063531,0.0063531
+CyberShake_large_medium_tight_r0,large,~,0,<method 'sort' of 'list' objects>,7204,0.7672477000000001,1.4151418
+CyberShake_large_medium_tight_r0,large,~,0,<method 'move_to_end' of 'collections.OrderedDict' objects>,23,4e-05,4e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'add' of 'set' objects>,4387,0.0029931000000000003,0.0029931000000000003
+CyberShake_large_medium_tight_r0,large,~,0,<method 'update' of 'set' objects>,11500,0.0023619,0.0023619
+CyberShake_large_medium_tight_r0,large,~,0,<method '__reduce_ex__' of 'object' objects>,2,1.67e-05,1.67e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'encode' of 'str' objects>,1,6.4000000000000006e-06,6.4000000000000006e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'split' of 'str' objects>,8635,0.012680400000000001,0.012680400000000001
+CyberShake_large_medium_tight_r0,large,~,0,<method 'join' of 'str' objects>,1,1.4000000000000001e-06,1.4000000000000001e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'rpartition' of 'str' objects>,4720,0.0052179,0.0052179
+CyberShake_large_medium_tight_r0,large,~,0,<method 'strip' of 'str' objects>,7,2.5e-06,2.5e-06
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.all>,23,0.0014515,0.0310168
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.any>,2,0.00021160000000000002,0.0012836
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.getattr>,1632,0.0057402,0.005757900000000001
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.hasattr>,37,3.38e-05,3.38e-05
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.id>,1838,0.0002074,0.0002074
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.isinstance>,3409207,0.3203877,0.3203877
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.issubclass>,10066,0.007873400000000001,0.007873400000000001
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.len>,2138134,0.203962,0.203962
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.max>,276048157,81.7406555,99.59009420000001
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.min>,81668437,41.390161400000004,61.8108337
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.next>,2,2.7e-06,3.4e-06
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.round>,5,2.5e-05,2.5e-05
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.setattr>,9,3.1000000000000004e-06,3.1000000000000004e-06
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.sorted>,700571,0.30749020000000005,0.44854890000000003
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method builtins.sum>,26444216,20.2470176,79.0664393
+CyberShake_large_medium_tight_r0,large,<frozen importlib._bootstrap>,645,parent,4720,0.0058948,0.011112700000000001
+CyberShake_large_medium_tight_r0,large,<frozen abc>,117,__instancecheck__,87798,0.13752910000000002,0.1656284
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method __new__ of type object at 0x00007FF9C9A17A20>,3,5.2e-06,5.2e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'tobytes' of 'numpy.generic' objects>,1,2.8000000000000003e-06,2.8000000000000003e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'all' of 'numpy.generic' objects>,4,2.47e-05,8.840000000000001e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'any' of 'numpy.generic' objects>,8,1.9900000000000003e-05,4.16e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'newbyteorder' of 'numpy.generic' objects>,1,8.6e-06,8.6e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'astype' of 'numpy.ndarray' objects>,4,9e-06,9e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'copy' of 'numpy.ndarray' objects>,3,5.9e-06,5.9e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'flatten' of 'numpy.ndarray' objects>,4,1.27e-05,1.27e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'max' of 'numpy.ndarray' objects>,12,1.27e-05,4.6700000000000003e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'min' of 'numpy.ndarray' objects>,12,2.7700000000000002e-05,0.0001082
+CyberShake_large_medium_tight_r0,large,~,0,<method 'partition' of 'numpy.ndarray' objects>,2,3.0200000000000002e-05,3.0200000000000002e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'ravel' of 'numpy.ndarray' objects>,4,3.3e-06,3.3e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'reshape' of 'numpy.ndarray' objects>,2,5.4e-06,5.4e-06
+CyberShake_large_medium_tight_r0,large,~,0,<method 'sort' of 'numpy.ndarray' objects>,2,2.1000000000000002e-05,2.1000000000000002e-05
+CyberShake_large_medium_tight_r0,large,~,0,<method 'sum' of 'numpy.ndarray' objects>,3340,0.0082591,0.07061110000000001
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method numpy.array>,3357,0.032635000000000004,0.032635000000000004
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method numpy.asanyarray>,36,0.0001817,0.0001817
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method numpy.empty>,1428,0.0012952,0.0012952
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,12,9.100000000000001e-06,9.100000000000001e-06
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method numpy.seterrobj>,175596,0.061896900000000005,0.061896900000000005
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method numpy.geterrobj>,351192,0.048804900000000005,0.048804900000000005
+CyberShake_large_medium_tight_r0,large,~,0,<method 'reduce' of 'numpy.ufunc' objects>,4814,0.0682833,0.0682833
+CyberShake_large_medium_tight_r0,large,~,0,<numpy.random._generator.default_rng>,87798,1.1353146,2.6128757
+CyberShake_large_medium_tight_r0,large,~,0,<method 'random' of 'numpy.random._generator.Generator' objects>,1502,0.033186600000000004,0.033186600000000004
+CyberShake_large_medium_tight_r0,large,~,0,<method 'integers' of 'numpy.random._generator.Generator' objects>,1670,0.0382728,0.0382728
+CyberShake_large_medium_tight_r0,large,~,0,<method 'choice' of 'numpy.random._generator.Generator' objects>,4766,0.2575346,0.3295463
+CyberShake_large_medium_tight_r0,large,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,175584,0.38664610000000005,0.38664610000000005
+CyberShake_large_medium_tight_r0,large,~,0,<function SeedSequence.generate_state at 0x000001A1E36B6F20>,87798,0.5177246,0.5177246
+CyberShake_large_medium_tight_r0,large,~,0,<method 'hexdigest' of '_hashlib.HASH' objects>,1,1.1200000000000001e-05,1.1200000000000001e-05
+CyberShake_large_medium_tight_r0,large,~,0,<built-in method _hashlib.openssl_sha256>,1,3.03e-05,3.03e-05
+LIGO_large_medium_medium_r0,large,dag.py,60,_average_link,4,0.0019552000000000003,0.0385343
+LIGO_large_medium_medium_r0,large,arraysetops.py,138,unique,2,1.4900000000000001e-05,0.00010960000000000001
+LIGO_large_medium_medium_r0,large,copyreg.py,98,__newobj__,2,5.7000000000000005e-06,8.900000000000001e-06
+LIGO_large_medium_medium_r0,large,contextlib.py,65,_recreate_cm,86153,0.010329300000000001,0.010329300000000001
+LIGO_large_medium_medium_r0,large,getlimits.py,307,_get_machar,1,1.18e-05,2.4200000000000002e-05
+LIGO_large_medium_medium_r0,large,fromnumeric.py,71,_wrapreduction,1281,0.004913000000000001,0.017560600000000003
+LIGO_large_medium_medium_r0,large,solver.py,296,_search,2,0.43356900000000004,964.740349
+LIGO_large_medium_medium_r0,large,copy.py,118,deepcopy,1420,0.001387,0.0030218000000000003
+LIGO_large_medium_medium_r0,large,encoder.py,205,iterencode,1,2.3100000000000002e-05,2.3100000000000002e-05
+LIGO_large_medium_medium_r0,large,solver.py,51,__init__,2,3.52e-05,0.0004419
+LIGO_large_medium_medium_r0,large,contextlib.py,78,inner,86153,0.16651670000000002,1.2948471000000001
+LIGO_large_medium_medium_r0,large,__init__.py,183,dumps,1,1.39e-05,5.520000000000001e-05
+LIGO_large_medium_medium_r0,large,encoder.py,183,encode,1,1.13e-05,3.65e-05
+LIGO_large_medium_medium_r0,large,pathlib.py,524,__hash__,2,9.000000000000001e-07,9.000000000000001e-07
+LIGO_large_medium_medium_r0,large,encoder.py,105,__init__,1,4.800000000000001e-06,4.800000000000001e-06
+LIGO_large_medium_medium_r0,large,dataclasses.py,1540,replace,654,0.009278400000000001,0.013486900000000001
+LIGO_large_medium_medium_r0,large,copy.py,247,_reconstruct,2,2.78e-05,0.0029608
+LIGO_large_medium_medium_r0,large,_methods.py,101,_mean,12,0.0001134,0.0005541000000000001
+LIGO_large_medium_medium_r0,large,getlimits.py,484,__new__,6240,0.0035316,0.0067591000000000005
+LIGO_large_medium_medium_r0,large,solver.py,193,_initial_solution,2,0.0005703,9.1551708
+LIGO_large_medium_medium_r0,large,function_base.py,4730,_get_indexes,2,0.0001009,0.0001576
+LIGO_large_medium_medium_r0,large,solver.py,94,_quick_eval,1566,0.0619895,33.093961900000004
+LIGO_large_medium_medium_r0,large,_methods.py,67,_count_reduce_items,12,8.400000000000001e-05,9.31e-05
+LIGO_large_medium_medium_r0,large,function_base.py,3763,_ureduce,2,1.4700000000000002e-05,0.0006697000000000001
+LIGO_large_medium_medium_r0,large,solver.py,127,_verify_deployment,840,0.07626630000000001,248.0649912
+LIGO_large_medium_medium_r0,large,solver.py,259,schedule,2,0.0099433,1003.3128382000001
+LIGO_large_medium_medium_r0,large,solver.py,157,_full_eval,840,0.0274262,258.3519762
+LIGO_large_medium_medium_r0,large,_ufunc_config.py,33,seterr,172306,0.1966399,0.43740850000000003
+LIGO_large_medium_medium_r0,large,insertion.py,28,__init__,1560,0.24228650000000002,1.7436868
+LIGO_large_medium_medium_r0,large,recovery.py,106,_choose_recovery_node,27454,19.9554189,139.8505963
+LIGO_large_medium_medium_r0,large,links.py,52,get,87463327,80.4295515,125.49567010000001
+LIGO_large_medium_medium_r0,large,heft.py,55,_greedy_eft_place,4,2.26067,8.7444904
+LIGO_large_medium_medium_r0,large,recovery.py,301,_accelerated,654,0.5242143,244.4038619
+LIGO_large_medium_medium_r0,large,pruning.py,21,prune_replicas,1,0.0005735,38.5246812
+LIGO_large_medium_medium_r0,large,function_base.py,4765,_quantile,2,0.0001304,0.0006219
+LIGO_large_medium_medium_r0,large,replicas.py,18,add_active_replicas,126,0.14844400000000002,0.33456210000000003
+LIGO_large_medium_medium_r0,large,operators.py,151,_choose_active_replicas,3623,1.0512019000000001,24.177305
+LIGO_large_medium_medium_r0,large,verify_v11.py,78,__init__,8,0.0118483,0.0613614
+LIGO_large_medium_medium_r0,large,budget_rc.py,19,_full_eval,841,0.1000076,258.48209260000004
+LIGO_large_medium_medium_r0,large,insertion.py,52,_comm_in,55056915,86.25163040000001,242.36945250000002
+LIGO_large_medium_medium_r0,large,model.py,209,clone,1663,1.0836073000000002,1.0863101000000002
+LIGO_large_medium_medium_r0,large,operators.py,195,_repair_core,1560,14.885603900000001,689.0410688000001
+LIGO_large_medium_medium_r0,large,getlimits.py,540,_init,1,3.41e-05,0.00011300000000000001
+LIGO_large_medium_medium_r0,large,schedule_eval.py,46,compute_schedule,2406,6.2421125,30.8120708
+LIGO_large_medium_medium_r0,large,arraysetops.py,323,_unique1d,2,5.83e-05,9.120000000000001e-05
+LIGO_large_medium_medium_r0,large,protection.py,21,check_protection_policy,933,0.0019956,0.0026092000000000003
+LIGO_large_medium_medium_r0,large,copy.py,217,_deepcopy_dict,140,0.00048820000000000005,0.0029010000000000004
+LIGO_large_medium_medium_r0,large,copy.py,231,_keep_alive,208,0.000111,0.0001784
+LIGO_large_medium_medium_r0,large,solver.py,472,_update_weights,62,0.00038540000000000004,0.0004667
+LIGO_large_medium_medium_r0,large,dataclasses.py,1296,_is_dataclass_instance,654,0.0010557000000000001,0.0017367
+LIGO_large_medium_medium_r0,large,copy.py,191,_deepcopy_list,66,0.00012100000000000001,0.00045720000000000005
+LIGO_large_medium_medium_r0,large,copy.py,172,_deepcopy_atomic,1212,0.0001073,0.0001073
+LIGO_large_medium_medium_r0,large,solver.py,467,_roulette,3120,0.0426122,0.3659874
+LIGO_large_medium_medium_r0,large,solver.py,34,deployment_key,840,0.059915600000000006,0.36149000000000003
+LIGO_large_medium_medium_r0,large,copy.py,252,<genexpr>,4,2.4000000000000003e-06,1.02e-05
+LIGO_large_medium_medium_r0,large,solver.py,36,<genexpr>,420840,0.1963216,0.2580038
+LIGO_large_medium_medium_r0,large,solver.py,180,_candidate_inits,2,0.0216595,9.045961
+LIGO_large_medium_medium_r0,large,solver.py,287,_postprocess,1,0.00011190000000000001,38.5449502
+LIGO_large_medium_medium_r0,large,budget_panel.py,95,read,3245,0.0185221,0.0386234
+LIGO_large_medium_medium_r0,large,solver.py,249,_destroy,1560,0.0091108,0.8005669000000001
+LIGO_large_medium_medium_r0,large,numerictypes.py,357,issubdtype,3126,0.012714900000000001,0.029796000000000003
+LIGO_large_medium_medium_r0,large,numeric.py,274,full,1275,0.0063918,0.0077273
+LIGO_large_medium_medium_r0,large,solver.py,269,<genexpr>,2002,0.0007750000000000001,0.0010502
+LIGO_large_medium_medium_r0,large,numerictypes.py,229,obj2sctype,1,2.5e-06,4.000000000000001e-06
+LIGO_large_medium_medium_r0,large,solver.py,118,_search_objective,4680,0.0017135000000000002,0.0020095
+LIGO_large_medium_medium_r0,large,_ufunc_config.py,132,geterr,172306,0.1309787,0.15138000000000001
+LIGO_large_medium_medium_r0,large,solver.py,176,_suppress_gcn,1560,0.0005588,0.0005588
+LIGO_large_medium_medium_r0,large,solver.py,42,__init__,2,9.3e-06,9.3e-06
+LIGO_large_medium_medium_r0,large,solver.py,288,<genexpr>,469,0.0001597,0.0001952
+LIGO_large_medium_medium_r0,large,dag.py,50,<lambda>,3939500,0.7633832,0.7633832
+LIGO_large_medium_medium_r0,large,multiarray.py,153,concatenate,172302,0.0252903,0.0252903
+LIGO_large_medium_medium_r0,large,fromnumeric.py,2322,any,2,4.9000000000000005e-06,2.6300000000000002e-05
+LIGO_large_medium_medium_r0,large,fromnumeric.py,2421,all,4,1.5e-05,0.00013000000000000002
+LIGO_large_medium_medium_r0,large,_methods.py,55,_any,8,4.6e-06,2.7300000000000003e-05
+LIGO_large_medium_medium_r0,large,fromnumeric.py,2979,prod,1275,0.003176,0.020600200000000003
+LIGO_large_medium_medium_r0,large,_methods.py,61,_all,4,4.3e-06,5.9300000000000005e-05
+LIGO_large_medium_medium_r0,large,solver.py,173,_gcn_mode_hook,2,2.0000000000000002e-07,2.0000000000000002e-07
+LIGO_large_medium_medium_r0,large,solver.py,170,_gcn_hook,2,4.0000000000000003e-07,4.0000000000000003e-07
+LIGO_large_medium_medium_r0,large,multiarray.py,1080,copyto,1275,0.00022080000000000003,0.00022080000000000003
+LIGO_large_medium_medium_r0,large,_ufunc_config.py,430,__enter__,86153,0.0982766,0.3303279
+LIGO_large_medium_medium_r0,large,getlimits.py,111,_float_to_str,1,1.39e-05,1.7100000000000002e-05
+LIGO_large_medium_medium_r0,large,getlimits.py,62,smallest_subnormal,2,5.4e-06,2.29e-05
+LIGO_large_medium_medium_r0,large,fromnumeric.py,3385,mean,12,9.16e-05,0.0006457
+LIGO_large_medium_medium_r0,large,_methods.py,39,_amax,12,4.3e-06,3.52e-05
+LIGO_large_medium_medium_r0,large,_methods.py,43,_amin,12,7.3e-06,9.16e-05
+LIGO_large_medium_medium_r0,large,_methods.py,47,_sum,3120,0.0035312000000000004,0.059844800000000004
+LIGO_large_medium_medium_r0,large,numerictypes.py,283,issubclass_,6252,0.0098618,0.0166486
+LIGO_large_medium_medium_r0,large,getlimits.py,86,_str_smallest_subnormal,1,1.9e-06,2.43e-05
+LIGO_large_medium_medium_r0,large,getlimits.py,91,_float_to_float,2,3.6000000000000003e-06,1.7500000000000002e-05
+LIGO_large_medium_medium_r0,large,fromnumeric.py,2317,_any_dispatcher,2,4.0000000000000003e-07,4.0000000000000003e-07
+LIGO_large_medium_medium_r0,large,fromnumeric.py,2416,_all_dispatcher,4,1.1e-06,1.1e-06
+LIGO_large_medium_medium_r0,large,fromnumeric.py,2974,_prod_dispatcher,1275,0.00024200000000000003,0.00024200000000000003
+LIGO_large_medium_medium_r0,large,fromnumeric.py,3380,_mean_dispatcher,12,2.8000000000000003e-06,2.8000000000000003e-06
+LIGO_large_medium_medium_r0,large,_ufunc_config.py,435,__exit__,86153,0.061547300000000006,0.2669045
+LIGO_large_medium_medium_r0,large,function_base.py,4619,_get_gamma,2,1.43e-05,1.63e-05
+LIGO_large_medium_medium_r0,large,function_base.py,4641,_lerp,2,7.390000000000001e-05,7.450000000000001e-05
+LIGO_large_medium_medium_r0,large,function_base.py,4697,_quantile_ureduce_func,2,1.65e-05,0.0006534
+LIGO_large_medium_medium_r0,large,getlimits.py,24,_fr1,2,5.600000000000001e-06,1.0300000000000001e-05
+LIGO_large_medium_medium_r0,large,getlimits.py,16,_fr0,1,1.5e-06,2.5e-06
+LIGO_large_medium_medium_r0,large,getlimits.py,101,_float_conv,2,1.3e-06,3.6000000000000003e-06
+LIGO_large_medium_medium_r0,large,function_base.py,4292,quantile,2,2.5600000000000002e-05,0.0009625
+LIGO_large_medium_medium_r0,large,function_base.py,4565,_quantile_is_valid,2,0.0001184,0.0002495
+LIGO_large_medium_medium_r0,large,function_base.py,110,<lambda>,2,1.77e-05,1.77e-05
+LIGO_large_medium_medium_r0,large,function_base.py,111,<lambda>,2,5.000000000000001e-07,5.000000000000001e-07
+LIGO_large_medium_medium_r0,large,function_base.py,4287,_quantile_dispatcher,2,6.000000000000001e-07,6.000000000000001e-07
+LIGO_large_medium_medium_r0,large,function_base.py,4547,_quantile_unchecked,2,1.3800000000000002e-05,0.0006835000000000001
+LIGO_large_medium_medium_r0,large,arraysetops.py,125,_unpack_tuple,2,2.4000000000000003e-06,3e-06
+LIGO_large_medium_medium_r0,large,arraysetops.py,133,_unique_dispatcher,2,5.000000000000001e-07,5.000000000000001e-07
+LIGO_large_medium_medium_r0,large,config.py,44,get,10121,0.030092700000000003,0.0482884
+LIGO_large_medium_medium_r0,large,cost.py,36,total,3141,0.0020468,0.0020468
+LIGO_large_medium_medium_r0,large,verify_v11.py,149,enqueue,23234,0.0123488,0.020218700000000003
+LIGO_large_medium_medium_r0,large,provenance.py,14,json_safe,5,1.11e-05,1.69e-05
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,43,_search,2,3.79e-05,964.756662
+LIGO_large_medium_medium_r0,large,schedule_eval.py,115,check_resource_feasibility,8,0.0046004,0.0056408000000000005
+LIGO_large_medium_medium_r0,large,operators.py,351,_downgrade_passive,368,0.11592970000000001,0.159834
+LIGO_large_medium_medium_r0,large,recovery.py,88,_rec_cost,13707237,39.0106814,111.23753900000001
+LIGO_large_medium_medium_r0,large,verify_v11.py,114,end,28305,0.1110951,0.2705302
+LIGO_large_medium_medium_r0,large,schedule_eval.py,88,_compute_sched_slack,2406,4.8975531000000005,13.806686800000001
+LIGO_large_medium_medium_r0,large,recovery.py,68,_fault_time,14843,0.6339643,0.6398235
+LIGO_large_medium_medium_r0,large,recovery.py,263,estimate_rmax,1566,2.9849669000000003,8.2675119
+LIGO_large_medium_medium_r0,large,cost.py,54,compute_cost,1575,2.0896115,4.2004298
+LIGO_large_medium_medium_r0,large,baselines.py,116,schedule,2,0.0007890000000000001,5.4240196
+LIGO_large_medium_medium_r0,large,verify_v11.py,37,scenario_key,866012,0.6721056000000001,0.8353661
+LIGO_large_medium_medium_r0,large,fault_set.py,28,label,21530,0.011747,0.011747
+LIGO_large_medium_medium_r0,large,replicas.py,8,footprint,126,0.034035,0.0341425
+LIGO_large_medium_medium_r0,large,dag.py,83,compute_structural,4,0.010598900000000001,0.07485420000000001
+LIGO_large_medium_medium_r0,large,recovery.py,332,verify,654,0.0841211,247.61536450000003
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,84,schedule,1,0.0119276,1003.3290729
+LIGO_large_medium_medium_r0,large,fault_set.py,38,build_fault_set,654,1.3961977,2.8805941
+LIGO_large_medium_medium_r0,large,operators.py,331,_enhance_active,318,7.2894572,8.8475143
+LIGO_large_medium_medium_r0,large,insertion.py,117,insert_scores,38953,39.3124051,304.353109
+LIGO_large_medium_medium_r0,large,insertion.py,187,_apply_place,780000,2.6284065,11.0903513
+LIGO_large_medium_medium_r0,large,verify_v11.py,140,propagate,5320,0.0735933,0.4024883
+LIGO_large_medium_medium_r0,large,dag.py,17,topological_order,7883,0.09078420000000001,0.0991181
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,31,_full_eval,841,0.0106207,258.49402910000003
+LIGO_large_medium_medium_r0,large,insertion.py,160,feasible_node,30908037,74.58277220000001,336.0886997
+LIGO_large_medium_medium_r0,large,heft.py,129,schedule,2,0.0005558000000000001,3.6002573000000004
+LIGO_large_medium_medium_r0,large,verify_v11.py,47,priority,20171,0.3223647,1.1579055
+LIGO_large_medium_medium_r0,large,insertion.py,94,insert_cost_components,19383227,69.712896,196.4241656
+LIGO_large_medium_medium_r0,large,rc_alns.py,11,__init__,2,9.33e-05,0.0035651000000000003
+LIGO_large_medium_medium_r0,large,operators.py,79,congested_tasks,291,0.23396950000000002,0.3614811
+LIGO_large_medium_medium_r0,large,recovery.py,136,simulate_fault,14843,27.513458,241.20376770000001
+LIGO_large_medium_medium_r0,large,links.py,21,pair_factors,86147,0.1008405,3.0271760000000003
+LIGO_large_medium_medium_r0,large,dag.py,141,_norm,12,0.0001283,0.0002852
+LIGO_large_medium_medium_r0,large,operators.py,301,_score_cost,11048,1.2925831,2.1480667
+LIGO_large_medium_medium_r0,large,operators.py,39,random_removal,475,0.016789000000000002,0.1077462
+LIGO_large_medium_medium_r0,large,links.py,43,_key,410073,0.2302413,0.3556302
+LIGO_large_medium_medium_r0,large,<string>,2,__init__,1667,0.0014215,0.0014215
+LIGO_large_medium_medium_r0,large,insertion.py,84,rec_risk,23366087,18.0351952,28.3305806
+LIGO_large_medium_medium_r0,large,recovery.py,172,input_ready,7490989,15.2932257,51.0843715
+LIGO_large_medium_medium_r0,large,operators.py,27,_q,1560,0.010866,0.058725200000000005
+LIGO_large_medium_medium_r0,large,config.py,41,__getitem__,33111589,4.8399364,4.8399364
+LIGO_large_medium_medium_r0,large,config.py,53,data,8,2.5e-06,2.5e-06
+LIGO_large_medium_medium_r0,large,verify_v11.py,111,<lambda>,28305,0.007235900000000001,0.007235900000000001
+LIGO_large_medium_medium_r0,large,model.py,203,num_replicas,327000,0.128974,0.2025695
+LIGO_large_medium_medium_r0,large,model.py,206,is_active,9784876,3.7155464,5.556304
+LIGO_large_medium_medium_r0,large,links.py,82,get_factory,7,2.54e-05,6.38e-05
+LIGO_large_medium_medium_r0,large,dag.py,133,<genexpr>,4756,0.0014823000000000002,0.0043724
+LIGO_large_medium_medium_r0,large,model.py,105,adjacency,3975000,0.5666602000000001,0.5666602000000001
+LIGO_large_medium_medium_r0,large,base.py,30,topo_node_order,1695,0.5856345000000001,1.5668219
+LIGO_large_medium_medium_r0,large,operators.py,109,over_backup_removal,419,0.0379224,0.0841998
+LIGO_large_medium_medium_r0,large,model.py,59,res_cpu,45848139,6.685807100000001,6.685807100000001
+LIGO_large_medium_medium_r0,large,model.py,64,res_mem,45843889,6.090856700000001,6.090856700000001
+LIGO_large_medium_medium_r0,large,dag.py,114,<genexpr>,4756,0.0012552000000000002,0.0043013
+LIGO_large_medium_medium_r0,large,model.py,200,replicas,14809259,4.3859991,7.013305900000001
+LIGO_large_medium_medium_r0,large,dag.py,123,<genexpr>,5024,0.001266,0.0041140000000000005
+LIGO_large_medium_medium_r0,large,recovery.py,288,<genexpr>,19545,0.0080473,0.0080473
+LIGO_large_medium_medium_r0,large,insertion.py,136,nz,116299362,19.153268800000003,19.153268800000003
+LIGO_large_medium_medium_r0,large,links.py,31,__init__,7,3.2000000000000005e-05,3.8400000000000005e-05
+LIGO_large_medium_medium_r0,large,verify_v11.py,65,indexed,654,0.0978658,0.21318620000000002
+LIGO_large_medium_medium_r0,large,operators.py,60,risk,100500,0.073301,0.1114171
+LIGO_large_medium_medium_r0,large,recovery.py,217,<lambda>,7444461,1.0433231,1.0433231
+LIGO_large_medium_medium_r0,large,dag.py,94,avg_comm,10044,0.0046445,0.0087842
+LIGO_large_medium_medium_r0,large,verify_v11.py,23,predecessors,21202226,10.686771,18.803359800000003
+LIGO_large_medium_medium_r0,large,verify_v11.py,26,successors,4000,0.0025841,0.004308
+LIGO_large_medium_medium_r0,large,verify_v11.py,110,winner,28001,0.0163711,0.0411221
+LIGO_large_medium_medium_r0,large,replicas.py,49,<lambda>,227869,0.049420900000000004,0.049420900000000004
+LIGO_large_medium_medium_r0,large,operators.py,72,congested_node_removal,291,0.0024953,0.3858567
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,68,at,2,6.7e-06,1.1200000000000001e-05
+LIGO_large_medium_medium_r0,large,schedule_eval.py,77,<lambda>,1212944,0.3247414,0.3247414
+LIGO_large_medium_medium_r0,large,model.py,136,num_tasks,1561,0.0010004,0.0016007
+LIGO_large_medium_medium_r0,large,verify_v11.py,107,<lambda>,4000,0.00040110000000000005,0.00040110000000000005
+LIGO_large_medium_medium_r0,large,verify_v11.py,68,<genexpr>,548052,0.10034420000000001,0.10034420000000001
+LIGO_large_medium_medium_r0,large,verify_v11.py,166,<genexpr>,29321,0.0039681000000000004,0.0039681000000000004
+LIGO_large_medium_medium_r0,large,insertion.py,133,<genexpr>,116533080,12.7528573,12.7528573
+LIGO_large_medium_medium_r0,large,insertion.py,134,<genexpr>,116533080,12.542400200000001,12.542400200000001
+LIGO_large_medium_medium_r0,large,operators.py,289,_score_insert,38953,1.3365582,305.68966720000003
+LIGO_large_medium_medium_r0,large,operators.py,307,repair_insert,355,0.0176777,197.706579
+LIGO_large_medium_medium_r0,large,operators.py,311,repair_min_recdelay,225,0.010885200000000001,60.46788050000001
+LIGO_large_medium_medium_r0,large,operators.py,315,repair_min_cost,294,0.0146435,73.209952
+LIGO_large_medium_medium_r0,large,budget_rc.py,10,_search,2,0.016266700000000002,964.7566157000001
+LIGO_large_medium_medium_r0,large,links.py,73,comm_delay,91581133,61.5711925,187.06165420000002
+LIGO_large_medium_medium_r0,large,model.py,124,_indexed_edges,3982883,0.8652927,1.2324506000000002
+LIGO_large_medium_medium_r0,large,schedule_eval.py,42,exec_time,124608001,28.7011782,28.7011782
+LIGO_large_medium_medium_r0,large,operators.py,33,_strip,1560,0.024311500000000003,0.0453358
+LIGO_large_medium_medium_r0,large,operators.py,187,<lambda>,1352353,0.47318530000000003,0.655275
+LIGO_large_medium_medium_r0,large,budget_panel.py,105,finish,1,3e-06,7.3e-06
+LIGO_large_medium_medium_r0,large,links.py,47,_perturb,410073,0.5115746,3.6463252
+LIGO_large_medium_medium_r0,large,model.py,130,successors,1205000,2.18563,2.9578615000000004
+LIGO_large_medium_medium_r0,large,model.py,133,predecessors,2770000,2.4011530000000003,4.2572631
+LIGO_large_medium_medium_r0,large,protection.py,12,forced_protection_mode,3659,0.0018434,0.0018434
+LIGO_large_medium_medium_r0,large,operators.py,293,_score_recdelay,8311,1.9824421,8.046560900000001
+LIGO_large_medium_medium_r0,large,budget_rc.py,14,_destroy,1560,0.0089814,0.8208597000000001
+LIGO_large_medium_medium_r0,large,pruning.py,27,<genexpr>,7,0.00031400000000000004,0.0003175
+LIGO_large_medium_medium_r0,large,operators.py,48,criticality_removal,174,0.0015397000000000002,0.054419300000000004
+LIGO_large_medium_medium_r0,large,operators.py,57,high_risk_removal,201,0.0016950000000000001,0.15923410000000002
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,74,<genexpr>,3,5.2e-06,1.6400000000000002e-05
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,14,round_seed,1,1.16e-05,0.00016230000000000001
+LIGO_large_medium_medium_r0,large,dag.py,43,schedule_order,7879,0.041347,1.8188556
+LIGO_large_medium_medium_r0,large,dag.py,56,_average_compute,4,0.00019600000000000002,0.0006022
+LIGO_large_medium_medium_r0,large,recovery.py,306,<genexpr>,327654,0.35510070000000005,0.8420378000000001
+LIGO_large_medium_medium_r0,large,verify_v11.py,11,adjacency,1,0.0006229,0.0012020000000000002
+LIGO_large_medium_medium_r0,large,provenance.py,27,content_hash,1,2.6000000000000002e-05,0.0001507
+LIGO_large_medium_medium_r0,large,insertion.py,104,<genexpr>,48328354,22.0795007,35.9859141
+LIGO_large_medium_medium_r0,large,budget_panel.py,89,__init__,1,8.5e-06,1.9600000000000002e-05
+LIGO_large_medium_medium_r0,large,insertion.py,79,_pfail,19383227,11.5264822,19.594462500000002
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,23,_destroy,1560,0.0159835,0.8447380000000001
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,69,<genexpr>,2,2.4000000000000003e-06,2.4000000000000003e-06
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,72,best_at,1,3.4e-06,3.0600000000000005e-05
+LIGO_large_medium_medium_r0,large,insertion.py,201,<lambda>,786045,0.11684580000000001,0.11684580000000001
+LIGO_large_medium_medium_r0,large,operators.py,85,<lambda>,145500,0.0110159,0.0110159
+LIGO_large_medium_medium_r0,large,operators.py,256,<lambda>,27833132,2.1411022,2.1411022
+LIGO_large_medium_medium_r0,large,operators.py,252,<lambda>,769000,0.0600412,0.0600412
+LIGO_large_medium_medium_r0,large,recovery.py,258,effective_budget,3780,0.0032974000000000002,0.0049605000000000005
+LIGO_large_medium_medium_r0,large,verify_v11.py,165,<genexpr>,5320,0.0014674,0.0014674
+LIGO_large_medium_medium_r0,large,base.py,17,__init__,6,1.22e-05,1.22e-05
+LIGO_large_medium_medium_r0,large,baselines.py,38,<lambda>,1000,0.00011860000000000001,0.00011860000000000001
+LIGO_large_medium_medium_r0,large,baselines.py,36,_ranku_order,2,5.500000000000001e-06,0.0003464
+LIGO_large_medium_medium_r0,large,heft.py,134,<lambda>,1000,0.00011920000000000001,0.00011920000000000001
+LIGO_large_medium_medium_r0,large,operators.py,51,<lambda>,87000,0.019797000000000002,0.019797000000000002
+LIGO_large_medium_medium_r0,large,operators.py,112,<lambda>,1645,0.0009451,0.0009451
+LIGO_large_medium_medium_r0,large,operators.py,319,repair_active_enhance,318,0.018342400000000002,174.91243310000002
+LIGO_large_medium_medium_r0,large,operators.py,325,repair_passive_downgrade,368,0.0205058,191.8336271
+LIGO_large_medium_medium_r0,large,rc_alns_b.py,75,<lambda>,2,4.0000000000000003e-07,4.0000000000000003e-07
+LIGO_large_medium_medium_r0,large,~,0,<built-in method _abc._abc_instancecheck>,86153,0.028442400000000003,0.028442400000000003
+LIGO_large_medium_medium_r0,large,~,0,<built-in method _heapq.heappush>,18681,0.0037255,0.0037255
+LIGO_large_medium_medium_r0,large,~,0,<built-in method _heapq.heappop>,24001,0.0069702,0.0069702
+LIGO_large_medium_medium_r0,large,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,4.9800000000000004e-05,4.9800000000000004e-05
+LIGO_large_medium_medium_r0,large,~,0,<built-in method math.ceil>,1560,0.0022493,0.0022493
+LIGO_large_medium_medium_r0,large,~,0,<built-in method math.exp>,33192338,6.329498,6.329498
+LIGO_large_medium_medium_r0,large,~,0,<built-in method time.process_time>,5645,0.0188719,0.0188719
+LIGO_large_medium_medium_r0,large,~,0,<built-in method time.perf_counter>,3261,0.0020789000000000003,0.0020789000000000003
+LIGO_large_medium_medium_r0,large,~,0,<method 'get' of 'dict' objects>,579569441,107.1299499,107.1299499
+LIGO_large_medium_medium_r0,large,~,0,<method 'setdefault' of 'dict' objects>,7224,0.006968200000000001,0.006968200000000001
+LIGO_large_medium_medium_r0,large,~,0,<method 'pop' of 'dict' objects>,116628,0.021026200000000002,0.021026200000000002
+LIGO_large_medium_medium_r0,large,~,0,<method 'keys' of 'dict' objects>,1540,0.001033,0.001033
+LIGO_large_medium_medium_r0,large,~,0,<method 'items' of 'dict' objects>,7458405,1.6275939000000001,1.6275939000000001
+LIGO_large_medium_medium_r0,large,~,0,<method 'values' of 'dict' objects>,23890,0.009480200000000001,0.009480200000000001
+LIGO_large_medium_medium_r0,large,~,0,<method 'update' of 'dict' objects>,4,5.2e-06,5.2e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'is_integer' of 'float' objects>,2000,0.0002752,0.0002752
+LIGO_large_medium_medium_r0,large,~,0,<method 'copy' of 'list' objects>,21206226,4.136725,4.136725
+LIGO_large_medium_medium_r0,large,~,0,<method 'append' of 'list' objects>,3770076,0.6825039,0.6825039
+LIGO_large_medium_medium_r0,large,~,0,<method 'extend' of 'list' objects>,6,5.4900000000000006e-05,5.4900000000000006e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'pop' of 'list' objects>,5,3.3e-06,3.3e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'index' of 'list' objects>,1191379,0.16326780000000002,0.16326780000000002
+LIGO_large_medium_medium_r0,large,~,0,<method 'sort' of 'list' objects>,8298,0.877878,1.6422063
+LIGO_large_medium_medium_r0,large,~,0,<method 'move_to_end' of 'collections.OrderedDict' objects>,646,0.0015446000000000001,0.0015446000000000001
+LIGO_large_medium_medium_r0,large,~,0,<method 'add' of 'set' objects>,23703,0.0078184,0.0078184
+LIGO_large_medium_medium_r0,large,~,0,<method 'update' of 'set' objects>,327000,0.0676843,0.0676843
+LIGO_large_medium_medium_r0,large,~,0,<method '__reduce_ex__' of 'object' objects>,2,1.76e-05,1.76e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'encode' of 'str' objects>,1,6.8e-06,6.8e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'split' of 'str' objects>,10121,0.0155761,0.0155761
+LIGO_large_medium_medium_r0,large,~,0,<method 'join' of 'str' objects>,1,1.4000000000000001e-06,1.4000000000000001e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'rpartition' of 'str' objects>,5569,0.006422000000000001,0.006422000000000001
+LIGO_large_medium_medium_r0,large,~,0,<method 'strip' of 'str' objects>,7,2.5e-06,2.5e-06
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.all>,654,0.0413979,0.8834357
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.any>,3,0.0002561,0.0015015
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.getattr>,6974,0.008412900000000001,0.0084305
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.hasattr>,668,0.0006928,0.0006928
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.id>,1838,0.0002021,0.0002021
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.isinstance>,4002505,0.36980460000000004,0.36980460000000004
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.issubclass>,9406,0.0072319,0.0072319
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.len>,1603749,0.15444360000000001,0.15444360000000001
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.max>,264886257,74.3243467,87.58255650000001
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.min>,100074495,44.1735637,60.6240998
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.next>,5322,0.0020587,0.0035285000000000004
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.round>,3,5.500000000000001e-06,5.500000000000001e-06
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.setattr>,9,4.000000000000001e-06,4.000000000000001e-06
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.sorted>,828835,0.3809071,0.5321408000000001
+LIGO_large_medium_medium_r0,large,~,0,<built-in method builtins.sum>,19383227,13.8894918,49.875405900000004
+LIGO_large_medium_medium_r0,large,<frozen importlib._bootstrap>,645,parent,5569,0.007815500000000001,0.0142375
+LIGO_large_medium_medium_r0,large,<frozen abc>,117,__instancecheck__,86153,0.0495605,0.0780029
+LIGO_large_medium_medium_r0,large,~,0,<built-in method __new__ of type object at 0x00007FF9C9A17A20>,3,4.7e-06,4.7e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'tobytes' of 'numpy.generic' objects>,1,2.8000000000000003e-06,2.8000000000000003e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'all' of 'numpy.generic' objects>,4,2.7600000000000003e-05,8.690000000000001e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'any' of 'numpy.generic' objects>,8,2.37e-05,5.1000000000000006e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'newbyteorder' of 'numpy.generic' objects>,1,7.9e-06,7.9e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'astype' of 'numpy.ndarray' objects>,4,9.7e-06,9.7e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'copy' of 'numpy.ndarray' objects>,3,5.7000000000000005e-06,5.7000000000000005e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'flatten' of 'numpy.ndarray' objects>,4,1.74e-05,1.74e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'max' of 'numpy.ndarray' objects>,12,1.0500000000000001e-05,4.57e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'min' of 'numpy.ndarray' objects>,12,1.9600000000000002e-05,0.0001112
+LIGO_large_medium_medium_r0,large,~,0,<method 'partition' of 'numpy.ndarray' objects>,2,3.8700000000000006e-05,3.8700000000000006e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'ravel' of 'numpy.ndarray' objects>,4,4.000000000000001e-06,4.000000000000001e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'reshape' of 'numpy.ndarray' objects>,2,6.300000000000001e-06,6.300000000000001e-06
+LIGO_large_medium_medium_r0,large,~,0,<method 'sort' of 'numpy.ndarray' objects>,2,2.6000000000000002e-05,2.6000000000000002e-05
+LIGO_large_medium_medium_r0,large,~,0,<method 'sum' of 'numpy.ndarray' objects>,3120,0.0079028,0.0677476
+LIGO_large_medium_medium_r0,large,~,0,<built-in method numpy.array>,3137,0.032055900000000005,0.032055900000000005
+LIGO_large_medium_medium_r0,large,~,0,<built-in method numpy.asanyarray>,36,0.00018800000000000002,0.00018800000000000002
+LIGO_large_medium_medium_r0,large,~,0,<built-in method numpy.empty>,1277,0.0011187,0.0011187
+LIGO_large_medium_medium_r0,large,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,12,9.100000000000001e-06,9.100000000000001e-06
+LIGO_large_medium_medium_r0,large,~,0,<built-in method numpy.seterrobj>,172306,0.0617983,0.0617983
+LIGO_large_medium_medium_r0,large,~,0,<built-in method numpy.geterrobj>,344612,0.0479916,0.0479916
+LIGO_large_medium_medium_r0,large,~,0,<method 'reduce' of 'numpy.ufunc' objects>,4443,0.0644248,0.0644248
+LIGO_large_medium_medium_r0,large,~,0,<numpy.random._generator.default_rng>,86153,1.1393198,2.5374598
+LIGO_large_medium_medium_r0,large,~,0,<method 'random' of 'numpy.random._generator.Generator' objects>,1374,0.031659,0.031659
+LIGO_large_medium_medium_r0,large,~,0,<method 'integers' of 'numpy.random._generator.Generator' objects>,1560,0.036045900000000006,0.036045900000000006
+LIGO_large_medium_medium_r0,large,~,0,<method 'choice' of 'numpy.random._generator.Generator' objects>,4395,0.2418288,0.3069103
+LIGO_large_medium_medium_r0,large,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,172294,0.3897244,0.3897244
+LIGO_large_medium_medium_r0,large,~,0,<function SeedSequence.generate_state at 0x00000260EBA06F20>,86153,0.5207687000000001,0.5207687000000001
+LIGO_large_medium_medium_r0,large,~,0,<method 'hexdigest' of '_hashlib.HASH' objects>,1,1.2100000000000001e-05,1.2100000000000001e-05
+LIGO_large_medium_medium_r0,large,~,0,<built-in method _hashlib.openssl_sha256>,1,3.37e-05,3.37e-05
