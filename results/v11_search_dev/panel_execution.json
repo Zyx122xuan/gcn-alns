@@ -1,0 +1,9 @@
+{
+  "jobs": 2160,
+  "workers": 26,
+  "threads": 1,
+  "seed": 2026,
+  "config": "642454667a31f47283babe89d61251406ad1504a3d1b35f882aca6a4a8cda068",
+  "wall": 6686.734999999986,
+  "python": "3.12.4"
+}

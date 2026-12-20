@@ -1,0 +1,4 @@
+c,budget,cpu,wall,generation,initial_complete,initial_evals,iterations,cache_hits,full_verifications,feasible,cost,solution,r_max,extra,c_base,final_cpu,final_wall
+0.1,0.0,0.046875,0.04602449992671609,-1,False,0,0,0,0,False,,,,,,0.0,0.0
+0.5,0.0,0.046875,0.04602449992671609,-1,False,0,0,0,0,False,,,,,,0.0,0.0
+2.0,0.0,0.046875,0.04602449992671609,-1,False,0,0,0,0,False,,,,,,0.0,0.0
