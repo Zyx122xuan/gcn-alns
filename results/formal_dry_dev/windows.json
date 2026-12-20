@@ -1,0 +1,85 @@
+{
+  "tiers": {
+    "low": {
+      "candidates": [
+        138,
+        143,
+        166
+      ],
+      "selected": [
+        138,
+        143,
+        166
+      ]
+    },
+    "medium": {
+      "candidates": [
+        133,
+        158,
+        159,
+        160,
+        161,
+        180
+      ],
+      "selected": [
+        133,
+        159,
+        180
+      ]
+    },
+    "high": {
+      "candidates": [
+        177,
+        178,
+        179,
+        181,
+        188
+      ],
+      "selected": [
+        177,
+        179,
+        188
+      ]
+    }
+  },
+  "distances": {
+    "train_val": 2,
+    "preview": 59,
+    "original": 2,
+    "second": 2
+  },
+  "intersections": {
+    "train_val": [],
+    "preview": [],
+    "original": [],
+    "second": []
+  },
+  "p4_samples": 108,
+  "p4_overlap": 0,
+  "adjacent": [
+    [
+      179,
+      180
+    ]
+  ],
+  "train": {
+    "0": {
+      "rows": 2076,
+      "columns": 18,
+      "bytes": 323640,
+      "sha256": "1db0cdb4329fc376593f104263efe16744fdab4501b4a19610ccd386f1946c08"
+    },
+    "6": {
+      "rows": 2179,
+      "columns": 18,
+      "bytes": 341600,
+      "sha256": "884c4cd1fec40e5d77a77511b380687c5d8fd824a203836e8b2510009f657a7a"
+    },
+    "7": {
+      "rows": 2255,
+      "columns": 18,
+      "bytes": 357840,
+      "sha256": "efc96f8b681c3b3f66c848bd052ab42c0d8417881b0275c10a578347b4b95344"
+    }
+  }
+}

@@ -1,0 +1,511 @@
+"""Single panel runner. Only a registered, committed JSON lock is accepted.
+
+From the repository root: python -B scripts/run_formal.py <path-to-lock.json>
+One fresh process per trajectory, at most 26 in flight. No instance/seed options.
+"""
+from __future__ import annotations
+
+import os
+import sys
+from pathlib import Path
+
+THREADS = ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMEXPR_NUM_THREADS")
+for key in THREADS:
+    os.environ[key] = "1"
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT/"src"), str(ROOT)]
+
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+import multiprocessing as mp
+import random
+import re
+import socket
+import subprocess
+import time
+import traceback
+from collections import Counter, deque
+from multiprocessing.connection import wait
+from unittest.mock import patch
+
+from gcnalns.algorithms import ra_repair
+from gcnalns.algorithms.alns import solver as alns
+from gcnalns.algorithms.registry import get_scheduler
+from gcnalns.config import load_config
+from gcnalns.core.dag import compute_structural
+from gcnalns.core.schedule_eval import exec_time
+from gcnalns.data.instance_builder import instance_from_dict
+from gcnalns.data.links import get_factory, pair_factors
+from gcnalns.experiments import budget_panel as bp
+from gcnalns.experiments import run_budget_v2 as v2, run_budget_v2b as vb, run_budget_v2c as vc
+from gcnalns.utils.provenance import content_hash, file_hash, json_safe
+from results.large_probe_dev import probe
+
+CONF = Path("config/frozen/rc_alns_v11.yaml")
+CONFIG_SHA = "ab1f5b09cb13a2dd45f89993cba01f0f8c4062ba5666ab59ce76867540f2a5d7"
+FINGERPRINT = "b51bd97c7b67c56c0cc5e742b061950a4222a65f6b9e61ce3b305703d1b3562b"
+RUNNER = "scripts/run_formal.py"
+READER = "src/gcnalns/data/formal_pools.py"
+DEV = Path("results/formal_dry_dev")
+FORMAL = Path("results/formal_panel")
+SEARCH = (vc.RC, vc.EXACT, *ra_repair.EVOLUTIONARY)
+CONSTRUCT = ra_repair.CONSTRUCTIVE
+OFFSETS = (200, 201, 202)
+GROUPS = ("small", "real_medium", "medium60", "real_large", "synthetic_large")
+FAMILIES = ("Montage", "CyberShake", "Epigenomics", "LIGO", "SIPHT")
+RATES = bp.RATES
+WORKERS = 26
+G_INDEX = Path("results/v11_search_dev/panel.csv")
+L_INDEX = Path("results/large_probe_dev/panel.csv")
+PARTS = ("primary", "backup", "comm", "reserve", "recovery")
+COLUMNS = """method c budget iterations generation initial_evals initial_complete cpu wall
+    full_verifications early_rejections cache_hits feasible cost solution c_base r_max extra
+    primary backup comm reserve recovery final_cpu final_wall search_cpu search_wall
+    search_overrun completed shared_from_c ra_limit ra_reason ra_calls ra_accepted ra_cpu
+    ra_wall extra_granted extra_ra_cpu extra_ra_wall ra_overrun r1_cpu r1_wall r1_removed
+    r1_calls best_round rounds best_generation""".split()
+
+
+def require(ok, *why):
+    if not ok:
+        raise ValueError(*why)
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args], cwd=ROOT)
+
+
+def encode(obj):
+    return json.dumps(json_safe(obj), separators=(",", ":"), ensure_ascii=False, allow_nan=False).encode()
+
+
+def save(path, obj):
+    with path.open("xb") as stream:
+        stream.write(encode(obj)+b"\n")
+
+
+def code_id():
+    result = {"config": CONFIG_SHA, "method": FINGERPRINT}
+    require(file_hash(CONF) == CONFIG_SHA, "config")
+    index = Path("results/frozen_v11/sources.json")
+    require(file_hash(index) == FINGERPRINT, "fingerprint")
+    sources = json.loads(index.read_bytes())
+    for path in (RUNNER, READER):
+        sources[path] = result[path] = sha(git("show", "HEAD:"+path))
+    for path, digest in sources.items():
+        require(sha(Path(path).read_bytes().replace(b"\r\n", b"\n")) == digest, "source", path)
+    return result
+
+
+def dev_index():
+    rows = {}
+    for p, digest in [(G_INDEX, "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19"),
+                      (L_INDEX, "f8550ba40aa7fe84ed14a789fb556882a482e3a675384864774eba61c3467e65")]:
+        require(file_hash(p) == digest, "development registry", p)
+        with p.open(encoding="utf8") as f:
+            for r in csv.DictReader(f):
+                group = r["group"] if p == G_INDEX else r["source"]+"_large"
+                rows[r["iid"]] = (r["path"], r["sha"], group)
+    return rows
+
+
+def file_info(path, group, raw):
+    d = json.loads(raw)
+    m = d["meta"]
+    wf = dict(tasks=d["tasks"], edges=sorted(d["edges"]), data=d["data"])
+    return dict(iid=d["iid"], group=group, path=path, sha=sha(raw), n=len(d["tasks"]),
+                workflow=m["workflow_type"], sla=m["sla_scenario"], load=m["load"],
+                window=m.get("window"), seed=m["seed"], dag_seed=m.get("dag_seed"),
+                rep=m.get("rep"), role=m.get("role"), source_file=m.get("file"),
+                source_hash=m.get("sha256"), workflow_sha256=content_hash(wf),
+                resource_sha256=content_hash(d["nodes"]),
+                content_sha256=content_hash(dict(workflow=wf, nodes=d["nodes"])),
+                snapshot=content_hash([m.get("window"), m.get("machine_ids", d["nodes"])]),
+                machine_set=content_hash([m.get("window"), sorted(m.get("machine_ids", d["nodes"]))]),
+                offsets=list(OFFSETS))
+
+
+def validate_cases(rows, dev):
+    registry = dev_index() if dev else {}
+    quotas = (5,5,5,1,1) if dev else (135,60,60,15,15)
+    require(Counter(r["group"] for r in rows)==dict(zip(GROUPS,quotas)), "panel sizes")
+    for key in ("iid","path","sha"):
+        require(len({r[key] for r in rows})==len(rows), "duplicate", key)
+    if not dev:
+        from gcnalns.data.formal_pools import REGISTERED
+        allowed = {(t,h) for t,ws in REGISTERED for h in ws}
+        strata = Counter((r["group"],r["workflow"],r["sla"]) for r in rows)
+        require(strata == {(g,w,s):n//15 for g,n in zip(GROUPS,quotas)
+                           for w in FAMILIES for s in vc.SLAS}, "formal strata")
+    for r in rows:
+        iid, group, path = r["iid"], r["group"], r["path"]
+        require(re.fullmatch(r"[A-Za-z0-9_.-]+",iid) and Path(path).stem == iid, "identity", iid)
+        if dev:
+            require(registry.get(iid)==(path,r["sha"],group), "unregistered development input")
+            require(r["role"]=="train" or group=="synthetic_large", "train inputs only")
+        else:
+            role = "formalv2large" if group.endswith("_large") else "formalv2"
+            require(path==(FORMAL/"instances"/(iid+".json")).as_posix()
+                    and iid.startswith(role+"_") and r["role"]==role
+                    and (r["load"],r["window"]) in allowed, "formal input", iid)
+        require(Path(path).resolve().relative_to(ROOT).as_posix()==path, "path alias")
+        require(r==file_info(path,group,Path(path).read_bytes()), "instance metadata",iid)
+
+
+def locked(path):
+    require(Path.cwd()==ROOT and path in (DEV/"lock.json",FORMAL/"lock.json"), "unknown lock")
+    dev = path.parent==DEV
+    commit = git("log","-1","--format=%H","--",path.as_posix()).decode().strip()
+    require(len(commit)==40, "lock must be committed")
+    subject = git("log","-1","--format=%s",commit).decode()
+    require(subject.startswith("Formal dry dev: lock" if dev else "Lock formal panel:"), "wrong lock commit")
+    raw = path.read_bytes()
+    require(raw==git("show",commit+":"+path.as_posix()), "lock bytes changed")
+    obj = json.loads(raw)
+    require(obj["kind"]==("development" if dev else "formal") and obj["schema"]==1
+            and obj["identity"]==code_id() and content_hash(obj["cases"])==obj["cases_sha256"],
+            "unlocked inputs")
+    cal = vc.CAL
+    require(file_hash(cal)==vc.INPUTS[cal], "calibration hash")
+    machine = json.loads(cal.read_bytes())
+    require(machine["workers"]==WORKERS and machine["machine"]==
+            content_hash([socket.gethostname(),vb.physical_cores()]), "uncalibrated host")
+    validate_cases(obj["cases"],dev)
+    return obj["cases"], dict(lock=sha(raw),commit=commit,kind=obj["kind"],identity=obj["identity"])
+
+
+def dispatch(cases):
+    jobs = []
+    for r in sorted(cases,key=lambda x:x["iid"]):
+        for base in SEARCH+CONSTRUCT:
+            if r["group"].endswith("_large") and base in ra_repair.EVOLUTIONARY:
+                continue
+            for offset in OFFSETS if base in SEARCH else (None,):
+                jobs.append(dict(case=r,base=base,offset=offset))
+    random.Random(2026).shuffle(jobs)
+    return jobs
+
+
+def labels(job):
+    base=job["base"]
+    if base in (vc.RC,vc.EXACT):
+        return [base]
+    if job["case"]["group"].endswith("_large"):
+        return [base+"+RA"]
+    return [base,base+"+RA",base+"+RA+R1"]
+
+class Finals:
+    """Observe the existing cache-free exact assessment; never rescore a search state."""
+    def __init__(self):
+        self.deployments = {}
+        self.parts = []
+
+    def __call__(self, inst, sol, cfg):
+        original = bp.compute_cost
+        seen = []
+        def observe(*args, **kwargs):
+            cost = original(*args, **kwargs)
+            seen.append(cost)
+            return cost
+        with patch.object(bp, "compute_cost", observe):
+            result = bp.exact(inst,sol,cfg)
+        bd, = seen
+        primary = backup = 0.
+        for t, nodes in sol.placement.items():
+            for pos, k in enumerate(nodes):
+                value = inst.continuum.nodes[k].cost_coef * exec_time(inst,t,k)
+                if pos:
+                    backup += value
+                else:
+                    primary += value
+        key = result["solution"]
+        self.deployments[key] = {k:getattr(sol,k) for k in ("placement","mode","order")}
+        # Same hash can have different dictionary iteration order. Attach
+        # breakdowns by assessment sequence, not by the canonical hash.
+        self.parts.append((result, dict(primary=primary,backup=backup,comm=bd.comm,
+                                               reserve=bd.reserve,recovery=bd.recovery)))
+        return result
+
+    def attach(self, batch):
+        records = list(self.parts)
+        self.parts.clear()
+        for row in batch:
+            if row["solution"] is not None:
+                assessed, parts = records.pop(0)
+                require(all(row[k]==v for k,v in assessed.items()), "independent assessment order")
+                row.update(parts)
+        require(not records,"missing assessment")
+
+
+def rc(inst, cfg, offset, finals):
+    original = alns.verify
+    flags = []
+    def observed(*args, **kwargs):
+        result = original(*args, **kwargs)
+        flags.append(bool(getattr(result, "feasibility_only", False)))
+        return result
+    with patch.object(alns, "verify", observed), patch.object(vb, "exact", finals):
+        rows, hist = vc.rc_rows(inst,cfg,offset)
+    finals.attach(rows)
+    require(len(flags)==sum(r["misses"] for r in hist["rounds"]), "RC misses")
+    events = []
+    for r in hist["rounds"]:
+        for e in r["events"]:
+            if not events or e["cost"] < events[-1]["cost"]:
+                events.append(dict(e,round=r["k"]))
+    # Lossless 0.1 s grid as changes of the index of the best event.
+    grid, idx = [], -1
+    for tick in range(1,20*inst.workflow.num_tasks+1):
+        while idx+1 < len(events) and events[idx+1]["cpu"]<=tick/10:
+            idx += 1
+        if not grid or grid[-1][1]!=idx:
+            grid.append([tick,idx])
+    hist.update(ticks=20*inst.workflow.num_tasks,step=0.1,changes=grid,incumbents=events,
+                all_full=len(flags)-sum(flags),all_early=sum(flags))
+    for row in rows:
+        misses = row["full_verifications"]
+        early = sum(flags[:misses])
+        best = next((e for e in reversed(events) if e["cpu"]<=row["budget"]),None)
+        require((best["cost"] if best else None)==row["cost"], "RC incumbent")
+        row.update(method=vc.RC,early_rejections=early,full_verifications=misses-early)
+    return rows,hist
+
+
+def exact_moma(inst,cfg,offset,finals):
+    picks = []
+    class Observed(vc.CountedExact):
+        def _pick_incumbent(self,*args,**kwargs):
+            answer = super()._pick_incumbent(*args,**kwargs)
+            picks.append((time.process_time()-self.clock.start, len(self.counts),
+                          self.initializing,*answer[1:]))
+            return answer
+    with patch.object(probe,"CountedExact",Observed), patch.object(probe,"exact",finals):
+        rows,hist = probe.moma(inst,cfg,offset)
+    finals.attach(rows)
+    hist["picks_cpu_eval_initial_objective_feasible_bestgen"] = picks
+    for row in rows:
+        row.update(method=vc.EXACT,early_rejections=0)
+        require(0<=row["initial_evals"]<=50 and row["initial_complete"]==(row["generation"]>=0),
+                "population")
+        if not row["initial_evals"]:
+            require(row["solution"] is None and not row["feasible"], "empty prefix")
+    return rows,hist
+
+
+def baseline(job,inst,cfg,finals):
+    base,offset = job["base"],job["offset"]
+    curves,rows = [],[]
+    if job["case"]["group"].endswith("_large"):
+        label = base+"+RA"
+        solver = get_scheduler(label)(cfg)
+        t,w = time.process_time(),time.perf_counter()
+        sol = solver.schedule(inst)
+        cpu,wall = time.process_time()-t,time.perf_counter()-w
+        repair = solver.repair
+        post = finals(inst,sol,cfg)
+        require((repair.feasible,repair.cost,repair.r_max,repair.c_base)==
+                (post["feasible"],post["cost"],post["r_max"],post["c_base"]), "large repair")
+        row = dict(method=label,iterations=0,budget=None,cpu=cpu,wall=wall,cache_hits=0,
+                   ra_reason=repair.reason,ra_accepted=repair.accepted,ra_calls=repair.verify_calls,
+                   ra_cpu=repair.cpu_seconds,ra_wall=repair.wall_seconds,completed=True,
+                   full_verifications=repair.verify_calls,early_rejections=0,**post)
+        finals.attach([row])
+        return [dict(row,c=c,shared_from_c=RATES[0] if c!=RATES[0] else None)
+                for c in RATES], dict(repair=repair.changes)
+
+    if offset is None:
+        solver = get_scheduler(base)(cfg)
+        t,w = time.process_time(),time.perf_counter()
+        sol = solver.schedule(inst)
+        pairs = [(sol,dict(c=RATES[0],budget=None,search_cpu=time.process_time()-t,
+                           search_wall=time.perf_counter()-w,search_overrun=0.,completed=True))]
+    else:
+        pairs = v2.search(inst,get_scheduler(base)(cfg,seed=offset),curves)
+
+    finished = None
+    for sol,timing in pairs:
+        if finished is None:
+            trials = []
+            original = ra_repair.verify
+            def measured(*args,**kwargs):
+                result = original(*args,**kwargs)
+                trials.append(bool(getattr(result,"feasibility_only",False)))
+                return result
+            with patch.object(v2, "exact", finals), patch.object(ra_repair,"verify",measured):
+                batch = v2.variants(inst,cfg,sol,base,timing,
+                                    None if offset is None else offset-200,offset)
+            finals.attach(batch)
+            require(len(trials)==batch[1]["ra_calls"]+batch[2]["r1_calls"],"repair calls")
+            for j,r in enumerate(batch):
+                early = sum(trials) if j==2 else 0
+                r.update(iterations=max(0,r.get("generation",0)),cache_hits=0,
+                         full_verifications=r.get("ra_calls",0)+r.get("r1_calls",0)-early,
+                         early_rejections=early)
+            if (timing["completed"] and not batch[1]["extra_granted"] and
+                    batch[1]["ra_reason"]!="budget" and batch[1]["ra_overrun"]==0):
+                finished = batch
+        else:
+            batch = [dict(row, **timing, shared_from_c=finished[0]["c"]) for row in finished]
+            for r in batch[1:]:
+                r["ra_limit"]=timing["budget"]-timing["search_cpu"]
+        rows.extend(batch)
+    if offset is None:
+        rows = [dict(r,c=c,shared_from_c=RATES[0] if c!=RATES[0] else None) for c in RATES for r in rows]
+    return rows, dict(events=curves)
+
+
+def decorate(job,rows,failed=False):
+    case, offset = job["case"],job["offset"]
+    expected = Counter((m,c) for m in labels(job) for c in RATES)
+    require(Counter((x["method"],x["c"]) for x in rows)==expected,"method/cutoff coverage")
+    out = []
+    for x in rows:
+        record = {k:x.get(k) for k in COLUMNS}
+        record.update(iid=case["iid"],group=case["group"],n=case["n"],sha=case["sha"],
+                      workflow=case["workflow"],sla=case["sla"],offset=offset,
+                      rep=None if offset is None else offset-200,failed=failed,
+                      paired_offsets=list(OFFSETS) if offset is None else [offset])
+        if not failed:
+            for key in ("feasible","cpu","wall","iterations","full_verifications",
+                        "early_rejections","cache_hits","final_cpu","final_wall"):
+                require(x.get(key) is not None,"missing field",key)
+            if offset is not None:
+                require(record["budget"]==round(case["n"]*record["c"],9),"deadline")
+                if record["search_cpu"] is None:
+                    record.update(search_cpu=x["cpu"],search_wall=x["wall"],
+                                  search_overrun=max(0.,x["cpu"]-x["budget"]))
+            if x["solution"] is None:
+                require(not x["feasible"] and x["cost"] is None,"empty return")
+            else:
+                require(all(record[k] is not None for k in (*PARTS,"cost","r_max","c_base")),"final")
+        out.append(record)
+    return out
+
+
+def failure_rows(job):
+    return decorate(job,[dict(method=m,c=c,budget=round(c*job["case"]["n"],9)
+                              if job["offset"] is not None else None,feasible=False)
+                         for m in labels(job) for c in RATES], True)
+
+
+def trajectory(job):
+    pair_factors.cache_clear()
+    case = job["case"]
+    require(all(os.environ[x]=="1" for x in THREADS),"threads")
+    require(file_hash(CONF)==CONFIG_SHA,"configuration drift")
+    cfg = load_config(CONF)
+    raw = Path(case["path"]).read_bytes()
+    require(sha(raw)==case["sha"],"input drift")
+    inst = instance_from_dict(json.loads(raw))
+    compute_structural(inst.workflow,inst.continuum,cfg,get_factory(inst,cfg))
+    finals = Finals()
+    start = time.process_time()
+    if job["base"]==vc.RC:
+        rows,hist = rc(inst,cfg,job["offset"],finals)
+    elif job["base"]==vc.EXACT:
+        rows,hist = exact_moma(inst,cfg,job["offset"],finals)
+    else:
+        rows,hist = baseline(job,inst,cfg,finals)
+    return dict(method_cpu=time.process_time()-start,rows=decorate(job,rows),history=hist,
+                deployments=finals.deployments)
+
+def child(job, attempt, path):
+    start,wall = time.process_time(),time.perf_counter()
+    try:
+        obj = dict(ok=True,**trajectory(job))
+    except Exception:
+        obj = dict(ok=False,error=traceback.format_exc())
+    obj.update(job=job,attempt=attempt,pid=os.getpid(),job_cpu=time.process_time()-start,
+               job_wall=time.perf_counter()-wall,process_cpu=time.process_time())
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+        stream.write(encode(obj))
+
+
+def read_attempt(path,job,attempt,exitcode):
+    try:
+        with gzip.open(path,"rb") as stream:
+            obj=json.load(stream)
+        require(obj["job"]==job and obj["attempt"]==attempt and exitcode==0,"worker exit",exitcode)
+        return obj
+    except Exception:
+        return dict(job=job,attempt=attempt,ok=False,error=traceback.format_exc())
+
+
+def execute(jobs,out,identity):
+    out.mkdir(parents=True, exist_ok=False)
+    logs=out/"attempts"
+    logs.mkdir()
+    save(out/"dispatch.json",dict(identity=identity,workers=WORKERS,seed=2026,
+                                  threads=THREADS,python=sys.version,jobs=jobs))
+    pending=deque((i,1) for i in range(len(jobs)))
+    context=mp.get_context("spawn")
+    start=time.perf_counter()
+    active={}
+    done,crashes,failed,count=0,0,0,0
+    total=process_cpu=0.
+    t=time.process_time()
+    with (out/"journal.jsonl").open("xb") as log, (out/"rows.jsonl").open("xb") as table:
+        while active or pending:
+            while pending and len(active)<WORKERS:
+                i,attempt=pending.popleft()
+                path=logs/f"{i:05d}-{attempt}.json.gz"
+                proc=context.Process(target=child,args=(jobs[i],attempt,path))
+                proc.start()
+                active[proc.sentinel]=(proc,i,attempt,path)
+            for key in wait(list(active)):
+                proc,i,attempt,path=active.pop(key)
+                proc.join()
+                job=jobs[i]
+                obj=read_attempt(path,job,attempt,proc.exitcode)
+                log.write(encode(dict(index=i,attempt=attempt,exitcode=proc.exitcode,
+                                      sha=file_hash(path) if path.exists() else None,
+                                      ok=obj["ok"],error=obj.get("error"),pid=proc.pid,
+                                      job_cpu=obj.get("job_cpu"),job_wall=obj.get("job_wall")))+b"\n")
+                log.flush()
+                proc.close()
+                total+=obj.get("job_cpu",0.)
+                process_cpu+=obj.get("process_cpu",0.)
+                if not obj["ok"]:
+                    crashes+=1
+                    print("crash",i,attempt,obj.get("error"),flush=True)
+                    if attempt==1:
+                        pending.appendleft((i,2))
+                        continue
+                    failed+=1
+                    rows=failure_rows(job)
+                else:
+                    rows=obj["rows"]
+                for row in rows:
+                    table.write(encode(dict(index=i,attempt=attempt,**row))+b"\n")
+                table.flush()
+                done+=1
+                count+=len(rows)
+                if done%25==0 or done==len(jobs):
+                    print(done,len(jobs),count,crashes,round(time.perf_counter()-start),flush=True)
+    summary=dict(jobs=done,crashes=crashes,failed=failed,rows=count,cpu=total,
+                 process_cpu=process_cpu,parent_cpu=time.process_time()-t,
+                 wall=time.perf_counter()-start,workers=WORKERS)
+    save(out/"summary.json",summary)
+    print(summary,flush=True)
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("lock",type=Path)
+    args=parser.parse_args()
+    cases,identity=locked(args.lock)
+    jobs=dispatch(cases)
+    dev=identity["kind"]=="development"
+    require(len(jobs)==(328 if dev else 5520),"trajectory count")
+    execute(jobs,DEV/"run" if dev else Path("results/formal_execution"),identity)
+
+
+if __name__=="__main__":
+    main()
