@@ -133,7 +133,7 @@ def _choose_recovery_node(instance: Instance, solution: Solution, i: int,
 # ---------------------------------------------------------------------------
 def simulate_fault(instance: Instance, solution: Solution, base: ScheduleResult,
                    fault: Fault, factory: LinkFactory, cfg: Config,
-                   ablation: dict | None = None) -> float:
+                   ablation: dict | None = None, *, order=None) -> float:
     """Return post-fault makespan C_max^omega (or +inf if unrecoverable)."""
     ablation = ablation or {}
     dynamic_resched = ablation.get("dynamic_resched", True)
@@ -154,7 +154,8 @@ def simulate_fault(instance: Instance, solution: Solution, base: ScheduleResult,
     else:
         failed_nodes = set()
 
-    order = schedule_order(wf, cfg)
+    if order is None:
+        order = schedule_order(wf, cfg)
     f_omega: dict[int, float] = {}
     node_omega: dict[int, int] = {}
     node_free: dict[int, float] = {k: 0.0 for k in instance.continuum.nodes}
@@ -295,6 +296,28 @@ def estimate_rmax(instance: Instance, solution: Solution, sched: ScheduleResult,
     return est
 
 
+def _accelerated(instance, solution, factory, cfg, base, ablation, faults):
+    from .verify_v11 import LinkReplay
+
+    order = schedule_order(instance.workflow, cfg)
+    # A missing task can invoke dynamic rescheduling even on a link fault.
+    complete = all(solution.replicas(i) and
+                   len(set(solution.replicas(i))) == solution.num_replicas(i)
+                   for i in order)
+    links = None
+    ends = []
+    for fault in faults:
+        if fault.kind == "link" and complete:
+            if links is None:
+                links = LinkReplay(instance, solution, base, factory, cfg, order)
+            end = links.propagate(fault.i, fault.j, fault.k, fault.l)
+        else:
+            end = simulate_fault(instance, solution, base, fault, factory, cfg,
+                                 ablation=ablation, order=order)
+        ends.append(end)
+    return ends
+
+
 def verify(instance: Instance, solution: Solution, factory: LinkFactory,
            cfg: Config, base: ScheduleResult | None = None,
            ablation: dict | None = None) -> RecoveryResult:
@@ -304,6 +327,10 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     quick search evaluation and the final verification agree; all other
     feasibility logic is identical for every method.
     """
+    accelerated = cfg.get("verifier_impl", "v1") == "v1.1"
+    if accelerated:
+        from .verify_v11 import indexed
+        instance = indexed(instance)
     if base is None:
         base = compute_schedule(instance, solution, factory, cfg)
 
@@ -318,9 +345,11 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     worst_cmax = base.cmax
     r_max = 0.0
     sum_r = 0.0
-    for fault in faults:
-        c_omega = simulate_fault(instance, solution, base, fault, factory, cfg,
-                                 ablation=ablation)
+    if accelerated:
+        ends = _accelerated(instance, solution, factory, cfg, base, ablation, faults)
+    for pos, fault in enumerate(faults):
+        c_omega = ends[pos] if accelerated else simulate_fault(
+            instance, solution, base, fault, factory, cfg, ablation=ablation)
         r_omega = INF if c_omega == INF else max(0.0, c_omega - base.cmax)
         res.per_fault[fault.label()] = r_omega
         res.per_fault_cmax[fault.label()] = c_omega
