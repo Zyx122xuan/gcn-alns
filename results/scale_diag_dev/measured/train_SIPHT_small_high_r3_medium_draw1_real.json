@@ -1,0 +1,33 @@
+{
+  "iid": "train_SIPHT_small_high_r3_medium_draw1_real",
+  "calls": [
+    {
+      "seq": 0,
+      "rnd": 1,
+      "step": 0,
+      "hit": false,
+      "solution": "2c05c19f8c25ca7da8ba63c37ec5da5847d198221586f834b1bc4a51b64382b3",
+      "deployment": "efcd8b3c777c145ccf750b9b77a7968fae78f4af14898a353bfc079b140a91be",
+      "feasible": true,
+      "r_max": 556.3132702547068,
+      "r_eff": 587.8582399999999,
+      "c_base": 979.7637333333332,
+      "faults": 77,
+      "estimate": 545.7399555555555,
+      "estimated_pass": true,
+      "cpu_ns": 46875000,
+      "wall_ns": 47225000,
+      "cycles": 127167570,
+      "sim_cycles": 125721720,
+      "primary": 1237.914681216677,
+      "extra_compute": 0.0,
+      "compute": 1237.914681216677,
+      "backup": 0.0,
+      "comm": 0.47386791999999994,
+      "reserve": 2.9000000000000012,
+      "recovery": 13.587459615139258,
+      "total": 1254.8760087518165
+    }
+  ],
+  "reference": "30968095c68a48d2a4140103b651170a7c134e52864da26b987d28d7137a177f"
+}

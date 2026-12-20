@@ -1,0 +1,33 @@
+{
+  "iid": "train_LIGO_small_high_r4_medium_draw1_real",
+  "calls": [
+    {
+      "seq": 0,
+      "rnd": 1,
+      "step": 0,
+      "hit": false,
+      "solution": "3f20174514007b769d7556184ab24c40230eefabf39e4a1570335da2a22edf9b",
+      "deployment": "f2f65f240b074f7e23bd232e26a7208ee48296fcbf0504088ae7d351b6e90b5e",
+      "feasible": false,
+      "r_max": 347.26886363725436,
+      "r_eff": 213.68400362030826,
+      "c_base": 356.1400060338471,
+      "faults": 55,
+      "estimate": 180.0702970021731,
+      "estimated_pass": true,
+      "cpu_ns": 31250000,
+      "wall_ns": 30497600,
+      "cycles": 82111320,
+      "sim_cycles": 81040770,
+      "primary": 2090.675237730061,
+      "extra_compute": 0.0,
+      "compute": 2090.675237730061,
+      "backup": 0.0,
+      "comm": 0.04000426000000001,
+      "reserve": 3.0000000000000013,
+      "recovery": 67.63415305306677,
+      "total": 2161.3493950431275
+    }
+  ],
+  "reference": "cc121e81877b010f212e9ff848f2092edb5d31352ba09a4fea5ff4a794a66ce0"
+}

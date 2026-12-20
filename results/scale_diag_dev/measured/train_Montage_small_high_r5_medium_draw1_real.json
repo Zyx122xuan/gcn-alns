@@ -1,0 +1,33 @@
+{
+  "iid": "train_Montage_small_high_r5_medium_draw1_real",
+  "calls": [
+    {
+      "seq": 0,
+      "rnd": 1,
+      "step": 0,
+      "hit": false,
+      "solution": "ff1e42d520d7cd02fa43cc5cb8e2bd7764129a27f88ceabe0d3c3e9685ca4b41",
+      "deployment": "11ac5dcbb17cc4a0b6357825b6729695b20ca5f762ae16a74dd9f853a5bf1785",
+      "feasible": false,
+      "r_max": 15.349880010710198,
+      "r_eff": 10.852742584582186,
+      "c_base": 18.08790430763698,
+      "faults": 68,
+      "estimate": 7.078702563618787,
+      "estimated_pass": true,
+      "cpu_ns": 31250000,
+      "wall_ns": 37415800,
+      "cycles": 100687320,
+      "sim_cycles": 99150750,
+      "primary": 88.51990311900454,
+      "extra_compute": 0.0,
+      "compute": 88.51990311900454,
+      "backup": 0.0,
+      "comm": 1.8562040100000003,
+      "reserve": 2.500000000000001,
+      "recovery": 2.3452767329331103,
+      "total": 95.22138386193765
+    }
+  ],
+  "reference": "42f599ab3946c9996fa95840ab27b1a720bf90c72b5fbb1b6d5fd9fec0eff684"
+}

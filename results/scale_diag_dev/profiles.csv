@@ -1,0 +1,178 @@
+iid,seq,file,line,function,calls,primitive,self_s,cum_s
+CyberShake_large_medium_tight_r0,0,recovery.py,298,verify,1,1,0.0749911,80.0470434
+CyberShake_large_medium_tight_r0,0,recovery.py,134,simulate_fault,1527,1527,2.9323954000000003,79.9579234
+CyberShake_large_medium_tight_r0,0,model.py,93,predecessors,1266225,1266225,39.3578865,39.3578865
+CyberShake_large_medium_tight_r0,0,recovery.py,169,input_ready,777712,777712,1.7479681,28.724706500000003
+CyberShake_large_medium_tight_r0,0,dag.py,37,schedule_order,1527,1527,0.0314839,23.321801400000002
+CyberShake_large_medium_tight_r0,0,dag.py,17,topological_order,1527,1527,1.0249606,22.985275400000003
+CyberShake_large_medium_tight_r0,0,recovery.py,104,_choose_recovery_node,978,978,0.7511070000000001,22.494321600000003
+CyberShake_large_medium_tight_r0,0,model.py,90,successors,763500,763500,21.599165000000003,21.599165000000003
+CyberShake_large_medium_tight_r0,0,recovery.py,86,_rec_cost,488513,488513,1.545296,21.4043855
+CyberShake_large_medium_tight_r0,0,links.py,67,comm_delay,2308148,2308148,1.1528374000000001,6.0225482
+CyberShake_large_medium_tight_r0,0,links.py,46,get,2145370,2145370,1.693427,4.8697108
+CyberShake_large_medium_tight_r0,0,links.py,38,_perturb,56502,56502,0.09039820000000001,2.0100906000000003
+CyberShake_large_medium_tight_r0,0,~,0,<numpy.random._generator.default_rng>,56502,56502,0.7537718,1.6463466
+CyberShake_large_medium_tight_r0,0,~,0,<method 'get' of 'dict' objects>,5703311,5703311,1.3881878,1.3881878
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method builtins.max>,5123672,5123672,1.2534429,1.2534429
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method builtins.min>,2908106,2908106,1.0706723,1.1781431
+CyberShake_large_medium_tight_r0,0,contextlib.py,78,inner,56502,56502,0.1165211,0.8383009
+CyberShake_large_medium_tight_r0,0,schedule_eval.py,42,exec_time,1266225,1266225,0.48291680000000003,0.48291680000000003
+CyberShake_large_medium_tight_r0,0,model.py,166,is_active,763500,763500,0.30114230000000003,0.4736477
+CyberShake_large_medium_tight_r0,0,model.py,160,replicas,763500,763500,0.26510290000000003,0.4471972
+CyberShake_large_medium_tight_r0,0,~,0,<function SeedSequence.generate_state at 0x00000194E858ECA0>,56502,56502,0.34402570000000005,0.34402570000000005
+CyberShake_large_medium_tight_r0,0,~,0,<method 'sort' of 'list' objects>,1527,1527,0.1697382,0.29598070000000004
+CyberShake_large_medium_tight_r0,0,_ufunc_config.py,33,seterr,113004,113004,0.1275635,0.28519920000000004
+CyberShake_large_medium_tight_r0,0,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,113004,113004,0.25588120000000003,0.25588120000000003
+CyberShake_large_medium_tight_r0,0,~,0,<method 'append' of 'list' objects>,1527000,1527000,0.2305606,0.2305606
+CyberShake_large_medium_tight_r0,0,_ufunc_config.py,430,__enter__,56502,56502,0.046237600000000004,0.1996377
+CyberShake_large_medium_tight_r0,0,~,0,<method 'items' of 'dict' objects>,765243,765243,0.1772011,0.1772011
+CyberShake_large_medium_tight_r0,0,_ufunc_config.py,435,__exit__,56502,56502,0.0400099,0.17180900000000002
+CyberShake_large_medium_tight_r0,0,~,0,<method 'pop' of 'list' objects>,763500,763500,0.13046090000000002,0.13046090000000002
+CyberShake_large_medium_tight_r0,0,dag.py,44,<lambda>,763500,763500,0.1262425,0.1262425
+CyberShake_large_medium_tight_r0,0,recovery.py,214,<lambda>,776229,776229,0.1074708,0.1074708
+CyberShake_large_medium_tight_r0,0,_ufunc_config.py,132,geterr,113004,113004,0.0865828,0.09980810000000001
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method math.exp>,488513,488513,0.0943495,0.0943495
+CyberShake_large_medium_tight_r0,0,model.py,59,res_cpu,489013,489013,0.08346300000000001,0.08346300000000001
+CyberShake_large_medium_tight_r0,0,config.py,41,__getitem__,490040,490040,0.0683572,0.0683572
+CyberShake_large_medium_tight_r0,0,model.py,64,res_mem,489013,489013,0.0668543,0.0668543
+CyberShake_large_medium_tight_r0,0,links.py,34,_key,56502,56502,0.0315801,0.0523177
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method numpy.seterrobj>,113004,113004,0.0396147,0.0396147
+CyberShake_large_medium_tight_r0,0,<frozen abc>,117,__instancecheck__,56502,56502,0.019874100000000002,0.0386087
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method builtins.sorted>,113005,113005,0.0382102,0.0382102
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method numpy.geterrobj>,226008,226008,0.0314382,0.0314382
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method _abc._abc_instancecheck>,56502,56502,0.0187346,0.0187346
+CyberShake_large_medium_tight_r0,0,recovery.py,66,_fault_time,1527,1527,0.0165794,0.0187245
+CyberShake_large_medium_tight_r0,0,<string>,2,__init__,56502,56502,0.0178274,0.0178274
+CyberShake_large_medium_tight_r0,0,multiarray.py,153,concatenate,113004,113004,0.0156652,0.0156652
+CyberShake_large_medium_tight_r0,0,config.py,44,get,1528,1528,0.005361800000000001,0.009068000000000001
+CyberShake_large_medium_tight_r0,0,fault_set.py,28,label,3054,3054,0.006832400000000001,0.006832400000000001
+CyberShake_large_medium_tight_r0,0,contextlib.py,65,_recreate_cm,56502,56502,0.0063074,0.0063074
+CyberShake_large_medium_tight_r0,0,fault_set.py,38,build_fault_set,1,1,0.0019354,0.0045442
+CyberShake_large_medium_tight_r0,0,~,0,<method 'split' of 'str' objects>,1528,1528,0.0027846000000000004,0.0027846000000000004
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method builtins.len>,3056,3056,0.0016589,0.0016589
+CyberShake_large_medium_tight_r0,0,~,0,<built-in method builtins.isinstance>,3056,3056,0.0009216000000000001,0.0009216000000000001
+CyberShake_large_medium_tight_r0,0,~,0,<method 'values' of 'dict' objects>,1528,1528,0.0006679,0.0006679
+CyberShake_large_medium_tight_r0,0,schedule_eval.py,115,check_resource_feasibility,1,1,0.0003997,0.0005083
+CyberShake_large_medium_tight_r0,0,~,0,<method 'update' of 'set' objects>,500,500,0.0001065,0.0001065
+CyberShake_large_medium_tight_r0,0,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,1,4.74e-05,4.74e-05
+CyberShake_large_medium_tight_r0,0,recovery.py,255,effective_budget,1,1,4.1000000000000006e-06,4.6e-06
+CyberShake_large_medium_tight_r0,0,protection.py,21,check_protection_policy,1,1,2.8000000000000003e-06,3.1000000000000004e-06
+CyberShake_large_medium_tight_r0,0,protection.py,12,forced_protection_mode,1,1,3.0000000000000004e-07,3.0000000000000004e-07
+LIGO_large_medium_medium_r0,0,recovery.py,298,verify,1,1,0.06483370000000001,70.90784550000001
+LIGO_large_medium_medium_r0,0,recovery.py,134,simulate_fault,1399,1399,2.6594664000000003,70.8301874
+LIGO_large_medium_medium_r0,0,model.py,93,predecessors,1195191,1195191,34.470407300000005,34.470407300000005
+LIGO_large_medium_medium_r0,0,recovery.py,169,input_ready,704177,704177,1.4727349,24.148569700000003
+LIGO_large_medium_medium_r0,0,recovery.py,104,_choose_recovery_node,983,983,0.7618908000000001,21.6596119
+LIGO_large_medium_medium_r0,0,recovery.py,86,_rec_cost,491014,491014,1.4837441,20.5553731
+LIGO_large_medium_medium_r0,0,dag.py,37,schedule_order,1399,1399,0.0303787,20.063861900000003
+LIGO_large_medium_medium_r0,0,dag.py,17,topological_order,1399,1399,0.9145569,19.679387600000002
+LIGO_large_medium_medium_r0,0,model.py,90,successors,699500,699500,18.4526727,18.4526727
+LIGO_large_medium_medium_r0,0,links.py,67,comm_delay,2001775,2001775,1.1295122,5.9993116
+LIGO_large_medium_medium_r0,0,links.py,46,get,1824822,1824822,1.6108681,4.869799400000001
+LIGO_large_medium_medium_r0,0,links.py,38,_perturb,62632,62632,0.0990809,2.2565146
+LIGO_large_medium_medium_r0,0,~,0,<numpy.random._generator.default_rng>,62632,62632,0.8456497000000001,1.8537792000000002
+LIGO_large_medium_medium_r0,0,~,0,<method 'get' of 'dict' objects>,5205347,5205347,1.2362365000000002,1.2362365000000002
+LIGO_large_medium_medium_r0,0,~,0,<built-in method builtins.max>,4417779,4417779,1.0930226,1.0930226
+LIGO_large_medium_medium_r0,0,~,0,<built-in method builtins.min>,2523524,2523524,0.9388924000000001,1.0326619000000001
+LIGO_large_medium_medium_r0,0,contextlib.py,78,inner,62632,62632,0.1433714,0.948689
+LIGO_large_medium_medium_r0,0,schedule_eval.py,42,exec_time,1195191,1195191,0.48442900000000005,0.48442900000000005
+LIGO_large_medium_medium_r0,0,model.py,166,is_active,699500,699500,0.2656775,0.4183352
+LIGO_large_medium_medium_r0,0,model.py,160,replicas,699500,699500,0.2334051,0.4046812
+LIGO_large_medium_medium_r0,0,~,0,<function SeedSequence.generate_state at 0x000002191443ECA0>,62632,62632,0.3877187,0.3877187
+LIGO_large_medium_medium_r0,0,~,0,<method 'sort' of 'list' objects>,1399,1399,0.15583460000000002,0.3456939
+LIGO_large_medium_medium_r0,0,_ufunc_config.py,33,seterr,125264,125264,0.1408316,0.3137725
+LIGO_large_medium_medium_r0,0,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,125264,125264,0.2843831,0.2843831
+LIGO_large_medium_medium_r0,0,_ufunc_config.py,430,__enter__,62632,62632,0.0517309,0.2201084
+LIGO_large_medium_medium_r0,0,~,0,<method 'append' of 'list' objects>,1288479,1288479,0.19760670000000002,0.19760670000000002
+LIGO_large_medium_medium_r0,0,_ufunc_config.py,435,__exit__,62632,62632,0.0450291,0.1904241
+LIGO_large_medium_medium_r0,0,dag.py,44,<lambda>,699500,699500,0.1898593,0.1898593
+LIGO_large_medium_medium_r0,0,~,0,<method 'items' of 'dict' objects>,701086,701086,0.1708868,0.1708868
+LIGO_large_medium_medium_r0,0,~,0,<method 'pop' of 'list' objects>,699500,699500,0.1142896,0.1142896
+LIGO_large_medium_medium_r0,0,_ufunc_config.py,132,geterr,125264,125264,0.0941435,0.10888460000000001
+LIGO_large_medium_medium_r0,0,~,0,<built-in method math.exp>,491014,491014,0.09605720000000001,0.09605720000000001
+LIGO_large_medium_medium_r0,0,recovery.py,214,<lambda>,702702,702702,0.0937695,0.0937695
+LIGO_large_medium_medium_r0,0,model.py,59,res_cpu,491514,491514,0.083209,0.083209
+LIGO_large_medium_medium_r0,0,model.py,64,res_mem,491514,491514,0.0662673,0.0662673
+LIGO_large_medium_medium_r0,0,config.py,41,__getitem__,492413,492413,0.0660984,0.0660984
+LIGO_large_medium_medium_r0,0,links.py,34,_key,62632,62632,0.035326,0.0583474
+LIGO_large_medium_medium_r0,0,~,0,<built-in method numpy.seterrobj>,125264,125264,0.044045400000000005,0.044045400000000005
+LIGO_large_medium_medium_r0,0,<frozen abc>,117,__instancecheck__,62632,62632,0.022175700000000003,0.043213600000000005
+LIGO_large_medium_medium_r0,0,~,0,<built-in method builtins.sorted>,125265,125265,0.0422999,0.0422999
+LIGO_large_medium_medium_r0,0,~,0,<built-in method numpy.geterrobj>,250528,250528,0.034752000000000005,0.034752000000000005
+LIGO_large_medium_medium_r0,0,~,0,<built-in method _abc._abc_instancecheck>,62632,62632,0.021037900000000002,0.021037900000000002
+LIGO_large_medium_medium_r0,0,<string>,2,__init__,62632,62632,0.020039400000000002,0.020039400000000002
+LIGO_large_medium_medium_r0,0,recovery.py,66,_fault_time,1399,1399,0.015603200000000001,0.0175386
+LIGO_large_medium_medium_r0,0,multiarray.py,153,concatenate,125264,125264,0.016226900000000002,0.016226900000000002
+LIGO_large_medium_medium_r0,0,config.py,44,get,1400,1400,0.004814000000000001,0.0084074
+LIGO_large_medium_medium_r0,0,contextlib.py,65,_recreate_cm,62632,62632,0.0070664000000000005,0.0070664000000000005
+LIGO_large_medium_medium_r0,0,fault_set.py,28,label,2798,2798,0.0062278,0.0062278
+LIGO_large_medium_medium_r0,0,fault_set.py,38,build_fault_set,1,1,0.0017026,0.0040117
+LIGO_large_medium_medium_r0,0,~,0,<method 'split' of 'str' objects>,1400,1400,0.0025894,0.0025894
+LIGO_large_medium_medium_r0,0,~,0,<built-in method builtins.len>,2800,2800,0.0016220000000000002,0.0016220000000000002
+LIGO_large_medium_medium_r0,0,~,0,<built-in method builtins.isinstance>,2800,2800,0.0010040000000000001,0.0010040000000000001
+LIGO_large_medium_medium_r0,0,schedule_eval.py,115,check_resource_feasibility,1,1,0.00043840000000000003,0.0005562000000000001
+LIGO_large_medium_medium_r0,0,~,0,<method 'values' of 'dict' objects>,1400,1400,0.0005427,0.0005427
+LIGO_large_medium_medium_r0,0,~,0,<method 'update' of 'set' objects>,500,500,0.0001016,0.0001016
+LIGO_large_medium_medium_r0,0,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,1,3.7500000000000003e-05,3.7500000000000003e-05
+LIGO_large_medium_medium_r0,0,recovery.py,255,effective_budget,1,1,4.2000000000000004e-06,4.6e-06
+LIGO_large_medium_medium_r0,0,protection.py,21,check_protection_policy,1,1,2.8000000000000003e-06,3.2000000000000003e-06
+LIGO_large_medium_medium_r0,0,protection.py,12,forced_protection_mode,1,1,4.0000000000000003e-07,4.0000000000000003e-07
+Montage_large_medium_loose_r0,0,recovery.py,298,verify,1,1,0.0414368,47.8665807
+Montage_large_medium_loose_r0,0,recovery.py,134,simulate_fault,1088,1088,1.9591077000000001,47.815490700000005
+Montage_large_medium_loose_r0,0,model.py,93,predecessors,1041148,1041148,23.709602800000003,23.709602800000003
+Montage_large_medium_loose_r0,0,recovery.py,104,_choose_recovery_node,1000,1000,0.7393299000000001,17.3680883
+Montage_large_medium_loose_r0,0,recovery.py,86,_rec_cost,496648,496648,1.3665554,16.2980509
+Montage_large_medium_loose_r0,0,recovery.py,169,input_ready,544500,544500,0.9314654000000001,14.4421437
+Montage_large_medium_loose_r0,0,dag.py,37,schedule_order,1088,1088,0.0201812,12.427225100000001
+Montage_large_medium_loose_r0,0,dag.py,17,topological_order,1088,1088,0.6626221,12.2048628
+Montage_large_medium_loose_r0,0,model.py,90,successors,544000,544000,11.295681400000001,11.295681400000001
+Montage_large_medium_loose_r0,0,links.py,67,comm_delay,1375157,1375157,0.6127328000000001,3.8247552000000002
+Montage_large_medium_loose_r0,0,links.py,46,get,1138405,1138405,0.9293131,3.2120224000000004
+Montage_large_medium_loose_r0,0,links.py,38,_perturb,47728,47728,0.0755653,1.6596471000000002
+Montage_large_medium_loose_r0,0,~,0,<numpy.random._generator.default_rng>,47728,47728,0.6263087,1.3547330000000002
+Montage_large_medium_loose_r0,0,~,0,<method 'get' of 'dict' objects>,4116801,4116801,0.8426657000000001,0.8426657000000001
+Montage_large_medium_loose_r0,0,~,0,<built-in method builtins.max>,2949352,2949352,0.7212893,0.7212893
+Montage_large_medium_loose_r0,0,~,0,<built-in method builtins.min>,1681551,1681551,0.6398664000000001,0.7124168000000001
+Montage_large_medium_loose_r0,0,contextlib.py,78,inner,47728,47728,0.08012480000000001,0.6831032
+Montage_large_medium_loose_r0,0,model.py,166,is_active,544000,544000,0.20594880000000002,0.3094364
+Montage_large_medium_loose_r0,0,schedule_eval.py,42,exec_time,1041148,1041148,0.30836240000000004,0.30836240000000004
+Montage_large_medium_loose_r0,0,model.py,160,replicas,544000,544000,0.18182530000000002,0.2875917
+Montage_large_medium_loose_r0,0,~,0,<function SeedSequence.generate_state at 0x00000206DBE9ECA0>,47728,47728,0.2859643,0.2859643
+Montage_large_medium_loose_r0,0,_ufunc_config.py,33,seterr,95456,95456,0.1067212,0.23856760000000002
+Montage_large_medium_loose_r0,0,~,0,<method 'uniform' of 'numpy.random._generator.Generator' objects>,95456,95456,0.21457040000000002,0.21457040000000002
+Montage_large_medium_loose_r0,0,~,0,<method 'sort' of 'list' objects>,1088,1088,0.1064625,0.19602470000000002
+Montage_large_medium_loose_r0,0,_ufunc_config.py,430,__enter__,47728,47728,0.0388389,0.16624540000000002
+Montage_large_medium_loose_r0,0,~,0,<method 'append' of 'list' objects>,1089088,1089088,0.1627597,0.1627597
+Montage_large_medium_loose_r0,0,_ufunc_config.py,435,__exit__,47728,47728,0.0342127,0.1453738
+Montage_large_medium_loose_r0,0,~,0,<method 'items' of 'dict' objects>,545236,545236,0.1238974,0.1238974
+Montage_large_medium_loose_r0,0,~,0,<built-in method math.exp>,496648,496648,0.09761700000000001,0.09761700000000001
+Montage_large_medium_loose_r0,0,dag.py,44,<lambda>,544000,544000,0.08956220000000001,0.08956220000000001
+Montage_large_medium_loose_r0,0,_ufunc_config.py,132,geterr,95456,95456,0.0725166,0.08379930000000001
+Montage_large_medium_loose_r0,0,~,0,<method 'pop' of 'list' objects>,544000,544000,0.08370620000000001,0.08370620000000001
+Montage_large_medium_loose_r0,0,model.py,59,res_cpu,500000,500000,0.08118900000000001,0.08118900000000001
+Montage_large_medium_loose_r0,0,recovery.py,214,<lambda>,543000,543000,0.0725504,0.0725504
+Montage_large_medium_loose_r0,0,config.py,41,__getitem__,497736,497736,0.0691954,0.0691954
+Montage_large_medium_loose_r0,0,model.py,64,res_mem,497148,497148,0.0683292,0.0683292
+Montage_large_medium_loose_r0,0,links.py,34,_key,47728,47728,0.026427100000000002,0.0432639
+Montage_large_medium_loose_r0,0,~,0,<built-in method numpy.seterrobj>,95456,95456,0.032714,0.032714
+Montage_large_medium_loose_r0,0,<frozen abc>,117,__instancecheck__,47728,47728,0.016766100000000003,0.0322784
+Montage_large_medium_loose_r0,0,~,0,<built-in method builtins.sorted>,95457,95457,0.031621,0.031621
+Montage_large_medium_loose_r0,0,~,0,<built-in method numpy.geterrobj>,190912,190912,0.026615800000000002,0.026615800000000002
+Montage_large_medium_loose_r0,0,~,0,<built-in method _abc._abc_instancecheck>,47728,47728,0.015512300000000001,0.015512300000000001
+Montage_large_medium_loose_r0,0,<string>,2,__init__,47728,47728,0.0151094,0.0151094
+Montage_large_medium_loose_r0,0,multiarray.py,153,concatenate,95456,95456,0.0130427,0.0130427
+Montage_large_medium_loose_r0,0,recovery.py,66,_fault_time,1088,1088,0.0101706,0.011292
+Montage_large_medium_loose_r0,0,config.py,44,get,1089,1089,0.0036749,0.0061615
+Montage_large_medium_loose_r0,0,contextlib.py,65,_recreate_cm,47728,47728,0.0053949,0.0053949
+Montage_large_medium_loose_r0,0,fault_set.py,28,label,2176,2176,0.004432800000000001,0.004432800000000001
+Montage_large_medium_loose_r0,0,fault_set.py,38,build_fault_set,1,1,0.0013255,0.0030989000000000004
+Montage_large_medium_loose_r0,0,~,0,<method 'split' of 'str' objects>,1089,1089,0.0018200000000000002,0.0018200000000000002
+Montage_large_medium_loose_r0,0,~,0,<built-in method builtins.len>,2178,2178,0.0010442000000000001,0.0010442000000000001
+Montage_large_medium_loose_r0,0,~,0,<built-in method builtins.isinstance>,2178,2178,0.0006666,0.0006666
+Montage_large_medium_loose_r0,0,schedule_eval.py,115,check_resource_feasibility,1,1,0.0003887,0.0005011
+Montage_large_medium_loose_r0,0,~,0,<method 'values' of 'dict' objects>,1089,1089,0.0003929,0.0003929
+Montage_large_medium_loose_r0,0,~,0,<method 'update' of 'set' objects>,500,500,0.00010200000000000001,0.00010200000000000001
+Montage_large_medium_loose_r0,0,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,1,4.61e-05,4.61e-05
+Montage_large_medium_loose_r0,0,recovery.py,255,effective_budget,1,1,3.6000000000000003e-06,4.1000000000000006e-06
+Montage_large_medium_loose_r0,0,protection.py,21,check_protection_policy,1,1,3.3e-06,3.6000000000000003e-06
+Montage_large_medium_loose_r0,0,protection.py,12,forced_protection_mode,1,1,3.0000000000000004e-07,3.0000000000000004e-07

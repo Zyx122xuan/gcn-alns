@@ -1,0 +1,33 @@
+{
+  "iid": "train_Epigenomics_small_high_r4_medium_draw1_real",
+  "calls": [
+    {
+      "seq": 0,
+      "rnd": 1,
+      "step": 0,
+      "hit": false,
+      "solution": "eef2678eaedd8c930b4cdf61069ae0fca54fd7ed4cef33af8c8fb88c2e74acd8",
+      "deployment": "5894c4ef6b2d3f5f35bdfa43580b169a1ebc06b4014907925e62efaf5f3d1adb",
+      "feasible": false,
+      "r_max": 906.181712126541,
+      "r_eff": 871.8867466184345,
+      "c_base": 1453.1445776973908,
+      "faults": 39,
+      "estimate": 1115.928874418399,
+      "estimated_pass": false,
+      "cpu_ns": 15625000,
+      "wall_ns": 21122900,
+      "cycles": 56861460,
+      "sim_cycles": 56044980,
+      "primary": 5059.851926878644,
+      "extra_compute": 0.0,
+      "compute": 5059.851926878644,
+      "backup": 0.0,
+      "comm": 4.04010716,
+      "reserve": 2.400000000000001,
+      "recovery": 332.7351051089104,
+      "total": 5399.027139147554
+    }
+  ],
+  "reference": "450ef2e19e03b3a57c8fdc2822b0e79a691e4d406befa4a928cc8190c608ba17"
+}
