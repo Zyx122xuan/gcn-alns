@@ -1,0 +1,328 @@
+{"base":"HFWPF","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"RECR-D","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Reliability-Aware","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":202,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"Reliability-Aware","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"HEFT","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Reliability-Aware","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"PEFT","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"Reliability-Aware","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"PEFT","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":200,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"RECR-D","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"RECR-D","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":200,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"RA-MOMA","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":202,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"HEFT","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"RA-MOMA","iid":"v5_Montage_medium_medium_loose_1","offset":200,"equal":9,"drift":0,"events":[3,3,3]}
+{"base":"RA-MOMA","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":202,"equal":9,"drift":0,"events":[5,5,5]}
+{"base":"HEFT","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_CyberShake_small_low_r5_medium_real","offset":202,"equal":9,"drift":0,"events":[12,12,12]}
+{"base":"RA-MOMA","iid":"v5_SIPHT_medium_high_tight_0","offset":202,"equal":9,"drift":0,"events":[4,4,4]}
+{"base":"HFWPF","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"PEFT","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"v5_CyberShake_medium_medium_tight_1","offset":201,"equal":9,"drift":0,"events":[5,5,5]}
+{"base":"RA-MOMA","iid":"dev100_Montage_high_h6_medium_real","offset":200,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"RA-MOMA","iid":"dev100_SIPHT_low_h21_loose_real","offset":202,"equal":9,"drift":0,"events":[2,2,2]}
+{"base":"Reactive-Only","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_LIGO_small_medium_r4_tight_real","offset":201,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"RECR-D","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_LIGO_medium_h72_medium_real","offset":202,"equal":9,"drift":0,"events":[14,14,14]}
+{"base":"Standard-GA","iid":"dev100_LIGO_medium_h72_medium_real","offset":201,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RECR-D","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"v5_Epigenomics_medium_high_medium_3","offset":201,"equal":9,"drift":0,"events":[8,8,8]}
+{"base":"RA-MOMA","iid":"dev100_CyberShake_low_h90_loose_real","offset":202,"equal":9,"drift":0,"events":[5,5,5]}
+{"base":"Standard-GA","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":200,"equal":9,"drift":0,"events":[12,12,12]}
+{"base":"RA-MOMA","iid":"dev100_Montage_high_h6_medium_real","offset":202,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RA-MOMA-exact","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RA-MOMA","iid":"dev100_SIPHT_low_h21_loose_real","offset":201,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"Critical-Path Backup","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"PEFT","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RA-MOMA","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":201,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"RC-ALNS-B","iid":"train_CyberShake_small_low_r5_medium_real","offset":200,"equal":2,"drift":1,"events":[72,72,72]}
+{"base":"RC-ALNS-B","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":201,"equal":3,"drift":0,"events":[137,137,137]}
+{"base":"RA-MOMA-exact","iid":"train_CyberShake_small_low_r5_medium_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[101,102,101],"generations":[51,52,51],"evaluations":[3618,3630,3618]}
+{"base":"Reliability-Aware","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"train_LIGO_small_medium_r4_tight_real","offset":202,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RA-MOMA-exact","iid":"train_LIGO_small_medium_r4_tight_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[110,111,110],"generations":[60,61,60],"evaluations":[4249,4250,4249]}
+{"base":"Standard-GA","iid":"train_LIGO_small_medium_r4_tight_real","offset":202,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"Reliability-Aware","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_Montage_high_h6_medium_real","offset":201,"equal":9,"drift":0,"events":[12,12,12]}
+{"base":"RECR-D","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_SIPHT_medium_high_tight_0","offset":202,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"HEFT","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"HEFT","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"HFWPF","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":202,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"RA-MOMA","iid":"v5_SIPHT_medium_high_tight_0","offset":200,"equal":9,"drift":0,"events":[5,5,5]}
+{"base":"Reactive-Only","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"HEFT","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_LIGO_medium_high_loose_0","offset":200,"equal":9,"drift":0,"events":[14,14,14]}
+{"base":"Standard-GA","iid":"train_CyberShake_small_low_r5_medium_real","offset":202,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RA-MOMA","iid":"dev100_LIGO_medium_h72_medium_real","offset":201,"equal":7,"drift":2,"events":[4,4,4]}
+{"base":"RA-MOMA","iid":"v5_Montage_medium_medium_loose_1","offset":201,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"Standard-GA","iid":"dev100_Montage_high_h6_medium_real","offset":200,"equal":9,"drift":0,"events":[9,9,9]}
+{"base":"HEFT","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_CyberShake_small_low_r5_medium_real","offset":200,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"Reactive-Only","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_CyberShake_small_low_r5_medium_real","offset":200,"equal":2,"drift":1,"picks_cpu_eval_initial_objective_feasible_bestgen":[101,101,101],"generations":[50,51,50],"evaluations":[3550,3588,3550]}
+{"base":"HEFT","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Reliability-Aware","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_CyberShake_medium_medium_tight_1","offset":201,"equal":9,"drift":0,"events":[13,13,13]}
+{"base":"PEFT","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":200,"equal":3,"drift":0,"events":[89,89,89]}
+{"base":"Standard-GA","iid":"v5_LIGO_medium_high_loose_0","offset":201,"equal":9,"drift":0,"events":[18,18,18]}
+{"base":"Standard-GA","iid":"dev100_CyberShake_low_h90_loose_real","offset":201,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RC-ALNS-B","iid":"train_CyberShake_small_low_r5_medium_real","offset":201,"equal":3,"drift":0,"events":[68,68,68]}
+{"base":"RA-MOMA","iid":"v5_LIGO_medium_high_loose_0","offset":200,"equal":9,"drift":0,"events":[2,2,2]}
+{"base":"PEFT","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"Standard-GA","iid":"v5_LIGO_medium_high_loose_0","offset":202,"equal":9,"drift":0,"events":[8,8,8]}
+{"base":"RA-MOMA-exact","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"HEFT","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_Montage_high_h6_medium_real","offset":202,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"PEFT","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"dev100_CyberShake_low_h90_loose_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[66,66,66],"generations":[16,16,16],"evaluations":[1155,1167,1155]}
+{"base":"RA-MOMA-exact","iid":"v5_Montage_medium_medium_loose_1","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[70,70,71],"generations":[20,20,21],"evaluations":[1401,1401,1496]}
+{"base":"RA-MOMA-exact","iid":"v5_CyberShake_medium_medium_tight_1","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,69,68],"generations":[18,18,18],"evaluations":[1289,1310,1289]}
+{"base":"RA-MOMA-exact","iid":"dev100_SIPHT_low_h21_loose_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,70,69],"generations":[19,20,19],"evaluations":[1368,1398,1368]}
+{"base":"RC-ALNS-B","iid":"dev100_Montage_high_h6_medium_real","offset":201,"equal":3,"drift":0,"events":[129,129,129]}
+{"base":"Standard-GA","iid":"train_CyberShake_small_low_r5_medium_real","offset":200,"equal":9,"drift":0,"events":[6,6,6]}
+{"base":"Criticality-Based Hybrid","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":201,"equal":9,"drift":0,"events":[13,13,13]}
+{"base":"Reactive-Only","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_LIGO_small_medium_r4_tight_real","offset":201,"equal":9,"drift":0,"events":[4,4,4]}
+{"base":"RA-MOMA-exact","iid":"v5_LIGO_medium_high_loose_0","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1313,1324,1313]}
+{"base":"RA-MOMA-exact","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RC-ALNS-B","iid":"dev100_LIGO_medium_h72_medium_real","offset":201,"equal":3,"drift":0,"events":[14,14,14]}
+{"base":"RA-MOMA-exact","iid":"dev100_SIPHT_low_h21_loose_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,70,69],"generations":[19,20,19],"evaluations":[1369,1382,1369]}
+{"base":"HEFT","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_CyberShake_small_low_r5_medium_real","offset":201,"equal":9,"drift":0,"events":[14,14,14]}
+{"base":"HEFT","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"v5_CyberShake_medium_medium_tight_1","offset":200,"equal":9,"drift":0,"events":[6,6,6]}
+{"base":"HEFT","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_SIPHT_low_h21_loose_real","offset":202,"equal":3,"drift":0,"events":[123,124,123]}
+{"base":"HFWPF","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_CyberShake_low_h90_loose_real","offset":200,"equal":3,"drift":0,"events":[208,218,208]}
+{"base":"RC-ALNS-B","iid":"v5_SIPHT_medium_high_tight_0","offset":200,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RC-ALNS-B","iid":"v5_SIPHT_medium_high_tight_0","offset":201,"equal":3,"drift":0,"events":[1,1,1]}
+{"base":"PEFT","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"RECR-D","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"v5_Epigenomics_medium_high_medium_3","offset":200,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"HEFT","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_LIGO_small_medium_r4_tight_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RC-ALNS-B","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":200,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"Criticality-Based Hybrid","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":201,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"RA-MOMA","iid":"dev100_Montage_high_h6_medium_real","offset":201,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"RECR-D","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RECR-D","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RECR-D","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_SIPHT_low_h21_loose_real","offset":201,"equal":3,"drift":0,"events":[118,118,118]}
+{"base":"RC-ALNS-B","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":201,"equal":3,"drift":0,"events":[130,130,130]}
+{"base":"RA-MOMA-exact","iid":"dev100_CyberShake_low_h90_loose_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[66,67,66],"generations":[16,17,16],"evaluations":[1142,1172,1142]}
+{"base":"Standard-GA","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":202,"equal":9,"drift":0,"events":[4,4,4]}
+{"base":"Standard-GA","iid":"v5_Montage_medium_medium_loose_1","offset":200,"equal":6,"drift":3,"events":[10,10,10]}
+{"base":"HFWPF","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_SIPHT_low_h21_loose_real","offset":201,"equal":9,"drift":0,"events":[17,17,17]}
+{"base":"RA-MOMA-exact","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"Critical-Path Backup","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"RA-MOMA-exact","iid":"dev100_LIGO_medium_h72_medium_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[70,71,70],"generations":[20,21,20],"evaluations":[1442,1471,1442]}
+{"base":"PEFT","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":200,"equal":9,"drift":0,"events":[8,8,8]}
+{"base":"Reliability-Aware","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":201,"equal":9,"drift":0,"events":[15,15,15]}
+{"base":"RC-ALNS-B","iid":"v5_Montage_medium_medium_loose_1","offset":200,"equal":3,"drift":0,"events":[646,658,646]}
+{"base":"Reliability-Aware","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"Critical-Path Backup","iid":"dev100_CyberShake_low_h90_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_Montage_medium_medium_loose_1","offset":201,"equal":9,"drift":0,"events":[13,13,13]}
+{"base":"HFWPF","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_SIPHT_medium_high_tight_0","offset":200,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RA-MOMA-exact","iid":"dev100_Montage_high_h6_medium_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[65,65,65],"generations":[15,15,15],"evaluations":[1039,1058,1039]}
+{"base":"PEFT","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"dev100_LIGO_medium_h72_medium_real","offset":200,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RC-ALNS-B","iid":"v5_CyberShake_medium_medium_tight_1","offset":201,"equal":3,"drift":0,"events":[54,55,54]}
+{"base":"RC-ALNS-B","iid":"dev100_CyberShake_low_h90_loose_real","offset":202,"equal":2,"drift":1,"events":[195,195,195]}
+{"base":"RA-MOMA","iid":"v5_LIGO_medium_high_loose_0","offset":201,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"Standard-GA","iid":"dev100_CyberShake_low_h90_loose_real","offset":200,"equal":9,"drift":0,"events":[14,14,14]}
+{"base":"Standard-GA","iid":"dev100_CyberShake_low_h90_loose_real","offset":202,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"Reactive-Only","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":200,"equal":3,"drift":0,"events":[303,303,303]}
+{"base":"PEFT","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_CyberShake_small_low_r5_medium_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[101,102,101],"generations":[51,52,51],"evaluations":[3605,3637,3605]}
+{"base":"RA-MOMA","iid":"dev100_CyberShake_low_h90_loose_real","offset":200,"equal":9,"drift":0,"events":[15,15,15]}
+{"base":"RA-MOMA","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":201,"equal":9,"drift":0,"events":[6,6,6]}
+{"base":"Standard-GA","iid":"dev100_SIPHT_low_h21_loose_real","offset":200,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RA-MOMA","iid":"dev100_LIGO_medium_h72_medium_real","offset":202,"equal":7,"drift":2,"events":[5,5,5]}
+{"base":"Critical-Path Backup","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"v5_CyberShake_medium_medium_tight_1","offset":202,"equal":3,"drift":0,"events":[50,50,53]}
+{"base":"RA-MOMA-exact","iid":"dev100_Montage_high_h6_medium_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[65,65,65],"generations":[15,15,15],"evaluations":[1065,1065,1066]}
+{"base":"RA-MOMA","iid":"dev100_SIPHT_low_h21_loose_real","offset":200,"equal":9,"drift":0,"events":[18,18,18]}
+{"base":"HEFT","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"dev100_CyberShake_low_h90_loose_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[66,66,66],"generations":[16,16,16],"evaluations":[1167,1167,1167]}
+{"base":"RC-ALNS-B","iid":"v5_Epigenomics_medium_high_medium_3","offset":202,"equal":3,"drift":0,"events":[138,139,138]}
+{"base":"Standard-GA","iid":"train_LIGO_small_medium_r4_tight_real","offset":200,"equal":9,"drift":0,"events":[4,4,4]}
+{"base":"PEFT","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_SIPHT_low_h21_loose_real","offset":200,"equal":3,"drift":0,"events":[110,110,110]}
+{"base":"RA-MOMA","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":200,"equal":9,"drift":0,"events":[14,14,14]}
+{"base":"RA-MOMA-exact","iid":"v5_LIGO_medium_high_loose_0","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1316,1325,1316]}
+{"base":"Reliability-Aware","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"PEFT","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"HEFT","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_CyberShake_small_low_r5_medium_real","offset":201,"equal":9,"drift":0,"events":[3,3,3]}
+{"base":"Standard-GA","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":202,"equal":9,"drift":0,"events":[2,2,2]}
+{"base":"PEFT","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_Montage_high_h6_medium_real","offset":200,"equal":3,"drift":0,"events":[118,118,118]}
+{"base":"RC-ALNS-B","iid":"v5_SIPHT_medium_high_tight_0","offset":202,"equal":3,"drift":0,"events":[1,1,1]}
+{"base":"HFWPF","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1360,1374,1360]}
+{"base":"Standard-GA","iid":"v5_CyberShake_medium_medium_tight_1","offset":202,"equal":9,"drift":0,"events":[13,13,13]}
+{"base":"Criticality-Based Hybrid","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"dev100_Montage_high_h6_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RECR-D","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_LIGO_medium_h72_medium_real","offset":200,"equal":3,"drift":0,"events":[14,14,14]}
+{"base":"RC-ALNS-B","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":202,"equal":3,"drift":0,"events":[134,134,134]}
+{"base":"RA-MOMA-exact","iid":"v5_CyberShake_medium_medium_tight_1","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,69,68],"generations":[18,19,18],"evaluations":[1298,1315,1298]}
+{"base":"RC-ALNS-B","iid":"v5_Montage_medium_medium_loose_1","offset":201,"equal":2,"drift":1,"events":[609,614,609]}
+{"base":"Reliability-Aware","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"v5_Montage_medium_medium_loose_1","offset":202,"equal":2,"drift":1,"events":[687,694,687]}
+{"base":"Criticality-Based Hybrid","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_Montage_high_h6_medium_real","offset":202,"equal":3,"drift":0,"events":[130,130,130]}
+{"base":"RA-MOMA-exact","iid":"v5_SIPHT_medium_high_tight_0","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1359,1366,1359]}
+{"base":"RA-MOMA","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":202,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"Critical-Path Backup","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_Epigenomics_medium_high_medium_3","offset":202,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"Reactive-Only","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"train_LIGO_small_medium_r4_tight_real","offset":200,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"HFWPF","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"Criticality-Based Hybrid","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"train_CyberShake_small_low_r5_medium_real","offset":202,"equal":2,"drift":1,"events":[65,65,65]}
+{"base":"Standard-GA","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":201,"equal":9,"drift":0,"events":[2,2,2]}
+{"base":"RC-ALNS-B","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":202,"equal":3,"drift":0,"events":[136,136,136]}
+{"base":"HEFT","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":201,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RC-ALNS-B","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":201,"equal":2,"drift":1,"events":[318,320,318]}
+{"base":"RA-MOMA","iid":"v5_Epigenomics_medium_high_medium_3","offset":202,"equal":7,"drift":2,"events":[9,9,9]}
+{"base":"RECR-D","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"v5_Montage_medium_medium_loose_1","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[71,71,71],"generations":[21,21,21],"evaluations":[1476,1482,1476]}
+{"base":"Critical-Path Backup","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_CyberShake_medium_medium_tight_1","offset":200,"equal":9,"drift":0,"events":[13,13,13]}
+{"base":"RC-ALNS-B","iid":"dev100_CyberShake_low_h90_loose_real","offset":201,"equal":3,"drift":0,"events":[190,196,190]}
+{"base":"RA-MOMA-exact","iid":"v5_SIPHT_medium_high_tight_0","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1354,1368,1354]}
+{"base":"Standard-GA","iid":"v5_Epigenomics_medium_high_medium_3","offset":200,"equal":9,"drift":0,"events":[16,16,16]}
+{"base":"Reactive-Only","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"Reliability-Aware","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"dev100_LIGO_medium_h72_medium_real","offset":200,"equal":9,"drift":0,"events":[6,6,6]}
+{"base":"RA-MOMA","iid":"dev100_CyberShake_low_h90_loose_real","offset":201,"equal":7,"drift":2,"events":[17,17,17]}
+{"base":"RA-MOMA-exact","iid":"v5_Epigenomics_medium_high_medium_3","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,68,68],"generations":[18,18,18],"evaluations":[1269,1279,1269]}
+{"base":"Reliability-Aware","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"Standard-GA","iid":"v5_Montage_medium_medium_loose_1","offset":202,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"RA-MOMA","iid":"v5_SIPHT_medium_high_tight_0","offset":201,"equal":9,"drift":0,"events":[8,8,8]}
+{"base":"PEFT","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":200,"equal":3,"drift":0,"events":[167,167,167]}
+{"base":"Criticality-Based Hybrid","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"HFWPF","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":200,"equal":9,"drift":0,"events":[2,2,2]}
+{"base":"RA-MOMA-exact","iid":"dev100_Montage_high_h6_medium_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[65,65,65],"generations":[15,15,15],"evaluations":[1036,1049,1036]}
+{"base":"RECR-D","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Reliability-Aware","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"v5_Epigenomics_medium_high_medium_3","offset":201,"equal":9,"drift":0,"events":[8,8,8]}
+{"base":"RA-MOMA","iid":"train_LIGO_small_medium_r4_tight_real","offset":200,"equal":9,"drift":0,"events":[7,7,7]}
+{"base":"RECR-D","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"RA-MOMA","iid":"train_LIGO_small_medium_r4_tight_real","offset":202,"equal":9,"drift":0,"events":[3,3,3]}
+{"base":"PEFT","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"dev100_LIGO_medium_h72_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":201,"equal":9,"drift":0,"events":[9,9,9]}
+{"base":"Critical-Path Backup","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"Reactive-Only","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":200,"equal":9,"drift":0,"events":[10,10,10]}
+{"base":"RECR-D","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"v5_Epigenomics_medium_high_medium_3","offset":200,"equal":3,"drift":0,"events":[108,108,108]}
+{"base":"Reliability-Aware","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"train_LIGO_small_medium_r4_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"v5_SIPHT_medium_high_tight_0","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1346,1346,1360]}
+{"base":"RC-ALNS-B","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":202,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RA-MOMA-exact","iid":"dev100_SIPHT_low_h21_loose_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[70,70,70],"generations":[20,20,20],"evaluations":[1398,1403,1398]}
+{"base":"RC-ALNS-B","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":202,"equal":3,"drift":0,"events":[324,329,324]}
+{"base":"RA-MOMA-exact","iid":"v5_Epigenomics_medium_high_medium_3","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[67,67,68],"generations":[17,17,18],"evaluations":[1197,1197,1291]}
+{"base":"Standard-GA","iid":"dev100_SIPHT_low_h21_loose_real","offset":202,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"Criticality-Based Hybrid","iid":"v5_SIPHT_medium_high_tight_0","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"v5_LIGO_medium_high_loose_0","offset":200,"equal":3,"drift":0,"events":[318,318,321]}
+{"base":"RA-MOMA","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":202,"equal":9,"drift":0,"events":[1,1,1]}
+{"base":"Reactive-Only","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"HEFT","iid":"train_CyberShake_small_low_r5_medium_real","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RA-MOMA-exact","iid":"train_LIGO_small_medium_r4_tight_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RA-MOMA","iid":"v5_Montage_medium_medium_loose_1","offset":202,"equal":9,"drift":0,"events":[4,4,4]}
+{"base":"RC-ALNS-B","iid":"train_LIGO_small_medium_r4_tight_real","offset":201,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RA-MOMA-exact","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[111,111,111],"generations":[61,61,61],"evaluations":[4250,4250,4250]}
+{"base":"RECR-D","iid":"v5_LIGO_medium_high_loose_0","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_SIPHT_small_high_r3_medium_draw2_real","offset":200,"equal":9,"drift":0,"events":[2,2,2]}
+{"base":"HFWPF","iid":"v5_Epigenomics_medium_high_medium_3","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA-exact","iid":"dev100_LIGO_medium_h72_medium_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[70,70,70],"generations":[20,20,20],"evaluations":[1404,1405,1404]}
+{"base":"Reliability-Aware","iid":"train_Montage_small_high_r5_tight_draw2_real","offset":null,"equal":9,"drift":0}
+{"base":"PEFT","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"RA-MOMA","iid":"v5_LIGO_medium_high_loose_0","offset":202,"equal":9,"drift":0,"events":[11,11,11]}
+{"base":"Critical-Path Backup","iid":"v5_Montage_medium_medium_loose_1","offset":null,"equal":9,"drift":0}
+{"base":"RA-MOMA","iid":"v5_CyberShake_medium_medium_tight_1","offset":202,"equal":7,"drift":2,"events":[7,7,7]}
+{"base":"Criticality-Based Hybrid","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":null,"equal":9,"drift":0}
+{"base":"Critical-Path Backup","iid":"dev100_SIPHT_low_h21_loose_real","offset":null,"equal":9,"drift":0}
+{"base":"RC-ALNS-B","iid":"v5_CyberShake_medium_medium_tight_1","offset":200,"equal":3,"drift":0,"events":[58,58,58]}
+{"base":"Reliability-Aware","iid":"v5_CyberShake_medium_medium_tight_1","offset":null,"equal":9,"drift":0}
+{"base":"Standard-GA","iid":"train_Epigenomics_small_medium_r4_loose_real","offset":201,"equal":9,"drift":0,"events":[14,14,14]}
+{"base":"Standard-GA","iid":"v5_SIPHT_medium_high_tight_0","offset":201,"equal":9,"drift":0,"events":[12,12,12]}
+{"base":"RA-MOMA-exact","iid":"v5_Epigenomics_medium_high_medium_3","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,68,68],"generations":[18,18,18],"evaluations":[1272,1283,1272]}
+{"base":"RA-MOMA-exact","iid":"v5_CyberShake_medium_medium_tight_1","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,68,68],"generations":[18,18,18],"evaluations":[1268,1292,1268]}
+{"base":"RC-ALNS-B","iid":"dev100_LIGO_medium_h72_medium_real","offset":202,"equal":3,"drift":0,"events":[13,13,16]}
+{"base":"RC-ALNS-B","iid":"v5_LIGO_medium_high_loose_0","offset":201,"equal":2,"drift":1,"events":[307,307,307]}
+{"base":"RA-MOMA-exact","iid":"v5_LIGO_medium_high_loose_0","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[69,69,69],"generations":[19,19,19],"evaluations":[1333,1334,1333]}
+{"base":"RA-MOMA-exact","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[70,70,70],"generations":[20,20,20],"evaluations":[1383,1403,1383]}
+{"base":"RA-MOMA-exact","iid":"dev100_Epigenomics_medium_h7_tight_real","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,69,68],"generations":[18,19,18],"evaluations":[1277,1316,1277]}
+{"base":"RC-ALNS-B","iid":"v5_LIGO_medium_high_loose_0","offset":202,"equal":3,"drift":0,"events":[302,330,302]}
+{"base":"RA-MOMA-exact","iid":"v5_Montage_medium_medium_loose_1","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[70,71,70],"generations":[20,21,20],"evaluations":[1404,1506,1404]}
+{"base":"RC-ALNS-B","iid":"v5_Epigenomics_medium_high_medium_3","offset":201,"equal":2,"drift":1,"events":[105,111,105]}
+{"base":"RA-MOMA-exact","iid":"dev100_LIGO_medium_h72_medium_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[68,71,68],"generations":[18,20,18],"evaluations":[1281,1450,1281]}
+{"base":"Reactive-Only","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"LIGO_large_medium_medium_r0","offset":202,"equal":3,"drift":0,"events":[53,53,54]}
+{"base":"RC-ALNS-B","iid":"LIGO_large_medium_medium_r0","offset":200,"equal":3,"drift":0,"events":[53,53,53]}
+{"base":"RA-MOMA-exact","iid":"LIGO_large_medium_medium_r0","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[53,53,53],"generations":[3,3,3],"evaluations":[220,220,221]}
+{"base":"RA-MOMA-exact","iid":"LIGO_large_medium_medium_r0","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[53,53,53],"generations":[3,3,3],"evaluations":[211,220,211]}
+{"base":"RA-MOMA-exact","iid":"LIGO_large_medium_medium_r0","offset":202,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[53,53,53],"generations":[3,3,3],"evaluations":[230,232,230]}
+{"base":"RC-ALNS-B","iid":"LIGO_large_medium_medium_r0","offset":201,"equal":3,"drift":0,"events":[29,30,29]}
+{"base":"RA-MOMA-exact","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":200,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[52,52,52],"generations":[2,2,2],"evaluations":[121,122,121]}
+{"base":"RC-ALNS-B","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":200,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RECR-D","iid":"LIGO_large_medium_medium_r0","offset":null,"equal":3,"drift":0}
+{"base":"RC-ALNS-B","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":201,"equal":3,"drift":0,"events":[0,0,0]}
+{"base":"RA-MOMA-exact","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":201,"equal":3,"drift":0,"picks_cpu_eval_initial_objective_feasible_bestgen":[51,51,51],"generations":[1,1,1],"evaluations":[111,118,111]}
+{"base":"RA-MOMA-exact","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":202,"equal":2,"drift":1,"picks_cpu_eval_initial_objective_feasible_bestgen":[51,52,51],"generations":[1,2,1],"evaluations":[117,121,117]}
+{"base":"RC-ALNS-B","iid":"devlarge_CyberShake_medium_h7_tight_real","offset":202,"equal":3,"drift":0,"events":[0,0,0]}

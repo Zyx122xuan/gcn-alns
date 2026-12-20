@@ -1,0 +1,794 @@
+method,scale,sla,c,task,node,link,total,task_share,node_share,link_share
+A1,medium,loose,0.1,3,0,0,3,1.0,0.0,0.0
+A1,medium,loose,0.5,3,0,0,3,1.0,0.0,0.0
+A1,medium,loose,2.0,3,1,0,4,0.75,0.25,0.0
+A1,small,loose,0.5,2,0,0,2,1.0,0.0,0.0
+A1,small,loose,2.0,3,0,0,3,1.0,0.0,0.0
+A1,small,medium,0.1,3,0,0,3,1.0,0.0,0.0
+A1,small,medium,0.5,3,0,0,3,1.0,0.0,0.0
+A1,small,medium,2.0,3,0,0,3,1.0,0.0,0.0
+A2,medium,loose,0.1,6,6,0,12,0.5,0.5,0.0
+A2,medium,loose,0.5,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+A2,medium,loose,2.0,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+A2,medium,medium,0.1,0,7,0,7,0.0,1.0,0.0
+A2,medium,medium,0.5,0,9,0,9,0.0,1.0,0.0
+A2,medium,medium,2.0,1,8,0,9,0.1111111111111111,0.8888888888888888,0.0
+A2,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A2,medium,tight,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A2,medium,tight,2.0,2,3,0,5,0.4,0.6,0.0
+A2,small,loose,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A2,small,loose,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A2,small,loose,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A2,small,medium,0.1,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+A2,small,medium,0.5,3,3,0,6,0.5,0.5,0.0
+A2,small,medium,2.0,3,3,0,6,0.5,0.5,0.0
+A2,small,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A2,small,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A2,small,tight,2.0,0,3,0,3,0.0,1.0,0.0
+A3,medium,loose,0.1,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+A3,medium,loose,0.5,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+A3,medium,loose,2.0,6,6,0,12,0.5,0.5,0.0
+A3,medium,medium,0.1,2,5,0,7,0.2857142857142857,0.7142857142857143,0.0
+A3,medium,medium,0.5,0,9,0,9,0.0,1.0,0.0
+A3,medium,medium,2.0,0,9,0,9,0.0,1.0,0.0
+A3,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A3,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+A3,medium,tight,2.0,2,3,0,5,0.4,0.6,0.0
+A3,small,loose,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A3,small,loose,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A3,small,loose,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A3,small,medium,0.1,3,3,0,6,0.5,0.5,0.0
+A3,small,medium,0.5,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+A3,small,medium,2.0,3,3,0,6,0.5,0.5,0.0
+A3,small,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A3,small,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A3,small,tight,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A4,medium,loose,0.1,6,6,0,12,0.5,0.5,0.0
+A4,medium,loose,0.5,8,4,0,12,0.6666666666666666,0.3333333333333333,0.0
+A4,medium,loose,2.0,8,4,0,12,0.6666666666666666,0.3333333333333333,0.0
+A4,medium,medium,0.1,0,7,0,7,0.0,1.0,0.0
+A4,medium,medium,0.5,3,6,0,9,0.3333333333333333,0.6666666666666666,0.0
+A4,medium,medium,2.0,2,7,0,9,0.2222222222222222,0.7777777777777778,0.0
+A4,medium,tight,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A4,medium,tight,0.5,1,3,0,4,0.25,0.75,0.0
+A4,medium,tight,2.0,2,3,0,5,0.4,0.6,0.0
+A4,small,loose,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A4,small,loose,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A4,small,loose,2.0,3,0,0,3,1.0,0.0,0.0
+A4,small,medium,0.1,3,3,0,6,0.5,0.5,0.0
+A4,small,medium,0.5,3,3,0,6,0.5,0.5,0.0
+A4,small,medium,2.0,3,3,0,6,0.5,0.5,0.0
+A4,small,tight,0.1,0,1,0,1,0.0,1.0,0.0
+A4,small,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A4,small,tight,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A5,medium,loose,0.1,6,6,0,12,0.5,0.5,0.0
+A5,medium,loose,0.5,6,6,0,12,0.5,0.5,0.0
+A5,medium,loose,2.0,6,6,0,12,0.5,0.5,0.0
+A5,medium,medium,0.1,1,6,0,7,0.14285714285714285,0.8571428571428571,0.0
+A5,medium,medium,0.5,1,6,0,7,0.14285714285714285,0.8571428571428571,0.0
+A5,medium,medium,2.0,1,6,0,7,0.14285714285714285,0.8571428571428571,0.0
+A5,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A5,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A5,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A5,small,loose,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A5,small,loose,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A5,small,loose,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A5,small,medium,0.1,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+A5,small,medium,0.5,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+A5,small,medium,2.0,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+A5,small,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A5,small,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A5,small,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A6,large,medium,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A6,large,medium,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A6,medium,loose,0.1,7,5,0,12,0.5833333333333334,0.4166666666666667,0.0
+A6,medium,loose,0.5,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+A6,medium,loose,2.0,6,6,0,12,0.5,0.5,0.0
+A6,medium,medium,0.1,1,5,0,6,0.16666666666666666,0.8333333333333334,0.0
+A6,medium,medium,0.5,0,7,0,7,0.0,1.0,0.0
+A6,medium,medium,2.0,1,7,0,8,0.125,0.875,0.0
+A6,medium,tight,0.1,0,2,0,2,0.0,1.0,0.0
+A6,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A6,medium,tight,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A6,small,loose,0.1,0,3,0,3,0.0,1.0,0.0
+A6,small,loose,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A6,small,loose,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+A6,small,medium,0.1,4,1,0,5,0.8,0.2,0.0
+A6,small,medium,0.5,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+A6,small,medium,2.0,3,3,0,6,0.5,0.5,0.0
+A6,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+A6,small,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+A6,small,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Critical-Path Backup,medium,loose,0.1,0,4,0,4,0.0,1.0,0.0
+Critical-Path Backup,medium,loose,0.5,0,4,0,4,0.0,1.0,0.0
+Critical-Path Backup,medium,loose,2.0,0,4,0,4,0.0,1.0,0.0
+Critical-Path Backup,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA,large,medium,0.1,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,large,medium,0.5,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,large,medium,2.0,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,large,tight,0.1,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,large,tight,0.5,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,large,tight,2.0,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,loose,0.1,0,4,0,4,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,loose,0.5,0,4,0,4,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,loose,2.0,0,4,0,4,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Critical-Path Backup+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Critical-Path Backup+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Critical-Path Backup+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Critical-Path Backup+RA+R1,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,loose,0.1,0,4,0,4,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,loose,0.5,0,4,0,4,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,loose,2.0,0,4,0,4,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,large,medium,0.1,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,large,medium,0.5,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,large,medium,2.0,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,large,tight,0.1,1,0,0,1,1.0,0.0,0.0
+Criticality-Based Hybrid+RA,large,tight,0.5,1,0,0,1,1.0,0.0,0.0
+Criticality-Based Hybrid+RA,large,tight,2.0,1,0,0,1,1.0,0.0,0.0
+Criticality-Based Hybrid+RA,medium,loose,0.1,0,4,0,4,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,loose,0.5,0,4,0,4,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,loose,2.0,0,4,0,4,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Criticality-Based Hybrid+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Criticality-Based Hybrid+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Criticality-Based Hybrid+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Criticality-Based Hybrid+RA+R1,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Full-Proactive,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Full-Proactive,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Full-Proactive,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Full-Proactive,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Full-Proactive,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Full-Proactive,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Full-Proactive,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Full-Proactive,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Full-Proactive,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Full-Proactive,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Full-Proactive,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Full-Proactive,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Full-Proactive,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Full-Proactive,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Full-Proactive,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Full-Proactive,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Full-Proactive,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Full-Proactive,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA,large,medium,0.1,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,large,medium,0.5,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,large,medium,2.0,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,large,tight,0.1,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,large,tight,0.5,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,large,tight,2.0,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Full-Proactive+RA,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Full-Proactive+RA,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Full-Proactive+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Full-Proactive+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Full-Proactive+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Full-Proactive+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA+R1,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA+R1,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA+R1,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Full-Proactive+RA+R1,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+HEFT,medium,loose,0.1,2,2,0,4,0.5,0.5,0.0
+HEFT,medium,loose,0.5,2,2,0,4,0.5,0.5,0.0
+HEFT,medium,loose,2.0,2,2,0,4,0.5,0.5,0.0
+HEFT,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+HEFT,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+HEFT,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+HEFT,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+HEFT,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+HEFT,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+HEFT,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+HEFT,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+HEFT,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+HEFT,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+HEFT,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+HEFT,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+HEFT+RA,large,medium,0.1,1,0,0,1,1.0,0.0,0.0
+HEFT+RA,large,medium,0.5,1,0,0,1,1.0,0.0,0.0
+HEFT+RA,large,medium,2.0,1,0,0,1,1.0,0.0,0.0
+HEFT+RA,large,tight,0.1,0,1,0,1,0.0,1.0,0.0
+HEFT+RA,large,tight,0.5,0,1,0,1,0.0,1.0,0.0
+HEFT+RA,large,tight,2.0,0,1,0,1,0.0,1.0,0.0
+HEFT+RA,medium,loose,0.1,2,2,0,4,0.5,0.5,0.0
+HEFT+RA,medium,loose,0.5,2,2,0,4,0.5,0.5,0.0
+HEFT+RA,medium,loose,2.0,2,2,0,4,0.5,0.5,0.0
+HEFT+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+HEFT+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+HEFT+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+HEFT+RA,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT+RA,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT+RA,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+HEFT+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+HEFT+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+HEFT+RA,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+HEFT+RA,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+HEFT+RA,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+HEFT+RA,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+HEFT+RA,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+HEFT+RA,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+HEFT+RA+R1,medium,loose,0.1,2,2,0,4,0.5,0.5,0.0
+HEFT+RA+R1,medium,loose,0.5,2,2,0,4,0.5,0.5,0.0
+HEFT+RA+R1,medium,loose,2.0,2,2,0,4,0.5,0.5,0.0
+HEFT+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+HEFT+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+HEFT+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+HEFT+RA+R1,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT+RA+R1,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT+RA+R1,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HEFT+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+HEFT+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+HEFT+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+HEFT+RA+R1,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+HEFT+RA+R1,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+HEFT+RA+R1,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+HEFT+RA+R1,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+HEFT+RA+R1,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+HEFT+RA+R1,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+HFWPF,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+HFWPF,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+HFWPF,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+HFWPF,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+HFWPF,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+HFWPF,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+HFWPF,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+HFWPF,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+HFWPF,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+HFWPF,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+HFWPF,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+HFWPF,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+HFWPF,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+HFWPF,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+HFWPF,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+HFWPF,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+HFWPF,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+HFWPF,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA,large,medium,0.1,1,0,0,1,1.0,0.0,0.0
+HFWPF+RA,large,medium,0.5,1,0,0,1,1.0,0.0,0.0
+HFWPF+RA,large,medium,2.0,1,0,0,1,1.0,0.0,0.0
+HFWPF+RA,large,tight,0.1,1,0,0,1,1.0,0.0,0.0
+HFWPF+RA,large,tight,0.5,1,0,0,1,1.0,0.0,0.0
+HFWPF+RA,large,tight,2.0,1,0,0,1,1.0,0.0,0.0
+HFWPF+RA,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+HFWPF+RA,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+HFWPF+RA,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+HFWPF+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+HFWPF+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+HFWPF+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+HFWPF+RA,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HFWPF+RA,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HFWPF+RA,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HFWPF+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+HFWPF+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+HFWPF+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+HFWPF+RA,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+HFWPF+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+HFWPF+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+HFWPF+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+HFWPF+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+HFWPF+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+HFWPF+RA+R1,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HFWPF+RA+R1,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HFWPF+RA+R1,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+HFWPF+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+HFWPF+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+HFWPF+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+HFWPF+RA+R1,small,medium,0.1,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA+R1,small,medium,0.5,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA+R1,small,medium,2.0,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA+R1,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA+R1,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+HFWPF+RA+R1,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+PEFT,medium,loose,0.1,3,1,0,4,0.75,0.25,0.0
+PEFT,medium,loose,0.5,3,1,0,4,0.75,0.25,0.0
+PEFT,medium,loose,2.0,3,1,0,4,0.75,0.25,0.0
+PEFT,medium,medium,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+PEFT,medium,medium,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+PEFT,medium,medium,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+PEFT,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+PEFT,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+PEFT,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+PEFT,small,loose,0.1,1,0,0,1,1.0,0.0,0.0
+PEFT,small,loose,0.5,1,0,0,1,1.0,0.0,0.0
+PEFT,small,loose,2.0,1,0,0,1,1.0,0.0,0.0
+PEFT,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+PEFT,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+PEFT,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+PEFT,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+PEFT,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+PEFT,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+PEFT+RA,large,medium,0.1,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,large,medium,0.5,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,large,medium,2.0,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,large,tight,0.1,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,large,tight,0.5,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,large,tight,2.0,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,medium,loose,0.1,3,1,0,4,0.75,0.25,0.0
+PEFT+RA,medium,loose,0.5,3,1,0,4,0.75,0.25,0.0
+PEFT+RA,medium,loose,2.0,3,1,0,4,0.75,0.25,0.0
+PEFT+RA,medium,medium,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA,medium,medium,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA,medium,medium,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA,medium,tight,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA,medium,tight,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA,medium,tight,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA,small,loose,0.1,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,small,loose,0.5,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,small,loose,2.0,1,0,0,1,1.0,0.0,0.0
+PEFT+RA,small,medium,0.1,2,0,0,2,1.0,0.0,0.0
+PEFT+RA,small,medium,0.5,2,0,0,2,1.0,0.0,0.0
+PEFT+RA,small,medium,2.0,2,0,0,2,1.0,0.0,0.0
+PEFT+RA,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+PEFT+RA,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+PEFT+RA,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+PEFT+RA+R1,medium,loose,0.1,3,1,0,4,0.75,0.25,0.0
+PEFT+RA+R1,medium,loose,0.5,3,1,0,4,0.75,0.25,0.0
+PEFT+RA+R1,medium,loose,2.0,3,1,0,4,0.75,0.25,0.0
+PEFT+RA+R1,medium,medium,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA+R1,medium,medium,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA+R1,medium,medium,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA+R1,medium,tight,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA+R1,medium,tight,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA+R1,medium,tight,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+PEFT+RA+R1,small,loose,0.1,1,0,0,1,1.0,0.0,0.0
+PEFT+RA+R1,small,loose,0.5,1,0,0,1,1.0,0.0,0.0
+PEFT+RA+R1,small,loose,2.0,1,0,0,1,1.0,0.0,0.0
+PEFT+RA+R1,small,medium,0.1,2,0,0,2,1.0,0.0,0.0
+PEFT+RA+R1,small,medium,0.5,2,0,0,2,1.0,0.0,0.0
+PEFT+RA+R1,small,medium,2.0,2,0,0,2,1.0,0.0,0.0
+PEFT+RA+R1,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+PEFT+RA+R1,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+PEFT+RA+R1,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+RA-MOMA,medium,loose,0.1,0,12,0,12,0.0,1.0,0.0
+RA-MOMA,medium,loose,0.5,0,12,0,12,0.0,1.0,0.0
+RA-MOMA,medium,loose,2.0,0,12,0,12,0.0,1.0,0.0
+RA-MOMA,medium,medium,0.1,0,9,0,9,0.0,1.0,0.0
+RA-MOMA,medium,medium,0.5,0,9,0,9,0.0,1.0,0.0
+RA-MOMA,medium,medium,2.0,0,9,0,9,0.0,1.0,0.0
+RA-MOMA,medium,tight,0.1,2,7,0,9,0.2222222222222222,0.7777777777777778,0.0
+RA-MOMA,medium,tight,0.5,2,7,0,9,0.2222222222222222,0.7777777777777778,0.0
+RA-MOMA,medium,tight,2.0,2,7,0,9,0.2222222222222222,0.7777777777777778,0.0
+RA-MOMA,small,loose,0.1,3,0,0,3,1.0,0.0,0.0
+RA-MOMA,small,loose,0.5,3,0,0,3,1.0,0.0,0.0
+RA-MOMA,small,loose,2.0,3,0,0,3,1.0,0.0,0.0
+RA-MOMA,small,medium,0.1,3,3,0,6,0.5,0.5,0.0
+RA-MOMA,small,medium,0.5,3,3,0,6,0.5,0.5,0.0
+RA-MOMA,small,medium,2.0,3,3,0,6,0.5,0.5,0.0
+RA-MOMA,small,tight,0.1,0,6,0,6,0.0,1.0,0.0
+RA-MOMA,small,tight,0.5,0,6,0,6,0.0,1.0,0.0
+RA-MOMA,small,tight,2.0,0,6,0,6,0.0,1.0,0.0
+RA-MOMA+RA,medium,loose,0.1,1,11,0,12,0.08333333333333333,0.9166666666666666,0.0
+RA-MOMA+RA,medium,loose,0.5,4,8,0,12,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA+RA,medium,loose,2.0,4,8,0,12,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA+RA,medium,medium,0.1,1,8,0,9,0.1111111111111111,0.8888888888888888,0.0
+RA-MOMA+RA,medium,medium,0.5,4,5,0,9,0.4444444444444444,0.5555555555555556,0.0
+RA-MOMA+RA,medium,medium,2.0,4,5,0,9,0.4444444444444444,0.5555555555555556,0.0
+RA-MOMA+RA,medium,tight,0.1,3,6,0,9,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA+RA,medium,tight,0.5,8,1,0,9,0.8888888888888888,0.1111111111111111,0.0
+RA-MOMA+RA,medium,tight,2.0,8,1,0,9,0.8888888888888888,0.1111111111111111,0.0
+RA-MOMA+RA,small,loose,0.1,3,0,0,3,1.0,0.0,0.0
+RA-MOMA+RA,small,loose,0.5,3,0,0,3,1.0,0.0,0.0
+RA-MOMA+RA,small,loose,2.0,3,0,0,3,1.0,0.0,0.0
+RA-MOMA+RA,small,medium,0.1,6,0,0,6,1.0,0.0,0.0
+RA-MOMA+RA,small,medium,0.5,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+RA-MOMA+RA,small,medium,2.0,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+RA-MOMA+RA,small,tight,0.1,6,0,0,6,1.0,0.0,0.0
+RA-MOMA+RA,small,tight,0.5,6,0,0,6,1.0,0.0,0.0
+RA-MOMA+RA,small,tight,2.0,6,0,0,6,1.0,0.0,0.0
+RA-MOMA+RA+R1,medium,loose,0.1,1,11,0,12,0.08333333333333333,0.9166666666666666,0.0
+RA-MOMA+RA+R1,medium,loose,0.5,3,9,0,12,0.25,0.75,0.0
+RA-MOMA+RA+R1,medium,loose,2.0,3,9,0,12,0.25,0.75,0.0
+RA-MOMA+RA+R1,medium,medium,0.1,1,8,0,9,0.1111111111111111,0.8888888888888888,0.0
+RA-MOMA+RA+R1,medium,medium,0.5,4,5,0,9,0.4444444444444444,0.5555555555555556,0.0
+RA-MOMA+RA+R1,medium,medium,2.0,4,5,0,9,0.4444444444444444,0.5555555555555556,0.0
+RA-MOMA+RA+R1,medium,tight,0.1,3,6,0,9,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA+RA+R1,medium,tight,0.5,8,1,0,9,0.8888888888888888,0.1111111111111111,0.0
+RA-MOMA+RA+R1,medium,tight,2.0,8,1,0,9,0.8888888888888888,0.1111111111111111,0.0
+RA-MOMA+RA+R1,small,loose,0.1,3,0,0,3,1.0,0.0,0.0
+RA-MOMA+RA+R1,small,loose,0.5,3,0,0,3,1.0,0.0,0.0
+RA-MOMA+RA+R1,small,loose,2.0,3,0,0,3,1.0,0.0,0.0
+RA-MOMA+RA+R1,small,medium,0.1,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+RA-MOMA+RA+R1,small,medium,0.5,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+RA-MOMA+RA+R1,small,medium,2.0,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+RA-MOMA+RA+R1,small,tight,0.1,6,0,0,6,1.0,0.0,0.0
+RA-MOMA+RA+R1,small,tight,0.5,6,0,0,6,1.0,0.0,0.0
+RA-MOMA+RA+R1,small,tight,2.0,6,0,0,6,1.0,0.0,0.0
+RA-MOMA-exact,large,medium,0.1,3,0,0,3,1.0,0.0,0.0
+RA-MOMA-exact,large,medium,0.5,3,0,0,3,1.0,0.0,0.0
+RA-MOMA-exact,large,medium,2.0,2,0,1,3,0.6666666666666666,0.0,0.3333333333333333
+RA-MOMA-exact,large,tight,0.1,3,0,0,3,1.0,0.0,0.0
+RA-MOMA-exact,large,tight,0.5,3,0,0,3,1.0,0.0,0.0
+RA-MOMA-exact,large,tight,2.0,3,0,0,3,1.0,0.0,0.0
+RA-MOMA-exact,medium,loose,0.1,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+RA-MOMA-exact,medium,loose,0.5,5,6,1,12,0.4166666666666667,0.5,0.08333333333333333
+RA-MOMA-exact,medium,loose,2.0,5,6,1,12,0.4166666666666667,0.5,0.08333333333333333
+RA-MOMA-exact,medium,medium,0.1,0,9,0,9,0.0,1.0,0.0
+RA-MOMA-exact,medium,medium,0.5,2,6,1,9,0.2222222222222222,0.6666666666666666,0.1111111111111111
+RA-MOMA-exact,medium,medium,2.0,2,7,0,9,0.2222222222222222,0.7777777777777778,0.0
+RA-MOMA-exact,medium,tight,0.1,3,6,0,9,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA-exact,medium,tight,0.5,3,6,0,9,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA-exact,medium,tight,2.0,2,7,0,9,0.2222222222222222,0.7777777777777778,0.0
+RA-MOMA-exact,small,loose,0.1,0,3,0,3,0.0,1.0,0.0
+RA-MOMA-exact,small,loose,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA-exact,small,loose,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RA-MOMA-exact,small,medium,0.1,4,2,0,6,0.6666666666666666,0.3333333333333333,0.0
+RA-MOMA-exact,small,medium,0.5,6,0,0,6,1.0,0.0,0.0
+RA-MOMA-exact,small,medium,2.0,6,0,0,6,1.0,0.0,0.0
+RA-MOMA-exact,small,tight,0.1,0,6,0,6,0.0,1.0,0.0
+RA-MOMA-exact,small,tight,0.5,3,3,0,6,0.5,0.5,0.0
+RA-MOMA-exact,small,tight,2.0,3,3,0,6,0.5,0.5,0.0
+RC-ALNS-B,large,medium,0.1,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+RC-ALNS-B,large,medium,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RC-ALNS-B,large,medium,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RC-ALNS-B,medium,loose,0.1,6,6,0,12,0.5,0.5,0.0
+RC-ALNS-B,medium,loose,0.5,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+RC-ALNS-B,medium,loose,2.0,5,7,0,12,0.4166666666666667,0.5833333333333334,0.0
+RC-ALNS-B,medium,medium,0.1,1,6,0,7,0.14285714285714285,0.8571428571428571,0.0
+RC-ALNS-B,medium,medium,0.5,0,9,0,9,0.0,1.0,0.0
+RC-ALNS-B,medium,medium,2.0,1,8,0,9,0.1111111111111111,0.8888888888888888,0.0
+RC-ALNS-B,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RC-ALNS-B,medium,tight,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+RC-ALNS-B,medium,tight,2.0,2,3,0,5,0.4,0.6,0.0
+RC-ALNS-B,small,loose,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RC-ALNS-B,small,loose,0.5,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+RC-ALNS-B,small,loose,2.0,2,1,0,3,0.6666666666666666,0.3333333333333333,0.0
+RC-ALNS-B,small,medium,0.1,3,3,0,6,0.5,0.5,0.0
+RC-ALNS-B,small,medium,0.5,3,3,0,6,0.5,0.5,0.0
+RC-ALNS-B,small,medium,2.0,3,3,0,6,0.5,0.5,0.0
+RC-ALNS-B,small,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RC-ALNS-B,small,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RC-ALNS-B,small,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+RECR-D,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+RECR-D,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+RECR-D,medium,medium,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,medium,medium,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,medium,medium,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+RECR-D,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+RECR-D,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+RECR-D,small,medium,0.1,2,0,0,2,1.0,0.0,0.0
+RECR-D,small,medium,0.5,2,0,0,2,1.0,0.0,0.0
+RECR-D,small,medium,2.0,2,0,0,2,1.0,0.0,0.0
+RECR-D,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+RECR-D,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+RECR-D,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+RECR-D+RA,large,medium,0.1,1,0,0,1,1.0,0.0,0.0
+RECR-D+RA,large,medium,0.5,1,0,0,1,1.0,0.0,0.0
+RECR-D+RA,large,medium,2.0,1,0,0,1,1.0,0.0,0.0
+RECR-D+RA,large,tight,0.1,1,0,0,1,1.0,0.0,0.0
+RECR-D+RA,large,tight,0.5,1,0,0,1,1.0,0.0,0.0
+RECR-D+RA,large,tight,2.0,1,0,0,1,1.0,0.0,0.0
+RECR-D+RA,medium,loose,0.1,2,2,0,4,0.5,0.5,0.0
+RECR-D+RA,medium,loose,0.5,2,2,0,4,0.5,0.5,0.0
+RECR-D+RA,medium,loose,2.0,2,2,0,4,0.5,0.5,0.0
+RECR-D+RA,medium,medium,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA,medium,medium,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA,medium,medium,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+RECR-D+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+RECR-D+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+RECR-D+RA,small,medium,0.1,2,0,0,2,1.0,0.0,0.0
+RECR-D+RA,small,medium,0.5,2,0,0,2,1.0,0.0,0.0
+RECR-D+RA,small,medium,2.0,2,0,0,2,1.0,0.0,0.0
+RECR-D+RA,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+RECR-D+RA,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+RECR-D+RA,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+RECR-D+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+RECR-D+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+RECR-D+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+RECR-D+RA+R1,medium,medium,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA+R1,medium,medium,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA+R1,medium,medium,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA+R1,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA+R1,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA+R1,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+RECR-D+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+RECR-D+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+RECR-D+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+RECR-D+RA+R1,small,medium,0.1,2,0,0,2,1.0,0.0,0.0
+RECR-D+RA+R1,small,medium,0.5,2,0,0,2,1.0,0.0,0.0
+RECR-D+RA+R1,small,medium,2.0,2,0,0,2,1.0,0.0,0.0
+RECR-D+RA+R1,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+RECR-D+RA+R1,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+RECR-D+RA+R1,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Reactive-Only,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Reactive-Only,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Reactive-Only,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Reactive-Only,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Reactive-Only,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Reactive-Only,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Reactive-Only,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reactive-Only,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reactive-Only,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reactive-Only,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Reactive-Only,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Reactive-Only,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Reactive-Only,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+Reactive-Only,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+Reactive-Only,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+Reactive-Only,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Reactive-Only,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Reactive-Only,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Reactive-Only+RA,large,medium,0.1,1,0,0,1,1.0,0.0,0.0
+Reactive-Only+RA,large,medium,0.5,1,0,0,1,1.0,0.0,0.0
+Reactive-Only+RA,large,medium,2.0,1,0,0,1,1.0,0.0,0.0
+Reactive-Only+RA,large,tight,0.1,1,0,0,1,1.0,0.0,0.0
+Reactive-Only+RA,large,tight,0.5,1,0,0,1,1.0,0.0,0.0
+Reactive-Only+RA,large,tight,2.0,1,0,0,1,1.0,0.0,0.0
+Reactive-Only+RA,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Reactive-Only+RA,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Reactive-Only+RA,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Reactive-Only+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Reactive-Only+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Reactive-Only+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Reactive-Only+RA,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Reactive-Only+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Reactive-Only+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Reactive-Only+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA+R1,medium,tight,0.1,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA+R1,medium,tight,0.5,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA+R1,medium,tight,2.0,0,3,0,3,0.0,1.0,0.0
+Reactive-Only+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Reactive-Only+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Reactive-Only+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Reactive-Only+RA+R1,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA+R1,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA+R1,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA+R1,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA+R1,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+Reactive-Only+RA+R1,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware,small,tight,0.1,0,2,0,2,0.0,1.0,0.0
+Reliability-Aware,small,tight,0.5,0,2,0,2,0.0,1.0,0.0
+Reliability-Aware,small,tight,2.0,0,2,0,2,0.0,1.0,0.0
+Reliability-Aware+RA,large,medium,0.1,1,0,0,1,1.0,0.0,0.0
+Reliability-Aware+RA,large,medium,0.5,1,0,0,1,1.0,0.0,0.0
+Reliability-Aware+RA,large,medium,2.0,1,0,0,1,1.0,0.0,0.0
+Reliability-Aware+RA,large,tight,0.1,1,0,0,1,1.0,0.0,0.0
+Reliability-Aware+RA,large,tight,0.5,1,0,0,1,1.0,0.0,0.0
+Reliability-Aware+RA,large,tight,2.0,1,0,0,1,1.0,0.0,0.0
+Reliability-Aware+RA,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware+RA,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware+RA,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware+RA,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware+RA,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware+RA,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware+RA,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware+RA,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware+RA,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware+RA,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware+RA,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware+RA,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware+RA,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA+R1,medium,loose,0.1,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware+RA+R1,medium,loose,0.5,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware+RA+R1,medium,loose,2.0,1,3,0,4,0.25,0.75,0.0
+Reliability-Aware+RA+R1,medium,medium,0.1,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware+RA+R1,medium,medium,0.5,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware+RA+R1,medium,medium,2.0,0,3,0,3,0.0,1.0,0.0
+Reliability-Aware+RA+R1,medium,tight,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware+RA+R1,medium,tight,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware+RA+R1,medium,tight,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Reliability-Aware+RA+R1,small,loose,0.1,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware+RA+R1,small,loose,0.5,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware+RA+R1,small,loose,2.0,0,1,0,1,0.0,1.0,0.0
+Reliability-Aware+RA+R1,small,medium,0.1,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA+R1,small,medium,0.5,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA+R1,small,medium,2.0,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA+R1,small,tight,0.1,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA+R1,small,tight,0.5,1,1,0,2,0.5,0.5,0.0
+Reliability-Aware+RA+R1,small,tight,2.0,1,1,0,2,0.5,0.5,0.0
+Standard-GA,medium,loose,0.1,4,8,0,12,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA,medium,loose,0.5,6,6,0,12,0.5,0.5,0.0
+Standard-GA,medium,loose,2.0,6,6,0,12,0.5,0.5,0.0
+Standard-GA,medium,medium,0.1,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA,medium,medium,0.5,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA,medium,medium,2.0,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA,medium,tight,0.1,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA,medium,tight,0.5,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA,medium,tight,2.0,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA,small,loose,0.1,0,3,0,3,0.0,1.0,0.0
+Standard-GA,small,loose,0.5,0,3,0,3,0.0,1.0,0.0
+Standard-GA,small,loose,2.0,0,3,0,3,0.0,1.0,0.0
+Standard-GA,small,medium,0.1,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA,small,medium,0.5,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA,small,medium,2.0,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA,small,tight,0.1,1,5,0,6,0.16666666666666666,0.8333333333333334,0.0
+Standard-GA,small,tight,0.5,1,5,0,6,0.16666666666666666,0.8333333333333334,0.0
+Standard-GA,small,tight,2.0,1,5,0,6,0.16666666666666666,0.8333333333333334,0.0
+Standard-GA+RA,medium,loose,0.1,4,8,0,12,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA+RA,medium,loose,0.5,6,6,0,12,0.5,0.5,0.0
+Standard-GA+RA,medium,loose,2.0,6,6,0,12,0.5,0.5,0.0
+Standard-GA+RA,medium,medium,0.1,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA,medium,medium,0.5,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA,medium,medium,2.0,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA,medium,tight,0.1,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA,medium,tight,0.5,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA,medium,tight,2.0,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA,small,loose,0.1,0,3,0,3,0.0,1.0,0.0
+Standard-GA+RA,small,loose,0.5,0,3,0,3,0.0,1.0,0.0
+Standard-GA+RA,small,loose,2.0,0,3,0,3,0.0,1.0,0.0
+Standard-GA+RA,small,medium,0.1,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA+RA,small,medium,0.5,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA+RA,small,medium,2.0,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA+RA,small,tight,0.1,3,3,0,6,0.5,0.5,0.0
+Standard-GA+RA,small,tight,0.5,3,3,0,6,0.5,0.5,0.0
+Standard-GA+RA,small,tight,2.0,3,3,0,6,0.5,0.5,0.0
+Standard-GA+RA+R1,medium,loose,0.1,4,7,1,12,0.3333333333333333,0.5833333333333334,0.08333333333333333
+Standard-GA+RA+R1,medium,loose,0.5,7,5,0,12,0.5833333333333334,0.4166666666666667,0.0
+Standard-GA+RA+R1,medium,loose,2.0,7,5,0,12,0.5833333333333334,0.4166666666666667,0.0
+Standard-GA+RA+R1,medium,medium,0.1,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA+R1,medium,medium,0.5,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA+R1,medium,medium,2.0,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA+R1,medium,tight,0.1,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA+R1,medium,tight,0.5,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA+R1,medium,tight,2.0,5,4,0,9,0.5555555555555556,0.4444444444444444,0.0
+Standard-GA+RA+R1,small,loose,0.1,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA+RA+R1,small,loose,0.5,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA+RA+R1,small,loose,2.0,1,2,0,3,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA+RA+R1,small,medium,0.1,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA+RA+R1,small,medium,0.5,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA+RA+R1,small,medium,2.0,5,1,0,6,0.8333333333333334,0.16666666666666666,0.0
+Standard-GA+RA+R1,small,tight,0.1,2,4,0,6,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA+RA+R1,small,tight,0.5,2,4,0,6,0.3333333333333333,0.6666666666666666,0.0
+Standard-GA+RA+R1,small,tight,2.0,2,4,0,6,0.3333333333333333,0.6666666666666666,0.0

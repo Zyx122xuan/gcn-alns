@@ -1,0 +1,526 @@
+iid,method,rate,mean_cost,win,tie,loss,rank
+dev100_CyberShake_low_h90_loose_real,Critical-Path Backup,1.0,1418.8163778175308,0,0,1,21.5
+dev100_CyberShake_low_h90_loose_real,Critical-Path Backup+RA,1.0,1418.8163778175308,0,0,1,21.5
+dev100_CyberShake_low_h90_loose_real,Critical-Path Backup+RA+R1,1.0,1120.5263094444551,0,0,1,10.0
+dev100_CyberShake_low_h90_loose_real,Criticality-Based Hybrid,1.0,2197.615953998874,0,0,1,23.5
+dev100_CyberShake_low_h90_loose_real,Criticality-Based Hybrid+RA,1.0,2197.615953998874,0,0,1,23.5
+dev100_CyberShake_low_h90_loose_real,Criticality-Based Hybrid+RA+R1,1.0,1120.5263094444551,0,0,1,10.0
+dev100_CyberShake_low_h90_loose_real,Full-Proactive,1.0,2735.4982160025543,0,0,1,25.5
+dev100_CyberShake_low_h90_loose_real,Full-Proactive+RA,1.0,2735.4982160025543,0,0,1,25.5
+dev100_CyberShake_low_h90_loose_real,Full-Proactive+RA+R1,1.0,1120.5263094444551,0,0,1,10.0
+dev100_CyberShake_low_h90_loose_real,HEFT,1.0,1120.5359613093367,0,0,1,13.5
+dev100_CyberShake_low_h90_loose_real,HEFT+RA,1.0,1120.5359613093367,0,0,1,13.5
+dev100_CyberShake_low_h90_loose_real,HEFT+RA+R1,1.0,1120.5359613093367,0,0,1,13.5
+dev100_CyberShake_low_h90_loose_real,HFWPF,1.0,1352.0913120785726,0,0,1,19.5
+dev100_CyberShake_low_h90_loose_real,HFWPF+RA,1.0,1352.0913120785726,0,0,1,19.5
+dev100_CyberShake_low_h90_loose_real,HFWPF+RA+R1,1.0,1120.5359613093367,0,0,1,13.5
+dev100_CyberShake_low_h90_loose_real,PEFT,1.0,1088.4681329149528,0,0,1,3.0
+dev100_CyberShake_low_h90_loose_real,PEFT+RA,1.0,1088.4681329149528,0,0,1,3.0
+dev100_CyberShake_low_h90_loose_real,PEFT+RA+R1,1.0,1088.4681329149528,0,0,1,3.0
+dev100_CyberShake_low_h90_loose_real,RA-MOMA,0.0,,0,0,1,32.5
+dev100_CyberShake_low_h90_loose_real,RA-MOMA+RA,0.0,,0,0,1,32.5
+dev100_CyberShake_low_h90_loose_real,RA-MOMA+RA+R1,0.0,,0,0,1,32.5
+dev100_CyberShake_low_h90_loose_real,RA-MOMA-exact,1.0,1089.0563397352269,0,0,1,5.0
+dev100_CyberShake_low_h90_loose_real,RC-ALNS-B,1.0,943.3847196440303,0,1,0,1.0
+dev100_CyberShake_low_h90_loose_real,RECR-D,0.0,,0,0,1,32.5
+dev100_CyberShake_low_h90_loose_real,RECR-D+RA,0.0,,0,0,1,32.5
+dev100_CyberShake_low_h90_loose_real,RECR-D+RA+R1,0.0,,0,0,1,32.5
+dev100_CyberShake_low_h90_loose_real,Reactive-Only,1.0,1110.3011559838706,0,0,1,7.0
+dev100_CyberShake_low_h90_loose_real,Reactive-Only+RA,1.0,1110.3011559838706,0,0,1,7.0
+dev100_CyberShake_low_h90_loose_real,Reactive-Only+RA+R1,1.0,1110.3011559838706,0,0,1,7.0
+dev100_CyberShake_low_h90_loose_real,Reliability-Aware,1.0,1120.6949997085917,0,0,1,17.0
+dev100_CyberShake_low_h90_loose_real,Reliability-Aware+RA,1.0,1120.6949997085917,0,0,1,17.0
+dev100_CyberShake_low_h90_loose_real,Reliability-Aware+RA+R1,1.0,1120.6949997085917,0,0,1,17.0
+dev100_CyberShake_low_h90_loose_real,Standard-GA,0.3333333333333333,1921.4427506683774,0,0,1,28.5
+dev100_CyberShake_low_h90_loose_real,Standard-GA+RA,0.3333333333333333,1921.4427506683774,0,0,1,28.5
+dev100_CyberShake_low_h90_loose_real,Standard-GA+RA+R1,0.3333333333333333,1378.0930126831654,0,0,1,27.0
+dev100_Epigenomics_medium_h7_tight_real,Critical-Path Backup,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Critical-Path Backup+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Critical-Path Backup+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Criticality-Based Hybrid,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Criticality-Based Hybrid+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Criticality-Based Hybrid+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Full-Proactive,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Full-Proactive+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Full-Proactive+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,HEFT,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,HEFT+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,HEFT+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,HFWPF,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,HFWPF+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,HFWPF+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,PEFT,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,PEFT+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,PEFT+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,RA-MOMA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,RA-MOMA+RA,0.3333333333333333,155174.44321119736,1,0,0,2.0
+dev100_Epigenomics_medium_h7_tight_real,RA-MOMA+RA+R1,0.3333333333333333,137123.14557478533,1,0,0,1.0
+dev100_Epigenomics_medium_h7_tight_real,RA-MOMA-exact,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,RC-ALNS-B,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,RECR-D,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,RECR-D+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,RECR-D+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Reactive-Only,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Reactive-Only+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Reactive-Only+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Reliability-Aware,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Reliability-Aware+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Reliability-Aware+RA+R1,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Standard-GA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Standard-GA+RA,0.0,,0,1,0,19.0
+dev100_Epigenomics_medium_h7_tight_real,Standard-GA+RA+R1,0.0,,0,1,0,19.0
+dev100_LIGO_medium_h72_medium_real,Critical-Path Backup,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Critical-Path Backup+RA,1.0,7614.505691763161,0,0,1,12.0
+dev100_LIGO_medium_h72_medium_real,Critical-Path Backup+RA+R1,1.0,7115.464334288119,0,0,1,11.0
+dev100_LIGO_medium_h72_medium_real,Criticality-Based Hybrid,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Criticality-Based Hybrid+RA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Full-Proactive,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Full-Proactive+RA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Full-Proactive+RA+R1,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,HEFT,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,HEFT+RA,1.0,6855.728956061297,0,0,1,7.0
+dev100_LIGO_medium_h72_medium_real,HEFT+RA+R1,1.0,6851.499308533147,0,0,1,3.5
+dev100_LIGO_medium_h72_medium_real,HFWPF,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,HFWPF+RA,1.0,6909.069540840128,0,0,1,10.0
+dev100_LIGO_medium_h72_medium_real,HFWPF+RA+R1,1.0,6851.499308533147,0,0,1,3.5
+dev100_LIGO_medium_h72_medium_real,PEFT,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,PEFT+RA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,PEFT+RA+R1,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,RA-MOMA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,RA-MOMA+RA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,RA-MOMA+RA+R1,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,RA-MOMA-exact,1.0,6663.4699037412065,0,0,1,2.0
+dev100_LIGO_medium_h72_medium_real,RC-ALNS-B,1.0,6532.140923723203,0,1,0,1.0
+dev100_LIGO_medium_h72_medium_real,RECR-D,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,RECR-D+RA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,RECR-D+RA+R1,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Reactive-Only,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Reactive-Only+RA,1.0,6858.0056316818645,0,0,1,8.0
+dev100_LIGO_medium_h72_medium_real,Reactive-Only+RA+R1,1.0,6853.777834243663,0,0,1,5.0
+dev100_LIGO_medium_h72_medium_real,Reliability-Aware,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Reliability-Aware+RA,1.0,6858.154700263667,0,0,1,9.0
+dev100_LIGO_medium_h72_medium_real,Reliability-Aware+RA+R1,1.0,6853.928977626269,0,0,1,6.0
+dev100_LIGO_medium_h72_medium_real,Standard-GA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Standard-GA+RA,0.0,,0,0,1,24.0
+dev100_LIGO_medium_h72_medium_real,Standard-GA+RA+R1,0.0,,0,0,1,24.0
+dev100_Montage_high_h6_medium_real,Critical-Path Backup,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Critical-Path Backup+RA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Critical-Path Backup+RA+R1,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Criticality-Based Hybrid,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Criticality-Based Hybrid+RA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Full-Proactive,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Full-Proactive+RA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Full-Proactive+RA+R1,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,HEFT,1.0,440.78685094836135,0,0,1,13.0
+dev100_Montage_high_h6_medium_real,HEFT+RA,1.0,440.78685094836135,0,0,1,13.0
+dev100_Montage_high_h6_medium_real,HEFT+RA+R1,1.0,440.78685094836135,0,0,1,13.0
+dev100_Montage_high_h6_medium_real,HFWPF,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,HFWPF+RA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,HFWPF+RA+R1,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,PEFT,1.0,428.0238882386921,0,0,1,3.0
+dev100_Montage_high_h6_medium_real,PEFT+RA,1.0,428.0238882386921,0,0,1,3.0
+dev100_Montage_high_h6_medium_real,PEFT+RA+R1,1.0,428.0238882386921,0,0,1,3.0
+dev100_Montage_high_h6_medium_real,RA-MOMA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,RA-MOMA+RA,0.3333333333333333,434.76969259220965,0,0,1,16.0
+dev100_Montage_high_h6_medium_real,RA-MOMA+RA+R1,0.3333333333333333,428.8634954293601,0,0,1,15.0
+dev100_Montage_high_h6_medium_real,RA-MOMA-exact,1.0,428.8691512219439,0,0,1,5.0
+dev100_Montage_high_h6_medium_real,RC-ALNS-B,1.0,370.74411541722264,0,1,0,1.0
+dev100_Montage_high_h6_medium_real,RECR-D,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,RECR-D+RA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,RECR-D+RA+R1,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Reactive-Only,1.0,430.2297022246955,0,0,1,7.0
+dev100_Montage_high_h6_medium_real,Reactive-Only+RA,1.0,430.2297022246955,0,0,1,7.0
+dev100_Montage_high_h6_medium_real,Reactive-Only+RA+R1,1.0,430.2297022246955,0,0,1,7.0
+dev100_Montage_high_h6_medium_real,Reliability-Aware,1.0,432.4419046836655,0,0,1,10.0
+dev100_Montage_high_h6_medium_real,Reliability-Aware+RA,1.0,432.4419046836655,0,0,1,10.0
+dev100_Montage_high_h6_medium_real,Reliability-Aware+RA+R1,1.0,432.4419046836655,0,0,1,10.0
+dev100_Montage_high_h6_medium_real,Standard-GA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Standard-GA+RA,0.0,,0,0,1,26.0
+dev100_Montage_high_h6_medium_real,Standard-GA+RA+R1,0.0,,0,0,1,26.0
+dev100_SIPHT_low_h21_loose_real,Critical-Path Backup,1.0,5865.769333271898,0,0,1,24.5
+dev100_SIPHT_low_h21_loose_real,Critical-Path Backup+RA,1.0,5865.769333271898,0,0,1,24.5
+dev100_SIPHT_low_h21_loose_real,Critical-Path Backup+RA+R1,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,Criticality-Based Hybrid,1.0,10148.097085506206,0,0,1,30.5
+dev100_SIPHT_low_h21_loose_real,Criticality-Based Hybrid+RA,1.0,10148.097085506206,0,0,1,30.5
+dev100_SIPHT_low_h21_loose_real,Criticality-Based Hybrid+RA+R1,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,Full-Proactive,1.0,9644.295027111557,0,0,1,28.5
+dev100_SIPHT_low_h21_loose_real,Full-Proactive+RA,1.0,9644.295027111557,0,0,1,28.5
+dev100_SIPHT_low_h21_loose_real,Full-Proactive+RA+R1,1.0,4410.998988278721,0,0,1,3.0
+dev100_SIPHT_low_h21_loose_real,HEFT,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,HEFT+RA,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,HEFT+RA+R1,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,HFWPF,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,HFWPF+RA,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,HFWPF+RA+R1,1.0,4411.71229229708,0,0,1,7.5
+dev100_SIPHT_low_h21_loose_real,PEFT,1.0,4480.158007926035,0,0,1,19.0
+dev100_SIPHT_low_h21_loose_real,PEFT+RA,1.0,4480.158007926035,0,0,1,19.0
+dev100_SIPHT_low_h21_loose_real,PEFT+RA+R1,1.0,4480.158007926035,0,0,1,19.0
+dev100_SIPHT_low_h21_loose_real,RA-MOMA,0.3333333333333333,4231.63979696639,0,0,1,34.0
+dev100_SIPHT_low_h21_loose_real,RA-MOMA+RA,0.6666666666666666,6127.124529769096,0,0,1,33.0
+dev100_SIPHT_low_h21_loose_real,RA-MOMA+RA+R1,0.6666666666666666,5466.929637005991,0,0,1,32.0
+dev100_SIPHT_low_h21_loose_real,RA-MOMA-exact,1.0,4213.158525131744,0,0,1,2.0
+dev100_SIPHT_low_h21_loose_real,RC-ALNS-B,1.0,4142.010094581602,0,1,0,1.0
+dev100_SIPHT_low_h21_loose_real,RECR-D,0.0,,0,0,1,35.0
+dev100_SIPHT_low_h21_loose_real,RECR-D+RA,1.0,7474.831152143954,0,0,1,27.0
+dev100_SIPHT_low_h21_loose_real,RECR-D+RA+R1,1.0,6300.5689450063,0,0,1,26.0
+dev100_SIPHT_low_h21_loose_real,Reactive-Only,1.0,4411.734819864644,0,0,1,13.0
+dev100_SIPHT_low_h21_loose_real,Reactive-Only+RA,1.0,4411.734819864644,0,0,1,13.0
+dev100_SIPHT_low_h21_loose_real,Reactive-Only+RA+R1,1.0,4411.734819864644,0,0,1,13.0
+dev100_SIPHT_low_h21_loose_real,Reliability-Aware,1.0,4411.9017899906485,0,0,1,16.0
+dev100_SIPHT_low_h21_loose_real,Reliability-Aware+RA,1.0,4411.9017899906485,0,0,1,16.0
+dev100_SIPHT_low_h21_loose_real,Reliability-Aware+RA+R1,1.0,4411.9017899906485,0,0,1,16.0
+dev100_SIPHT_low_h21_loose_real,Standard-GA,1.0,5021.994836639162,0,0,1,22.5
+dev100_SIPHT_low_h21_loose_real,Standard-GA+RA,1.0,5021.994836639162,0,0,1,22.5
+dev100_SIPHT_low_h21_loose_real,Standard-GA+RA+R1,1.0,4998.27109469942,0,0,1,21.0
+train_CyberShake_small_low_r5_medium_real,Critical-Path Backup,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Critical-Path Backup+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Critical-Path Backup+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Criticality-Based Hybrid,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Criticality-Based Hybrid+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Full-Proactive,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Full-Proactive+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Full-Proactive+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,HEFT,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,HEFT+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,HEFT+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,HFWPF,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,HFWPF+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,HFWPF+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,PEFT,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,PEFT+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,PEFT+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,RA-MOMA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,RA-MOMA+RA,0.3333333333333333,521.6906349161299,0,0,1,7.0
+train_CyberShake_small_low_r5_medium_real,RA-MOMA+RA+R1,0.3333333333333333,521.4314591287084,0,0,1,6.0
+train_CyberShake_small_low_r5_medium_real,RA-MOMA-exact,1.0,296.62371805812626,1,0,0,1.0
+train_CyberShake_small_low_r5_medium_real,RC-ALNS-B,1.0,357.9649154289203,0,1,0,2.0
+train_CyberShake_small_low_r5_medium_real,RECR-D,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,RECR-D+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,RECR-D+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Reactive-Only,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Reactive-Only+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Reactive-Only+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Reliability-Aware,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Reliability-Aware+RA,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Reliability-Aware+RA+R1,0.0,,0,0,1,21.5
+train_CyberShake_small_low_r5_medium_real,Standard-GA,0.3333333333333333,312.2180371692991,0,0,1,4.5
+train_CyberShake_small_low_r5_medium_real,Standard-GA+RA,0.3333333333333333,312.2180371692991,0,0,1,4.5
+train_CyberShake_small_low_r5_medium_real,Standard-GA+RA+R1,0.3333333333333333,310.9395544237482,0,0,1,3.0
+train_Epigenomics_small_medium_r4_loose_real,Critical-Path Backup,1.0,6776.383790040522,0,0,1,24.5
+train_Epigenomics_small_medium_r4_loose_real,Critical-Path Backup+RA,1.0,6776.383790040522,0,0,1,24.5
+train_Epigenomics_small_medium_r4_loose_real,Critical-Path Backup+RA+R1,1.0,5079.480269941102,0,0,1,7.5
+train_Epigenomics_small_medium_r4_loose_real,Criticality-Based Hybrid,1.0,6347.901654241344,0,0,1,22.5
+train_Epigenomics_small_medium_r4_loose_real,Criticality-Based Hybrid+RA,1.0,6347.901654241344,0,0,1,22.5
+train_Epigenomics_small_medium_r4_loose_real,Criticality-Based Hybrid+RA+R1,1.0,5079.480269941102,0,0,1,7.5
+train_Epigenomics_small_medium_r4_loose_real,Full-Proactive,1.0,10945.707463887395,0,0,1,27.5
+train_Epigenomics_small_medium_r4_loose_real,Full-Proactive+RA,1.0,10945.707463887395,0,0,1,27.5
+train_Epigenomics_small_medium_r4_loose_real,Full-Proactive+RA+R1,1.0,4915.225832074105,0,0,1,6.0
+train_Epigenomics_small_medium_r4_loose_real,HEFT,1.0,5138.37532193305,0,0,1,17.5
+train_Epigenomics_small_medium_r4_loose_real,HEFT+RA,1.0,5138.37532193305,0,0,1,17.5
+train_Epigenomics_small_medium_r4_loose_real,HEFT+RA+R1,1.0,5138.37532193305,0,0,1,17.5
+train_Epigenomics_small_medium_r4_loose_real,HFWPF,1.0,5138.37532193305,0,0,1,17.5
+train_Epigenomics_small_medium_r4_loose_real,HFWPF+RA,1.0,5138.37532193305,0,0,1,17.5
+train_Epigenomics_small_medium_r4_loose_real,HFWPF+RA+R1,1.0,5138.37532193305,0,0,1,17.5
+train_Epigenomics_small_medium_r4_loose_real,PEFT,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,PEFT+RA,1.0,9263.776928339168,0,0,1,26.0
+train_Epigenomics_small_medium_r4_loose_real,PEFT+RA+R1,1.0,5793.031570568443,0,0,1,21.0
+train_Epigenomics_small_medium_r4_loose_real,RA-MOMA,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,RA-MOMA+RA,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,RA-MOMA+RA+R1,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,RA-MOMA-exact,1.0,4501.324565056196,0,0,1,2.0
+train_Epigenomics_small_medium_r4_loose_real,RC-ALNS-B,1.0,4419.609134695339,0,1,0,1.0
+train_Epigenomics_small_medium_r4_loose_real,RECR-D,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,RECR-D+RA,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,RECR-D+RA+R1,0.0,,0,0,1,32.0
+train_Epigenomics_small_medium_r4_loose_real,Reactive-Only,1.0,5129.274205282103,0,0,1,11.5
+train_Epigenomics_small_medium_r4_loose_real,Reactive-Only+RA,1.0,5129.274205282103,0,0,1,11.5
+train_Epigenomics_small_medium_r4_loose_real,Reactive-Only+RA+R1,1.0,5129.274205282103,0,0,1,11.5
+train_Epigenomics_small_medium_r4_loose_real,Reliability-Aware,1.0,5129.274205282103,0,0,1,11.5
+train_Epigenomics_small_medium_r4_loose_real,Reliability-Aware+RA,1.0,5129.274205282103,0,0,1,11.5
+train_Epigenomics_small_medium_r4_loose_real,Reliability-Aware+RA+R1,1.0,5129.274205282103,0,0,1,11.5
+train_Epigenomics_small_medium_r4_loose_real,Standard-GA,1.0,4642.092929945794,0,0,1,4.5
+train_Epigenomics_small_medium_r4_loose_real,Standard-GA+RA,1.0,4642.092929945794,0,0,1,4.5
+train_Epigenomics_small_medium_r4_loose_real,Standard-GA+RA+R1,1.0,4620.75005568294,0,0,1,3.0
+train_LIGO_small_medium_r4_tight_real,Critical-Path Backup,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Critical-Path Backup+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Critical-Path Backup+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Criticality-Based Hybrid,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Criticality-Based Hybrid+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Criticality-Based Hybrid+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Full-Proactive,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Full-Proactive+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Full-Proactive+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,HEFT,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,HEFT+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,HEFT+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,HFWPF,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,HFWPF+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,HFWPF+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,PEFT,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,PEFT+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,PEFT+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RA-MOMA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RA-MOMA+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RA-MOMA+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RA-MOMA-exact,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RC-ALNS-B,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RECR-D,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RECR-D+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,RECR-D+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Reactive-Only,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Reactive-Only+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Reactive-Only+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Reliability-Aware,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Reliability-Aware+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Reliability-Aware+RA+R1,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Standard-GA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Standard-GA+RA,0.0,,0,1,0,18.0
+train_LIGO_small_medium_r4_tight_real,Standard-GA+RA+R1,0.0,,0,1,0,18.0
+train_Montage_small_high_r5_tight_draw2_real,Critical-Path Backup,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Critical-Path Backup+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Critical-Path Backup+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Criticality-Based Hybrid,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Criticality-Based Hybrid+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Full-Proactive,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Full-Proactive+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Full-Proactive+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,HEFT,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,HEFT+RA,1.0,90.45790167145749,0,0,1,6.5
+train_Montage_small_high_r5_tight_draw2_real,HEFT+RA+R1,1.0,90.45790167145749,0,0,1,6.5
+train_Montage_small_high_r5_tight_draw2_real,HFWPF,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,HFWPF+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,HFWPF+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,PEFT,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,PEFT+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,PEFT+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,RA-MOMA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,RA-MOMA+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,RA-MOMA+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,RA-MOMA-exact,1.0,84.78634579161114,0,0,1,2.0
+train_Montage_small_high_r5_tight_draw2_real,RC-ALNS-B,1.0,84.07273738389489,0,1,0,1.0
+train_Montage_small_high_r5_tight_draw2_real,RECR-D,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,RECR-D+RA,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,RECR-D+RA+R1,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Reactive-Only,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Reactive-Only+RA,1.0,90.45790167145749,0,0,1,6.5
+train_Montage_small_high_r5_tight_draw2_real,Reactive-Only+RA+R1,1.0,90.45790167145749,0,0,1,6.5
+train_Montage_small_high_r5_tight_draw2_real,Reliability-Aware,0.0,,0,0,1,23.5
+train_Montage_small_high_r5_tight_draw2_real,Reliability-Aware+RA,1.0,90.45790167145749,0,0,1,6.5
+train_Montage_small_high_r5_tight_draw2_real,Reliability-Aware+RA+R1,1.0,90.45790167145749,0,0,1,6.5
+train_Montage_small_high_r5_tight_draw2_real,Standard-GA,0.3333333333333333,105.37119514047197,0,0,1,11.0
+train_Montage_small_high_r5_tight_draw2_real,Standard-GA+RA,1.0,102.99560677039126,0,0,1,10.0
+train_Montage_small_high_r5_tight_draw2_real,Standard-GA+RA+R1,1.0,88.83880027795237,0,0,1,3.0
+train_SIPHT_small_high_r3_medium_draw2_real,Critical-Path Backup,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Critical-Path Backup+RA,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Critical-Path Backup+RA+R1,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Criticality-Based Hybrid,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Criticality-Based Hybrid+RA,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Full-Proactive,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Full-Proactive+RA,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,Full-Proactive+RA+R1,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,HEFT,1.0,1271.8629193024508,0,0,1,12.0
+train_SIPHT_small_high_r3_medium_draw2_real,HEFT+RA,1.0,1271.8629193024508,0,0,1,12.0
+train_SIPHT_small_high_r3_medium_draw2_real,HEFT+RA+R1,1.0,1271.8629193024508,0,0,1,12.0
+train_SIPHT_small_high_r3_medium_draw2_real,HFWPF,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,HFWPF+RA,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,HFWPF+RA+R1,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,PEFT,0.0,,0,0,1,29.0
+train_SIPHT_small_high_r3_medium_draw2_real,PEFT+RA,1.0,1802.6289159921387,0,0,1,21.5
+train_SIPHT_small_high_r3_medium_draw2_real,PEFT+RA+R1,1.0,1802.6289159921387,0,0,1,21.5
+train_SIPHT_small_high_r3_medium_draw2_real,RA-MOMA,1.0,1278.0314866666663,0,0,1,17.5
+train_SIPHT_small_high_r3_medium_draw2_real,RA-MOMA+RA,1.0,1278.0314866666663,0,0,1,17.5
+train_SIPHT_small_high_r3_medium_draw2_real,RA-MOMA+RA+R1,1.0,1278.0314866666663,0,0,1,17.5
+train_SIPHT_small_high_r3_medium_draw2_real,RA-MOMA-exact,1.0,1276.334564772671,0,0,1,14.0
+train_SIPHT_small_high_r3_medium_draw2_real,RC-ALNS-B,1.0,1254.3598635861324,0,1,0,1.0
+train_SIPHT_small_high_r3_medium_draw2_real,RECR-D,1.0,1278.0314866666663,0,0,1,17.5
+train_SIPHT_small_high_r3_medium_draw2_real,RECR-D+RA,1.0,1278.0314866666663,0,0,1,17.5
+train_SIPHT_small_high_r3_medium_draw2_real,RECR-D+RA+R1,1.0,1278.0314866666663,0,0,1,17.5
+train_SIPHT_small_high_r3_medium_draw2_real,Reactive-Only,1.0,1271.4561253575282,0,0,1,7.5
+train_SIPHT_small_high_r3_medium_draw2_real,Reactive-Only+RA,1.0,1271.4561253575282,0,0,1,7.5
+train_SIPHT_small_high_r3_medium_draw2_real,Reactive-Only+RA+R1,1.0,1271.4561253575282,0,0,1,7.5
+train_SIPHT_small_high_r3_medium_draw2_real,Reliability-Aware,1.0,1271.4561253575282,0,0,1,7.5
+train_SIPHT_small_high_r3_medium_draw2_real,Reliability-Aware+RA,1.0,1271.4561253575282,0,0,1,7.5
+train_SIPHT_small_high_r3_medium_draw2_real,Reliability-Aware+RA+R1,1.0,1271.4561253575282,0,0,1,7.5
+train_SIPHT_small_high_r3_medium_draw2_real,Standard-GA,1.0,1267.65011754788,0,0,1,3.5
+train_SIPHT_small_high_r3_medium_draw2_real,Standard-GA+RA,1.0,1267.65011754788,0,0,1,3.5
+train_SIPHT_small_high_r3_medium_draw2_real,Standard-GA+RA+R1,1.0,1267.2633591958872,0,0,1,2.0
+v5_CyberShake_medium_medium_tight_1,Critical-Path Backup,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Critical-Path Backup+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Critical-Path Backup+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Criticality-Based Hybrid,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Criticality-Based Hybrid+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Full-Proactive,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Full-Proactive+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Full-Proactive+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,HEFT,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,HEFT+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,HEFT+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,HFWPF,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,HFWPF+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,HFWPF+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,PEFT,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,PEFT+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,PEFT+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,RA-MOMA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,RA-MOMA+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,RA-MOMA+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,RA-MOMA-exact,1.0,434.34129864171877,0,0,1,2.0
+v5_CyberShake_medium_medium_tight_1,RC-ALNS-B,1.0,414.8598342302069,0,1,0,1.0
+v5_CyberShake_medium_medium_tight_1,RECR-D,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,RECR-D+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,RECR-D+RA+R1,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Reactive-Only,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Reactive-Only+RA,1.0,494.7188026715678,0,0,1,5.5
+v5_CyberShake_medium_medium_tight_1,Reactive-Only+RA+R1,1.0,494.7188026715678,0,0,1,5.5
+v5_CyberShake_medium_medium_tight_1,Reliability-Aware,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Reliability-Aware+RA,1.0,494.45678062921456,0,0,1,3.5
+v5_CyberShake_medium_medium_tight_1,Reliability-Aware+RA+R1,1.0,494.45678062921456,0,0,1,3.5
+v5_CyberShake_medium_medium_tight_1,Standard-GA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Standard-GA+RA,0.0,,0,0,1,21.0
+v5_CyberShake_medium_medium_tight_1,Standard-GA+RA+R1,0.0,,0,0,1,21.0
+v5_Epigenomics_medium_high_medium_3,Critical-Path Backup,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Critical-Path Backup+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Critical-Path Backup+RA+R1,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Criticality-Based Hybrid,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Criticality-Based Hybrid+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Full-Proactive,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Full-Proactive+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Full-Proactive+RA+R1,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,HEFT,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,HEFT+RA,1.0,460.44156902986094,0,0,1,7.0
+v5_Epigenomics_medium_high_medium_3,HEFT+RA+R1,1.0,449.57239069014133,0,0,1,5.0
+v5_Epigenomics_medium_high_medium_3,HFWPF,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,HFWPF+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,HFWPF+RA+R1,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,PEFT,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,PEFT+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,PEFT+RA+R1,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,RA-MOMA,0.6666666666666666,409.51101661503054,0,0,1,11.0
+v5_Epigenomics_medium_high_medium_3,RA-MOMA+RA,1.0,421.0446941688244,0,0,1,3.0
+v5_Epigenomics_medium_high_medium_3,RA-MOMA+RA+R1,1.0,413.5864683808956,0,0,1,2.0
+v5_Epigenomics_medium_high_medium_3,RA-MOMA-exact,1.0,432.53103343965677,0,0,1,4.0
+v5_Epigenomics_medium_high_medium_3,RC-ALNS-B,1.0,401.94000411407114,0,1,0,1.0
+v5_Epigenomics_medium_high_medium_3,RECR-D,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,RECR-D+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,RECR-D+RA+R1,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Reactive-Only,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Reactive-Only+RA,1.0,478.0522754530065,0,0,1,10.0
+v5_Epigenomics_medium_high_medium_3,Reactive-Only+RA+R1,1.0,458.36993463440115,0,0,1,6.0
+v5_Epigenomics_medium_high_medium_3,Reliability-Aware,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Reliability-Aware+RA,1.0,468.6381497662058,0,0,1,8.5
+v5_Epigenomics_medium_high_medium_3,Reliability-Aware+RA+R1,1.0,468.6381497662058,0,0,1,8.5
+v5_Epigenomics_medium_high_medium_3,Standard-GA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Standard-GA+RA,0.0,,0,0,1,23.5
+v5_Epigenomics_medium_high_medium_3,Standard-GA+RA+R1,0.0,,0,0,1,23.5
+v5_LIGO_medium_high_loose_0,Critical-Path Backup,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Critical-Path Backup+RA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Critical-Path Backup+RA+R1,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Criticality-Based Hybrid,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Criticality-Based Hybrid+RA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Full-Proactive,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Full-Proactive+RA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Full-Proactive+RA+R1,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,HEFT,1.0,414.4303744764553,0,0,1,6.0
+v5_LIGO_medium_high_loose_0,HEFT+RA,1.0,414.4303744764553,0,0,1,6.0
+v5_LIGO_medium_high_loose_0,HEFT+RA+R1,1.0,414.4303744764553,0,0,1,6.0
+v5_LIGO_medium_high_loose_0,HFWPF,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,HFWPF+RA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,HFWPF+RA+R1,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,PEFT,1.0,425.6834934397293,0,0,1,9.0
+v5_LIGO_medium_high_loose_0,PEFT+RA,1.0,425.6834934397293,0,0,1,9.0
+v5_LIGO_medium_high_loose_0,PEFT+RA+R1,1.0,425.6834934397293,0,0,1,9.0
+v5_LIGO_medium_high_loose_0,RA-MOMA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,RA-MOMA+RA,1.0,397.7513897004272,0,0,1,4.0
+v5_LIGO_medium_high_loose_0,RA-MOMA+RA+R1,1.0,391.87904674591573,0,0,1,3.0
+v5_LIGO_medium_high_loose_0,RA-MOMA-exact,1.0,385.2357355508816,0,0,1,2.0
+v5_LIGO_medium_high_loose_0,RC-ALNS-B,1.0,336.3132117106124,0,1,0,1.0
+v5_LIGO_medium_high_loose_0,RECR-D,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,RECR-D+RA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,RECR-D+RA+R1,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Reactive-Only,1.0,430.4646378036142,0,0,1,13.5
+v5_LIGO_medium_high_loose_0,Reactive-Only+RA,1.0,430.4646378036142,0,0,1,13.5
+v5_LIGO_medium_high_loose_0,Reactive-Only+RA+R1,1.0,430.4646378036142,0,0,1,13.5
+v5_LIGO_medium_high_loose_0,Reliability-Aware,1.0,430.4646378036142,0,0,1,13.5
+v5_LIGO_medium_high_loose_0,Reliability-Aware+RA,1.0,430.4646378036142,0,0,1,13.5
+v5_LIGO_medium_high_loose_0,Reliability-Aware+RA+R1,1.0,430.4646378036142,0,0,1,13.5
+v5_LIGO_medium_high_loose_0,Standard-GA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Standard-GA+RA,0.0,,0,0,1,26.0
+v5_LIGO_medium_high_loose_0,Standard-GA+RA+R1,0.0,,0,0,1,26.0
+v5_Montage_medium_medium_loose_1,Critical-Path Backup,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Critical-Path Backup+RA,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Critical-Path Backup+RA+R1,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Criticality-Based Hybrid,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Criticality-Based Hybrid+RA,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Full-Proactive,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Full-Proactive+RA,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,Full-Proactive+RA+R1,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,HEFT,1.0,363.89499768013616,0,0,1,19.0
+v5_Montage_medium_medium_loose_1,HEFT+RA,1.0,363.89499768013616,0,0,1,19.0
+v5_Montage_medium_medium_loose_1,HEFT+RA+R1,1.0,363.89499768013616,0,0,1,19.0
+v5_Montage_medium_medium_loose_1,HFWPF,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,HFWPF+RA,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,HFWPF+RA+R1,0.0,,0,0,1,29.5
+v5_Montage_medium_medium_loose_1,PEFT,1.0,356.04620769650256,0,0,1,10.0
+v5_Montage_medium_medium_loose_1,PEFT+RA,1.0,356.04620769650256,0,0,1,10.0
+v5_Montage_medium_medium_loose_1,PEFT+RA+R1,1.0,356.04620769650256,0,0,1,10.0
+v5_Montage_medium_medium_loose_1,RA-MOMA,1.0,340.11812511714305,0,0,1,6.0
+v5_Montage_medium_medium_loose_1,RA-MOMA+RA,1.0,340.11812511714305,0,0,1,6.0
+v5_Montage_medium_medium_loose_1,RA-MOMA+RA+R1,1.0,340.11812511714305,0,0,1,6.0
+v5_Montage_medium_medium_loose_1,RA-MOMA-exact,1.0,342.2864705601534,0,0,1,8.0
+v5_Montage_medium_medium_loose_1,RC-ALNS-B,1.0,235.20580606789247,0,1,0,1.0
+v5_Montage_medium_medium_loose_1,RECR-D,1.0,257.4508442963378,0,0,1,3.0
+v5_Montage_medium_medium_loose_1,RECR-D+RA,1.0,257.4508442963378,0,0,1,3.0
+v5_Montage_medium_medium_loose_1,RECR-D+RA+R1,1.0,257.4508442963378,0,0,1,3.0
+v5_Montage_medium_medium_loose_1,Reactive-Only,1.0,363.57279200411057,0,0,1,14.5
+v5_Montage_medium_medium_loose_1,Reactive-Only+RA,1.0,363.57279200411057,0,0,1,14.5
+v5_Montage_medium_medium_loose_1,Reactive-Only+RA+R1,1.0,363.57279200411057,0,0,1,14.5
+v5_Montage_medium_medium_loose_1,Reliability-Aware,1.0,363.57279200411057,0,0,1,14.5
+v5_Montage_medium_medium_loose_1,Reliability-Aware+RA,1.0,363.57279200411057,0,0,1,14.5
+v5_Montage_medium_medium_loose_1,Reliability-Aware+RA+R1,1.0,363.57279200411057,0,0,1,14.5
+v5_Montage_medium_medium_loose_1,Standard-GA,0.3333333333333333,763.6110825937448,0,0,1,23.0
+v5_Montage_medium_medium_loose_1,Standard-GA+RA,0.6666666666666666,794.135414327149,0,0,1,22.0
+v5_Montage_medium_medium_loose_1,Standard-GA+RA+R1,0.6666666666666666,585.7781553714563,0,0,1,21.0
+v5_SIPHT_medium_high_tight_0,Critical-Path Backup,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Critical-Path Backup+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Critical-Path Backup+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Criticality-Based Hybrid,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Criticality-Based Hybrid+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Criticality-Based Hybrid+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Full-Proactive,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Full-Proactive+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Full-Proactive+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,HEFT,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,HEFT+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,HEFT+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,HFWPF,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,HFWPF+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,HFWPF+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,PEFT,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,PEFT+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,PEFT+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RA-MOMA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RA-MOMA+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RA-MOMA+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RA-MOMA-exact,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RC-ALNS-B,0.6666666666666666,477.229934360304,0,1,0,1.0
+v5_SIPHT_medium_high_tight_0,RECR-D,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RECR-D+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,RECR-D+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Reactive-Only,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Reactive-Only+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Reactive-Only+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Reliability-Aware,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Reliability-Aware+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Reliability-Aware+RA+R1,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Standard-GA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Standard-GA+RA,0.0,,0,0,1,18.5
+v5_SIPHT_medium_high_tight_0,Standard-GA+RA+R1,0.0,,0,0,1,18.5

@@ -1,0 +1,1 @@
+{"iid":"train_Epigenomics_small_medium_r4_loose_real","fixture":"7194df69142f6e0151867d5fed24cd0ed696ef54509dffd0515b6fce2fc6a103","a1":{"seed":200,"estimate_updates":0,"search_calls":0,"end_requests":1,"end_calls":1,"r1_requests":13,"r1_calls":7,"natural":true,"end_feasible":true},"attempts":12,"a4_mode_and_replica_changes":{"insert":10,"min_cost":9}}
