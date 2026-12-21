@@ -1,0 +1,17 @@
+{
+  "config": "ab1f5b09cb13a2dd45f89993cba01f0f8c4062ba5666ab59ce76867540f2a5d7",
+  "changes": {
+    "verifier_impl": "v1.1",
+    "verifier_e1": true
+  },
+  "panel": "537544621e3741f31e08942e85765750f48cffb4e5cde80e7d46c3958c035054",
+  "workers": 26,
+  "threads": 1,
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "frozen": 975,
+  "feasible": 828,
+  "paired": 195,
+  "trajectories": 360,
+  "records": 493984,
+  "wall": 2502.359000000055
+}
