@@ -117,6 +117,15 @@ class RCALNSBv12(v11.RCALNSBudget):
         data.setdefault("alns", {})["m_max"] = 1 if mode == "passive" else 2
         return Config(data)
 
+    def _round_mode(self, k):
+        """Return the configured round policy, with alternating as the base."""
+        policy = self.cfg.get("v12.round_mode", "alternating")
+        if policy == "passive":
+            return "passive"
+        if policy == "hybrid":
+            return "hybrid"
+        return "hybrid" if k % 2 else "passive"
+
     def schedule(self, instance, *, audit_first=None, max_rounds=None):
         self.rounds = []
         self.iterations, self.hits, self.misses = [], [], []
@@ -131,7 +140,7 @@ class RCALNSBv12(v11.RCALNSBudget):
             max_rounds = configured_max
         while start < limit and (max_rounds is None or len(self.rounds) < int(max_rounds)):
             k = len(self.rounds) + 1
-            mode = "hybrid" if k % 2 else "passive"
+            mode = self._round_mode(k)
             cfg = self._round_config(mode)
             current = _Start(cfg, round_seed(instance.iid, self.seed, k),
                              empty_fix=self.empty_fix)

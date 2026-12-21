@@ -34,6 +34,7 @@ from unittest.mock import patch
 from gcnalns.algorithms import ra_repair
 from gcnalns.algorithms.alns import solver as alns
 from gcnalns.algorithms.registry import get_scheduler
+from gcnalns.algorithms.rc_alns_b_v12 import RCALNSBv12, best_at as best_at_v12
 from gcnalns.config import load_config
 from gcnalns.core.dag import compute_structural
 from gcnalns.core.schedule_eval import exec_time
@@ -44,9 +45,9 @@ from gcnalns.experiments import run_budget_v2 as v2, run_budget_v2b as vb, run_b
 from gcnalns.utils.provenance import content_hash, file_hash, json_safe
 from results.large_probe_dev import probe
 
-CONF = Path("config/frozen/rc_alns_v11.yaml")
-CONFIG_SHA = "ab1f5b09cb13a2dd45f89993cba01f0f8c4062ba5666ab59ce76867540f2a5d7"
-FINGERPRINT = "b51bd97c7b67c56c0cc5e742b061950a4222a65f6b9e61ce3b305703d1b3562b"
+CONF = Path("config/frozen/rc_alns_v12.yaml")
+CONFIG_SHA = "9c047ae977516e03dd63528d1bea6947e6125fc465fb1cf7da92b0ee0834847b"
+FINGERPRINT = "32a10c4115c2122f1a4cefd63ec4c32cae923218b0680da9026be0a333c79011"
 RUNNER = "scripts/run_formal.py"
 READER = "src/gcnalns/data/formal_pools.py"
 DEV = Path("results/formal_dry_dev")
@@ -69,7 +70,8 @@ COLUMNS = """method c budget iterations generation initial_evals initial_complet
     r1_calls best_round rounds best_generation
     deployment_id deadline r_eff margin worst_kind worst_key scenario_stats active passive replicas
     full_cpu full_scenarios early_cpu final_verify_cpu final_scenarios
-    first_cpu first_confirmed_cpu improvements event_source""".split()
+    first_cpu first_confirmed_cpu improvements event_source method_version
+    round_modes return_round return_mode over_backup_excluded""".split()
 
 
 def require(ok, *why):
@@ -97,11 +99,12 @@ def save(path, obj):
 def code_id():
     result = {"config": CONFIG_SHA, "method": FINGERPRINT}
     require(file_hash(CONF) == CONFIG_SHA, "config")
-    index = Path("results/frozen_v11/sources.json")
-    require(file_hash(index) == FINGERPRINT, "fingerprint")
+    index = Path("results/frozen_v12/sources.json")
+    identity = json.loads(Path("results/frozen_v12/identity.json").read_bytes())
+    require(identity["total_fingerprint"] == FINGERPRINT, "fingerprint")
     sources = json.loads(index.read_bytes())
     for path in (RUNNER, READER):
-        sources[path] = result[path] = sha(git("show", "HEAD:"+path))
+        result[path] = sha(Path(path).read_bytes().replace(b"\r\n", b"\n"))
     for path, digest in sources.items():
         require(sha(Path(path).read_bytes().replace(b"\r\n", b"\n")) == digest, "source", path)
     return result
@@ -360,6 +363,8 @@ class R1Trace:
 
 
 def rc(inst, cfg, offset, finals):
+    if cfg.get("v12") is not None:
+        return rc_v12(inst, cfg, offset, finals)
     original = finals.calls.wrap(alns.verify)
     flags = []
     def observed(*args, **kwargs):
@@ -400,6 +405,58 @@ def rc(inst, cfg, offset, finals):
         trace.attach(row)
     curve(rows,events,"verified_incumbent")
     return rows,hist
+
+
+def rc_v12(inst, cfg, offset, finals):
+    """Run the frozen v1.2 scheduler and expose the same panel row contract."""
+    seed = 0 if offset is None else offset
+    solver = RCALNSBv12(cfg, seed=seed, variant=cfg.get("v12.variant", "b"))
+    t_cpu, t_wall = time.process_time(), time.perf_counter()
+    solver.schedule(inst)
+    total_cpu, total_wall = time.process_time()-t_cpu, time.perf_counter()-t_wall
+    rounds = [dict(k=r.k, seed=r.seed, mode=r.mode, start=r.start, end=r.end,
+                   iterations=r.iterations, hits=r.hits, misses=r.misses,
+                   completed=r.final is not None, feasible=bool(r.events),
+                   best_verified_cost=r.best_verified_cost,
+                   over_backup_excluded=r.over_backup_excluded,
+                   events=[dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4])
+                           for e in r.events]) for r in solver.rounds]
+    rows = []
+    for c, limit in zip(RATES, solver.clock.limits):
+        k, event = best_at_v12(solver.rounds, limit)
+        cpu, wall = solver.clock.times[limit]
+        if event is None:
+            result = vb.evaluate(inst, cfg, None)
+        else:
+            result = finals(inst, event[3], cfg)
+        selected = next((r for r in solver.rounds if r.k == k), None)
+        row = dict(method=vc.RC, c=c, budget=limit, cpu=cpu, wall=wall, best_round=k,
+                   rounds=sum(r.start < limit for r in solver.rounds),
+                   iterations=sum(r.iterations for r in solver.rounds if r.start < limit),
+                   cache_hits=sum(r.hits for r in solver.rounds if r.start < limit),
+                   full_verifications=sum(r.misses for r in solver.rounds if r.start < limit),
+                   r1_calls=0, r1_removed=0, r1_cpu=0.0,
+                   method_version="v1.2", round_modes=[r.mode for r in solver.rounds
+                                                        if r.start < limit],
+                   return_round=k, return_mode=selected.mode if selected else None,
+                   over_backup_excluded=sum(r.over_backup_excluded for r in solver.rounds
+                                            if r.start < limit),
+                   **result)
+        rows.append(row)
+    hist = dict(rounds=rounds, method_version="v1.2",
+                round_modes=[r.mode for r in solver.rounds],
+                return_round=solver.best_round,
+                return_mode=(next((r.mode for r in solver.rounds if r.k == solver.best_round), None)),
+                over_backup_excluded=sum(r.over_backup_excluded for r in solver.rounds),
+                total_cpu=total_cpu, total_wall=total_wall)
+    events = []
+    for r in solver.rounds:
+        for e in r.events:
+            if not events or e[2] < events[-1][2]:
+                events.append(dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4], round=r.k,
+                                   solution=e[3]))
+    curve(rows, events, "verified_incumbent")
+    return rows, hist
 
 
 def exact_moma(inst,cfg,offset,finals):
@@ -542,7 +599,11 @@ def decorate(job,rows,failed=False):
         record.update(iid=case["iid"],group=case["group"],n=case["n"],sha=case["sha"],
                       workflow=case["workflow"],sla=case["sla"],offset=offset,
                       rep=None if offset is None else offset-200,failed=failed,
-                      paired_offsets=list(OFFSETS) if offset is None else [offset])
+                      paired_offsets=list(OFFSETS) if offset is None else [offset],
+                      method_version=x.get("method_version", "v1.2" if x.get("method") == vc.RC else None),
+                      round_modes=x.get("round_modes"), return_round=x.get("return_round"),
+                      return_mode=x.get("return_mode"),
+                      over_backup_excluded=x.get("over_backup_excluded", 0))
         if not failed:
             for key in ("feasible","cpu","wall","iterations","full_verifications",
                         "early_rejections","cache_hits","final_cpu","final_wall"):
@@ -595,6 +656,15 @@ def child(job, attempt, path):
         obj = dict(ok=True,**trajectory(job))
     except Exception:
         obj = dict(ok=False,error=traceback.format_exc())
+    forbidden = tuple(name for name in ("torch", "torch_geometric", "gcnalns.gcn")
+                      if any(m == name or m.startswith(name + ".") for m in sys.modules))
+    obj["torch_modules_absent"] = not forbidden
+    obj["torch_modules_present"] = list(forbidden)
+    try:
+        assert not forbidden, forbidden
+    except AssertionError:
+        obj["ok"] = False
+        obj["error"] = "worker imported forbidden modules: " + repr(forbidden)
     obj.update(job=job,attempt=attempt,pid=os.getpid(),job_cpu=time.process_time()-start,
                job_wall=time.perf_counter()-wall,process_cpu=time.process_time())
     with gzip.open(path,"xb",compresslevel=3) as stream:
