@@ -9,3 +9,7 @@ results/real_v1/p6/v2/** -text
 scripts/gcn4_*.py text eol=lf
 results/real_v1/v5/gcn4/*.json -text
 results/real_v1/v5/gcn4/*.csv -text
+scripts/lo_*.py text eol=lf
+results/real_v1/v5/lo/*.md text eol=lf
+results/real_v1/v5/lo/*.json -text
+results/real_v1/v5/lo/*.csv -text
