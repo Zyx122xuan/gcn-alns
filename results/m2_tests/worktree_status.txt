@@ -1,0 +1,51 @@
+ M .gitattributes
+ M scripts/run_ablation.py
+ M scripts/run_formal.py
+ M src/gcnalns/algorithms/rc_alns_b_v12.py
+?? config/frozen/ablations_v12/
+?? config/frozen/rc_alns_v12.yaml
+?? results/frozen_v12/
+?? results/m2_tests/
+?? results/prereg_draft_v3/BRIEF_ZH_v3_4.md
+?? results/prereg_draft_v3/SHA256_v3_4.txt
+?? results/real_v1/v5/lo/TIMING_ZH.md
+?? results/real_v1/v5/lo/estimates.json
+?? results/real_v1/v5/lo/events.csv
+?? results/real_v1/v5/lo/neighborhood.json
+?? results/real_v1/v5/lo/sample.csv
+?? results/real_v1/v5/lo/single.json
+?? results/real_v1/v5/lo/timing.csv
+?? results/real_v1/v5/small_gap/
+?? results/real_v1/v6/complete_probe.json
+?? results/real_v1/v6/pause_137.json
+?? results/real_v1/v6/timing.json
+?? results/v12_dev/panel.jsonl
+?? results/v12_dev/regression.log
+?? results/v12_dev/regression_chunk_0_1.json
+?? results/v12_dev/regression_chunk_0_3.json
+?? results/v12_dev/regression_chunk_10_11.json
+?? results/v12_dev/regression_chunk_11_12.json
+?? results/v12_dev/regression_chunk_12_13.json
+?? results/v12_dev/regression_chunk_13_14.json
+?? results/v12_dev/regression_chunk_14_15.json
+?? results/v12_dev/regression_chunk_1_2.json
+?? results/v12_dev/regression_chunk_2_3.json
+?? results/v12_dev/regression_chunk_3_4.json
+?? results/v12_dev/regression_chunk_4_5.json
+?? results/v12_dev/regression_chunk_5_6.json
+?? results/v12_dev/regression_chunk_6_7.json
+?? results/v12_dev/regression_chunk_7_8.json
+?? results/v12_dev/regression_chunk_8_9.json
+?? results/v12_dev/regression_chunk_9_10.json
+?? results/v12_dev/regression_records.json
+?? scripts/lo_pilot.py
+?? scripts/lo_score.py
+?? scripts/lo_timing.py
+?? scripts/m2_dev_dry_run.py
+?? scripts/run_tests_isolated.py
+?? scripts/v6_oracle.py
+?? scripts/v6_report.py
+?? src/gcnalns/ablations/v12.py
+?? tests/test_lo_score.py
+?? tests/test_lo_timing.py
+?? tests/test_v6_oracle.py

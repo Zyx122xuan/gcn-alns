@@ -1,0 +1,574 @@
+[
+  {
+    "file": "tests/test_alibaba_snapshot.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      4,
+      0,
+      0
+    ],
+    "head_counts": [
+      4,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_budget_v2c.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      3,
+      0,
+      0
+    ],
+    "head_counts": [
+      3,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_ccr.py",
+    "v11_exit": 1,
+    "head_exit": 1,
+    "v11_counts": [
+      3,
+      1,
+      0
+    ],
+    "head_counts": [
+      3,
+      1,
+      0
+    ],
+    "same_failure": true
+  },
+  {
+    "file": "tests/test_dax_conflicts.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      6,
+      0,
+      0
+    ],
+    "head_counts": [
+      6,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_dax_parser.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      2,
+      0,
+      0
+    ],
+    "head_counts": [
+      2,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_frozen_method.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      8,
+      0,
+      0
+    ],
+    "head_counts": [
+      8,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_gcn4.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      6,
+      0,
+      0
+    ],
+    "head_counts": [
+      6,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_independent_pipeline.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      9,
+      0,
+      0
+    ],
+    "head_counts": [
+      9,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_preview_capacity.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      1,
+      0,
+      0
+    ],
+    "head_counts": [
+      1,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_protocol_and_provenance.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      18,
+      0,
+      0
+    ],
+    "head_counts": [
+      18,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_ra_repair.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      17,
+      0,
+      0
+    ],
+    "head_counts": [
+      17,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_rc_alns_b.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      12,
+      0,
+      0
+    ],
+    "head_counts": [
+      12,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_rc_alns_b_v12.py",
+    "v11_exit": null,
+    "head_exit": 0,
+    "v11_counts": null,
+    "head_counts": [
+      3,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_real_mapping.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      3,
+      0,
+      1
+    ],
+    "head_counts": [
+      3,
+      0,
+      1
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_real_pipeline.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      5,
+      0,
+      0
+    ],
+    "head_counts": [
+      5,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_real_protocol.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      5,
+      0,
+      1
+    ],
+    "head_counts": [
+      5,
+      0,
+      1
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_recovery_verifier.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      21,
+      0,
+      0
+    ],
+    "head_counts": [
+      21,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_removal_scores.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      7,
+      0,
+      0
+    ],
+    "head_counts": [
+      7,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_schedule_order.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      1,
+      0,
+      1
+    ],
+    "head_counts": [
+      1,
+      0,
+      1
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_strict_protection_policy.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      31,
+      0,
+      0
+    ],
+    "head_counts": [
+      31,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_synthetic_bytes.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      1,
+      0,
+      0
+    ],
+    "head_counts": [
+      1,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v4_cache.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      3,
+      0,
+      0
+    ],
+    "head_counts": [
+      3,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v4_cost.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      4,
+      0,
+      0
+    ],
+    "head_counts": [
+      4,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v4_upper.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      13,
+      0,
+      0
+    ],
+    "head_counts": [
+      13,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v4_worst_node.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      4,
+      0,
+      0
+    ],
+    "head_counts": [
+      4,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_comparisons.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      2,
+      0,
+      0
+    ],
+    "head_counts": [
+      2,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_entries.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      10,
+      0,
+      0
+    ],
+    "head_counts": [
+      10,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_entries_selection.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      2,
+      0,
+      0
+    ],
+    "head_counts": [
+      2,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_gate.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      6,
+      0,
+      0
+    ],
+    "head_counts": [
+      6,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_gate_stats.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      2,
+      0,
+      0
+    ],
+    "head_counts": [
+      2,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_incumbent.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      5,
+      0,
+      0
+    ],
+    "head_counts": [
+      5,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_phase.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      8,
+      0,
+      0
+    ],
+    "head_counts": [
+      8,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_phase_audit.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      4,
+      0,
+      0
+    ],
+    "head_counts": [
+      4,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_prune.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      7,
+      0,
+      0
+    ],
+    "head_counts": [
+      7,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_prune_report.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      2,
+      0,
+      0
+    ],
+    "head_counts": [
+      2,
+      0,
+      0
+    ],
+    "same_failure": false
+  },
+  {
+    "file": "tests/test_v5_supplement.py",
+    "v11_exit": 0,
+    "head_exit": 0,
+    "v11_counts": [
+      7,
+      0,
+      0
+    ],
+    "head_counts": [
+      7,
+      0,
+      0
+    ],
+    "same_failure": false
+  }
+]

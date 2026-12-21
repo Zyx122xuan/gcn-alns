@@ -1,0 +1,11 @@
+..................                                                       [100%]
+============================== warnings summary ===============================
+E:\software\Anaconda\Lib\site-packages\_pytest\cacheprovider.py:451
+  E:\software\Anaconda\Lib\site-packages\_pytest\cacheprovider.py:451: PytestCacheWarning: could not create cache path D:\wt\head\.pytest_cache\v\cache\nodeids: [WinError 5] �ܾ����ʡ�: 'D:\\wt\\head\\.pytest_cache'
+    config.cache.set("cache/nodeids", sorted(self.cached_nodeids))
+
+E:\software\Anaconda\Lib\site-packages\_pytest\stepwise.py:56
+  E:\software\Anaconda\Lib\site-packages\_pytest\stepwise.py:56: PytestCacheWarning: could not create cache path D:\wt\head\.pytest_cache\v\cache\stepwise: [WinError 5] �ܾ����ʡ�: 'D:\\wt\\head\\.pytest_cache'
+    session.config.cache.set(STEPWISE_CACHE_DIR, [])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

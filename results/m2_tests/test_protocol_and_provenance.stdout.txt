@@ -1,0 +1,329 @@
+.......FFFFFF.FF.F                                                       [100%]
+================================== FAILURES ===================================
+_______________ test_training_checkpoint_final_test_and_resume ________________
+
+protocol_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_training_checkpoint_final0/protocol.json')
+cfg = <gcnalns.config.Config object at 0x0000026FA1B96AE0>
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_training_checkpoint_final0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026FA1B95520>
+
+    def test_training_checkpoint_final_test_and_resume(protocol_path, cfg, tmp_path, monkeypatch):
+        pytest.importorskip("torch")
+        from gcnalns.gcn.train import save_model, train
+    
+        data = dataset.build_dataset(None, cfg, workers=1, alns_iter=0,
+                                     protocol_path=protocol_path)
+        model, meta = train(data, cfg, verbose=False)
+        checkpoint = tmp_path / "model.pt"
+        save_model(model, meta, cfg, checkpoint)
+        sidecar = load_json(str(checkpoint) + ".provenance.json")
+        assert sidecar["training"]["sample_splits"] == {
+            "train": ["train"], "val": ["val"], "test": [],
+        }
+        assert sidecar["training"]["dataset"]["config"]["alns"]["max_iter"] == 0
+        kwargs = dict(instances_dir=None, out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["HEFT", "GCN-ALNS"], model_path=str(checkpoint),
+                      protocol_path=protocol_path, split="test", workers=1, repeats=1,
+                      max_iter=0, verbose=False)
+>       first = runner.run_experiment(**kwargs)
+
+tests\test_protocol_and_provenance.py:144: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': '565909396746b5a8db39208986082659c7f0086b1bfcbaccc53f5a408c5e63fd', 'iid': 'test', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...aining_checkpoint_final0/results/solutions/main/795de46fda2594181951e22789a06202208634e872613af70dc1d65d9baf0c1c.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_training_checkpoint_final0\\results\\solutions\\main\\795de46fda2594181951e22789a06202208634e872613af70dc1d65d9baf0c1c.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+---------------------------- Captured stdout call -----------------------------
+  [ok]   train: 2 positives, 5 feasible solutions
+  [ok]   val: 2 positives, 5 feasible solutions
+____________ test_resume_refuses_changed_experiment_inputs[config] ____________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_resume_refuses_changed_ex0')
+cfg = <gcnalns.config.Config object at 0x0000026FAEEC1190>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026FAEEC3B30>
+change = 'config'
+
+    @pytest.mark.parametrize("change", ["config", "instance", "code", "solution"])
+    def test_resume_refuses_changed_experiment_inputs(tmp_path, cfg, monkeypatch, change):
+        path = _instance(tmp_path / "input.json", "unit", 10)
+        kwargs = dict(instances_dir=[path], out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["HEFT"], workers=1, repeats=1, verbose=False)
+>       first = runner.run_experiment(**kwargs)
+
+tests\test_protocol_and_provenance.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': '464a3044778e08c4c643bb98057b72f22147319280b53aa7f22f888c2914600f', 'iid': 'unit', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...sume_refuses_changed_ex0/results/solutions/main/ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_resume_refuses_changed_ex0\\results\\solutions\\main\\ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+___________ test_resume_refuses_changed_experiment_inputs[instance] ___________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_resume_refuses_changed_ex1')
+cfg = <gcnalns.config.Config object at 0x0000026FAEEC3F20>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026FAEEC15B0>
+change = 'instance'
+
+    @pytest.mark.parametrize("change", ["config", "instance", "code", "solution"])
+    def test_resume_refuses_changed_experiment_inputs(tmp_path, cfg, monkeypatch, change):
+        path = _instance(tmp_path / "input.json", "unit", 10)
+        kwargs = dict(instances_dir=[path], out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["HEFT"], workers=1, repeats=1, verbose=False)
+>       first = runner.run_experiment(**kwargs)
+
+tests\test_protocol_and_provenance.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': 'b4434dae89d2911a103468bec075d50749e46f8d03c54b9409854684b3229a72', 'iid': 'unit', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...sume_refuses_changed_ex1/results/solutions/main/ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_resume_refuses_changed_ex1\\results\\solutions\\main\\ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+_____________ test_resume_refuses_changed_experiment_inputs[code] _____________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_resume_refuses_changed_ex2')
+cfg = <gcnalns.config.Config object at 0x0000026FAEEC3EC0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026FAEEC3350>
+change = 'code'
+
+    @pytest.mark.parametrize("change", ["config", "instance", "code", "solution"])
+    def test_resume_refuses_changed_experiment_inputs(tmp_path, cfg, monkeypatch, change):
+        path = _instance(tmp_path / "input.json", "unit", 10)
+        kwargs = dict(instances_dir=[path], out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["HEFT"], workers=1, repeats=1, verbose=False)
+>       first = runner.run_experiment(**kwargs)
+
+tests\test_protocol_and_provenance.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': 'c7934ce5509280ad6580e35c2f7082177c309f3baf8f5e047d54e4eda0c7aa16', 'iid': 'unit', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...sume_refuses_changed_ex2/results/solutions/main/ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_resume_refuses_changed_ex2\\results\\solutions\\main\\ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+___________ test_resume_refuses_changed_experiment_inputs[solution] ___________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_resume_refuses_changed_ex3')
+cfg = <gcnalns.config.Config object at 0x0000026FAEF57140>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026FAEF54EC0>
+change = 'solution'
+
+    @pytest.mark.parametrize("change", ["config", "instance", "code", "solution"])
+    def test_resume_refuses_changed_experiment_inputs(tmp_path, cfg, monkeypatch, change):
+        path = _instance(tmp_path / "input.json", "unit", 10)
+        kwargs = dict(instances_dir=[path], out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["HEFT"], workers=1, repeats=1, verbose=False)
+>       first = runner.run_experiment(**kwargs)
+
+tests\test_protocol_and_provenance.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': 'fa05596856d00b8008fb2bc95df8bebada1177abf0123469d555a11f570e17ad', 'iid': 'unit', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...sume_refuses_changed_ex3/results/solutions/main/ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_resume_refuses_changed_ex3\\results\\solutions\\main\\ab5eff73b5b6f96d65a9b5b54e162e5f5cd306007cfc72e08216c76a077403aa.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+______________________ test_resume_refuses_changed_model ______________________
+
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_resume_refuses_changed_mo0')
+cfg = <gcnalns.config.Config object at 0x0000026FAEF54E30>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026FAEF56540>
+
+    def test_resume_refuses_changed_model(tmp_path, cfg, monkeypatch):
+        # A scheduler stub isolates the resume check from torch deserialization.
+        from gcnalns.algorithms.heft import HEFT
+        monkeypatch.setattr(runner, "make_scheduler", lambda *a, **kw: HEFT(cfg))
+        path = _instance(tmp_path / "input.json", "unit", 10)
+        checkpoint = tmp_path / "model.pt"
+        checkpoint.write_bytes(b"version-one")
+        kwargs = dict(instances_dir=[path], out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["GCN-ALNS"], model_path=str(checkpoint),
+                      workers=1, repeats=1, verbose=False)
+>       runner.run_experiment(**kwargs)
+
+tests\test_protocol_and_provenance.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'GCN-ALNS', 'experiment_id': 'a85ba4f46ec3a1df916a6fdf5327e5473e1e1ec1819a5146f49ae3540307709a', 'iid': 'unit', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...sume_refuses_changed_mo0/results/solutions/main/3c2ec0446488139e344f9a112d7b3aaf5b3d2ddec9a68af8e468d58aab039c79.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_resume_refuses_changed_mo0\\results\\solutions\\main\\3c2ec0446488139e344f9a112d7b3aaf5b3d2ddec9a68af8e468d58aab039c79.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+______________ test_output_cannot_mix_validation_and_final_test _______________
+
+protocol_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_output_cannot_mix_validat0/protocol.json')
+cfg = <gcnalns.config.Config object at 0x0000026FAF0D7410>
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_output_cannot_mix_validat0')
+
+    def test_output_cannot_mix_validation_and_final_test(protocol_path, cfg, tmp_path):
+        kwargs = dict(instances_dir=None, out_dir=tmp_path / "results", cfg=cfg,
+                      algorithms=["HEFT"], protocol_path=protocol_path, workers=1,
+                      verbose=False)
+>       runner.run_experiment(**kwargs, split="val", tag="validation")
+
+tests\test_protocol_and_provenance.py:219: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': 'baa0db451aa213db24b8ca2d3577b4fe4149da86c2f7f2508c4a0a055a4c86d4', 'iid': 'val', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...annot_mix_validat0/results/solutions/validation/c403788d303761a719ab667366d7e393585d4d827db88063d28f3b4e2ef15de6.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_output_cannot_mix_validat0\\results\\solutions\\validation\\c403788d303761a719ab667366d7e393585d4d827db88063d28f3b4e2ef15de6.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+_______________ test_solver_test_includes_infeasible_instances ________________
+
+protocol_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_solver_test_includes_infe0/protocol.json')
+cfg = <gcnalns.config.Config object at 0x0000026FAEF55100>
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_solver_test_includes_infe0')
+
+    def test_solver_test_includes_infeasible_instances(protocol_path, cfg, tmp_path):
+        splits = load_protocol(protocol_path)["splits"]
+        extra_path = _instance(tmp_path / "infeasible.json", "infeasible-test", 40)
+        raw = load_json(extra_path)
+        raw["recovery_window"] = 0.0
+        save_json(raw, extra_path)
+        splits["test"].append(instance_record(extra_path))
+        path = tmp_path / "unfiltered_protocol.json"
+        write_protocol(path, splits)
+>       rows = runner.run_experiment(None, tmp_path / "results", cfg,
+                                     protocol_path=path, split="test", algorithms=["HEFT"],
+                                     workers=1, verbose=False)
+
+tests\test_protocol_and_provenance.py:233: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': '5a652121036fc588f7b9b5b8d376f39abc5e9c753c575a07864558fcffca9a0c', 'iid': 'infeasible-test', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...lver_test_includes_infe0/results/solutions/main/582468832ce3a2beeea56007f3d40e0032b93f286e223ed7af34c7c90f3c290b.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_solver_test_includes_infe0\\results\\solutions\\main\\582468832ce3a2beeea56007f3d40e0032b93f286e223ed7af34c7c90f3c290b.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+_______________ test_scale_selection_stays_in_original_protocol _______________
+
+protocol_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_scale_selection_stays_in_0/protocol.json')
+cfg = <gcnalns.config.Config object at 0x0000026FAEF55D90>
+tmp_path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}/Temp/pytest-of-Administrator/pytest-7/test_scale_selection_stays_in_0')
+
+    def test_scale_selection_stays_in_original_protocol(protocol_path, cfg, tmp_path):
+        splits = load_protocol(protocol_path)["splits"]
+        path = _instance(tmp_path / "medium.json", "medium-test", 50)
+        raw = load_json(path)
+        raw["meta"]["scale"] = "medium"
+        save_json(raw, path)
+        splits["test"].append(instance_record(path))
+        protocol = tmp_path / "multiscale.json"
+        frozen = write_protocol(protocol, splits)
+        out = tmp_path / "results"
+>       rows = runner.run_experiment(None, out, cfg, protocol_path=protocol, split="test",
+                                     instance_scales=["medium"], algorithms=["HEFT"],
+                                     workers=1, verbose=False)
+
+tests\test_protocol_and_provenance.py:257: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\gcnalns\experiments\runner.py:392: in run_experiment
+    rec = _run_one(task)
+src\gcnalns\experiments\runner.py:102: in _run_one
+    save_json({"experiment_id": context["experiment_id"], "tag": tag,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+obj = {'algorithm': 'HEFT', 'experiment_id': 'f4f8c3175ae80e85f3cd49a13bdb1403dd24e468c83bba975ee953484604d624', 'iid': 'medium-test', 'meta': {}, ...}
+path = WindowsPath('C:/Users/Administrator/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{999e5b97-9db2-44bd...ale_selection_stays_in_0/results/solutions/main/a49e4adfcbb62799683985785c942f840cf13609905209516386492f82b357c7.json')
+
+    def save_json(obj: Any, path: str | Path) -> None:
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+>       with open(path, "w", encoding="utf-8") as fh:
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{999e5b97-9db2-44bd-a201-175121ba6617}\\Temp\\pytest-of-Administrator\\pytest-7\\test_scale_selection_stays_in_0\\results\\solutions\\main\\a49e4adfcbb62799683985785c942f840cf13609905209516386492f82b357c7.json'
+
+src\gcnalns\utils\io.py:28: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED tests/test_protocol_and_provenance.py::test_training_checkpoint_final_test_and_resume
+FAILED tests/test_protocol_and_provenance.py::test_resume_refuses_changed_experiment_inputs[config]
+FAILED tests/test_protocol_and_provenance.py::test_resume_refuses_changed_experiment_inputs[instance]
+FAILED tests/test_protocol_and_provenance.py::test_resume_refuses_changed_experiment_inputs[code]
+FAILED tests/test_protocol_and_provenance.py::test_resume_refuses_changed_experiment_inputs[solution]
+FAILED tests/test_protocol_and_provenance.py::test_resume_refuses_changed_model
+FAILED tests/test_protocol_and_provenance.py::test_output_cannot_mix_validation_and_final_test
+FAILED tests/test_protocol_and_provenance.py::test_solver_test_includes_infeasible_instances
+FAILED tests/test_protocol_and_provenance.py::test_scale_selection_stays_in_original_protocol

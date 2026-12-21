@@ -1,0 +1,1744 @@
+{
+  "instances": 17,
+  "methods": [
+    "Critical-Path Backup",
+    "Critical-Path Backup+RA",
+    "Critical-Path Backup+RA+R1",
+    "Criticality-Based Hybrid",
+    "Criticality-Based Hybrid+RA",
+    "Criticality-Based Hybrid+RA+R1",
+    "Full-Proactive",
+    "Full-Proactive+RA",
+    "Full-Proactive+RA+R1",
+    "HEFT",
+    "HEFT+RA",
+    "HEFT+RA+R1",
+    "HFWPF",
+    "HFWPF+RA",
+    "HFWPF+RA+R1",
+    "PEFT",
+    "PEFT+RA",
+    "PEFT+RA+R1",
+    "RA-MOMA",
+    "RA-MOMA+RA",
+    "RA-MOMA+RA+R1",
+    "RA-MOMA-exact",
+    "RC-ALNS-B",
+    "RECR-D",
+    "RECR-D+RA",
+    "RECR-D+RA+R1",
+    "Reactive-Only",
+    "Reactive-Only+RA",
+    "Reactive-Only+RA+R1",
+    "Reliability-Aware",
+    "Reliability-Aware+RA",
+    "Reliability-Aware+RA+R1",
+    "Standard-GA",
+    "Standard-GA+RA",
+    "Standard-GA+RA+R1"
+  ],
+  "method_count": 35,
+  "ablations": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+  ],
+  "ablation_count": 8,
+  "v12_smoke_rows": [
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw2_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_medium_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_medium_draw2_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Montage_high_h6_medium_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_CyberShake_low_h90_loose_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_Epigenomics_medium_h7_tight_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_LIGO_medium_h72_medium_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "dev100_SIPHT_low_h21_loose_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Montage_medium_medium_loose_1",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "v1.2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A1",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A2",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A3",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A4",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A5",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A6",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A7",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "passive"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    },
+    {
+      "iid": "LIGO_large_medium_medium_r0",
+      "variant": "A8",
+      "ok": true,
+      "rounds": 1,
+      "modes": [
+        "hybrid"
+      ],
+      "iterations": 1,
+      "torch_modules_absent": true
+    }
+  ],
+  "v12_smoke_count": 153,
+  "v12_smoke_ok": true,
+  "unchanged_baseline_summary": "results/formal_dry_dev/run/summary.json",
+  "workers": 26,
+  "wall_seconds": 92.89959750010166,
+  "torch_modules_asserted_per_worker": true,
+  "note": "Unchanged-method coverage reuses the committed development dry-run summary. v1.2 and A1-A8 are checked here with max_iter=1."
+}
