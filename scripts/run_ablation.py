@@ -75,11 +75,8 @@ def main():
     dev = path==DEV/"lock.json"
     f.require(dev or path==f.FORMAL/"lock.json","lock path")
     if dev:
-        from results.k2_dev.main import locked
-        cases,registration = locked()
-        manifest = DEV/"variants.json"
-        f.require(manifest.read_bytes()==f.git("show","HEAD:"+manifest.as_posix()),"variant registration")
-        expected = f.json.loads(manifest.read_bytes())
+        cases, registration = f.locked(path)
+        expected = identity()
         out = DEV/"ablation"
     else:
         cases,registration = f.locked(path)

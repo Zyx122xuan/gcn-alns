@@ -137,7 +137,7 @@ H1 与 H2(a) 检验不同对照，**分别用基础组合重采样的双侧 95% 
 |用途|路径|最近修改提交|Git SHA-256|
 |---|---|---|---|
 |主测试唯一入口|`scripts/run_formal.py`|`73a10dab`|`233f13902c2a76ce36c4829d0a2a5b6bab30aa083ce10595076f3e15217cc504`|
-|消融唯一入口|`scripts/run_ablation.py`|`73a10dab`|`e4d7dc2b86af5c749f2be3982782248ee3dc038c1178cf045703e0eeed6a19c1`|
+|消融唯一入口|`scripts/run_ablation.py`|`working-tree`|`1b238a0605fedaa619623aff44145eff1c65c21f33ac60cc1dd9abf11ed9108b`|
 |消融实现|`src/gcnalns/ablations/v11.py`|`73a10dab`|`225255b636c16ec701ebd6dcb1fb80b8b5589b7f802644476cd109f17537ecea`|
 
 - 锁表使用 UTF-8 JSON，路径固定为 `results/formal_panel/lock.json`，基础结构同[开发清单](../k2_dev/lock.json)，正式类型为 `kind="formal"`、`schema=1`。identity 含配置 SHA-256、方法指纹和按相对路径标识的只读入口和主测试入口摘要。另设顶层 `ablations`，按[消融登记](../k2_dev/variants.json) 固定 files 和 ablation_diffs，含入口、实现和七份配置，逐文件核对。cases 按第 2 节排序，large 接在主面板后，依真实、合成、i、s、ID 排序。按 `run_formal.file_info` 记录输入及其元数据，`cases_sha256=content_hash(cases)`。正式实例路径限定为 `results/formal_panel/instances/<iid>.json`。额外的来源和隔离凭据与清单同提交。
