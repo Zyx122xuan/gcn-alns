@@ -1,0 +1,41 @@
+{
+  "step": "M3-v1.1-replay",
+  "start_head": "c867c5443701da72c27236c96683ebe6f4aa9bd0",
+  "start_status_porcelain": "",
+  "harness": "results/k2_dev/frozen.py -> results/k_dev/frozen.py -> results/frozen_v11/replay.py",
+  "new_output": "results/m3_tests/v11_replay",
+  "summary": {
+    "config": "ab1f5b09cb13a2dd45f89993cba01f0f8c4062ba5666ab59ce76867540f2a5d7",
+    "changes": {
+      "verifier_impl": "v1.1",
+      "verifier_e1": true
+    },
+    "panel": "537544621e3741f31e08942e85765750f48cffb4e5cde80e7d46c3958c035054",
+    "workers": 26,
+    "threads": 1,
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "frozen": 975,
+    "feasible": 828,
+    "paired": 195,
+    "trajectories": 360,
+    "records": 493984,
+    "wall": 3851.4679999999935
+  },
+  "rows": {
+    "frozen2": 975,
+    "trajectory": 360
+  },
+  "sha256": {
+    "frozen2.csv": "34fbed1dfdc075390085cce45800cc0e4394bd3271a803fa1e292660c4b03bd3",
+    "trajectory.csv": "b59b85529739422adb4e379b539af594f7304f53e242aa137b9baa866fd98dfa",
+    "summary.json": "f79e596d0378bdb8ae3c212ed34cab4817755ac623f33238f19d79d6268ef236"
+  },
+  "verification": "existing results/k_dev/frozen.py verify passed",
+  "coverage": {
+    "historical_frozen2": 975,
+    "historical_trajectory": 360,
+    "historical_records": 493984,
+    "all_consistent": true
+  },
+  "correction": "v3.4.2 harness-missing statement is corrected. The committed K2 harness exists and the new output was verified against frozen_v11, verify_v11_dev, and v11_search_dev."
+}

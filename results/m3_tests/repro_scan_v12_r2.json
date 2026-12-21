@@ -1,0 +1,11 @@
+{
+  "correction": "v1.1 replay harness was present in committed results/k2_dev/frozen.py, results/k_dev/frozen.py, results/frozen_v11/replay.py, and results/verify_v11_dev/regress.py. The prior v3.4.2 missing-harness statement is withdrawn.",
+  "verification": "PASS via results/k_dev/frozen.py",
+  "coverage": {
+    "historical_frozen2": 975,
+    "historical_trajectory": 360,
+    "historical_records": 493984,
+    "all_consistent": true
+  },
+  "output": "results/m3_tests/v11_replay"
+}
