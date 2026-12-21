@@ -58,4 +58,4 @@ M 的开发面板结果保存在 `results/v12_dev/BRIEF_ZH.md`。v1.2b 相对 A7
 
 ## 提交与待决定事项
 
-待提交两个前缀分别为 `Freeze RC-ALNS v1.2:` 和后续 `Evaluate v1.2 on dev:`。本次实现没有纳入 `.gitattributes` 及其它既有未提交文件。当前工作区未提交文件清单见 `results/m2_tests/worktree_status.txt`，其中 Lo 相关文件与 v1.1 53 个方法文件、v1.2 新增方法、`formal_pools.py`、两个入口的交集均为空。Lo 文件工作区与 `git show HEAD` SHA-256 逐项记录于 `results/m2_tests/lo_fingerprint.json`，`.gitattributes` 只为 `scripts/lo_*.py`、Lo 文本和 JSON/CSV 设置换行/二进制属性，不改变这些现有文件内容。
+已提交 `64ad0824`（`Freeze RC-ALNS v1.2:`）、`c74ca233`（`Evaluate v1.2 on dev:`）和 `4c554e41`（入口锁表修正，仍使用冻结前缀）。本次实现没有纳入 `.gitattributes` 及其它既有未提交文件。当前工作区未提交文件清单见 `results/m2_tests/worktree_status.txt`，其中 Lo 相关文件与 v1.1 53 个方法文件、v1.2 新增方法、`formal_pools.py`、两个入口的交集均为空。Lo 文件工作区与 `git show HEAD` SHA-256 逐项记录于 `results/m2_tests/lo_fingerprint.json`，`.gitattributes` 只为 `scripts/lo_*.py`、Lo 文本和 JSON/CSV 设置换行/二进制属性，不改变这些现有文件内容。
