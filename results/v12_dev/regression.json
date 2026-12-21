@@ -1,0 +1,14 @@
+{
+  "cases": 15,
+  "offsets": 3,
+  "trajectories": 45,
+  "comparisons": 180,
+  "elapsed_wall": 7237.777938100044,
+  "v11_frozen_counts": {
+    "replays": 975,
+    "trajectories": 360,
+    "items": 493984
+  },
+  "v12a_exact": true,
+  "v12b_unit": true
+}

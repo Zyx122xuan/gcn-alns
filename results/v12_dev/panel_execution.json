@@ -1,0 +1,14 @@
+{
+  "jobs": 2880,
+  "workers": 26,
+  "threads": 1,
+  "seed": 2026,
+  "wall": 13265.219000000041,
+  "python": "3.12.4",
+  "configs": {
+    "v1.1": "ab1f5b09cb13a2dd45f89993cba01f0f8c4062ba5666ab59ce76867540f2a5d7",
+    "v1.2a": "2b576395523a5c331bee7116029f2ed5bd01f8fc5f536e9aa2f93f0b49a16c92",
+    "v1.2b": "ce69256acc8c9615547cccb92e0ae8459d38876a836a94063ab6746e88b2e25d",
+    "A7": "d3d9ac2b7ad957cc5b1abcfac95cdee45bfe6dbe1573d09ff2414d7da2732ad9"
+  }
+}
