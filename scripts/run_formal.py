@@ -207,7 +207,8 @@ def locked(path):
     else:
         require(subject.startswith("Lock formal panel:"), "wrong lock commit")
     raw = path.read_bytes()
-    require(raw==git("show",commit+":"+path.as_posix()), "lock bytes changed")
+    require(raw.replace(b"\r\n",b"\n")==git("show",commit+":"+path.as_posix()).replace(b"\r\n",b"\n"),
+            "lock bytes changed")
     obj = json.loads(raw)
     expected_kind = "regression" if path.parent == REGRESSION else ("development" if dev else "formal")
     require(obj["kind"]==expected_kind and obj["schema"]==1
