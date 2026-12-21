@@ -361,3 +361,12 @@
 {"index":360,"attempt":1,"exitcode":0,"sha":"e20e6c87eaec0db5f55605e7544cf1129f6104851f29d28eef8d568c4c1fd616","ok":true,"error":null,"pid":38748,"job_cpu":200.515625,"job_wall":201.01894179999363}
 {"index":229,"attempt":1,"exitcode":0,"sha":"e290dde3ac06a044f7861598967391923678203c8fe90651200b7b608f1abc64","ok":true,"error":null,"pid":10036,"job_cpu":1011.28125,"job_wall":1014.4295865000458}
 {"index":231,"attempt":1,"exitcode":0,"sha":"4d2606ce967b5633f2878d8d875302ff9652993becf747ea52a1d33f6266b6fa","ok":true,"error":null,"pid":43584,"job_cpu":1011.6875,"job_wall":1014.3409740999341}
+{"index":18,"attempt":2,"exitcode":0,"sha":"2070e74d4a6f2ed3ed38878f5ab6a1c44595c0c445ebe932afad5907c600d871","ok":true,"error":null,"pid":22124,"job_cpu":null,"job_wall":2006.9908672000747}
+{"index":99,"attempt":2,"exitcode":0,"sha":"65f1e99c511a9af1249d5cadce54b264ae8a2be98aa03b1f84e7686409e8a75b","ok":true,"error":null,"pid":32280,"job_cpu":null,"job_wall":2014.904272899963}
+{"index":165,"attempt":2,"exitcode":0,"sha":"35dfd58afdcbd9cbf0cffb4c5eb627415f914bd69c33561a2b314031a730e267","ok":true,"error":null,"pid":31128,"job_cpu":null,"job_wall":2005.1829166000243}
+{"index":191,"attempt":2,"exitcode":0,"sha":"fde1aebb04e17899fd10ad5a3746fd4fe128ba2c9b71301e31d27d0b486023e2","ok":true,"error":null,"pid":38440,"job_cpu":null,"job_wall":2012.3339485001052}
+{"index":240,"attempt":2,"exitcode":0,"sha":"27810241dc0e583186af2a915260c6f81f99e304e1bafe1805ddecd0a6667edc","ok":true,"error":null,"pid":22140,"job_cpu":null,"job_wall":2004.9277722000843}
+{"index":275,"attempt":2,"exitcode":0,"sha":"b3e9c04f7e89b91393ad4e84a20a8b6c9455c60cc254d717e9d5a0681adcd817","ok":true,"error":null,"pid":18836,"job_cpu":null,"job_wall":1006.1860055999132}
+{"index":342,"attempt":2,"exitcode":0,"sha":"141259e687d0cb3586e4cd2e05205d55341788c2250314bb3066ac7e0c72dc69","ok":true,"error":null,"pid":20508,"job_cpu":null,"job_wall":2005.343957300065}
+{"index":347,"attempt":2,"exitcode":0,"sha":"d6dc439cecc4a53f6ed4a4174b25f14fb5f06327e433cefdcaa417c9b116c3c2","ok":true,"error":null,"pid":40112,"job_cpu":null,"job_wall":1009.696891300031}
+{"index":354,"attempt":2,"exitcode":0,"sha":"8d63d21a12c8e7cec14c97ba51dc4cf540f9873d04ad3e6a238d941d93eee343","ok":true,"error":null,"pid":35036,"job_cpu":null,"job_wall":1000.396012299927}

@@ -1,0 +1,212 @@
+{
+  "source": "results/formal_dry_dev_r2/ablation",
+  "jobs": [
+    {
+      "index": 18,
+      "method": "A1",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 200,
+      "n": 1000
+    },
+    {
+      "index": 99,
+      "method": "A6",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 202,
+      "n": 1000
+    },
+    {
+      "index": 165,
+      "method": "A6",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 201,
+      "n": 1000
+    },
+    {
+      "index": 191,
+      "method": "A6",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 200,
+      "n": 1000
+    },
+    {
+      "index": 240,
+      "method": "A1",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 201,
+      "n": 1000
+    },
+    {
+      "index": 275,
+      "method": "A6",
+      "iid": "LIGO_large_medium_medium_r0",
+      "rep": null,
+      "offset": 201,
+      "n": 500
+    },
+    {
+      "index": 342,
+      "method": "A1",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 202,
+      "n": 1000
+    },
+    {
+      "index": 347,
+      "method": "A6",
+      "iid": "LIGO_large_medium_medium_r0",
+      "rep": null,
+      "offset": 202,
+      "n": 500
+    },
+    {
+      "index": 354,
+      "method": "A1",
+      "iid": "LIGO_large_medium_medium_r0",
+      "rep": null,
+      "offset": 201,
+      "n": 500
+    }
+  ],
+  "initial_reason": "首轮 run_ablation 在 Ctrl-C 终止等待阶段，长作业尚未写入 attempt/journal。没有观察到算法异常或 worker 崩溃。",
+  "retry_mode": "独立 Start-Process 后台 Python 进程，每个作业写 started/done/failed 标记和独立 json.gz",
+  "status": "complete",
+  "completed": 9,
+  "all_ok": true,
+  "results": [
+    {
+      "index": 18,
+      "method": "A1",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 200,
+      "n": 1000,
+      "job_wall_seconds": 2006.9908672000747,
+      "job_cpu_seconds": 2000.90625,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 99,
+      "method": "A6",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 202,
+      "n": 1000,
+      "job_wall_seconds": 2014.904272899963,
+      "job_cpu_seconds": 2000.578125,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 165,
+      "method": "A6",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 201,
+      "n": 1000,
+      "job_wall_seconds": 2005.1829166000243,
+      "job_cpu_seconds": 2000.734375,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 191,
+      "method": "A6",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 200,
+      "n": 1000,
+      "job_wall_seconds": 2012.3339485001052,
+      "job_cpu_seconds": 2007.6875,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 240,
+      "method": "A1",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 201,
+      "n": 1000,
+      "job_wall_seconds": 2004.9277722000843,
+      "job_cpu_seconds": 2000.25,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 275,
+      "method": "A6",
+      "iid": "LIGO_large_medium_medium_r0",
+      "rep": null,
+      "offset": 201,
+      "n": 500,
+      "job_wall_seconds": 1006.1860055999132,
+      "job_cpu_seconds": 1003.609375,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 342,
+      "method": "A1",
+      "iid": "devlarge_CyberShake_medium_h7_tight_real",
+      "rep": 0,
+      "offset": 202,
+      "n": 1000,
+      "job_wall_seconds": 2005.343957300065,
+      "job_cpu_seconds": 2000.09375,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 347,
+      "method": "A6",
+      "iid": "LIGO_large_medium_medium_r0",
+      "rep": null,
+      "offset": 202,
+      "n": 500,
+      "job_wall_seconds": 1009.696891300031,
+      "job_cpu_seconds": 1007.3125,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    },
+    {
+      "index": 354,
+      "method": "A1",
+      "iid": "LIGO_large_medium_medium_r0",
+      "rep": null,
+      "offset": 201,
+      "n": 500,
+      "job_wall_seconds": 1000.396012299927,
+      "job_cpu_seconds": 997.875,
+      "rows": 3,
+      "torch_modules_absent": true,
+      "torch_modules_present": [],
+      "done": true
+    }
+  ],
+  "total_cpu_seconds": 15019.046875,
+  "total_wall_sum_seconds": 15065.962643900188
+}

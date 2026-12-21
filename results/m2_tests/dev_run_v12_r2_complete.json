@@ -1,0 +1,182 @@
+{
+  "planned_jobs": 372,
+  "completed_jobs": 372,
+  "crashes": 0,
+  "failed": 0,
+  "rows": 1116,
+  "workers": 26,
+  "torch_assertions": {
+    "all": true,
+    "states": [
+      "(True, ())"
+    ]
+  },
+  "fields": [
+    "active",
+    "backup",
+    "best_generation",
+    "best_round",
+    "budget",
+    "c",
+    "c_base",
+    "cache_hits",
+    "comm",
+    "completed",
+    "cost",
+    "cpu",
+    "deadline",
+    "deployment_id",
+    "early_cpu",
+    "early_rejections",
+    "event_source",
+    "extra",
+    "extra_granted",
+    "extra_ra_cpu",
+    "extra_ra_wall",
+    "failed",
+    "feasible",
+    "final_cpu",
+    "final_scenarios",
+    "final_verify_cpu",
+    "final_wall",
+    "first_confirmed_cpu",
+    "first_cpu",
+    "full_cpu",
+    "full_scenarios",
+    "full_verifications",
+    "generation",
+    "group",
+    "iid",
+    "improvements",
+    "initial_complete",
+    "initial_evals",
+    "iterations",
+    "margin",
+    "method",
+    "method_version",
+    "n",
+    "offset",
+    "over_backup_excluded",
+    "paired_offsets",
+    "passive",
+    "primary",
+    "r1_calls",
+    "r1_cpu",
+    "r1_removed",
+    "r1_wall",
+    "r_eff",
+    "r_max",
+    "ra_accepted",
+    "ra_calls",
+    "ra_cpu",
+    "ra_limit",
+    "ra_overrun",
+    "ra_reason",
+    "ra_wall",
+    "recovery",
+    "rep",
+    "replicas",
+    "reserve",
+    "return_mode",
+    "return_round",
+    "round_modes",
+    "rounds",
+    "scenario_stats",
+    "search_cpu",
+    "search_overrun",
+    "search_wall",
+    "sha",
+    "shared_from_c",
+    "sla",
+    "solution",
+    "wall",
+    "workflow",
+    "worst_key",
+    "worst_kind"
+  ],
+  "fields_complete": true,
+  "groups": {
+    "A4_nonlarge": {
+      "jobs": 45,
+      "cpu": 2074.796875,
+      "wall_sum": 2084.3511874001706,
+      "wall_max": 99.07423390005715,
+      "wall_lower_bound_26proc": 79.7998798076923
+    },
+    "A1_large": {
+      "jobs": 6,
+      "cpu": 9017.25,
+      "wall_sum": 9043.206645900267,
+      "wall_max": 2006.9908672000747,
+      "wall_lower_bound_26proc": 346.8173076923077
+    },
+    "A8_nonlarge": {
+      "jobs": 45,
+      "cpu": 2194.28125,
+      "wall_sum": 2202.4323496998986,
+      "wall_max": 102.65903450001497,
+      "wall_lower_bound_26proc": 84.3954326923077
+    },
+    "A2_nonlarge": {
+      "jobs": 45,
+      "cpu": 2244.859375,
+      "wall_sum": 2253.906503300066,
+      "wall_max": 98.3604684000602,
+      "wall_lower_bound_26proc": 86.3407451923077
+    },
+    "A3_nonlarge": {
+      "jobs": 45,
+      "cpu": 2117.53125,
+      "wall_sum": 2126.599322100403,
+      "wall_max": 100.55742760002613,
+      "wall_lower_bound_26proc": 81.44350961538461
+    },
+    "A7_nonlarge": {
+      "jobs": 45,
+      "cpu": 2281.671875,
+      "wall_sum": 2291.8487594997277,
+      "wall_max": 97.30523160006851,
+      "wall_lower_bound_26proc": 87.75661057692308
+    },
+    "A6_nonlarge": {
+      "jobs": 45,
+      "cpu": 5526.46875,
+      "wall_sum": 5548.945720300428,
+      "wall_max": 202.3126726000337,
+      "wall_lower_bound_26proc": 212.5564903846154
+    },
+    "A5_nonlarge": {
+      "jobs": 45,
+      "cpu": 556.828125,
+      "wall_sum": 559.3634029997047,
+      "wall_max": 24.870503699989058,
+      "wall_lower_bound_26proc": 21.416466346153847
+    },
+    "A1_nonlarge": {
+      "jobs": 45,
+      "cpu": 2231.546875,
+      "wall_sum": 2240.2895924998447,
+      "wall_max": 98.34824560000561,
+      "wall_lower_bound_26proc": 85.82872596153847
+    },
+    "A6_large": {
+      "jobs": 6,
+      "cpu": 9031.609375,
+      "wall_sum": 9062.64500899997,
+      "wall_max": 2014.904272899963,
+      "wall_lower_bound_26proc": 347.36959134615387
+    }
+  },
+  "totals": {
+    "cpu_seconds": 37276.84375,
+    "cpu_hours": 10.354678819444445,
+    "wall_sum_seconds": 37413.58849270048,
+    "wall_lower_bound_26proc": 1433.7247596153845,
+    "observed_max_job_wall_seconds": 2014.904272899963
+  },
+  "estimates": {
+    "main_panel_ablation": "372 jobs measured above",
+    "large_appendix": "12 large jobs measured above",
+    "formal_main_test": "not rerun in M2-5, retain prior registered estimate pending full method-label run"
+  }
+}
