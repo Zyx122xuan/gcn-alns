@@ -89,6 +89,30 @@ def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
 
 
+def provenance():
+    """Capture the exact source identity attached to every execution record."""
+    status = subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT,
+                                     text=True).splitlines()
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT,
+                                   text=True).strip()
+    identity = json.loads(Path("results/frozen_v12_r2/identity.json").read_bytes())
+    sources = json.loads(Path("results/frozen_v12_r2/sources.json").read_bytes())
+    files = {path: sha(Path(path).read_bytes().replace(b"\r\n", b"\n"))
+             for path in sorted(sources)}
+    return dict(head=head, clean=not status, status=status, files=files,
+                total_fingerprint=identity["total_fingerprint"])
+
+
+def require_provenance(*, formal):
+    p = provenance()
+    require(not formal or p["clean"], "formal execution requires clean workspace")
+    identity = json.loads(Path("results/frozen_v12_r2/identity.json").read_bytes())
+    for path, expected in identity["files"].items():
+        require(p["files"].get(path) == expected, "runtime source fingerprint", path)
+    require(p["total_fingerprint"] == FINGERPRINT, "runtime total fingerprint")
+    return p
+
+
 def encode(obj):
     return json.dumps(json_safe(obj), separators=(",", ":"), ensure_ascii=False, allow_nan=False).encode()
 
@@ -701,6 +725,7 @@ def child(job, attempt, path):
                       if any(m == name or m.startswith(name + ".") for m in sys.modules))
     obj["torch_modules_absent"] = not forbidden
     obj["torch_modules_present"] = list(forbidden)
+    obj["provenance"] = provenance()
     try:
         assert not forbidden, forbidden
     except AssertionError:
@@ -726,7 +751,8 @@ def execute(jobs,out,identity):
     out.mkdir(parents=True, exist_ok=False)
     logs=out/"attempts"
     logs.mkdir()
-    save(out/"dispatch.json",dict(identity=identity,workers=WORKERS,seed=2026,
+    prov = require_provenance(formal=identity["kind"] == "formal")
+    save(out/"dispatch.json",dict(provenance=prov,identity=identity,workers=WORKERS,seed=2026,
                                   threads=THREADS,python=sys.version,jobs=jobs))
     pending=deque((i,1) for i in range(len(jobs)))
     context=mp.get_context("spawn")
@@ -748,7 +774,7 @@ def execute(jobs,out,identity):
                 proc.join()
                 job=jobs[i]
                 obj=read_attempt(path,job,attempt,proc.exitcode)
-                log.write(encode(dict(index=i,attempt=attempt,exitcode=proc.exitcode,
+                log.write(encode(dict(provenance=prov,index=i,attempt=attempt,exitcode=proc.exitcode,
                                       sha=file_hash(path) if path.exists() else None,
                                       ok=obj["ok"],error=obj.get("error"),pid=proc.pid,
                                       job_cpu=obj.get("job_cpu"),job_wall=obj.get("job_wall")))+b"\n")
@@ -767,7 +793,7 @@ def execute(jobs,out,identity):
                 else:
                     rows=obj["rows"]
                 for row in rows:
-                    table.write(encode(dict(index=i,attempt=attempt,**row))+b"\n")
+                    table.write(encode(dict(provenance=prov,index=i,attempt=attempt,**row))+b"\n")
                 table.flush()
                 done+=1
                 count+=len(rows)
@@ -785,6 +811,7 @@ def main():
     parser.add_argument("lock",type=Path)
     args=parser.parse_args()
     cases,identity=locked(args.lock)
+    require_provenance(formal=identity["kind"] == "formal")
     global REGRESSION_MODE
     REGRESSION_MODE = identity["kind"] == "regression"
     jobs = ([dict(case=r,base=vc.RC,offset=o) for r in sorted(cases,key=lambda x:x["iid"])

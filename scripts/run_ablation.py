@@ -83,6 +83,8 @@ def main():
         expected = f.json.loads(path.read_bytes())["ablations"]
         out = Path("results/formal_ablation")
     f.require(expected==identity(),"ablation identity")
+    f.require_provenance(formal=not dev)
+    registration["provenance"] = f.provenance()
     registration["ablations"] = expected
     jobs = dispatch(cases)
     f.require(len(jobs)==(372 if dev else 5535),"job count")
