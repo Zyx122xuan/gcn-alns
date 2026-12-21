@@ -1,0 +1,33 @@
+{
+  "main_measured": {
+    "jobs": 345,
+    "rows": 2385,
+    "cpu_seconds": 31903.28125,
+    "wall_seconds": 2541.4955571999308
+  },
+  "ablation_measured": {
+    "jobs": 372,
+    "rows": 1116,
+    "cpu_seconds": 37276.84375,
+    "wall_lower_bound_26proc": 1433.7247596153845
+  },
+  "formal_counts": {
+    "main_runs": 5805,
+    "main_rows": 40365,
+    "ablation_runs": 6300,
+    "ablation_rows": 18900,
+    "total_runs": 12105,
+    "total_rows": 59265
+  },
+  "scaled_cpu_seconds": {
+    "main": 536807.3845108695,
+    "ablation": 631301.3860887096,
+    "total": 1168108.770599579
+  },
+  "scaled_wall_seconds_lower_bound": {
+    "main": 42763.425245059705,
+    "ablation": 24280.822541873444,
+    "total": 67044.24778693315
+  },
+  "workers": 26
+}
