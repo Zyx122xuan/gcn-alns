@@ -223,3 +223,229 @@ crash 44 1 Traceback (most recent call last):
                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00044-1.json.gz'
 
+Process SpawnProcess-46:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00040-2.json.gz'
+crash 40 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00040-2.json.gz'
+
+Process SpawnProcess-48:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00038-2.json.gz'
+crash 38 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00038-2.json.gz'
+
+Process SpawnProcess-49:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00039-2.json.gz'
+crash 39 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00039-2.json.gz'
+
+Process SpawnProcess-50:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00043-2.json.gz'
+crash 43 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00043-2.json.gz'
+
+Process SpawnProcess-52:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00042-2.json.gz'
+crash 42 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00042-2.json.gz'
+
+Process SpawnProcess-51:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00041-2.json.gz'
+crash 41 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00041-2.json.gz'
+
+Process SpawnProcess-53:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00044-2.json.gz'
+crash 44 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00044-2.json.gz'
+
+Process SpawnProcess-47:
+Traceback (most recent call last):
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "E:\software\Anaconda\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 737, in child
+    with gzip.open(path,"xb",compresslevel=3) as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00010-2.json.gz'
+crash 10 2 Traceback (most recent call last):
+  File "D:\zyx\gcn-alns\scripts\run_formal.py", line 743, in read_attempt
+    with gzip.open(path,"rb") as stream:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\software\Anaconda\Lib\gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\m3_tests\\formal_regression_v12_r2_full\\attempts\\00010-2.json.gz'
+
+45 45 135 16 189
+{'jobs': 45, 'crashes': 16, 'failed': 8, 'rows': 135, 'cpu': 1673.84375, 'process_cpu': 1738.65625, 'parent_cpu': 0.84375, 'wall': 189.0530600999482, 'workers': 26}
