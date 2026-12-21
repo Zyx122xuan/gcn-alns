@@ -1,0 +1,94 @@
+{
+  "workspace": "D:/wt/head",
+  "base": "54d3041a",
+  "files": {
+    "scripts/run_formal.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "scripts/run_ablation.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "scripts/run_tests_isolated.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/frozen_v11/replay.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/v12_dev/regression.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/v12_dev/regression_chunk.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/v12_dev/regression_merge.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/v12_dev/analyze.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/v11_search_dev/panel_run.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/v11_search_dev/regression.py": {
+      "exists": true,
+      "tracked": true
+    },
+    "results/frozen_v11/regression.py": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/v11_search_dev/sample.py": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/v11_search_dev/probe.py": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/v11_search_dev/regress.py": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/v11_search_dev/trajectory.py": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/v11_search_dev/construct.py": {
+      "exists": false,
+      "tracked": false
+    }
+  },
+  "missing_required": [
+    "results/frozen_v11/regression.py",
+    "results/v11_search_dev/sample.py",
+    "results/v11_search_dev/probe.py",
+    "results/v11_search_dev/regress.py",
+    "results/v11_search_dev/trajectory.py",
+    "results/v11_search_dev/construct.py"
+  ],
+  "v1_1_recorded_sha": "results/frozen_v11/SHA256SUMS and sources.json contain no regression.py entry",
+  "v1_1_replay_import": "results/frozen_v11/replay.py imports regression:f,tr,worker,key,write_json,check",
+  "dependency_versions": {
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "PyYAML": "6.0.1",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "torch": "2.5.1+cu121"
+  },
+  "freeze_recorded_python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "scan_notes": [
+    "missing replay harness was not reconstructed",
+    "v11_search_dev regression.py has imports to absent same-directory modules",
+    "v1.2 formal harness source and r2 lock are tracked in 54d3041a"
+  ]
+}

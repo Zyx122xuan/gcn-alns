@@ -1,0 +1,217 @@
+{
+  "targets": {
+    "scripts/run_formal.py": {
+      "imports": [
+        "__future__:annotations",
+        "os",
+        "sys",
+        "pathlib:Path",
+        "argparse",
+        "csv",
+        "gzip",
+        "hashlib",
+        "json",
+        "multiprocessing",
+        "random",
+        "re",
+        "socket",
+        "subprocess",
+        "time",
+        "traceback",
+        "collections:Counter,deque",
+        "multiprocessing.connection:wait",
+        "unittest.mock:patch",
+        "gcnalns.algorithms:ra_repair",
+        "gcnalns.algorithms.alns:solver",
+        "gcnalns.algorithms.registry:get_scheduler",
+        "gcnalns.algorithms.rc_alns_b_v12:RCALNSBv12,best_at",
+        "gcnalns.config:load_config",
+        "gcnalns.core.dag:compute_structural",
+        "gcnalns.core.schedule_eval:exec_time",
+        "gcnalns.data.instance_builder:instance_from_dict",
+        "gcnalns.data.links:get_factory,pair_factors",
+        "gcnalns.experiments:budget_panel",
+        "gcnalns.experiments:run_budget_v2,run_budget_v2b,run_budget_v2c",
+        "gcnalns.utils.provenance:content_hash,file_hash,json_safe",
+        "results.large_probe_dev:probe",
+        "gcnalns.data.formal_pools:REGISTERED"
+      ],
+      "literal_paths": [
+        "config/frozen/rc_alns_v12_r2.yaml",
+        "results/formal_dry_dev_r2",
+        "results/formal_regression_v12_r2",
+        "results/formal_panel",
+        "results/v11_search_dev/panel.csv",
+        "results/large_probe_dev/panel.csv",
+        "results/frozen_v12_r2/sources.json",
+        "results/formal_execution",
+        "results/frozen_v12_r2/identity.json"
+      ]
+    },
+    "scripts/run_ablation.py": {
+      "imports": [
+        "argparse",
+        "sys",
+        "pathlib:Path",
+        "unittest.mock:patch",
+        "scripts:run_formal",
+        "gcnalns.ablations:v12"
+      ],
+      "literal_paths": [
+        "results/formal_dry_dev_r2",
+        "results/formal_ablation"
+      ]
+    },
+    "scripts/run_tests_isolated.py": {
+      "imports": [
+        "__future__:annotations",
+        "json",
+        "os",
+        "re",
+        "subprocess",
+        "sys",
+        "time",
+        "argparse",
+        "pathlib:Path"
+      ],
+      "literal_paths": []
+    },
+    "results/frozen_v11/replay.py": {
+      "imports": [
+        "regression:f,tr,worker,key,write_json,check",
+        "gcnalns.data.links:pair_factors",
+        "gcnalns.config:load_config,FROZEN_CONFIG_PATH",
+        "pathlib:Path",
+        "copy:deepcopy",
+        "unittest.mock:patch",
+        "time",
+        "os",
+        "sys"
+      ],
+      "literal_paths": [
+        "results/frozen_v11",
+        "config/frozen/rc_alns_v11.yaml",
+        "config/rc_alns_v11_dev.yaml"
+      ]
+    },
+    "results/v12_dev/regression.py": {
+      "imports": [
+        "__future__:annotations",
+        "json",
+        "time",
+        "pathlib:Path",
+        "gcnalns.algorithms:rc_alns_b",
+        "gcnalns.algorithms:rc_alns_b_v12",
+        "gcnalns.ablations:v11",
+        "gcnalns.config:load_config",
+        "gcnalns.data.instance_builder:load_instance",
+        "gcnalns.utils.provenance:content_hash,file_hash",
+        "gcnalns.config:Config"
+      ],
+      "literal_paths": []
+    },
+    "results/v12_dev/analyze.py": {
+      "imports": [
+        "__future__:annotations",
+        "json",
+        "math",
+        "collections:defaultdict",
+        "pathlib:Path",
+        "numpy"
+      ],
+      "literal_paths": []
+    },
+    "results/v12_dev/regression_merge.py": {
+      "imports": [
+        "__future__:annotations",
+        "json",
+        "time",
+        "pathlib:Path"
+      ],
+      "literal_paths": []
+    },
+    "results/v12_dev/regression_chunk.py": {
+      "imports": [
+        "__future__:annotations",
+        "json",
+        "sys",
+        "time",
+        "pathlib:Path",
+        "regression:ROOT,OUT,OFFSETS,load_cases,run_four,compare",
+        "gcnalns.config:load_config",
+        "gcnalns.data.instance_builder:load_instance"
+      ],
+      "literal_paths": []
+    },
+    "results/v11_search_dev/panel_run.py": {
+      "imports": [
+        "full_profile:G,CONF,load_config,read,mp,check,time,write_csv",
+        "sample:cases",
+        "probe:RC,RA,EXACT,rc_rows,reactive_rows,moma,THREADS,CAL,physical_cores,content_hash,write_json,Clock,fresh,file_hash",
+        "unittest.mock:patch",
+        "json",
+        "random",
+        "os",
+        "socket",
+        "platform",
+        "pathlib:Path",
+        "gcnalns.data.links:pair_factors"
+      ],
+      "literal_paths": []
+    }
+  },
+  "paths": {
+    "config/frozen/rc_alns_v11.yaml": {
+      "exists": true,
+      "tracked": false
+    },
+    "config/frozen/rc_alns_v12_r2.yaml": {
+      "exists": true,
+      "tracked": false
+    },
+    "config/rc_alns_v11_dev.yaml": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/formal_ablation": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/formal_dry_dev_r2": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/formal_execution": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/formal_panel": {
+      "exists": false,
+      "tracked": false
+    },
+    "results/formal_regression_v12_r2": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/frozen_v11": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/frozen_v12_r2/identity.json": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/frozen_v12_r2/sources.json": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/large_probe_dev/panel.csv": {
+      "exists": true,
+      "tracked": false
+    },
+    "results/v11_search_dev/panel.csv": {
+      "exists": true,
+      "tracked": false
+    }
+  }
+}
