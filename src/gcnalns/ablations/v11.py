@@ -1,4 +1,4 @@
-"""Process-local adapters for the six K comparisons. No edits to frozen sources."""
+"""Process-local adapters for the seven comparisons. No edits to frozen sources."""
 from contextlib import ExitStack, contextmanager
 from copy import deepcopy
 from pathlib import Path
@@ -19,6 +19,7 @@ CHANGES = {
     "A4": {"alns.recovery_operators": False},
     "A5": {"alns.independent_restarts": False},
     "A6": {"verifier_impl": "v1", "verifier_e1": False},
+    "A7": {"alns.m_max": 1},
 }
 
 

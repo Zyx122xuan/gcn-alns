@@ -8,7 +8,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from scripts import run_formal as f
 from gcnalns.ablations import v11
 
-DEV = Path("results/k_dev")
+DEV = Path("results/k2_dev")
 RUNNER = "scripts/run_ablation.py"
 SOURCE = "src/gcnalns/ablations/v11.py"
 
@@ -52,6 +52,12 @@ def trajectory(job):
                           and (not t["r1_requests"] or t["end_feasible"])
                           and (not r["completed"] or t["end_requests"]==int(t["estimate_updates"]>0)),
                           "A1 phases",t)
+        # Include the same R1 trace and cutoff counters as the main runner.
+        for row in rows:
+            f.require(0<=row["r1_removed"]<=row["r1_calls"] and row["r1_cpu"]>=0,"R1 counters")
+            if name=="A7" and row["solution"] is not None:
+                f.require(row["active"]==row["extra"]==0 and row["replicas"]==job["case"]["n"],
+                          "A7 non-passive deployment")
         if name=="A5":
             f.require(len(hist["rounds"])==1,"A5 rounds")
         return rows,hist
@@ -78,7 +84,7 @@ def main():
     dev = path==DEV/"lock.json"
     f.require(dev or path==f.FORMAL/"lock.json","lock path")
     if dev:
-        from results.k_dev.main import locked
+        from results.k2_dev.main import locked
         cases,registration = locked()
         manifest = DEV/"variants.json"
         f.require(manifest.read_bytes()==f.git("show","HEAD:"+manifest.as_posix()),"variant registration")
@@ -91,7 +97,7 @@ def main():
     f.require(expected==identity(),"ablation identity")
     registration["ablations"] = expected
     jobs = dispatch(cases)
-    f.require(len(jobs)==(282 if dev else 4770),"job count")
+    f.require(len(jobs)==(327 if dev else 5535),"job count")
     with patch.object(f,"child",child),patch.object(f,"labels",lambda j:[j["base"]]):
         f.execute(jobs,out,registration)
 

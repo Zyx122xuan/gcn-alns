@@ -307,6 +307,58 @@ class Finals:
         require(not records,"missing assessment")
 
 
+class R1Trace:
+    """One process-local observer. Never invoke a clock checkpoint or a verifier."""
+    def __init__(self):
+        self.spans = []
+        self.post = alns.ALNS._postprocess
+        self.prune = alns.prune_replicas
+
+    def observe(self, solver, inst, sol):
+        start = solver.clock.start
+        span = dict(seed=solver.seed, start=time.process_time()-start, trials=[])
+        self.spans.append(span)
+        try:
+            return self.post(solver,inst,sol)
+        finally:
+            span["end"] = time.process_time()-start
+            stats = solver.r1_stats
+            span.update(calls=stats.attempts,removed=stats.deleted)
+            require(len(span["trials"])==stats.attempts and
+                    sum(t[1] for t in span["trials"])==stats.deleted,"R1 accounting")
+
+    def trials(self, solver, inst, factory, sol, cost, stats):
+        # Only calls inside prune_replicas are trial deletions. Its caller's
+        # initial price lookup is part of R1 CPU but never a deletion attempt.
+        evaluate = solver._full_eval
+        events = self.spans[-1]["trials"]
+        previous = 0
+        def settle():
+            nonlocal previous
+            if events and len(events[-1])==1:
+                # At the next call boundary the frozen code has committed its
+                # decision. Attribute that delta to the previous return time.
+                events[-1].append(stats.deleted-previous)
+                previous = stats.deleted
+        def observed(*args,**kwargs):
+            settle()
+            value = evaluate(*args,**kwargs)
+            # A Cutoff exception returns no value to the pruning loop.
+            events.append([time.process_time()-solver.clock.start])
+            return value
+        with patch.object(solver,"_full_eval",observed):
+            try:
+                return self.prune(solver,inst,factory,sol,cost,stats)
+            finally:
+                settle()
+
+    def attach(self,row):
+        limit = row["budget"]
+        deleted = [d for s in self.spans for t,d in s["trials"] if t<=limit]
+        cpu = sum(max(0.,min(limit,s["end"])-s["start"]) for s in self.spans)
+        row.update(r1_calls=len(deleted),r1_removed=sum(deleted),r1_cpu=float(cpu))
+
+
 def rc(inst, cfg, offset, finals):
     original = finals.calls.wrap(alns.verify)
     flags = []
@@ -314,8 +366,14 @@ def rc(inst, cfg, offset, finals):
         result = original(*args, **kwargs)
         flags.append(bool(getattr(result, "feasibility_only", False)))
         return result
-    with patch.object(alns, "verify", observed), patch.object(vb, "exact", finals):
+    trace = R1Trace()
+    def observe_post(solver,inst,sol):
+        return trace.observe(solver,inst,sol)
+    with (patch.object(alns, "verify", observed), patch.object(vb, "exact", finals),
+          patch.object(alns.ALNS,"_postprocess",observe_post),
+          patch.object(alns,"prune_replicas",trace.trials)):
         rows, hist = vc.rc_rows(inst,cfg,offset)
+    hist["r1_spans"] = trace.spans
     finals.attach(rows)
     require(len(flags)==sum(r["misses"] for r in hist["rounds"]), "RC misses")
     events = []
@@ -339,6 +397,7 @@ def rc(inst, cfg, offset, finals):
         require((best["cost"] if best else None)==row["cost"], "RC incumbent")
         row.update(method=vc.RC,early_rejections=early,full_verifications=misses-early)
         finals.calls.attach(row)
+        trace.attach(row)
     curve(rows,events,"verified_incumbent")
     return rows,hist
 
