@@ -71,17 +71,19 @@ def child(job,attempt,path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("lock",type=Path)
-    path = parser.parse_args().lock
+    parser.add_argument("--output",type=Path,default=None)
+    args = parser.parse_args()
+    path = args.lock
     dev = path==DEV/"lock.json"
     f.require(dev or path==f.FORMAL/"lock.json","lock path")
     if dev:
         cases, registration = f.locked(path)
         expected = identity()
-        out = DEV/"ablation"
+        out = args.output or DEV/"ablation"
     else:
         cases,registration = f.locked(path)
         expected = f.json.loads(path.read_bytes())["ablations"]
-        out = Path("results/formal_ablation")
+        out = args.output or Path("results/formal_ablation")
     f.require(expected==identity(),"ablation identity")
     f.require_provenance(formal=not dev)
     registration["provenance"] = f.provenance()

@@ -809,6 +809,7 @@ def execute(jobs,out,identity):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("lock",type=Path)
+    parser.add_argument("--output",type=Path,default=None)
     args=parser.parse_args()
     cases,identity=locked(args.lock)
     require_provenance(formal=identity["kind"] == "formal")
@@ -818,7 +819,8 @@ def main():
              for o in OFFSETS] if REGRESSION_MODE else dispatch(cases))
     dev=identity["kind"]=="development"
     require(len(jobs)==(45 if REGRESSION_MODE else (345 if dev else 5805)),"trajectory count")
-    out = REGRESSION/"run" if REGRESSION_MODE else (DEV/"run" if dev else Path("results/formal_execution"))
+    out = args.output or (REGRESSION/"run" if REGRESSION_MODE
+                          else (DEV/"run" if dev else Path("results/formal_execution")))
     execute(jobs,out,identity)
 
 
