@@ -1,0 +1,55 @@
+{
+  "three_way": {
+    "A_frozen_actual": "results/v12_dev/frozen_chunk_*.json",
+    "B_dev_v12b": "results/v12_dev/regression_chunk_*.json",
+    "C_registered": "results/frozen_v12/regression_baseline.json",
+    "D_v12a": "config/dev/rc_alns_v12a.yaml",
+    "E_v11": "config/frozen/rc_alns_v11.yaml",
+    "coverage_trajectories": 45,
+    "rounds": 4,
+    "A_equals_B": false,
+    "B_equals_C": true,
+    "A_equals_D": true,
+    "A_round1_equals_E_round1": true,
+    "A_B_field_differences": {
+      "final_deployment": 160,
+      "events": 125,
+      "over_backup_excluded": 163,
+      "best_verified_cost": 125,
+      "r1_calls": 6,
+      "r1_removed": 5
+    },
+    "B_C_field_differences": 0,
+    "A_D_field_differences": 0,
+    "A1_E1_field_differences": 0
+  },
+  "raw_yaml_diff": "only comment text differs between old frozen YAML and config/dev/rc_alns_v12b.yaml",
+  "normative_check": {
+    "function": "results/v12_dev/regression.py::compare plus content_hash/normalized YAML checks in prior M2 harness",
+    "fields": "normalized YAML/content hash, not scheduler runtime object or behavior",
+    "missed_because": "runner called rc_alns_b_v12._Start(..., empty_fix=False) directly, bypassing variant:b runtime derivation"
+  },
+  "runtime": {
+    "formal_entry": "scripts/run_formal.py::rc_v12 -> RCALNSBv12(cfg, variant=cfg.get(\"v12.variant\",\"b\"))",
+    "dev_entry": "results/v12_dev/regression.py::_start -> v12._Start(..., empty_fix=argument)",
+    "ablation_entry": "scripts/run_ablation.py::trajectory -> run_formal.rc with v12.variant context",
+    "alternating_source": "RCALNSBv12._round_mode reads cfg v12.round_mode",
+    "empty_fix_source": "RCALNSBv12.__init__ derives runtime_config[effective_empty_fix] from explicit v12.empty_fix"
+  },
+  "impact": {
+    "A1_A8_old_runtime_switches": "old YAMLs did not explicitly guarantee both switches",
+    "short_dry_run_153": "used old regression.py direct _Start path, with b only when explicit empty_fix=True",
+    "v3_4_invalidated": [
+      "old freeze path",
+      "old method fingerprint",
+      "old A1-A8 path",
+      "any cost estimate tied to old formal identity"
+    ]
+  },
+  "repair": {
+    "new_config": "config/frozen/rc_alns_v12_r2.yaml",
+    "new_ablations": "config/frozen/ablations_v12_r2/",
+    "guard": "RCALNSBv12.validate_config rejects unknown/missing keys and requires alternating=true, empty_fix=true",
+    "consistency": "formal CLI compares runtime event behavior and deployment hashes"
+  }
+}

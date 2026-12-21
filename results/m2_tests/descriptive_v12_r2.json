@@ -1,0 +1,650 @@
+{
+  "source": "results/v12_dev/runs.csv",
+  "note": "首次可行轮使用已登记 best_round 字段作为首次确认轮代理，原 runs.csv 不保存逐轮可行标志",
+  "by_c": {
+    "0.1": {
+      "v11_only": {
+        "count": 11,
+        "groups": {
+          "medium|small": {
+            "count": 3,
+            "even": 2,
+            "odd": 1,
+            "runs": [
+              {
+                "iid": "train_Epigenomics_small_low_r4_medium_draw2_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 24,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              },
+              {
+                "iid": "train_LIGO_small_low_r4_medium_draw1_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 30,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 1,
+                "round_even": false
+              },
+              {
+                "iid": "train_LIGO_small_low_r4_medium_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 30,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              }
+            ]
+          },
+          "tight|medium60": {
+            "count": 2,
+            "even": 0,
+            "odd": 2,
+            "runs": [
+              {
+                "iid": "v5_CyberShake_medium_high_tight_0",
+                "sla": "tight",
+                "group": "medium60",
+                "n": 100,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 1,
+                "round_even": false
+              },
+              {
+                "iid": "v5_CyberShake_medium_medium_tight_1",
+                "sla": "tight",
+                "group": "medium60",
+                "n": 100,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 1,
+                "round_even": false
+              }
+            ]
+          },
+          "tight|small": {
+            "count": 5,
+            "even": 3,
+            "odd": 2,
+            "runs": [
+              {
+                "iid": "train_Montage_small_high_r5_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 25,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 1,
+                "round_even": false
+              },
+              {
+                "iid": "train_CyberShake_small_high_r5_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 30,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_high_r4_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              },
+              {
+                "iid": "train_Montage_small_low_r5_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 25,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 1,
+                "round_even": false
+              },
+              {
+                "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              }
+            ]
+          },
+          "medium|real_medium": {
+            "count": 1,
+            "even": 0,
+            "odd": 1,
+            "runs": [
+              {
+                "iid": "dev100_LIGO_medium_h72_medium_real",
+                "sla": "medium",
+                "group": "real_medium",
+                "n": 100,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 1,
+                "round_even": false
+              }
+            ]
+          }
+        }
+      },
+      "v12b_only": {
+        "count": 5,
+        "groups": {
+          "medium|small": {
+            "count": 2,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_LIGO_small_high_r4_medium_draw1_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              },
+              {
+                "iid": "train_LIGO_small_low_r4_medium_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "tight|small": {
+            "count": 2,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_Montage_small_high_r5_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 25,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              },
+              {
+                "iid": "train_CyberShake_small_high_r5_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 30,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "tight|medium60": {
+            "count": 1,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "v5_LIGO_medium_high_tight_1",
+                "sla": "tight",
+                "group": "medium60",
+                "n": 100,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "0.5": {
+      "v11_only": {
+        "count": 8,
+        "groups": {
+          "tight|small": {
+            "count": 3,
+            "even": 2,
+            "odd": 1,
+            "runs": [
+              {
+                "iid": "train_Epigenomics_small_high_r4_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_medium_r4_tight_draw2_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 6,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_medium_r4_tight_draw2_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 7,
+                "round_even": false
+              }
+            ]
+          },
+          "tight|real_medium": {
+            "count": 1,
+            "even": 0,
+            "odd": 1,
+            "runs": [
+              {
+                "iid": "dev100_CyberShake_medium_h7_tight_real",
+                "sla": "tight",
+                "group": "real_medium",
+                "n": 100,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 3,
+                "round_even": false
+              }
+            ]
+          },
+          "medium|small": {
+            "count": 3,
+            "even": 2,
+            "odd": 1,
+            "runs": [
+              {
+                "iid": "train_Epigenomics_small_low_r4_medium_draw1_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 24,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 7,
+                "round_even": false
+              },
+              {
+                "iid": "train_LIGO_small_low_r4_medium_draw1_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 6,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_medium_r4_medium_draw2_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 24,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 6,
+                "round_even": true
+              }
+            ]
+          },
+          "medium|real_medium": {
+            "count": 1,
+            "even": 1,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "dev100_LIGO_low_h90_medium_real",
+                "sla": "medium",
+                "group": "real_medium",
+                "n": 100,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 2,
+                "round_even": true
+              }
+            ]
+          }
+        }
+      },
+      "v12b_only": {
+        "count": 4,
+        "groups": {
+          "tight|small": {
+            "count": 1,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_Montage_small_high_r5_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 25,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "medium|real_medium": {
+            "count": 1,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "dev100_LIGO_low_h90_medium_real",
+                "sla": "medium",
+                "group": "real_medium",
+                "n": 100,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "tight|medium60": {
+            "count": 1,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "v5_CyberShake_medium_high_tight_3",
+                "sla": "tight",
+                "group": "medium60",
+                "n": 100,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "medium|small": {
+            "count": 1,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_Epigenomics_small_high_r4_medium_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 24,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "2.0": {
+      "v11_only": {
+        "count": 6,
+        "groups": {
+          "tight|small": {
+            "count": 5,
+            "even": 5,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_LIGO_small_low_r4_tight_draw2_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 22,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_high_r4_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 14,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_high_r4_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 28,
+                "round_even": true
+              },
+              {
+                "iid": "train_CyberShake_small_low_r5_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 8,
+                "round_even": true
+              },
+              {
+                "iid": "train_Epigenomics_small_high_r4_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 24,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 10,
+                "round_even": true
+              }
+            ]
+          },
+          "medium|small": {
+            "count": 1,
+            "even": 1,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_Epigenomics_small_medium_r4_medium_draw2_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 24,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": true,
+                "v12b_feasible": false,
+                "v11_first_feasible_round": 6,
+                "round_even": true
+              }
+            ]
+          }
+        }
+      },
+      "v12b_only": {
+        "count": 5,
+        "groups": {
+          "tight|real_medium": {
+            "count": 2,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "dev100_LIGO_high_h78_tight_real",
+                "sla": "tight",
+                "group": "real_medium",
+                "n": 100,
+                "rep": 2,
+                "offset": 502,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              },
+              {
+                "iid": "dev100_LIGO_high_h78_tight_real",
+                "sla": "tight",
+                "group": "real_medium",
+                "n": 100,
+                "rep": 0,
+                "offset": 500,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "tight|small": {
+            "count": 2,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              },
+              {
+                "iid": "train_CyberShake_small_high_r5_tight_real",
+                "sla": "tight",
+                "group": "small",
+                "n": 30,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          },
+          "medium|small": {
+            "count": 1,
+            "even": 0,
+            "odd": 0,
+            "runs": [
+              {
+                "iid": "train_Epigenomics_small_high_r4_medium_real",
+                "sla": "medium",
+                "group": "small",
+                "n": 24,
+                "rep": 1,
+                "offset": 501,
+                "v11_feasible": false,
+                "v12b_feasible": true,
+                "v11_first_feasible_round": null,
+                "round_even": null
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

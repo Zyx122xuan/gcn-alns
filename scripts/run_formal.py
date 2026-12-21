@@ -45,12 +45,13 @@ from gcnalns.experiments import run_budget_v2 as v2, run_budget_v2b as vb, run_b
 from gcnalns.utils.provenance import content_hash, file_hash, json_safe
 from results.large_probe_dev import probe
 
-CONF = Path("config/frozen/rc_alns_v12.yaml")
-CONFIG_SHA = "9c047ae977516e03dd63528d1bea6947e6125fc465fb1cf7da92b0ee0834847b"
-FINGERPRINT = "32a10c4115c2122f1a4cefd63ec4c32cae923218b0680da9026be0a333c79011"
+CONF = Path("config/frozen/rc_alns_v12_r2.yaml")
+CONFIG_SHA = "b2533c1f7deca545148db663c3d4988bacbbb72d201d4fe4cf8ed0959f1a28b8"
+FINGERPRINT = "b749cbec63033fe08ec3ef7d3b89ef8e1fdce5e7383447f7515a56f53554513a"
 RUNNER = "scripts/run_formal.py"
 READER = "src/gcnalns/data/formal_pools.py"
-DEV = Path("results/formal_dry_dev")
+DEV = Path("results/formal_dry_dev_r2")
+REGRESSION = Path("results/formal_regression_v12_r2")
 FORMAL = Path("results/formal_panel")
 SEARCH = (vc.RC, vc.EXACT, *ra_repair.EVOLUTIONARY)
 CONSTRUCT = (*ra_repair.CONSTRUCTIVE, "Full-Proactive")
@@ -59,6 +60,7 @@ GROUPS = ("small", "real_medium", "medium60", "real_large", "synthetic_large")
 FAMILIES = ("Montage", "CyberShake", "Epigenomics", "LIGO", "SIPHT")
 RATES = bp.RATES
 WORKERS = 26
+REGRESSION_MODE = False
 G_INDEX = Path("results/v11_search_dev/panel.csv")
 L_INDEX = Path("results/large_probe_dev/panel.csv")
 PARTS = ("primary", "backup", "comm", "reserve", "recovery")
@@ -97,10 +99,11 @@ def save(path, obj):
 
 
 def code_id():
-    result = {"config": CONFIG_SHA, "method": FINGERPRINT}
+    result = {"config": CONFIG_SHA, "method": FINGERPRINT,
+              "runtime_config": sha(encode(RCALNSBv12.validate_config(load_config(CONF))))}
     require(file_hash(CONF) == CONFIG_SHA, "config")
-    index = Path("results/frozen_v12/sources.json")
-    identity = json.loads(Path("results/frozen_v12/identity.json").read_bytes())
+    index = Path("results/frozen_v12_r2/sources.json")
+    identity = json.loads(Path("results/frozen_v12_r2/identity.json").read_bytes())
     require(identity["total_fingerprint"] == FINGERPRINT, "fingerprint")
     sources = json.loads(index.read_bytes())
     for path in (RUNNER, READER):
@@ -138,10 +141,11 @@ def file_info(path, group, raw):
                 offsets=list(OFFSETS))
 
 
-def validate_cases(rows, dev):
+def validate_cases(rows, dev, regression=False):
     registry = dev_index() if dev else {}
-    quotas = (5,5,5,1,1) if dev else (135,60,60,15,15)
-    require(Counter(r["group"] for r in rows)==dict(zip(GROUPS,quotas)), "panel sizes")
+    quotas = (5,5,5,0,0) if regression else ((5,5,5,1,1) if dev else (135,60,60,15,15))
+    expected_sizes = {g:q for g,q in zip(GROUPS,quotas) if q}
+    require(Counter(r["group"] for r in rows)==expected_sizes, "panel sizes")
     for key in ("iid","path","sha"):
         require(len({r[key] for r in rows})==len(rows), "duplicate", key)
     if not dev:
@@ -166,16 +170,23 @@ def validate_cases(rows, dev):
 
 
 def locked(path):
-    require(Path.cwd()==ROOT and path in (DEV/"lock.json",FORMAL/"lock.json"), "unknown lock")
-    dev = path.parent==DEV
+    require(Path.cwd()==ROOT and path in (DEV/"lock.json", REGRESSION/"lock.json", FORMAL/"lock.json"), "unknown lock")
+    regression = path.parent == REGRESSION
+    dev = path.parent in (DEV, REGRESSION)
     commit = git("log","-1","--format=%H","--",path.as_posix()).decode().strip()
     require(len(commit)==40, "lock must be committed")
     subject = git("log","-1","--format=%s",commit).decode()
-    require(subject.startswith("Formal dry dev: lock" if dev else "Lock formal panel:"), "wrong lock commit")
+    if path.parent == REGRESSION:
+        require(subject.startswith("Formal regression v1.2: lock"), "wrong lock commit")
+    elif dev:
+        require(subject.startswith("Formal dry dev: lock"), "wrong lock commit")
+    else:
+        require(subject.startswith("Lock formal panel:"), "wrong lock commit")
     raw = path.read_bytes()
     require(raw==git("show",commit+":"+path.as_posix()), "lock bytes changed")
     obj = json.loads(raw)
-    require(obj["kind"]==("development" if dev else "formal") and obj["schema"]==1
+    expected_kind = "regression" if path.parent == REGRESSION else ("development" if dev else "formal")
+    require(obj["kind"]==expected_kind and obj["schema"]==1
             and obj["identity"]==code_id() and content_hash(obj["cases"])==obj["cases_sha256"],
             "unlocked inputs")
     cal = vc.CAL
@@ -183,7 +194,7 @@ def locked(path):
     machine = json.loads(cal.read_bytes())
     require(machine["workers"]==WORKERS and machine["machine"]==
             content_hash([socket.gethostname(),vb.physical_cores()]), "uncalibrated host")
-    validate_cases(obj["cases"],dev)
+    validate_cases(obj["cases"],dev,regression)
     return obj["cases"], dict(lock=sha(raw),commit=commit,kind=obj["kind"],identity=obj["identity"])
 
 
@@ -295,9 +306,10 @@ class Finals:
                        final_verify_cpu=timer.log[0][0], final_scenarios=v.n_faults)
         # Same hash can have different dictionary iteration order. Attach
         # breakdowns by assessment sequence, not by the canonical hash.
-        self.parts.append((result, dict(primary=primary,backup=backup,comm=bd.comm,
-                                               reserve=bd.reserve,recovery=bd.recovery, **details)))
-        return result
+        breakdown = dict(primary=primary,backup=backup,comm=bd.comm,
+                         reserve=bd.reserve,recovery=bd.recovery, **details)
+        self.parts.append((result, breakdown))
+        return dict(result, **breakdown)
 
     def attach(self, batch):
         records = list(self.parts)
@@ -411,8 +423,31 @@ def rc_v12(inst, cfg, offset, finals):
     """Run the frozen v1.2 scheduler and expose the same panel row contract."""
     seed = 0 if offset is None else offset
     solver = RCALNSBv12(cfg, seed=seed, variant=cfg.get("v12.variant", "b"))
+    regression_clock = None
+    if REGRESSION_MODE:
+        class RegressionClock:
+            def __init__(self, n):
+                self.limits = [1.0e30] * 3
+                self.times = {}
+                self.start = time.process_time()
+                self.wall = time.perf_counter()
+
+            def read(self, *, stop=True):
+                return time.process_time() - self.start, time.perf_counter() - self.wall
+
+            def finish(self):
+                end = self.read(stop=False)
+                for limit in self.limits:
+                    self.times.setdefault(limit, end)
+                return end
+        regression_clock = RegressionClock
     t_cpu, t_wall = time.process_time(), time.perf_counter()
-    solver.schedule(inst)
+    if regression_clock is None:
+        solver.schedule(inst)
+    else:
+        with patch.object(__import__("gcnalns.algorithms.rc_alns_b_v12", fromlist=["Clock"]),
+                          "Clock", regression_clock):
+            solver.schedule(inst)
     total_cpu, total_wall = time.process_time()-t_cpu, time.perf_counter()-t_wall
     rounds = [dict(k=r.k, seed=r.seed, mode=r.mode, start=r.start, end=r.end,
                    iterations=r.iterations, hits=r.hits, misses=r.misses,
@@ -430,11 +465,13 @@ def rc_v12(inst, cfg, offset, finals):
         else:
             result = finals(inst, event[3], cfg)
         selected = next((r for r in solver.rounds if r.k == k), None)
-        row = dict(method=vc.RC, c=c, budget=limit, cpu=cpu, wall=wall, best_round=k,
+        budget = round(inst.workflow.num_tasks*c, 9) if REGRESSION_MODE else limit
+        row = dict(method=vc.RC, c=c, budget=budget, cpu=cpu, wall=wall, best_round=k,
                    rounds=sum(r.start < limit for r in solver.rounds),
                    iterations=sum(r.iterations for r in solver.rounds if r.start < limit),
                    cache_hits=sum(r.hits for r in solver.rounds if r.start < limit),
                    full_verifications=sum(r.misses for r in solver.rounds if r.start < limit),
+                   early_rejections=0,
                    r1_calls=0, r1_removed=0, r1_cpu=0.0,
                    method_version="v1.2", round_modes=[r.mode for r in solver.rounds
                                                         if r.start < limit],
@@ -452,9 +489,10 @@ def rc_v12(inst, cfg, offset, finals):
     events = []
     for r in solver.rounds:
         for e in r.events:
-            if not events or e[2] < events[-1][2]:
+            if not events or e[2] < events[-1]["cost"]:
                 events.append(dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4], round=r.k,
-                                   solution=e[3]))
+                                   solution=content_hash({k:getattr(e[3], k)
+                                                          for k in ("placement", "mode", "order")})))
     curve(rows, events, "verified_incumbent")
     return rows, hist
 
@@ -744,10 +782,14 @@ def main():
     parser.add_argument("lock",type=Path)
     args=parser.parse_args()
     cases,identity=locked(args.lock)
-    jobs=dispatch(cases)
+    global REGRESSION_MODE
+    REGRESSION_MODE = identity["kind"] == "regression"
+    jobs = ([dict(case=r,base=vc.RC,offset=o) for r in sorted(cases,key=lambda x:x["iid"])
+             for o in OFFSETS] if REGRESSION_MODE else dispatch(cases))
     dev=identity["kind"]=="development"
-    require(len(jobs)==(345 if dev else 5805),"trajectory count")
-    execute(jobs,DEV/"run" if dev else Path("results/formal_execution"),identity)
+    require(len(jobs)==(45 if REGRESSION_MODE else (345 if dev else 5805)),"trajectory count")
+    out = REGRESSION/"run" if REGRESSION_MODE else (DEV/"run" if dev else Path("results/formal_execution"))
+    execute(jobs,out,identity)
 
 
 if __name__=="__main__":

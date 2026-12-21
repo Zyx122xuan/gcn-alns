@@ -1,0 +1,129 @@
+{
+  "main": "config/frozen/rc_alns_v12_r2.yaml",
+  "ablations": {
+    "A1": {
+      "diff": {
+        "alns.verification_in_loop": [
+          null,
+          false
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "alternating",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A2": {
+      "diff": {
+        "alns.r1": [
+          true,
+          false
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "alternating",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A3": {
+      "diff": {
+        "alns.recovery_penalty_weight": [
+          100.0,
+          0
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "alternating",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A4": {
+      "diff": {
+        "alns.recovery_operators": [
+          null,
+          false
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "alternating",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A5": {
+      "diff": {
+        "v12.max_rounds": [
+          4,
+          1
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 1,
+        "round_mode": "alternating",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A6": {
+      "diff": {
+        "verifier_impl": [
+          "v1.1",
+          "v1"
+        ],
+        "verifier_e1": [
+          true,
+          false
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "alternating",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A7": {
+      "diff": {
+        "v12.round_mode": [
+          "alternating",
+          "passive"
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "passive",
+        "alternating": true,
+        "empty_fix": true
+      }
+    },
+    "A8": {
+      "diff": {
+        "v12.round_mode": [
+          "alternating",
+          "hybrid"
+        ]
+      },
+      "runtime": {
+        "variant": "b",
+        "max_rounds": 4,
+        "round_mode": "hybrid",
+        "alternating": true,
+        "empty_fix": true
+      }
+    }
+  }
+}

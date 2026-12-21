@@ -16,7 +16,7 @@ from gcnalns.algorithms.alns import solver
 from gcnalns.config import load_config
 from gcnalns.utils.provenance import content_hash
 
-MAIN = Path("config/frozen/rc_alns_v12.yaml")
+MAIN = Path("config/frozen/rc_alns_v12_r2.yaml")
 CHANGES = {
     "A1": {"alns.verification_in_loop": False},
     "A2": {"alns.r1": False},
@@ -30,7 +30,7 @@ CHANGES = {
 
 
 def path(name: str) -> Path:
-    return MAIN.parent / "ablations_v12" / (name + ".yaml")
+    return MAIN.parent / "ablations_v12_r2" / (name + ".yaml")
 
 
 def _put(data, dotted, value):

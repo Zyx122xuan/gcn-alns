@@ -15,7 +15,7 @@ SOURCE = "src/gcnalns/ablations/v12.py"
 
 def identity():
     files = {}
-    for path in [RUNNER,SOURCE,"config/frozen/rc_alns_v12.yaml",
+    for path in [RUNNER,SOURCE,v12.MAIN.as_posix(),
                  *(v12.path(k).as_posix() for k in v12.CHANGES)]:
         files[path] = f.sha(f.git("show","HEAD:"+path))
         f.require(f.sha(Path(path).read_bytes().replace(b"\r\n",b"\n"))==files[path],path)

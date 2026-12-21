@@ -101,16 +101,44 @@ class RCALNSBv12(v11.RCALNSBudget):
     """Alternating-round v1.2a/v1.2b scheduler for development use."""
 
     name = "RC-ALNS-B-v1.2"
+    _V12_KEYS = frozenset(("variant", "max_rounds", "round_mode",
+                           "alternating", "empty_fix"))
+
+    @classmethod
+    def validate_config(cls, cfg):
+        """Validate and serialize the runtime switches used by v1.2."""
+        data = cfg.get("v12")
+        if not isinstance(data, dict):
+            raise ValueError("v1.2 requires a v12 mapping")
+        unknown = sorted(set(data) - cls._V12_KEYS)
+        missing = sorted({"alternating", "empty_fix"} - set(data))
+        if unknown:
+            raise ValueError("unknown v12 keys", unknown)
+        if missing:
+            raise ValueError("missing explicit v12 switches", missing)
+        if data["alternating"] is not True or data["empty_fix"] is not True:
+            raise ValueError("v1.2 alternating and empty_fix must be true")
+        if data.get("variant") not in ("a", "b"):
+            raise ValueError("v12.variant must be a or b")
+        if data.get("round_mode", "alternating") not in ("alternating", "passive", "hybrid"):
+            raise ValueError("unknown v12.round_mode")
+        return {
+            "variant": data["variant"],
+            "max_rounds": data.get("max_rounds"),
+            "round_mode": data.get("round_mode", "alternating"),
+            "alternating": data["alternating"],
+            "empty_fix": data["empty_fix"],
+            "effective_empty_fix": True,
+        }
 
     def __init__(self, cfg=None, seed=0, ablation=None, *, variant=None):
         if cfg is None:
             from ..config import load_config
             cfg = load_config()
         Scheduler.__init__(self, cfg, seed)
-        self.variant = variant or self.cfg.get("v12.variant", "a")
-        if self.variant not in ("a", "b"):
-            raise ValueError("v12.variant must be a or b")
-        self.empty_fix = self.variant == "b"
+        self.runtime_config = self.validate_config(self.cfg)
+        self.variant = variant or self.runtime_config["variant"]
+        self.empty_fix = self.runtime_config["effective_empty_fix"]
 
     def _round_config(self, mode):
         data = deepcopy(self.cfg.data)
