@@ -716,7 +716,7 @@ def trajectory(job):
     return dict(method_cpu=time.process_time()-start,rows=decorate(job,rows),history=hist,
                 deployments=finals.deployments)
 
-def child(job, attempt, path):
+def child(job, attempt, path, run_provenance=None):
     start,wall = time.process_time(),time.perf_counter()
     try:
         obj = dict(ok=True,**trajectory(job))
@@ -726,7 +726,7 @@ def child(job, attempt, path):
                       if any(m == name or m.startswith(name + ".") for m in sys.modules))
     obj["torch_modules_absent"] = not forbidden
     obj["torch_modules_present"] = list(forbidden)
-    obj["provenance"] = provenance()
+    obj["provenance"] = run_provenance or provenance()
     try:
         assert not forbidden, forbidden
     except AssertionError:
@@ -767,7 +767,7 @@ def execute(jobs,out,identity):
             while pending and len(active)<WORKERS:
                 i,attempt=pending.popleft()
                 path=logs/f"{i:05d}-{attempt}.json.gz"
-                proc=context.Process(target=child,args=(jobs[i],attempt,path))
+                proc=context.Process(target=child,args=(jobs[i],attempt,path,prov))
                 proc.start()
                 active[proc.sentinel]=(proc,i,attempt,path)
             for key in wait(list(active)):

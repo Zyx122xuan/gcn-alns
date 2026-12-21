@@ -63,9 +63,9 @@ original_trajectory = f.trajectory
 original_child = f.child
 
 
-def child(job,attempt,path):
+def child(job,attempt,path,run_provenance=None):
     with patch.object(f,"trajectory",trajectory):
-        original_child(job,attempt,path)
+        original_child(job,attempt,path,run_provenance)
 
 
 def main():
