@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "step": "M3-2 runtime provenance",
+  "generated_at": "2026-12-21T16:24:13.867673+00:00",
+  "pre_run_head": "de8531e6b18496b29d4e544039bf2c55ba4d8b7f",
+  "pre_run_status": [],
+  "workspace_clean": true,
+  "runner_sha256": "071962ee3b3a2a0306eabe79dd909fa64fa25be1410c9b21c82ede19c9b29ab9",
+  "method_fingerprint": "02c2c6caec24f1c1ec04e9534e94c35abfb04a1062680c1a4956fc1821ace42a",
+  "identity_total": "02c2c6caec24f1c1ec04e9534e94c35abfb04a1062680c1a4956fc1821ace42a",
+  "locks_updated": [
+    "results/formal_dry_dev_r2/lock.json",
+    "results/formal_regression_v12_r2/lock.json"
+  ],
+  "clean_gate": "formal and development runs call require_provenance before dispatch; records carry provenance in dispatch, journal, rows, and attempt objects"
+}
