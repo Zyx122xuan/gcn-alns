@@ -1,0 +1,11 @@
+c,iid,offset,group,n,sla,feasible,active,task_ids,worst,margin,full,early,covered,unknown,task,node,link,covered_min_excess
+0.1,dev100_LIGO_medium_h72_medium_real,200,real_medium,100,medium,RC,0,[],node,37.059703923488996,0,236,236,0,0,236,0,18.819229836595895
+0.1,train_CyberShake_small_low_r5_medium_real,200,small,30,medium,RC,1,[2],node,1.6519374063000427,0,561,380,181,352,28,0,5.920463032776787
+0.1,train_CyberShake_small_low_r5_medium_real,201,small,30,medium,RC,1,[2],node,0.9357578776346429,0,321,321,0,277,44,0,2.305323596769945
+0.1,dev100_LIGO_medium_h72_medium_real,202,real_medium,100,medium,A7,,,,,11,224,224,0,0,224,0,29.840891010914135
+0.1,train_CyberShake_small_low_r5_medium_real,202,small,30,medium,RC,1,[2],node,1.1680885156617151,0,541,382,159,294,88,0,3.9294505765319627
+0.5,train_CyberShake_small_low_r5_medium_real,200,small,30,medium,RC,1,[2],node,1.3337005393793362,0,2779,380,2399,352,28,0,5.920463032776787
+0.5,dev100_LIGO_medium_h72_medium_real,201,real_medium,100,medium,A7,,,,,8,1158,330,828,2,328,0,0.363363667245693
+2.0,v5_SIPHT_medium_high_tight_0,200,medium60,100,tight,A7,,,,,1,2142,102,2040,0,102,0,3.7575536833907535
+2.0,v5_SIPHT_medium_high_tight_0,201,medium60,100,tight,RC,1,[85],node,1.6170003531611563,0,1852,70,1782,0,70,0,1.6954614311066472
+2.0,v5_SIPHT_medium_high_tight_0,202,medium60,100,tight,RC,1,[85],task,0.7704356631522629,0,1993,63,1930,0,63,0,4.40774049106529

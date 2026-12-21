@@ -1,0 +1,19 @@
+{
+  "audit": {
+    "cpu_on_with_final": 1134.828125,
+    "cpu_off_with_final": 69.53125,
+    "cpu_on_total": 1336.609375,
+    "rejected_checked": 2206,
+    "checks": 17293,
+    "events": 902,
+    "k2_first_seconds": 995.65625
+  },
+  "exact_bootstrap": {
+    "n": 11,
+    "multisets": 352716,
+    "sequences": 285311670611,
+    "low_pct": -1.7762958725791207,
+    "high_pct": -0.0007661546866487113,
+    "nonnegative_mass": 0.02465187690688468
+  }
+}
