@@ -8,7 +8,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from scripts import run_formal as f
 from gcnalns.ablations import v12
 
-DEV = Path("results/formal_dry_dev")
+DEV = Path("results/formal_dry_dev_r2")
 RUNNER = "scripts/run_ablation.py"
 SOURCE = "src/gcnalns/ablations/v12.py"
 
@@ -85,7 +85,7 @@ def main():
     f.require(expected==identity(),"ablation identity")
     registration["ablations"] = expected
     jobs = dispatch(cases)
-    f.require(len(jobs)==(327 if dev else 5535),"job count")
+    f.require(len(jobs)==(372 if dev else 5535),"job count")
     with patch.object(f,"child",child),patch.object(f,"labels",lambda j:[j["base"]]):
         f.execute(jobs,out,registration)
 

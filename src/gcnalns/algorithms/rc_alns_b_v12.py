@@ -87,6 +87,8 @@ class Round:
     iterations: int
     best_verified_cost: float | None
     over_backup_excluded: int
+    r1_calls: int
+    r1_removed: int
 
     def at(self, limit):
         return next((e for e in reversed(self.events) if e[0] <= limit), None)
@@ -178,11 +180,14 @@ class RCALNSBv12(v11.RCALNSBudget):
                 final = current.schedule(instance)
             except Cutoff:
                 final = None
+            if current.events:
+                current.best_verified_cost = current.events[-1][2]
             end, _ = clock.read(stop=False)
             record = Round(k, current.seed, mode, start, end,
                            current.verification_hits, current.verification_misses,
                            final, current.events, len(current.iterations),
-                           current.best_verified_cost, current.over_backup_excluded)
+                           current.best_verified_cost, current.over_backup_excluded,
+                           current.r1_stats.attempts, current.r1_stats.deleted)
             self.iterations.extend(current.iterations)
             self.hits.extend(current.hit_times)
             self.misses.extend(current.miss_times)

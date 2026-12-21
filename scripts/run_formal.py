@@ -47,7 +47,7 @@ from results.large_probe_dev import probe
 
 CONF = Path("config/frozen/rc_alns_v12_r2.yaml")
 CONFIG_SHA = "b2533c1f7deca545148db663c3d4988bacbbb72d201d4fe4cf8ed0959f1a28b8"
-FINGERPRINT = "b749cbec63033fe08ec3ef7d3b89ef8e1fdce5e7383447f7515a56f53554513a"
+FINGERPRINT = "02c2c6caec24f1c1ec04e9534e94c35abfb04a1062680c1a4956fc1821ace42a"
 RUNNER = "scripts/run_formal.py"
 READER = "src/gcnalns/data/formal_pools.py"
 DEV = Path("results/formal_dry_dev_r2")
@@ -454,7 +454,9 @@ def rc_v12(inst, cfg, offset, finals):
                    completed=r.final is not None, feasible=bool(r.events),
                    best_verified_cost=r.best_verified_cost,
                    over_backup_excluded=r.over_backup_excluded,
-                   events=[dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4])
+                   r1_calls=r.r1_calls, r1_removed=r.r1_removed,
+                   events=[dict(cpu=e[0], wall=e[1], cost=e[2], step=e[4],
+                                solution=content_hash({k:getattr(e[3], k) for k in ("placement", "mode", "order")}))
                            for e in r.events]) for r in solver.rounds]
     rows = []
     for c, limit in zip(RATES, solver.clock.limits):
@@ -472,7 +474,8 @@ def rc_v12(inst, cfg, offset, finals):
                    cache_hits=sum(r.hits for r in solver.rounds if r.start < limit),
                    full_verifications=sum(r.misses for r in solver.rounds if r.start < limit),
                    early_rejections=0,
-                   r1_calls=0, r1_removed=0, r1_cpu=0.0,
+                   r1_calls=sum(r.r1_calls for r in solver.rounds if r.start < limit),
+                   r1_removed=sum(r.r1_removed for r in solver.rounds if r.start < limit), r1_cpu=0.0,
                    method_version="v1.2", round_modes=[r.mode for r in solver.rounds
                                                         if r.start < limit],
                    return_round=k, return_mode=selected.mode if selected else None,
