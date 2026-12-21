@@ -752,7 +752,7 @@ def execute(jobs,out,identity):
     out.mkdir(parents=True, exist_ok=False)
     logs=out/"attempts"
     logs.mkdir()
-    prov = require_provenance(formal=identity["kind"] == "formal")
+    prov = require_provenance(formal=identity["kind"] in ("formal", "regression"))
     save(out/"dispatch.json",dict(provenance=prov,identity=identity,workers=WORKERS,seed=2026,
                                   threads=THREADS,python=sys.version,jobs=jobs))
     pending=deque((i,1) for i in range(len(jobs)))
@@ -813,7 +813,7 @@ def main():
     parser.add_argument("--output",type=Path,default=None)
     args=parser.parse_args()
     cases,identity=locked(args.lock)
-    require_provenance(formal=identity["kind"] == "formal")
+    require_provenance(formal=identity["kind"] in ("formal", "regression"))
     global REGRESSION_MODE
     REGRESSION_MODE = identity["kind"] == "regression"
     jobs = ([dict(case=r,base=vc.RC,offset=o) for r in sorted(cases,key=lambda x:x["iid"])
