@@ -1,7 +1,8 @@
 {
   "step": "ablation_dev_r3",
   "head": "ffb0d46cd64df3de53854ef7b9ee61511e7d8e42",
-  "status": null,
+  "status": "",
   "started_utc": "2026-12-22T07:08:38.1838403Z",
-  "output": ".test_tmp/m4_ablation_r3"
+  "output": ".test_tmp/m4_ablation_r3",
+  "status_porcelain": ""
 }

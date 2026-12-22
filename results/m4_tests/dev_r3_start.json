@@ -1,7 +1,8 @@
 {
   "step": "formal_dev_r3",
   "head": "7a77d9fca35cf136990a80b1906101def9788a06",
-  "status": null,
+  "status": "",
   "started_utc": "2026-12-22T06:18:58.9792302Z",
-  "output": ".test_tmp/m4_dev_r3"
+  "output": ".test_tmp/m4_dev_r3",
+  "status_porcelain": ""
 }
