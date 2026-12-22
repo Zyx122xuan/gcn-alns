@@ -45,13 +45,13 @@ from gcnalns.experiments import run_budget_v2 as v2, run_budget_v2b as vb, run_b
 from gcnalns.utils.provenance import content_hash, file_hash, json_safe
 from results.large_probe_dev import probe
 
-CONF = Path("config/frozen/rc_alns_v12_r2.yaml")
+CONF = Path("config/frozen/rc_alns_v12_r3.yaml")
 CONFIG_SHA = "b2533c1f7deca545148db663c3d4988bacbbb72d201d4fe4cf8ed0959f1a28b8"
 FINGERPRINT = "02c2c6caec24f1c1ec04e9534e94c35abfb04a1062680c1a4956fc1821ace42a"
 RUNNER = "scripts/run_formal.py"
 READER = "src/gcnalns/data/formal_pools.py"
-DEV = Path("results/formal_dry_dev_r2")
-REGRESSION = Path("results/formal_regression_v12_r2")
+DEV = Path("results/formal_dry_dev_r3")
+REGRESSION = Path("results/formal_regression_v12_r3")
 FORMAL = Path("results/formal_panel")
 SEARCH = (vc.RC, vc.EXACT, *ra_repair.EVOLUTIONARY)
 CONSTRUCT = (*ra_repair.CONSTRUCTIVE, "Full-Proactive")
@@ -95,8 +95,8 @@ def provenance():
                                      text=True).splitlines()
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT,
                                    text=True).strip()
-    identity = json.loads(Path("results/frozen_v12_r2/identity.json").read_bytes())
-    sources = json.loads(Path("results/frozen_v12_r2/sources.json").read_bytes())
+    identity = json.loads(Path("results/frozen_v12_r3/identity.json").read_bytes())
+    sources = json.loads(Path("results/frozen_v12_r3/sources.json").read_bytes())
     files = {path: sha(Path(path).read_bytes().replace(b"\r\n", b"\n"))
              for path in sorted(sources)}
     return dict(head=head, clean=not status, status=status, files=files,
@@ -106,7 +106,7 @@ def provenance():
 def require_provenance(*, formal):
     p = provenance()
     require(not formal or p["clean"], "formal execution requires clean workspace")
-    identity = json.loads(Path("results/frozen_v12_r2/identity.json").read_bytes())
+    identity = json.loads(Path("results/frozen_v12_r3/identity.json").read_bytes())
     for path, expected in identity["files"].items():
         require(p["files"].get(path) == expected, "runtime source fingerprint", path)
     require(p["total_fingerprint"] == FINGERPRINT, "runtime total fingerprint")
@@ -126,8 +126,8 @@ def code_id():
     result = {"config": CONFIG_SHA, "method": FINGERPRINT,
               "runtime_config": sha(encode(RCALNSBv12.validate_config(load_config(CONF))))}
     require(file_hash(CONF) == CONFIG_SHA, "config")
-    index = Path("results/frozen_v12_r2/sources.json")
-    identity = json.loads(Path("results/frozen_v12_r2/identity.json").read_bytes())
+    index = Path("results/frozen_v12_r3/sources.json")
+    identity = json.loads(Path("results/frozen_v12_r3/identity.json").read_bytes())
     require(identity["total_fingerprint"] == FINGERPRINT, "fingerprint")
     sources = json.loads(index.read_bytes())
     for path in (RUNNER, READER):
@@ -472,7 +472,7 @@ def rc_v12(inst, cfg, offset, finals):
     else:
         with patch.object(__import__("gcnalns.algorithms.rc_alns_b_v12", fromlist=["Clock"]),
                           "Clock", regression_clock):
-            solver.schedule(inst)
+            solver.schedule(inst, max_rounds=4)
     total_cpu, total_wall = time.process_time()-t_cpu, time.perf_counter()-t_wall
     rounds = [dict(k=r.k, seed=r.seed, mode=r.mode, start=r.start, end=r.end,
                    iterations=r.iterations, hits=r.hits, misses=r.misses,
@@ -827,3 +827,4 @@ def main():
 
 if __name__=="__main__":
     main()
+
