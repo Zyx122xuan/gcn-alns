@@ -1,4 +1,4 @@
-import json, hashlib, subprocess, sys, tempfile, shutil, os
+import json, hashlib, subprocess, sys, tempfile, shutil, os, pickle
 from pathlib import Path
 import pandas as pd
 from gcnalns.config import load_config
@@ -33,7 +33,7 @@ for i in range(5):
     raw=synthetic.generate_raw_workflow(['Montage','CyberShake','Epigenomics','Inspiral','Sipht'][i],100,seed)
     machines=synthetic.generate_raw_machines(150, cfg['scales']['load_levels']['medium'],seed+10000)
     req.append(dict(kind='synthetic_medium',name=f'chain_synth_medium_{i}',raw=raw,machines=machines,scenario='medium',node_options={}))
-json.dump(req,open(OUT/'requests.json','w',encoding='utf8'),ensure_ascii=False,indent=2)
+pickle.dump(req,open(OUT/'requests.pkl','wb'))
 
 def build(root, outdir):
     env=os.environ.copy(); env['PYTHONPATH']=str(Path(root)/'src')+os.pathsep+str(ROOT/'src')
@@ -42,13 +42,13 @@ import json,sys
 from pathlib import Path
 from gcnalns.config import load_config
 from gcnalns.data.instance_builder import build_instance,instance_to_dict
-req=json.load(open(sys.argv[1],encoding='utf8')); out=Path(sys.argv[2]); cfg=load_config(sys.argv[3])
+req=pickle.load(open(sys.argv[1],'rb')); out=Path(sys.argv[2]); cfg=load_config(sys.argv[3])
 for x in req:
     inst=build_instance(x['raw'],x['machines'],cfg,x['name'],x['scenario'],meta={'kind':x['kind']},node_options=x['node_options'])
     d=instance_to_dict(inst,materialize_links=(x['kind']=='synthetic_medium'),cfg=cfg)
     p=out/(x['name']+'.json'); p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')
 '''
-    subprocess.run([sys.executable,'-c',code,str(OUT/'requests.json'),str(outdir),str(ROOT/CFG_PATH)],env=env,cwd=root,check=True)
+    subprocess.run([sys.executable,'-c',code,str(OUT/'requests.pkl'),str(outdir),str(ROOT/CFG_PATH)],env=env,cwd=root,check=True)
 
 old=Path(tempfile.mkdtemp(prefix='gcn_m4_old_')); subprocess.run(['git','archive','5ca0755d'],stdout=subprocess.PIPE,check=True)
 proc=subprocess.Popen(['git','archive','5ca0755d'],stdout=subprocess.PIPE,cwd=ROOT); subprocess.run(['tar','-xf','-'],stdin=proc.stdout,cwd=old,check=True); proc.wait()
