@@ -2,7 +2,7 @@
 
 Usage (from the repository root):
     python scripts/check_prereg.py DOC --commit <40-hex> --identity <identity.json path in commit>
-    python scripts/check_prereg.py DOC --commit <40-hex> --identity <...> --emit   # print registration rows
+    python scripts/check_prereg.py DOC --commit <40-hex> --identity <...> --emit --out rows.md   # registration rows, UTF-8
 
 Rules (body = everything before the first heading "## 附录…" or "## 版本沿革"):
   1. Every 64-hex digest in the body must be accounted for: it sits on the same line as a
@@ -18,7 +18,8 @@ Rules (body = everything before the first heading "## 附录…" or "## 版本�
   6. Formal config semantics: decision content equals config/dev/rc_alns_v12b.yaml except the
      runtime switches round_mode/alternating/empty_fix, and v12.max_rounds is null.
   7. Ablations: each A1-A8 row in the body names exactly the keys in ablations/v12.py CHANGES.
-  8. Required sections and hypotheses are present; run/row arithmetic is consistent.
+  8. Required sections, hypotheses and key spec phrases are present (REQUIRED_PHRASES); no
+     mojibake (U+FFFD); run/row arithmetic is consistent.
 Hashes use raw Git blob bytes (no line-ending normalisation).
 """
 import argparse
@@ -54,6 +55,29 @@ FORBIDDEN = [
     "config/frozen/rc_alns_v12.yaml", "config/frozen/ablations_v12/", "config/frozen/ablations_v11/",
     "src/gcnalns/ablations/v11.py", "working-tree", "working tree",
     "5,355 条运行、16,065", "16,065 行", "5,535 条", "11,340", "56,970",
+    "六份消融配置", "不参与 H1、H2(a) 或 H3 判定", "不改变 H1、H2(a) 或 H3", "H1、H2(a)、H3、判定区间",
+    "\ufffd",
+]
+# Spec text that must survive in the body (restored from v3.4 or added for v1.2).
+REQUIRED_PHRASES = [
+    "content_hash([tasks, edges, data, nodes, window, machine_ids])",
+    "integers(0,K,size=(20000,K))",
+    "按出现次数加权",
+    "有效次数",
+    "K=255",
+    "max(0,generation)",
+    "results/formal_panel/lock.json",
+    "random.Random(2026)",
+    "外部中断",
+    "sys.modules",
+    "method_version",
+    "预算利用率",
+    "以变体为分母",
+    "S4–S6",
+    "估计可行",
+    "results/m4_tests/build_chain/compare.json",
+    "Preregister formal test:",
+    "Lock formal panel:",
 ]
 REQUIRED_HEADINGS = [f"## {i}" for i in range(1, 14)]
 HYPOTHESES = ["H1", "H2(a)", "H3", "H4"]
@@ -154,11 +178,16 @@ def main():
             registered[p] = sha(b)
 
     if a.emit:
-        print(f"| 对象 | 路径 | Git 原始字节 SHA-256 |\n|---|---|---|")
-        print(f"| 方法总指纹（{len(files)} 个文件） | `{a.identity}` | `{total}` |")
-        print(f"| 构建链指纹（{len(BUILD_CHAIN)} 个文件） | — | `{build_fp}` |")
-        for p in sorted(registered):
-            print(f"| | `{p}` | `{registered[p]}` |")
+        lines = ["| 对象 | 路径 | Git 原始字节 SHA-256 |", "|---|---|---|",
+                 f"| 方法总指纹（{len(files)} 个文件） | `{a.identity}` | `{total}` |",
+                 f"| 构建链指纹（{len(BUILD_CHAIN)} 个文件） | — | `{build_fp}` |"]
+        lines += [f"| | `{p}` | `{registered[p]}` |" for p in sorted(registered)]
+        lines += [f"| 外部摘要：{d} | — | `{h}` |" for h, d in STATIC.items()]
+        out = "\n".join(lines) + "\n"
+        if a.out:  # always UTF-8, independent of the console code page
+            open(a.out, "w", encoding="utf8", newline="\n").write(out)
+        else:
+            sys.stdout.buffer.write(out.encode("utf8"))
         return
 
     text = open(a.doc, encoding="utf8").read()
@@ -198,6 +227,9 @@ def main():
     for tok in FORBIDDEN:
         if tok in body:
             errors.append(f"forbidden token in body: {tok}")
+    for ph in REQUIRED_PHRASES:
+        if ph not in body:
+            errors.append(f"required spec text missing from body: {ph}")
     for hd in REQUIRED_HEADINGS:
         if not re.search(rf"^{re.escape(hd)}\b", body, re.M):
             errors.append(f"missing heading starting with '{hd}'")
