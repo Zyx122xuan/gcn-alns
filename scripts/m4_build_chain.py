@@ -32,7 +32,7 @@ for i in range(5):
     seed=430000+i
     raw=synthetic.generate_raw_workflow(['Montage','CyberShake','Epigenomics','Inspiral','Sipht'][i],100,seed)
     machines=synthetic.generate_raw_machines(150, cfg['scales']['load_levels']['medium'],seed+10000)
-    req.append(dict(kind='synthetic_medium',name=f'chain_synth_medium_{i}',raw=raw,machines=machines,scenario='medium',node_options={}))
+    req.append(dict(kind='synthetic_medium',name=f'chain_synth_medium_{i}',raw=raw,machines=machines,scenario='medium',node_options=dict(capacity_mode='synthetic',fd_source='hash')))
 pickle.dump(req,open(OUT/'requests.pkl','wb'))
 
 def build(root, outdir):
