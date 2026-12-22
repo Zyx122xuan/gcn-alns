@@ -1,4 +1,4 @@
-import json, hashlib, subprocess, sys, tempfile, shutil, os, pickle
+import json, hashlib, subprocess, sys, tempfile, shutil, os, pickle, zipfile
 from pathlib import Path
 import pandas as pd
 from gcnalns.config import load_config
@@ -50,8 +50,7 @@ for x in req:
 '''
     subprocess.run([sys.executable,'-c',code,str(OUT/'requests.pkl'),str(outdir),str(ROOT/CFG_PATH)],env=env,cwd=root,check=True)
 
-old=Path(tempfile.mkdtemp(prefix='gcn_m4_old_')); subprocess.run(['git','archive','5ca0755d'],stdout=subprocess.PIPE,check=True)
-proc=subprocess.Popen(['git','archive','5ca0755d'],stdout=subprocess.PIPE,cwd=ROOT); subprocess.run(['tar','-xf','-'],stdin=proc.stdout,cwd=old,check=True); proc.wait()
+old=Path(tempfile.mkdtemp(prefix='gcn_m4_old_')); z=old.with_suffix('.zip'); subprocess.run(['git','archive','--format=zip','-o',str(z),'5ca0755d'],cwd=ROOT,check=True); zipfile.ZipFile(z).extractall(old); z.unlink()
 newdir=OUT/'head'; olddir=OUT/'old'; shutil.rmtree(newdir,ignore_errors=True); shutil.rmtree(olddir,ignore_errors=True)
 build(ROOT,newdir); build(old,olddir)
 rows=[]
