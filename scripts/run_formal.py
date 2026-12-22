@@ -46,7 +46,7 @@ from gcnalns.utils.provenance import content_hash, file_hash, json_safe
 from results.large_probe_dev import probe
 
 CONF = Path("config/frozen/rc_alns_v12_r3.yaml")
-CONFIG_SHA = "b2533c1f7deca545148db663c3d4988bacbbb72d201d4fe4cf8ed0959f1a28b8"
+CONFIG_SHA = "037e432050479472c1e057f73c2bc059584dc97cf88c7b94dda05db8e283a89a"
 FINGERPRINT = "61f331ebb8f9b359818c0ec7dd944fb6087f928e6f7059f6fdd7426b078f6817"
 RUNNER = "scripts/run_formal.py"
 READER = "src/gcnalns/data/formal_pools.py"
