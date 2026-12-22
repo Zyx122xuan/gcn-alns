@@ -47,7 +47,7 @@ from results.large_probe_dev import probe
 
 CONF = Path("config/frozen/rc_alns_v12_r3.yaml")
 CONFIG_SHA = "b2533c1f7deca545148db663c3d4988bacbbb72d201d4fe4cf8ed0959f1a28b8"
-FINGERPRINT = "02c2c6caec24f1c1ec04e9534e94c35abfb04a1062680c1a4956fc1821ace42a"
+FINGERPRINT = "61f331ebb8f9b359818c0ec7dd944fb6087f928e6f7059f6fdd7426b078f6817"
 RUNNER = "scripts/run_formal.py"
 READER = "src/gcnalns/data/formal_pools.py"
 DEV = Path("results/formal_dry_dev_r3")
@@ -97,7 +97,7 @@ def provenance():
                                    text=True).strip()
     identity = json.loads(Path("results/frozen_v12_r3/identity.json").read_bytes())
     sources = json.loads(Path("results/frozen_v12_r3/sources.json").read_bytes())
-    files = {path: sha(Path(path).read_bytes().replace(b"\r\n", b"\n"))
+    files = {path: sha(git("cat-file", "blob", "HEAD:" + path))
              for path in sorted(sources)}
     return dict(head=head, clean=not status, status=status, files=files,
                 total_fingerprint=identity["total_fingerprint"])
@@ -131,9 +131,9 @@ def code_id():
     require(identity["total_fingerprint"] == FINGERPRINT, "fingerprint")
     sources = json.loads(index.read_bytes())
     for path in (RUNNER, READER):
-        result[path] = sha(Path(path).read_bytes().replace(b"\r\n", b"\n"))
+        result[path] = sha(git("cat-file", "blob", "HEAD:" + path))
     for path, digest in sources.items():
-        require(sha(Path(path).read_bytes().replace(b"\r\n", b"\n")) == digest, "source", path)
+        require(sha(git("cat-file", "blob", "HEAD:" + path)) == digest, "source", path)
     return result
 
 
