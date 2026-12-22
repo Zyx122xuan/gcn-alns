@@ -1,0 +1,15 @@
+{
+  "commit": "HEAD",
+  "identity": "results/frozen_v12_r3/identity.json",
+  "total_fingerprint": "61f331ebb8f9b359818c0ec7dd944fb6087f928e6f7059f6fdd7426b078f6817",
+  "build_fingerprint": "0ee2b529b2680f3a36ef58a6b3a7a6539fd4b09f23c781050accbd06e342dbcf",
+  "errors": [],
+  "notes": [],
+  "unverified_static_digests": {
+    "8651c00bc7af7d0a9d41172b44a361a3649482c2772defb62a0dd803a6590273": "v2c original text",
+    "97df5fd60081b7d0a045f38eaa97288c06ede4314e7d0864b5d13f7c052bca3c": "P5 frozen parameter digest (v2 registration)",
+    "992fc50875cfb51dd6c6b87150c3f143beefd5432e39e6c0a053b55cb02ff2f2": "resource cache digest (manifest value)",
+    "fafa8b457ecf8346df391afec761f6739b3b9fb8ce22e6787eb42a77ac8ebea0": "draft v2"
+  },
+  "zero_errors": true
+}
