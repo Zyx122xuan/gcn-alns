@@ -749,10 +749,10 @@ def read_attempt(path,job,attempt,exitcode):
 
 
 def execute(jobs,out,identity):
+    prov = require_provenance(formal=identity["kind"] in ("formal", "regression"))
     out.mkdir(parents=True, exist_ok=False)
     logs=out/"attempts"
     logs.mkdir()
-    prov = require_provenance(formal=identity["kind"] in ("formal", "regression"))
     save(out/"dispatch.json",dict(provenance=prov,identity=identity,workers=WORKERS,seed=2026,
                                   threads=THREADS,python=sys.version,jobs=jobs))
     pending=deque((i,1) for i in range(len(jobs)))
