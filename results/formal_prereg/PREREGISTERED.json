@@ -1,0 +1,12 @@
+{
+  "document_path": "results/prereg_draft_v3/BRIEF_ZH_v3_5.md",
+  "document_sha256": "e9a50011c6363dd2f49bf5fbf5c9cda4cc8d18230d304829d5dcb769a8148d50",
+  "frozen_commit": "aee2a1b9602ed02529bcdc8331ac0bd913e0a52b",
+  "method_total_fingerprint": "61f331ebb8f9b359818c0ec7dd944fb6087f928e6f7059f6fdd7426b078f6817",
+  "build_chain_fingerprint": "0ee2b529b2680f3a36ef58a6b3a7a6539fd4b09f23c781050accbd06e342dbcf",
+  "check_reports": [
+    "results/prereg_draft_v3/check_v3_5.json",
+    "results/prereg_draft_v3/check_v3_5_head.json"
+  ],
+  "utc_time": "2026-12-22T09:09:31.2676672Z"
+}
