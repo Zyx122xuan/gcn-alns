@@ -38,7 +38,7 @@ pickle.dump(req,open(OUT/'requests.pkl','wb'))
 def build(root, outdir):
     env=os.environ.copy(); env['PYTHONPATH']=str(Path(root)/'src')+os.pathsep+str(ROOT/'src')
     code=r'''
-import json,sys
+import json,sys,pickle
 from pathlib import Path
 from gcnalns.config import load_config
 from gcnalns.data.instance_builder import build_instance,instance_to_dict
