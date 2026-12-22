@@ -717,6 +717,8 @@ def trajectory(job):
                 deployments=finals.deployments)
 
 def child(job, attempt, path, run_provenance=None):
+    global REGRESSION_MODE
+    REGRESSION_MODE = bool(job.get("regression", False))
     start,wall = time.process_time(),time.perf_counter()
     try:
         obj = dict(ok=True,**trajectory(job))
@@ -816,7 +818,7 @@ def main():
     require_provenance(formal=identity["kind"] in ("formal", "regression"))
     global REGRESSION_MODE
     REGRESSION_MODE = identity["kind"] == "regression"
-    jobs = ([dict(case=r,base=vc.RC,offset=o) for r in sorted(cases,key=lambda x:x["iid"])
+    jobs = ([dict(case=r,base=vc.RC,offset=o,regression=True) for r in sorted(cases,key=lambda x:x["iid"])
              for o in OFFSETS] if REGRESSION_MODE else dispatch(cases))
     dev=identity["kind"]=="development"
     require(len(jobs)==(45 if REGRESSION_MODE else (345 if dev else 5805)),"trajectory count")
