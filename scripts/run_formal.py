@@ -125,7 +125,7 @@ def save(path, obj):
 def code_id():
     result = {"config": CONFIG_SHA, "method": FINGERPRINT,
               "runtime_config": sha(encode(RCALNSBv12.validate_config(load_config(CONF))))}
-    require(file_hash(CONF) == CONFIG_SHA, "config")
+    require(sha(git("cat-file", "blob", "HEAD:" + CONF.as_posix())) == CONFIG_SHA, "config")
     index = Path("results/frozen_v12_r3/sources.json")
     identity = json.loads(Path("results/frozen_v12_r3/identity.json").read_bytes())
     require(identity["total_fingerprint"] == FINGERPRINT, "fingerprint")
@@ -697,7 +697,7 @@ def trajectory(job):
     pair_factors.cache_clear()
     case = job["case"]
     require(all(os.environ[x]=="1" for x in THREADS),"threads")
-    require(file_hash(CONF)==CONFIG_SHA,"configuration drift")
+    require(sha(git("cat-file", "blob", "HEAD:" + CONF.as_posix()))==CONFIG_SHA,"configuration drift")
     cfg = load_config(CONF)
     raw = Path(case["path"]).read_bytes()
     require(sha(raw)==case["sha"],"input drift")
