@@ -1,0 +1,2062 @@
+{
+  "lock": "results/formal_dry_dev_r3/lock.json",
+  "main_rows": 2385,
+  "ablation_rows": 1116,
+  "three_tier_feasible_rates": {
+    "Critical-Path Backup": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "Critical-Path Backup+RA": {
+      "0.1": 0.23529411764705882,
+      "0.5": 0.23529411764705882,
+      "2.0": 0.23529411764705882
+    },
+    "Critical-Path Backup+RA+R1": {
+      "0.1": 0.26666666666666666,
+      "0.5": 0.26666666666666666,
+      "2.0": 0.26666666666666666
+    },
+    "Criticality-Based Hybrid": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "Criticality-Based Hybrid+RA": {
+      "0.1": 0.17647058823529413,
+      "0.5": 0.17647058823529413,
+      "2.0": 0.17647058823529413
+    },
+    "Criticality-Based Hybrid+RA+R1": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "Full-Proactive": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "Full-Proactive+RA": {
+      "0.1": 0.17647058823529413,
+      "0.5": 0.17647058823529413,
+      "2.0": 0.17647058823529413
+    },
+    "Full-Proactive+RA+R1": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "HEFT": {
+      "0.1": 0.4666666666666667,
+      "0.5": 0.4666666666666667,
+      "2.0": 0.4666666666666667
+    },
+    "HEFT+RA": {
+      "0.1": 0.7058823529411765,
+      "0.5": 0.7058823529411765,
+      "2.0": 0.7058823529411765
+    },
+    "HEFT+RA+R1": {
+      "0.1": 0.6666666666666666,
+      "0.5": 0.6666666666666666,
+      "2.0": 0.6666666666666666
+    },
+    "HFWPF": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "HFWPF+RA": {
+      "0.1": 0.29411764705882354,
+      "0.5": 0.29411764705882354,
+      "2.0": 0.29411764705882354
+    },
+    "HFWPF+RA+R1": {
+      "0.1": 0.26666666666666666,
+      "0.5": 0.26666666666666666,
+      "2.0": 0.26666666666666666
+    },
+    "PEFT": {
+      "0.1": 0.3333333333333333,
+      "0.5": 0.3333333333333333,
+      "2.0": 0.3333333333333333
+    },
+    "PEFT+RA": {
+      "0.1": 0.47058823529411764,
+      "0.5": 0.47058823529411764,
+      "2.0": 0.47058823529411764
+    },
+    "PEFT+RA+R1": {
+      "0.1": 0.4666666666666667,
+      "0.5": 0.4666666666666667,
+      "2.0": 0.4666666666666667
+    },
+    "RA-MOMA": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "RA-MOMA+RA": {
+      "0.1": 0.3111111111111111,
+      "0.5": 0.37777777777777777,
+      "2.0": 0.37777777777777777
+    },
+    "RA-MOMA+RA+R1": {
+      "0.1": 0.3111111111111111,
+      "0.5": 0.37777777777777777,
+      "2.0": 0.37777777777777777
+    },
+    "RA-MOMA-exact": {
+      "0.1": 0.4117647058823529,
+      "0.5": 0.5882352941176471,
+      "2.0": 0.7058823529411765
+    },
+    "RC-ALNS-B": {
+      "0.1": 0.7058823529411765,
+      "0.5": 0.7647058823529411,
+      "2.0": 0.803921568627451
+    },
+    "RECR-D": {
+      "0.1": 0.13333333333333333,
+      "0.5": 0.13333333333333333,
+      "2.0": 0.13333333333333333
+    },
+    "RECR-D+RA": {
+      "0.1": 0.17647058823529413,
+      "0.5": 0.17647058823529413,
+      "2.0": 0.17647058823529413
+    },
+    "RECR-D+RA+R1": {
+      "0.1": 0.2,
+      "0.5": 0.2,
+      "2.0": 0.2
+    },
+    "Reactive-Only": {
+      "0.1": 0.4666666666666667,
+      "0.5": 0.4666666666666667,
+      "2.0": 0.4666666666666667
+    },
+    "Reactive-Only+RA": {
+      "0.1": 0.7058823529411765,
+      "0.5": 0.7058823529411765,
+      "2.0": 0.7058823529411765
+    },
+    "Reactive-Only+RA+R1": {
+      "0.1": 0.7333333333333333,
+      "0.5": 0.7333333333333333,
+      "2.0": 0.7333333333333333
+    },
+    "Reliability-Aware": {
+      "0.1": 0.4666666666666667,
+      "0.5": 0.4666666666666667,
+      "2.0": 0.4666666666666667
+    },
+    "Reliability-Aware+RA": {
+      "0.1": 0.7058823529411765,
+      "0.5": 0.7058823529411765,
+      "2.0": 0.7058823529411765
+    },
+    "Reliability-Aware+RA+R1": {
+      "0.1": 0.7333333333333333,
+      "0.5": 0.7333333333333333,
+      "2.0": 0.7333333333333333
+    },
+    "Standard-GA": {
+      "0.1": 0.3111111111111111,
+      "0.5": 0.28888888888888886,
+      "2.0": 0.28888888888888886
+    },
+    "Standard-GA+RA": {
+      "0.1": 0.35555555555555557,
+      "0.5": 0.35555555555555557,
+      "2.0": 0.35555555555555557
+    },
+    "Standard-GA+RA+R1": {
+      "0.1": 0.35555555555555557,
+      "0.5": 0.35555555555555557,
+      "2.0": 0.35555555555555557
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "判定": "未通过",
+      "primary": {
+        "point": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "sensitivity97_5": [
+          null,
+          null
+        ],
+        "effective": 0,
+        "clusters": 0,
+        "cost": {
+          "point": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "sensitivity97_5": [
+            null,
+            null
+          ],
+          "effective": 0,
+          "clusters": 0
+        }
+      }
+    },
+    "H2(a)": {
+      "判定": "通过",
+      "primary": {
+        "point": 0.09803921568627451,
+        "ci95": [
+          0.0,
+          0.2549019607843137
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.27450980392156865
+        ],
+        "effective": 20000,
+        "clusters": 17
+      },
+      "secondary": {
+        "point": 0.17647058823529413,
+        "ci95": [
+          0.0392156862745098,
+          0.35294117647058826
+        ],
+        "sensitivity97_5": [
+          0.0196078431372549,
+          0.39215686274509803
+        ],
+        "effective": 20000,
+        "clusters": 17
+      }
+    },
+    "H3": {
+      "判定": "未通过",
+      "primary": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.0
+        ],
+        "effective": 20000,
+        "clusters": 17
+      }
+    },
+    "H4": {
+      "判定": "未通过",
+      "primary": {
+        "point": -0.022222222222222223,
+        "ci95": [
+          -0.06666666666666667,
+          0.0
+        ],
+        "sensitivity97_5": [
+          -0.08888888888888889,
+          0.0
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    }
+  },
+  "paired_A1_A8": {
+    "A1": {
+      "n": 51,
+      "feasible_rate_diff": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.0
+        ],
+        "effective": 20000,
+        "clusters": 17
+      }
+    },
+    "A2": {
+      "n": 45,
+      "feasible_rate_diff": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.0
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    },
+    "A3": {
+      "n": 45,
+      "feasible_rate_diff": {
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.0
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    },
+    "A4": {
+      "n": 45,
+      "feasible_rate_diff": {
+        "point": 0.022222222222222223,
+        "ci95": [
+          0.0,
+          0.06666666666666667
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.08888888888888889
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    },
+    "A5": {
+      "n": 45,
+      "feasible_rate_diff": {
+        "point": 0.08888888888888889,
+        "ci95": [
+          0.0,
+          0.2222222222222222
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.2222222222222222
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    },
+    "A6": {
+      "n": 51,
+      "feasible_rate_diff": {
+        "point": 0.058823529411764705,
+        "ci95": [
+          0.0,
+          0.11764705882352941
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.13725490196078433
+        ],
+        "effective": 20000,
+        "clusters": 17
+      }
+    },
+    "A7": {
+      "n": 45,
+      "feasible_rate_diff": {
+        "point": -0.022222222222222223,
+        "ci95": [
+          -0.06666666666666667,
+          0.0
+        ],
+        "sensitivity97_5": [
+          -0.08888888888888889,
+          0.0
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    },
+    "A8": {
+      "n": 45,
+      "feasible_rate_diff": {
+        "point": 0.022222222222222223,
+        "ci95": [
+          0.0,
+          0.06666666666666667
+        ],
+        "sensitivity97_5": [
+          0.0,
+          0.08888888888888889
+        ],
+        "effective": 20000,
+        "clusters": 15
+      }
+    }
+  },
+  "S1_S10": {
+    "S1_first_feasible": {
+      "A1": {
+        "success": 115,
+        "median_first_cpu": 0.4375
+      },
+      "A2": {
+        "success": 108,
+        "median_first_cpu": 0.4140625
+      },
+      "A3": {
+        "success": 107,
+        "median_first_cpu": 0.390625
+      },
+      "A4": {
+        "success": 104,
+        "median_first_cpu": 0.40625
+      },
+      "A5": {
+        "success": 102,
+        "median_first_cpu": 0.3828125
+      },
+      "A6": {
+        "success": 102,
+        "median_first_cpu": 0.515625
+      },
+      "A7": {
+        "success": 110,
+        "median_first_cpu": 0.4375
+      },
+      "A8": {
+        "success": 105,
+        "median_first_cpu": 0.421875
+      },
+      "Critical-Path Backup": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Critical-Path Backup+RA": {
+        "success": 12,
+        "median_first_cpu": null
+      },
+      "Critical-Path Backup+RA+R1": {
+        "success": 12,
+        "median_first_cpu": null
+      },
+      "Criticality-Based Hybrid": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Criticality-Based Hybrid+RA": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Criticality-Based Hybrid+RA+R1": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Full-Proactive": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Full-Proactive+RA": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Full-Proactive+RA+R1": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "HEFT": {
+        "success": 21,
+        "median_first_cpu": null
+      },
+      "HEFT+RA": {
+        "success": 36,
+        "median_first_cpu": null
+      },
+      "HEFT+RA+R1": {
+        "success": 30,
+        "median_first_cpu": null
+      },
+      "HFWPF": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "HFWPF+RA": {
+        "success": 15,
+        "median_first_cpu": null
+      },
+      "HFWPF+RA+R1": {
+        "success": 12,
+        "median_first_cpu": null
+      },
+      "PEFT": {
+        "success": 15,
+        "median_first_cpu": null
+      },
+      "PEFT+RA": {
+        "success": 24,
+        "median_first_cpu": null
+      },
+      "PEFT+RA+R1": {
+        "success": 21,
+        "median_first_cpu": null
+      },
+      "RA-MOMA": {
+        "success": 27,
+        "median_first_cpu": 0.453125
+      },
+      "RA-MOMA+RA": {
+        "success": 48,
+        "median_first_cpu": 0.453125
+      },
+      "RA-MOMA+RA+R1": {
+        "success": 48,
+        "median_first_cpu": 0.453125
+      },
+      "RA-MOMA-exact": {
+        "success": 87,
+        "median_first_cpu": 0.515625
+      },
+      "RC-ALNS-B": {
+        "success": 116,
+        "median_first_cpu": 0.4375
+      },
+      "RECR-D": {
+        "success": 6,
+        "median_first_cpu": null
+      },
+      "RECR-D+RA": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "RECR-D+RA+R1": {
+        "success": 9,
+        "median_first_cpu": null
+      },
+      "Reactive-Only": {
+        "success": 21,
+        "median_first_cpu": null
+      },
+      "Reactive-Only+RA": {
+        "success": 36,
+        "median_first_cpu": null
+      },
+      "Reactive-Only+RA+R1": {
+        "success": 33,
+        "median_first_cpu": null
+      },
+      "Reliability-Aware": {
+        "success": 21,
+        "median_first_cpu": null
+      },
+      "Reliability-Aware+RA": {
+        "success": 36,
+        "median_first_cpu": null
+      },
+      "Reliability-Aware+RA+R1": {
+        "success": 33,
+        "median_first_cpu": null
+      },
+      "Standard-GA": {
+        "success": 40,
+        "median_first_cpu": 0.4375
+      },
+      "Standard-GA+RA": {
+        "success": 48,
+        "median_first_cpu": 0.4375
+      },
+      "Standard-GA+RA+R1": {
+        "success": 48,
+        "median_first_cpu": 0.4375
+      }
+    },
+    "S2_anytime_cost": {},
+    "S3_structure": {
+      "A1": {
+        "c_base": 94.17764453246058,
+        "r_max": 17.356384564639,
+        "r_eff": 26.110090113729257,
+        "margin": 2.068936701342409,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A2": {
+        "c_base": 84.11052264272799,
+        "r_max": 21.515861880237367,
+        "r_eff": 26.847148289603574,
+        "margin": 2.697164544162856,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A3": {
+        "c_base": 84.08563030768697,
+        "r_max": 21.960673914532663,
+        "r_eff": 27.890408387504564,
+        "margin": 3.616510557519632,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A4": {
+        "c_base": 89.622839153043,
+        "r_max": 21.698110753684908,
+        "r_eff": 27.33309242945998,
+        "margin": 4.009226817704143,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A5": {
+        "c_base": 88.29772599159273,
+        "r_max": 22.715112581957996,
+        "r_eff": 26.271678896302056,
+        "margin": 3.5360885196237355,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A6": {
+        "c_base": 81.32035139426799,
+        "r_max": 19.04930077747244,
+        "r_eff": 26.847148289603574,
+        "margin": 3.4092714688820465,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A7": {
+        "c_base": 80.73613195261532,
+        "r_max": 19.408368835551926,
+        "r_eff": 26.594812936736034,
+        "margin": 3.1212405073050036,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "A8": {
+        "c_base": 94.17764453246058,
+        "r_max": 20.805983760522608,
+        "r_eff": 26.75201515929784,
+        "margin": 3.5220409650167355,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "Critical-Path Backup": {
+        "c_base": 67.15889454500801,
+        "r_max": 134.111061069308,
+        "r_eff": 100.73834181751201,
+        "margin": -30.774506912787945,
+        "active": 8.0,
+        "replicas": 108.0
+      },
+      "Critical-Path Backup+RA": {
+        "c_base": 67.15889454500801,
+        "r_max": 81.20576753584236,
+        "r_eff": 49.20988262210357,
+        "margin": -30.401394770141117,
+        "active": 11.0,
+        "replicas": 111.0
+      },
+      "Critical-Path Backup+RA+R1": {
+        "c_base": 67.15889454500801,
+        "r_max": 132.86046680156258,
+        "r_eff": 100.73834181751201,
+        "margin": -27.574703578178877,
+        "active": 8.0,
+        "replicas": 105.0
+      },
+      "Criticality-Based Hybrid": {
+        "c_base": 67.15889454500801,
+        "r_max": 142.19933087442843,
+        "r_eff": 100.73834181751201,
+        "margin": -44.596463342702314,
+        "active": 30.0,
+        "replicas": 130.0
+      },
+      "Criticality-Based Hybrid+RA": {
+        "c_base": 67.15889454500801,
+        "r_max": 91.2572099109381,
+        "r_eff": 49.20988262210357,
+        "margin": -42.04732728883453,
+        "active": 30.0,
+        "replicas": 130.0
+      },
+      "Criticality-Based Hybrid+RA+R1": {
+        "c_base": 67.15889454500801,
+        "r_max": 140.94873660668298,
+        "r_eff": 100.73834181751201,
+        "margin": -42.04732728883453,
+        "active": 30.0,
+        "replicas": 130.0
+      },
+      "Full-Proactive": {
+        "c_base": 80.76683031848398,
+        "r_max": 98.10807163203457,
+        "r_eff": 100.73834181751201,
+        "margin": -34.88622123238948,
+        "active": 100.0,
+        "replicas": 200.0
+      },
+      "Full-Proactive+RA": {
+        "c_base": 80.76683031848398,
+        "r_max": 98.10807163203457,
+        "r_eff": 49.20988262210357,
+        "margin": -48.898189009930995,
+        "active": 100.0,
+        "replicas": 200.0
+      },
+      "Full-Proactive+RA+R1": {
+        "c_base": 69.41278094079081,
+        "r_max": 98.10807163203457,
+        "r_eff": 100.73834181751201,
+        "margin": -34.88622123238948,
+        "active": 100.0,
+        "replicas": 200.0
+      },
+      "HEFT": {
+        "c_base": 67.15889454500801,
+        "r_max": 68.55833684108393,
+        "r_eff": 100.73834181751201,
+        "margin": -2.7337453227704644,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "HEFT+RA": {
+        "c_base": 80.76683031848398,
+        "r_max": 24.425444444444437,
+        "r_eff": 49.20988262210357,
+        "margin": 2.6319986598063814,
+        "active": 2.0,
+        "replicas": 100.0
+      },
+      "HEFT+RA+R1": {
+        "c_base": 80.76683031848398,
+        "r_max": 25.27433901449328,
+        "r_eff": 80.81051890535218,
+        "margin": 7.861377564505972,
+        "active": 1.0,
+        "replicas": 100.0
+      },
+      "HFWPF": {
+        "c_base": 67.15889454500801,
+        "r_max": 127.58521960251058,
+        "r_eff": 100.73834181751201,
+        "margin": -39.02367762148211,
+        "active": 25.0,
+        "replicas": 119.0
+      },
+      "HFWPF+RA": {
+        "c_base": 80.76683031848398,
+        "r_max": 127.58521960251058,
+        "r_eff": 49.20988262210357,
+        "margin": -35.32232077528223,
+        "active": 25.0,
+        "replicas": 138.0
+      },
+      "HFWPF+RA+R1": {
+        "c_base": 67.15889454500801,
+        "r_max": 127.58521960251058,
+        "r_eff": 100.73834181751201,
+        "margin": -35.32232077528223,
+        "active": 25.0,
+        "replicas": 101.0
+      },
+      "PEFT": {
+        "c_base": 80.76683031848398,
+        "r_max": 56.53544056908643,
+        "r_eff": 22.06122896121059,
+        "margin": -7.35365605933039,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "PEFT+RA": {
+        "c_base": 95.43126108969957,
+        "r_max": 37.70368311468259,
+        "r_eff": 16.026309071626713,
+        "margin": -1.9167899797967758,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "PEFT+RA+R1": {
+        "c_base": 97.4888802436173,
+        "r_max": 37.70368311468259,
+        "r_eff": 16.026309071626713,
+        "margin": -1.9167899797967758,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "RA-MOMA": {
+        "c_base": 136.32803454054326,
+        "r_max": 77.13295640288648,
+        "r_eff": 29.369265016336527,
+        "margin": -19.79839184626948,
+        "active": 1.0,
+        "replicas": 100.0
+      },
+      "RA-MOMA+RA": {
+        "c_base": 136.32803454054326,
+        "r_max": 31.29076011467569,
+        "r_eff": 22.44012807946845,
+        "margin": -6.436297201871433,
+        "active": 5.0,
+        "replicas": 102.0
+      },
+      "RA-MOMA+RA+R1": {
+        "c_base": 136.32803454054326,
+        "r_max": 31.29076011467569,
+        "r_eff": 22.44012807946845,
+        "margin": -6.436297201871433,
+        "active": 4.0,
+        "replicas": 101.0
+      },
+      "RA-MOMA-exact": {
+        "c_base": 87.25259040456761,
+        "r_max": 34.35701077617769,
+        "r_eff": 46.00443339344692,
+        "margin": 0.5610467393750724,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "RC-ALNS-B": {
+        "c_base": 94.52313832236621,
+        "r_max": 17.356384564639,
+        "r_eff": 26.008336784349922,
+        "margin": 2.068936701342409,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "RECR-D": {
+        "c_base": 199.64944770918504,
+        "r_max": 77.11878475192015,
+        "r_eff": -0.29915306492022253,
+        "margin": -122.73064009643065,
+        "active": 6.0,
+        "replicas": 100.0
+      },
+      "RECR-D+RA": {
+        "c_base": 196.0622521673984,
+        "r_max": 77.11878475192015,
+        "r_eff": -0.29915306492022253,
+        "margin": -99.85224113132126,
+        "active": 8.0,
+        "replicas": 106.0
+      },
+      "RECR-D+RA+R1": {
+        "c_base": 199.64944770918504,
+        "r_max": 77.11878475192015,
+        "r_eff": -0.29915306492022253,
+        "margin": -99.85224113132126,
+        "active": 7.0,
+        "replicas": 104.0
+      },
+      "Reactive-Only": {
+        "c_base": 66.07905663892599,
+        "r_max": 58.08316558329625,
+        "r_eff": 100.73834181751201,
+        "margin": -2.7337453227704644,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "Reactive-Only+RA": {
+        "c_base": 80.76683031848398,
+        "r_max": 25.92943545820968,
+        "r_eff": 49.20988262210357,
+        "margin": 1.6760783832623467,
+        "active": 2.0,
+        "replicas": 100.0
+      },
+      "Reactive-Only+RA+R1": {
+        "c_base": 80.76683031848398,
+        "r_max": 26.46699284910435,
+        "r_eff": 80.81051890535218,
+        "margin": 8.530265844948932,
+        "active": 1.0,
+        "replicas": 100.0
+      },
+      "Reliability-Aware": {
+        "c_base": 66.07905663892599,
+        "r_max": 58.21649891662959,
+        "r_eff": 100.73834181751201,
+        "margin": -2.7337453227704644,
+        "active": 0.0,
+        "replicas": 100.0
+      },
+      "Reliability-Aware+RA": {
+        "c_base": 80.76683031848398,
+        "r_max": 27.028075815615374,
+        "r_eff": 49.20988262210357,
+        "margin": 0.8782618586842865,
+        "active": 2.0,
+        "replicas": 100.0
+      },
+      "Reliability-Aware+RA+R1": {
+        "c_base": 80.76683031848398,
+        "r_max": 27.028075815615374,
+        "r_eff": 80.81051890535218,
+        "margin": 9.376140321531803,
+        "active": 1.0,
+        "replicas": 100.0
+      },
+      "Standard-GA": {
+        "c_base": 172.9075367799226,
+        "r_max": 53.15712728605744,
+        "r_eff": 8.158141593988034,
+        "margin": -42.73829979121118,
+        "active": 50.0,
+        "replicas": 150.0
+      },
+      "Standard-GA+RA": {
+        "c_base": 172.9075367799226,
+        "r_max": 53.15712728605744,
+        "r_eff": 8.158141593988034,
+        "margin": -42.73829979121118,
+        "active": 50.0,
+        "replicas": 150.0
+      },
+      "Standard-GA+RA+R1": {
+        "c_base": 172.9075367799226,
+        "r_max": 53.26705516998845,
+        "r_eff": 8.158141593988034,
+        "margin": -42.73829979121118,
+        "active": 49.0,
+        "replicas": 149.0
+      }
+    },
+    "S4_worst": {
+      "A1": {
+        "task": 48,
+        "node": 67,
+        "link": 0
+      },
+      "A2": {
+        "task": 46,
+        "node": 62,
+        "link": 0
+      },
+      "A3": {
+        "task": 44,
+        "node": 63,
+        "link": 0
+      },
+      "A4": {
+        "task": 35,
+        "node": 69,
+        "link": 0
+      },
+      "A5": {
+        "task": 41,
+        "node": 61,
+        "link": 0
+      },
+      "A6": {
+        "task": 44,
+        "node": 58,
+        "link": 0
+      },
+      "A7": {
+        "task": 42,
+        "node": 68,
+        "link": 0
+      },
+      "A8": {
+        "task": 46,
+        "node": 59,
+        "link": 0
+      },
+      "Critical-Path Backup": {
+        "task": 0,
+        "node": 45,
+        "link": 0
+      },
+      "Critical-Path Backup+RA": {
+        "task": 0,
+        "node": 51,
+        "link": 0
+      },
+      "Critical-Path Backup+RA+R1": {
+        "task": 3,
+        "node": 42,
+        "link": 0
+      },
+      "Criticality-Based Hybrid": {
+        "task": 0,
+        "node": 45,
+        "link": 0
+      },
+      "Criticality-Based Hybrid+RA": {
+        "task": 3,
+        "node": 48,
+        "link": 0
+      },
+      "Criticality-Based Hybrid+RA+R1": {
+        "task": 3,
+        "node": 42,
+        "link": 0
+      },
+      "Full-Proactive": {
+        "task": 3,
+        "node": 42,
+        "link": 0
+      },
+      "Full-Proactive+RA": {
+        "task": 3,
+        "node": 48,
+        "link": 0
+      },
+      "Full-Proactive+RA+R1": {
+        "task": 3,
+        "node": 42,
+        "link": 0
+      },
+      "HEFT": {
+        "task": 12,
+        "node": 33,
+        "link": 0
+      },
+      "HEFT+RA": {
+        "task": 18,
+        "node": 33,
+        "link": 0
+      },
+      "HEFT+RA+R1": {
+        "task": 15,
+        "node": 30,
+        "link": 0
+      },
+      "HFWPF": {
+        "task": 3,
+        "node": 42,
+        "link": 0
+      },
+      "HFWPF+RA": {
+        "task": 12,
+        "node": 39,
+        "link": 0
+      },
+      "HFWPF+RA+R1": {
+        "task": 6,
+        "node": 39,
+        "link": 0
+      },
+      "PEFT": {
+        "task": 24,
+        "node": 21,
+        "link": 0
+      },
+      "PEFT+RA": {
+        "task": 39,
+        "node": 12,
+        "link": 0
+      },
+      "PEFT+RA+R1": {
+        "task": 33,
+        "node": 12,
+        "link": 0
+      },
+      "RA-MOMA": {
+        "task": 24,
+        "node": 111,
+        "link": 0
+      },
+      "RA-MOMA+RA": {
+        "task": 81,
+        "node": 54,
+        "link": 0
+      },
+      "RA-MOMA+RA+R1": {
+        "task": 76,
+        "node": 59,
+        "link": 0
+      },
+      "RA-MOMA-exact": {
+        "task": 68,
+        "node": 81,
+        "link": 4
+      },
+      "RC-ALNS-B": {
+        "task": 49,
+        "node": 67,
+        "link": 0
+      },
+      "RECR-D": {
+        "task": 15,
+        "node": 30,
+        "link": 0
+      },
+      "RECR-D+RA": {
+        "task": 24,
+        "node": 27,
+        "link": 0
+      },
+      "RECR-D+RA+R1": {
+        "task": 15,
+        "node": 30,
+        "link": 0
+      },
+      "Reactive-Only": {
+        "task": 9,
+        "node": 36,
+        "link": 0
+      },
+      "Reactive-Only+RA": {
+        "task": 15,
+        "node": 36,
+        "link": 0
+      },
+      "Reactive-Only+RA+R1": {
+        "task": 9,
+        "node": 36,
+        "link": 0
+      },
+      "Reliability-Aware": {
+        "task": 9,
+        "node": 36,
+        "link": 0
+      },
+      "Reliability-Aware+RA": {
+        "task": 18,
+        "node": 33,
+        "link": 0
+      },
+      "Reliability-Aware+RA+R1": {
+        "task": 12,
+        "node": 33,
+        "link": 0
+      },
+      "Standard-GA": {
+        "task": 66,
+        "node": 69,
+        "link": 0
+      },
+      "Standard-GA+RA": {
+        "task": 72,
+        "node": 63,
+        "link": 0
+      },
+      "Standard-GA+RA+R1": {
+        "task": 74,
+        "node": 60,
+        "link": 1
+      }
+    },
+    "S5_link_lemma": {},
+    "S6_critical_tasks": {},
+    "S7_original_recovery": {},
+    "S8_ranking": {},
+    "S9_verification_cost": {
+      "A1": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A2": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A3": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A4": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A5": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A6": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A7": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "A8": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "Critical-Path Backup": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "Critical-Path Backup+RA": {
+        "full_cpu_median": 0.15625,
+        "full_scenarios_median": 277.0
+      },
+      "Critical-Path Backup+RA+R1": {
+        "full_cpu_median": 0.15625,
+        "full_scenarios_median": 289.0
+      },
+      "Criticality-Based Hybrid": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "Criticality-Based Hybrid+RA": {
+        "full_cpu_median": 0.234375,
+        "full_scenarios_median": 487.0
+      },
+      "Criticality-Based Hybrid+RA+R1": {
+        "full_cpu_median": 0.46875,
+        "full_scenarios_median": 764.0
+      },
+      "Full-Proactive": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "Full-Proactive+RA": {
+        "full_cpu_median": 0.21875,
+        "full_scenarios_median": 398.0
+      },
+      "Full-Proactive+RA+R1": {
+        "full_cpu_median": 0.21875,
+        "full_scenarios_median": 407.0
+      },
+      "HEFT": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "HEFT+RA": {
+        "full_cpu_median": 0.1875,
+        "full_scenarios_median": 525.0
+      },
+      "HEFT+RA+R1": {
+        "full_cpu_median": 0.1875,
+        "full_scenarios_median": 369.0
+      },
+      "HFWPF": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "HFWPF+RA": {
+        "full_cpu_median": 0.203125,
+        "full_scenarios_median": 400.0
+      },
+      "HFWPF+RA+R1": {
+        "full_cpu_median": 0.203125,
+        "full_scenarios_median": 400.0
+      },
+      "PEFT": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "PEFT+RA": {
+        "full_cpu_median": 0.140625,
+        "full_scenarios_median": 300.0
+      },
+      "PEFT+RA+R1": {
+        "full_cpu_median": 0.140625,
+        "full_scenarios_median": 256.0
+      },
+      "RA-MOMA": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "RA-MOMA+RA": {
+        "full_cpu_median": 0.484375,
+        "full_scenarios_median": 1274.0
+      },
+      "RA-MOMA+RA+R1": {
+        "full_cpu_median": 0.5,
+        "full_scenarios_median": 1383.0
+      },
+      "RA-MOMA-exact": {
+        "full_cpu_median": 48.984375,
+        "full_scenarios_median": 90603.0
+      },
+      "RC-ALNS-B": {
+        "full_cpu_median": null,
+        "full_scenarios_median": null
+      },
+      "RECR-D": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "RECR-D+RA": {
+        "full_cpu_median": 0.140625,
+        "full_scenarios_median": 216.0
+      },
+      "RECR-D+RA+R1": {
+        "full_cpu_median": 0.125,
+        "full_scenarios_median": 203.0
+      },
+      "Reactive-Only": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "Reactive-Only+RA": {
+        "full_cpu_median": 0.203125,
+        "full_scenarios_median": 525.0
+      },
+      "Reactive-Only+RA+R1": {
+        "full_cpu_median": 0.1875,
+        "full_scenarios_median": 362.0
+      },
+      "Reliability-Aware": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "Reliability-Aware+RA": {
+        "full_cpu_median": 0.296875,
+        "full_scenarios_median": 525.0
+      },
+      "Reliability-Aware+RA+R1": {
+        "full_cpu_median": 0.234375,
+        "full_scenarios_median": 353.0
+      },
+      "Standard-GA": {
+        "full_cpu_median": 0.0,
+        "full_scenarios_median": 0.0
+      },
+      "Standard-GA+RA": {
+        "full_cpu_median": 0.21875,
+        "full_scenarios_median": 424.0
+      },
+      "Standard-GA+RA+R1": {
+        "full_cpu_median": 0.21875,
+        "full_scenarios_median": 439.0
+      }
+    },
+    "S10_rounds": {
+      "A1": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 40
+      },
+      "A2": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 38
+      },
+      "A3": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 48
+      },
+      "A4": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 31
+      },
+      "A5": {
+        "rounds_median": 1.0,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "A6": {
+        "rounds_median": 1.0,
+        "budget_utilization_median": null,
+        "passive_return": 24
+      },
+      "A7": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 110
+      },
+      "A8": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Critical-Path Backup": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Critical-Path Backup+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Critical-Path Backup+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Criticality-Based Hybrid": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Criticality-Based Hybrid+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Criticality-Based Hybrid+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Full-Proactive": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Full-Proactive+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Full-Proactive+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "HEFT": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "HEFT+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "HEFT+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "HFWPF": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "HFWPF+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "HFWPF+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "PEFT": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "PEFT+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "PEFT+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RA-MOMA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RA-MOMA+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RA-MOMA+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RA-MOMA-exact": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RC-ALNS-B": {
+        "rounds_median": 4.0,
+        "budget_utilization_median": null,
+        "passive_return": 40
+      },
+      "RECR-D": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RECR-D+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "RECR-D+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Reactive-Only": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Reactive-Only+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Reactive-Only+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Reliability-Aware": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Reliability-Aware+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Reliability-Aware+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Standard-GA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Standard-GA+RA": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      },
+      "Standard-GA+RA+R1": {
+        "rounds_median": null,
+        "budget_utilization_median": null,
+        "passive_return": 0
+      }
+    }
+  },
+  "descriptive": {
+    "A1": {
+      "n": 153,
+      "feasible": 115,
+      "cost_median": 421.8276032200849,
+      "cost_q1": 355.53567115796415,
+      "cost_q3": 1962.9032522967332,
+      "cpu_wall": {
+        "cpu": 20560.421875,
+        "wall": 20642.18443950056
+      },
+      "crashes": 0
+    },
+    "A2": {
+      "n": 135,
+      "feasible": 108,
+      "cost_median": 414.49589575972806,
+      "cost_q1": 351.1649320858038,
+      "cost_q3": 1255.9143579175188,
+      "cpu_wall": {
+        "cpu": 8853.765625,
+        "wall": 8888.074396000942
+      },
+      "crashes": 0
+    },
+    "A3": {
+      "n": 135,
+      "feasible": 107,
+      "cost_median": 428.2648272820837,
+      "cost_q1": 340.6898376402353,
+      "cost_q3": 1255.9552848307785,
+      "cpu_wall": {
+        "cpu": 8853.765625,
+        "wall": 8884.441838800907
+      },
+      "crashes": 0
+    },
+    "A4": {
+      "n": 135,
+      "feasible": 104,
+      "cost_median": 411.9230240103873,
+      "cost_q1": 342.26522330520464,
+      "cost_q3": 1255.2744152336516,
+      "cpu_wall": {
+        "cpu": 8853.953125,
+        "wall": 8887.042222200078
+      },
+      "crashes": 0
+    },
+    "A5": {
+      "n": 135,
+      "feasible": 102,
+      "cost_median": 421.8276032200849,
+      "cost_q1": 356.4636185648525,
+      "cost_q3": 1255.8734310042591,
+      "cpu_wall": {
+        "cpu": 1404.1875,
+        "wall": 1408.5378179004183
+      },
+      "crashes": 0
+    },
+    "A6": {
+      "n": 153,
+      "feasible": 102,
+      "cost_median": 425.2975461643415,
+      "cost_q1": 361.5528732838826,
+      "cost_q3": 1256.2495836982982,
+      "cpu_wall": {
+        "cpu": 20621.203125,
+        "wall": 20699.68512950011
+      },
+      "crashes": 0
+    },
+    "A7": {
+      "n": 135,
+      "feasible": 110,
+      "cost_median": 416.7595748416418,
+      "cost_q1": 334.00677442613295,
+      "cost_q3": 1256.2495836982982,
+      "cpu_wall": {
+        "cpu": 8853.8125,
+        "wall": 8888.866136200377
+      },
+      "crashes": 0
+    },
+    "A8": {
+      "n": 135,
+      "feasible": 105,
+      "cost_median": 406.9052628393335,
+      "cost_q1": 355.94606734948843,
+      "cost_q3": 1255.8734310042591,
+      "cpu_wall": {
+        "cpu": 8853.984375,
+        "wall": 8889.0519177987
+      },
+      "crashes": 0
+    },
+    "Critical-Path Backup": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 5865.769333271898,
+      "cost_q1": 1418.8163778175308,
+      "cost_q3": 6776.383790040522,
+      "cpu_wall": {
+        "cpu": 5.0625,
+        "wall": 4.985788199817762
+      },
+      "crashes": 0
+    },
+    "Critical-Path Backup+RA": {
+      "n": 51,
+      "feasible": 12,
+      "cost_median": 6321.07656165621,
+      "cost_q1": 4754.031094408307,
+      "cost_q3": 6985.914265471182,
+      "cpu_wall": {
+        "cpu": 106.125,
+        "wall": 106.61756159900688
+      },
+      "crashes": 0
+    },
+    "Critical-Path Backup+RA+R1": {
+      "n": 45,
+      "feasible": 12,
+      "cost_median": 4745.596281119091,
+      "cost_q1": 3588.915796583924,
+      "cost_q3": 5588.476286027856,
+      "cpu_wall": {
+        "cpu": 29.15625,
+        "wall": 29.193979199859314
+      },
+      "crashes": 0
+    },
+    "Criticality-Based Hybrid": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 6347.901654241344,
+      "cost_q1": 2197.615953998874,
+      "cost_q3": 10148.097085506206,
+      "cpu_wall": {
+        "cpu": 5.671875,
+        "wall": 5.668958099442534
+      },
+      "crashes": 0
+    },
+    "Criticality-Based Hybrid+RA": {
+      "n": 51,
+      "feasible": 9,
+      "cost_median": 6347.901654241344,
+      "cost_q1": 2197.615953998874,
+      "cost_q3": 10148.097085506206,
+      "cpu_wall": {
+        "cpu": 108.84375,
+        "wall": 109.11794160003774
+      },
+      "crashes": 0
+    },
+    "Criticality-Based Hybrid+RA+R1": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 4411.71229229708,
+      "cost_q1": 1120.5263094444551,
+      "cost_q3": 5079.480269941102,
+      "cpu_wall": {
+        "cpu": 54.46875,
+        "wall": 54.38482980115805
+      },
+      "crashes": 0
+    },
+    "Full-Proactive": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 9644.295027111557,
+      "cost_q1": 2735.4982160025543,
+      "cost_q3": 10945.707463887395,
+      "cpu_wall": {
+        "cpu": 5.71875,
+        "wall": 5.80813769926317
+      },
+      "crashes": 0
+    },
+    "Full-Proactive+RA": {
+      "n": 51,
+      "feasible": 9,
+      "cost_median": 9644.295027111557,
+      "cost_q1": 2735.4982160025543,
+      "cost_q3": 10945.707463887395,
+      "cpu_wall": {
+        "cpu": 150.234375,
+        "wall": 151.01809620042332
+      },
+      "crashes": 0
+    },
+    "Full-Proactive+RA+R1": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 4410.998988278721,
+      "cost_q1": 1120.5263094444551,
+      "cost_q3": 4915.225832074105,
+      "cpu_wall": {
+        "cpu": 128.25,
+        "wall": 129.09931140113622
+      },
+      "crashes": 0
+    },
+    "HEFT": {
+      "n": 45,
+      "feasible": 21,
+      "cost_median": 1120.5359613093367,
+      "cost_q1": 414.4303744764553,
+      "cost_q3": 4411.71229229708,
+      "cpu_wall": {
+        "cpu": 5.296875,
+        "wall": 5.41763100028038
+      },
+      "crashes": 0
+    },
+    "HEFT+RA": {
+      "n": 51,
+      "feasible": 36,
+      "cost_median": 1196.1994403058939,
+      "cost_q1": 434.19773183038484,
+      "cost_q3": 4593.3780497060725,
+      "cpu_wall": {
+        "cpu": 274.078125,
+        "wall": 274.8161849998869
+      },
+      "crashes": 0
+    },
+    "HEFT+RA+R1": {
+      "n": 45,
+      "feasible": 30,
+      "cost_median": 785.0541759997391,
+      "cost_q1": 414.4303744764553,
+      "cost_q3": 4411.71229229708,
+      "cpu_wall": {
+        "cpu": 57.703125,
+        "wall": 57.95098800002597
+      },
+      "crashes": 0
+    },
+    "HFWPF": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 4411.71229229708,
+      "cost_q1": 1352.0913120785726,
+      "cost_q3": 5138.37532193305,
+      "cpu_wall": {
+        "cpu": 6.515625,
+        "wall": 6.468829200253822
+      },
+      "crashes": 0
+    },
+    "HFWPF+RA": {
+      "n": 51,
+      "feasible": 15,
+      "cost_median": 4411.71229229708,
+      "cost_q1": 2314.661324343772,
+      "cost_q3": 5138.37532193305,
+      "cpu_wall": {
+        "cpu": 138.09375,
+        "wall": 138.62094390077982
+      },
+      "crashes": 0
+    },
+    "HFWPF+RA+R1": {
+      "n": 45,
+      "feasible": 12,
+      "cost_median": 4775.043807115066,
+      "cost_q1": 3588.9182095501446,
+      "cost_q3": 5566.656318583075,
+      "cpu_wall": {
+        "cpu": 32.953125,
+        "wall": 33.02223659923766
+      },
+      "crashes": 0
+    },
+    "PEFT": {
+      "n": 45,
+      "feasible": 15,
+      "cost_median": 428.0238882386921,
+      "cost_q1": 425.6834934397293,
+      "cost_q3": 1088.4681329149528,
+      "cpu_wall": {
+        "cpu": 68.90625,
+        "wall": 69.09036150004249
+      },
+      "crashes": 0
+    },
+    "PEFT+RA": {
+      "n": 51,
+      "feasible": 24,
+      "cost_median": 1445.5485244535457,
+      "cost_q1": 427.4387895389514,
+      "cost_q3": 2818.9265913155104,
+      "cpu_wall": {
+        "cpu": 1377.515625,
+        "wall": 1382.5695972007234
+      },
+      "crashes": 0
+    },
+    "PEFT+RA+R1": {
+      "n": 45,
+      "feasible": 21,
+      "cost_median": 1088.4681329149528,
+      "cost_q1": 425.6834934397293,
+      "cost_q3": 4480.158007926035,
+      "cpu_wall": {
+        "cpu": 100.6875,
+        "wall": 101.05068630119786
+      },
+      "crashes": 0
+    },
+    "RA-MOMA": {
+      "n": 135,
+      "feasible": 27,
+      "cost_median": 419.5785578187326,
+      "cost_q1": 347.4003748963848,
+      "cost_q3": 1278.0314866666663,
+      "cpu_wall": {
+        "cpu": 1058.546875,
+        "wall": 1062.4794990988448
+      },
+      "crashes": 0
+    },
+    "RA-MOMA+RA": {
+      "n": 135,
+      "feasible": 48,
+      "cost_median": 441.2628194253913,
+      "cost_q1": 382.72944229026746,
+      "cost_q3": 1278.0314866666663,
+      "cpu_wall": {
+        "cpu": 1350.265625,
+        "wall": 1355.4318112982437
+      },
+      "crashes": 0
+    },
+    "RA-MOMA+RA+R1": {
+      "n": 135,
+      "feasible": 48,
+      "cost_median": 428.8634954293601,
+      "cost_q1": 377.6150072513304,
+      "cost_q3": 1278.0314866666663,
+      "cpu_wall": {
+        "cpu": 1374.140625,
+        "wall": 1379.3558881976642
+      },
+      "crashes": 0
+    },
+    "RA-MOMA-exact": {
+      "n": 153,
+      "feasible": 87,
+      "cost_median": 440.7868509483613,
+      "cost_q1": 363.22614024905204,
+      "cost_q3": 4186.918115706519,
+      "cpu_wall": {
+        "cpu": 20658.0625,
+        "wall": 20726.490192301106
+      },
+      "crashes": 0
+    },
+    "RC-ALNS-B": {
+      "n": 153,
+      "feasible": 116,
+      "cost_median": 421.8276032200849,
+      "cost_q1": 355.74086925372626,
+      "cost_q3": 1987.8185751214453,
+      "cpu_wall": {
+        "cpu": 20563.265625,
+        "wall": 20626.042959198705
+      },
+      "crashes": 0
+    },
+    "RECR-D": {
+      "n": 45,
+      "feasible": 6,
+      "cost_median": 767.7411654815021,
+      "cost_q1": 257.4508442963378,
+      "cost_q3": 1278.0314866666663,
+      "cpu_wall": {
+        "cpu": 3.421875,
+        "wall": 3.4988204998662695
+      },
+      "crashes": 0
+    },
+    "RECR-D+RA": {
+      "n": 51,
+      "feasible": 9,
+      "cost_median": 1278.0314866666663,
+      "cost_q1": 257.4508442963378,
+      "cost_q3": 7474.831152143954,
+      "cpu_wall": {
+        "cpu": 4791.140625,
+        "wall": 4809.588242699741
+      },
+      "crashes": 0
+    },
+    "RECR-D+RA+R1": {
+      "n": 45,
+      "feasible": 9,
+      "cost_median": 1278.0314866666663,
+      "cost_q1": 257.4508442963378,
+      "cost_q3": 6300.5689450063,
+      "cpu_wall": {
+        "cpu": 70.96875,
+        "wall": 71.16168329981156
+      },
+      "crashes": 0
+    },
+    "Reactive-Only": {
+      "n": 45,
+      "feasible": 21,
+      "cost_median": 1110.3011559838706,
+      "cost_q1": 430.2297022246955,
+      "cost_q3": 4411.734819864644,
+      "cpu_wall": {
+        "cpu": 5.015625,
+        "wall": 5.2744683005148545
+      },
+      "crashes": 0
+    },
+    "Reactive-Only+RA": {
+      "n": 51,
+      "feasible": 36,
+      "cost_median": 802.5099793277192,
+      "cost_q1": 430.4059039088845,
+      "cost_q3": 2916.953455476266,
+      "cpu_wall": {
+        "cpu": 916.40625,
+        "wall": 919.2486660007853
+      },
+      "crashes": 0
+    },
+    "Reactive-Only+RA+R1": {
+      "n": 45,
+      "feasible": 33,
+      "cost_median": 494.7188026715678,
+      "cost_q1": 430.2297022246955,
+      "cost_q3": 4411.734819864644,
+      "cpu_wall": {
+        "cpu": 37.78125,
+        "wall": 38.2948107017437
+      },
+      "crashes": 0
+    },
+    "Reliability-Aware": {
+      "n": 45,
+      "feasible": 21,
+      "cost_median": 1120.6949997085917,
+      "cost_q1": 430.4646378036142,
+      "cost_q3": 4411.9017899906485,
+      "cpu_wall": {
+        "cpu": 5.8125,
+        "wall": 5.8186566000804305
+      },
+      "crashes": 0
+    },
+    "Reliability-Aware+RA": {
+      "n": 51,
+      "feasible": 36,
+      "cost_median": 807.5758901689031,
+      "cost_q1": 431.94758796365267,
+      "cost_q3": 2894.0209638031556,
+      "cpu_wall": {
+        "cpu": 669.84375,
+        "wall": 672.1446768001188
+      },
+      "crashes": 0
+    },
+    "Reliability-Aware+RA+R1": {
+      "n": 45,
+      "feasible": 33,
+      "cost_median": 494.45678062921456,
+      "cost_q1": 430.4646378036142,
+      "cost_q3": 4411.9017899906485,
+      "cpu_wall": {
+        "cpu": 35.671875,
+        "wall": 35.75905620097183
+      },
+      "crashes": 0
+    },
+    "Standard-GA": {
+      "n": 135,
+      "feasible": 40,
+      "cost_median": 1921.4427506683774,
+      "cost_q1": 1261.4349519519694,
+      "cost_q3": 4673.136334274505,
+      "cpu_wall": {
+        "cpu": 1458.015625,
+        "wall": 1463.1460240003653
+      },
+      "crashes": 0
+    },
+    "Standard-GA+RA": {
+      "n": 135,
+      "feasible": 48,
+      "cost_median": 1271.8629193024508,
+      "cost_q1": 650.7628212376334,
+      "cost_q3": 4605.89798180825,
+      "cpu_wall": {
+        "cpu": 1482.015625,
+        "wall": 1487.2795766994823
+      },
+      "crashes": 0
+    },
+    "Standard-GA+RA+R1": {
+      "n": 135,
+      "feasible": 48,
+      "cost_median": 1271.8629193024508,
+      "cost_q1": 501.02296379165847,
+      "cost_q3": 4557.876514716829,
+      "cpu_wall": {
+        "cpu": 1600.4375,
+        "wall": 1606.2480337999295
+      },
+      "crashes": 0
+    }
+  },
+  "exceptions": {
+    "failed": 0,
+    "missing_method": 0,
+    "incomplete_rows": 1584
+  }
+}

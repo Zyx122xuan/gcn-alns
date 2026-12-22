@@ -1,0 +1,92 @@
+{
+  "H1": {
+    "判定": "未通过",
+    "primary": {
+      "point": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "sensitivity97_5": [
+        null,
+        null
+      ],
+      "effective": 0,
+      "clusters": 0,
+      "cost": {
+        "point": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "sensitivity97_5": [
+          null,
+          null
+        ],
+        "effective": 0,
+        "clusters": 0
+      }
+    }
+  },
+  "H2(a)": {
+    "判定": "通过",
+    "primary": {
+      "point": 0.09803921568627451,
+      "ci95": [
+        0.0,
+        0.2549019607843137
+      ],
+      "sensitivity97_5": [
+        0.0,
+        0.27450980392156865
+      ],
+      "effective": 20000,
+      "clusters": 17
+    },
+    "secondary": {
+      "point": 0.17647058823529413,
+      "ci95": [
+        0.0392156862745098,
+        0.35294117647058826
+      ],
+      "sensitivity97_5": [
+        0.0196078431372549,
+        0.39215686274509803
+      ],
+      "effective": 20000,
+      "clusters": 17
+    }
+  },
+  "H3": {
+    "判定": "未通过",
+    "primary": {
+      "point": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sensitivity97_5": [
+        0.0,
+        0.0
+      ],
+      "effective": 20000,
+      "clusters": 17
+    }
+  },
+  "H4": {
+    "判定": "未通过",
+    "primary": {
+      "point": -0.022222222222222223,
+      "ci95": [
+        -0.06666666666666667,
+        0.0
+      ],
+      "sensitivity97_5": [
+        -0.08888888888888889,
+        0.0
+      ],
+      "effective": 20000,
+      "clusters": 15
+    }
+  }
+}
