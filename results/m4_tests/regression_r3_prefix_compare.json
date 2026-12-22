@@ -1,0 +1,12 @@
+{
+  "jobs": 45,
+  "new_rounds": {
+    "4": 45
+  },
+  "old_rounds": {
+    "4": 45
+  },
+  "prefix_consistent": true,
+  "mismatch_count": 0,
+  "mismatches": []
+}
