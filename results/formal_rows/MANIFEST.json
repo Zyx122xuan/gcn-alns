@@ -1,0 +1,49 @@
+{
+  "format": "UTF-8 JSONL gzip",
+  "transformation": "Each input JSON object had only the provenance key removed. All other keys and values were retained.",
+  "max_file_bytes": 99614720,
+  "entries": {
+    "main": {
+      "source": "C:\\Users\\Administrator\\.codex\\visualizations\\2026\\12\\22\\01a29d01-1b1a-7692-b1dd-540cd05d5385\\formal_execution_main\\rows.jsonl",
+      "source_sha256": "6bbeb732be9530151f85a46292daa181e995c9407b9a31232b775c0e93878aa8",
+      "source_bytes": 362634432,
+      "source_lines": 40365,
+      "removed_provenance": 40365,
+      "files": [
+        {
+          "path": "main.jsonl.gz",
+          "bytes": 6122617,
+          "lines": 40365
+        }
+      ]
+    },
+    "ablation": {
+      "source": "C:\\Users\\Administrator\\.codex\\visualizations\\2026\\12\\22\\01a29d01-1b1a-7692-b1dd-540cd05d5385\\formal_ablation_main\\rows.jsonl",
+      "source_sha256": "252579fa9c868ee90aebc0f9974a5ce8c8e5d5ecfee49902c82900160190c939",
+      "source_bytes": 194438585,
+      "source_lines": 18900,
+      "removed_provenance": 18900,
+      "files": [
+        {
+          "path": "ablation.jsonl.gz",
+          "bytes": 9182561,
+          "lines": 18900
+        }
+      ]
+    },
+    "a1_corrected": {
+      "source": "C:\\Users\\Administrator\\.codex\\visualizations\\2026\\12\\22\\01a29d01-1b1a-7692-b1dd-540cd05d5385\\formal_ablation_a1_corrected_v2\\rows.jsonl",
+      "source_sha256": "a1df91bd9915d79c2d6deb9ba8d1c79bd7d022e183c8315884333bbd0563f244",
+      "source_bytes": 21802615,
+      "source_lines": 2565,
+      "removed_provenance": 2565,
+      "files": [
+        {
+          "path": "a1_corrected.jsonl.gz",
+          "bytes": 229940,
+          "lines": 2565
+        }
+      ]
+    }
+  }
+}
