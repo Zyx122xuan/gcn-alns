@@ -1,0 +1,11 @@
+{
+  "jobs": 51,
+  "rows": 153,
+  "crashes": 0,
+  "failed": 0,
+  "paired_rows": 153,
+  "same_solution": 41,
+  "different_solution": 112,
+  "rc_source": "results/m4_tests/dev_r3_final/rows.jsonl",
+  "corrected_source": "results/formal_dry_dev_r3/ablation_a1/rows.jsonl"
+}
