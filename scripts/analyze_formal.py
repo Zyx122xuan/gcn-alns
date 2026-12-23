@@ -77,8 +77,18 @@ def metric(rows, method, c, field):
 
 
 def paired(rows, left, right, c):
-    a = {(r.get("iid"), r.get("offset")): r for r in rows if r.get("method") == left and float(r.get("c", -1)) == c}
-    b = {(r.get("iid"), r.get("offset")): r for r in rows if r.get("method") == right and float(r.get("c", -1)) == c}
+    def expanded(r):
+        if r.get("offset") is not None:
+            yield r
+        else:
+            for offset in (r.get("paired_offsets") or [None]):
+                x = dict(r)
+                x["offset"] = offset
+                yield x
+    a = {(r.get("iid"), r.get("offset")): r for row in rows
+         if row.get("method") == left and float(row.get("c", -1)) == c for r in expanded(row)}
+    b = {(r.get("iid"), r.get("offset")): r for row in rows
+         if row.get("method") == right and float(row.get("c", -1)) == c for r in expanded(row)}
     out = []
     for key in sorted(set(a) & set(b)):
         x, y = a[key], b[key]
