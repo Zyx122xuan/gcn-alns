@@ -1,0 +1,13 @@
+{
+  "command": "python -B scripts/run_ablation_a1.py results/formal_panel/lock.json --output C:\\Users\\Administrator\\.codex\\visualizations\\2026\\12\\22\\01a29d01-1b1a-7692-b1dd-540cd05d5385\\formal_ablation_a1_corrected_v2",
+  "output_path": "C:\\Users\\Administrator\\.codex\\visualizations\\2026\\12\\22\\01a29d01-1b1a-7692-b1dd-540cd05d5385\\formal_ablation_a1_corrected_v2",
+  "jobs": 855,
+  "rows": 2565,
+  "crashes": 0,
+  "failed": 0,
+  "cpu_seconds": 247707.640625,
+  "process_cpu_seconds": 249079.421875,
+  "parent_cpu_seconds": 11.703125,
+  "wall_seconds": 10891.727046099957,
+  "workers": 26
+}
