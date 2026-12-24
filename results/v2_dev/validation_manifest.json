@@ -1,0 +1,22 @@
+{
+  "batch": "Task N preflight validation",
+  "code_commit": "c849236e2474d5053a432dbff8b2be6f9d1a7794",
+  "sample_instances": [
+    "train_CyberShake_small_high_r5_loose_draw1_real",
+    "train_CyberShake_small_high_r5_loose_draw2_real",
+    "v5_CyberShake_medium_high_loose_2",
+    "v5_CyberShake_medium_high_medium_1",
+    "dev100_CyberShake_high_h6_loose_real"
+  ],
+  "independent_deployments": 200,
+  "pool_fault_value_checks": 1000,
+  "files": {
+    "src/gcnalns/algorithms/rc_alns_v2.py": "cde63c5667524930e23e5d16276e872b9537f09174201cdcdae2b58de66a5cd6",
+    "config/dev/rc_alns_v2.yaml": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+    "results/v2_dev/PREREG_ZH.md": "72d606602993c9b0540481fe287586da188e212a38ad102d3e71b09be5d7b15f",
+    "results/v2_dev/panel_run.py": "6f166b33353b072165668f8888082a8882beb9290b160fc218bfbeb9f4cd75a1",
+    "results/v2_dev/validate.py": "f914ebd5b26cee86b0687ee4fe522f774e0f41460b1418884bcd37b57b30644f",
+    "results/v2_dev/validation.json": "c6245b19c971d08749c1679c94fa4a70f46a768538d5561d222bae71b58b54f0",
+    "results/v11_search_dev/panel.csv": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19"
+  }
+}

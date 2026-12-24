@@ -1,0 +1,29 @@
+{
+  "code_commit": "c849236e2474d5053a432dbff8b2be6f9d1a7794",
+  "sample_instances": [
+    "train_CyberShake_small_high_r5_loose_draw1_real",
+    "train_CyberShake_small_high_r5_loose_draw2_real",
+    "v5_CyberShake_medium_high_loose_2",
+    "v5_CyberShake_medium_high_medium_1",
+    "dev100_CyberShake_high_h6_loose_real"
+  ],
+  "fixed_step": {
+    "instances": 5,
+    "variants": [
+      "V2",
+      "V2-lite",
+      "V2-pool",
+      "V2-op"
+    ],
+    "passed": true
+  },
+  "variant_differences_vs_v2": {
+    "V2-lite": 5,
+    "V2-pool": 5,
+    "V2-op": 5
+  },
+  "independent_deployments": 200,
+  "independent_cost_checks": 200,
+  "pool_fault_value_checks": 1000,
+  "pool_cache_stale_count": 14
+}
