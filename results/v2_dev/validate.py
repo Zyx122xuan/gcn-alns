@@ -76,10 +76,10 @@ def digest(s):
     ]
 
 
-def run(row, method, max_iter=90):
+def run(row, method, max_iter=90, seed=800):
     cfg = variant_cfg(method, max_iter)
     inst = load_instance(ROOT / row["path"], cfg)
-    s = scheduler(method, cfg)
+    s = scheduler(method, cfg, seed)
     final = s.schedule(inst, max_rounds=1)
     return cfg, inst, s, final
 
@@ -119,8 +119,10 @@ def main():
     # Gather full-verified V2 event deployments.  Duplicates are removed before
     # independent re-verification, so the count is a count of deployments.
     candidates = {}
+    stale = 0
     for row in chosen:
-        cfg, inst, s, final = run(row, "V2", max_iter=180)
+        cfg, inst, s, final = run(row, "V2", max_iter=180, seed=800)
+        stale += int(getattr(s, "pool_cache_stale", 0))
         for event in (e for r in s.rounds for e in r.events):
             candidates.setdefault((row["iid"], deployment(event[3])), (row, cfg, inst, event[3], event[2]))
     selected = list(candidates.values())[:200]
@@ -129,7 +131,8 @@ def main():
         # on the same development inputs until 200 deployments are available.
         for offset in (801, 802):
             for row in chosen:
-                cfg, inst, s, final = run(row, "V2", max_iter=180)
+                cfg, inst, s, final = run(row, "V2", max_iter=180, seed=offset)
+                stale += int(getattr(s, "pool_cache_stale", 0))
                 for event in (e for r in s.rounds for e in r.events):
                     candidates.setdefault((row["iid"], deployment(event[3])), (row, cfg, inst, event[3], event[2]))
                     if len(candidates) >= 200:
@@ -145,7 +148,6 @@ def main():
     checked = 0
     exact_cost_checks = 0
     pool_fault_checks = 0
-    stale = 0
     for row, cfg, inst, sol, event_cost in selected:
         exact = independent_exact(inst, sol, cfg)
         if not exact["feasible"] or abs(exact["cost"] - event_cost) > 1e-9:
