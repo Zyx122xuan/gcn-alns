@@ -166,7 +166,8 @@ def main():
             simulated = simulate_fault(view, sol, base, fault, fac, cfg,
                                        order=None)
             verified = result.per_fault[label]
-            if simulated.hex() != verified.hex():
+            simulated_r = max(0.0, simulated - base.cmax)
+            if simulated_r.hex() != verified.hex():
                 raise RuntimeError(f"pool value mismatch {row['iid']} {label}")
             pool_fault_checks += 1
         checked += 1
