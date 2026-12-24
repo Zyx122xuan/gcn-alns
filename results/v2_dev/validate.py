@@ -109,7 +109,7 @@ def main():
 
     differences = {
         method: sum(
-            trajectories[row["iid"], method] != trajectories[row["iid", "V2"]]
+            trajectories[row["iid"], method] != trajectories[row["iid"], "V2"]
             for row in chosen
         )
         for method in VARIANTS
