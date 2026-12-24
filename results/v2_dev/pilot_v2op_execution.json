@@ -1,0 +1,22 @@
+{
+  "jobs": 12,
+  "workers": 26,
+  "threads": 1,
+  "seed": 2026,
+  "wall": 206.96900000004098,
+  "python": "3.12.4",
+  "methods": [
+    "V2-op"
+  ],
+  "offsets": [
+    800,
+    801,
+    802
+  ],
+  "config_hashes": {
+    "v2": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+    "v1.2": "037e432050479472c1e057f73c2bc059584dc97cf88c7b94dda05db8e283a89a"
+  },
+  "input_panel_hash": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19",
+  "output": "results\\v2_dev\\pilot_v2op.jsonl"
+}

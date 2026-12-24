@@ -1,0 +1,27 @@
+{
+  "batch": "V2-op pilot",
+  "code_commit": "df15e13abe204dc84ae563e475d5d60b926e4ca7",
+  "methods": [
+    "V2-op"
+  ],
+  "offsets": [
+    800,
+    801,
+    802
+  ],
+  "jobs": 12,
+  "workers": 26,
+  "threads": 1,
+  "panel": "results/v11_search_dev/panel.csv",
+  "projected_full_cpu_hours": 25.501562500000002,
+  "observed_cpu_hours": 0.4250260416666667,
+  "files": {
+    "src/gcnalns/algorithms/rc_alns_v2.py": "cde63c5667524930e23e5d16276e872b9537f09174201cdcdae2b58de66a5cd6",
+    "config/dev/rc_alns_v2.yaml": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+    "results/v2_dev/PREREG_ZH.md": "72d606602993c9b0540481fe287586da188e212a38ad102d3e71b09be5d7b15f",
+    "results/v2_dev/panel_run.py": "6f166b33353b072165668f8888082a8882beb9290b160fc218bfbeb9f4cd75a1",
+    "results/v2_dev/pilot_v2op.jsonl": "ad9198d99d10aba8fe99fc1572c6c9bc192d0920b01d5047f3fa793c42c4c9da",
+    "results/v2_dev/pilot_v2op_execution.json": "ef6030a4489652198b32b82c639676fa6ee743d82fd70e743607880af6e1cc9d",
+    "results/v11_search_dev/panel.csv": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19"
+  }
+}
