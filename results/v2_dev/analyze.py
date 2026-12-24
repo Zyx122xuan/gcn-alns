@@ -219,7 +219,7 @@ def brief(result):
     ]
     for method in V2_METHODS:
         c = result["comparisons"][method]
-        tight = c["tight_2.0"]
+        tight = c["tight_c2_2.0"]
         all_rates = [c[f"all_{x}"]["feasible_low"] for x in RATES]
         r1 = tight["feasible_diff_pp"] >= 5 and tight["feasible_low"] > 0
         r2 = all(x > -2 for x in all_rates)
