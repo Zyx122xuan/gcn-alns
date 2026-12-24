@@ -143,6 +143,12 @@ def trajectory_stats(trajectories):
         rows = [x for x in trajectories if x["job"]["method"] == method]
         total_cpu = sum(float(x.get("total_cpu", x.get("job_cpu", 0.0))) for x in rows)
         pool_cpu = sum(float(x.get("pool_cpu_seconds", 0.0)) for x in rows)
+        first_step_cpus = [
+            float(e["cpu"])
+            for x in rows
+            for h in x.get("history", [])
+            for e in h.get("events", [])[:1]
+        ]
         out[method] = {
             "jobs": len(rows),
             "cpu_seconds": total_cpu,
@@ -151,18 +157,7 @@ def trajectory_stats(trajectories):
             "pool_cpu_share": pool_cpu / total_cpu if total_cpu else 0.0,
             "pool_simulations": sum(int(x.get("pool_simulations", 0)) for x in rows),
             "first_step_cpu_median": (
-                float(
-                    np.median(
-                        [
-                            float(e["cpu"])
-                            for x in rows
-                            for h in x.get("history", [])
-                            for e in h.get("events", [])[:1]
-                        ]
-                    )
-                )
-                if rows
-                else None
+                float(np.median(first_step_cpus)) if first_step_cpus else None
             ),
         }
     return out
@@ -262,7 +257,7 @@ def brief(result):
 
 def main():
     panel, index, trajectories = read_rows()
-    expected = len(panel) * len(METHODS) * 3
+    expected = len(panel) * len(METHODS) * 3 * len(RATES)
     if len(index) != expected:
         raise RuntimeError(f"incomplete panel run {len(index)} != {expected}")
     clusters = {iid: row["cluster"] for iid, row in panel.items()}
