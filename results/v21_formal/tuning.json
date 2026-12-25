@@ -1,0 +1,58 @@
+{
+ "selected": {
+  "pop_size": 50,
+  "generations": 1000000,
+  "intensify_size": 5
+ },
+ "rule": "fixed in advance: highest feasibility at c=2.0 (240 instances x 3 offsets, equal weights).\nSettings within 0.5 points of the best are compared at c=0.5. Remaining ties keep the earlier\nentry of GRID, whose first entry has the published sizes.",
+ "offsets": [
+  910,
+  911,
+  912
+ ],
+ "rows_sha256": "3bce0c1f6011ee42fae56b7ab1231c2391d2839f7e870311f2ae3a1b7967a4cf",
+ "feasible": {
+  "50/20": {
+   "0.1": 49.583333333333336,
+   "0.5": 72.77777777777777,
+   "2.0": 87.22222222222223
+  },
+  "50/5": {
+   "0.1": 49.72222222222222,
+   "0.5": 71.66666666666667,
+   "2.0": 88.33333333333333
+  },
+  "30/10": {
+   "0.1": 54.72222222222222,
+   "0.5": 76.25,
+   "2.0": 86.80555555555556
+  },
+  "20/5": {
+   "0.1": 59.583333333333336,
+   "0.5": 76.80555555555556,
+   "2.0": 85.97222222222223
+  }
+ },
+ "median_generation": {
+  "50/20": {
+   "0.1": 1,
+   "0.5": 12,
+   "2.0": 52
+  },
+  "50/5": {
+   "0.1": 1,
+   "0.5": 15,
+   "2.0": 65
+  },
+  "30/10": {
+   "0.1": 3,
+   "0.5": 23,
+   "2.0": 93
+  },
+  "20/5": {
+   "0.1": 6,
+   "0.5": 38,
+   "2.0": 154
+  }
+ }
+}
