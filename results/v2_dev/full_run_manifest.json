@@ -1,0 +1,148 @@
+{
+  "task": "N",
+  "scope": "development_only",
+  "input_panel": "results/v11_search_dev/panel.csv",
+  "run_code_commit": "5c658ce2",
+  "analysis_code_commit": "faaf7ae7bde193c1a05e0361be07f461cbbc28e9",
+  "execution": {
+    "jobs": 4320,
+    "workers": 26,
+    "threads": 1,
+    "seed": 2026,
+    "wall": 25755.60900000017,
+    "python": "3.12.4",
+    "methods": [
+      "v1.2",
+      "V2",
+      "V2-lite",
+      "V2-pool",
+      "V2-op",
+      "RA-MOMA-exact"
+    ],
+    "offsets": [
+      800,
+      801,
+      802
+    ],
+    "config_hashes": {
+      "v2": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+      "v1.2": "037e432050479472c1e057f73c2bc059584dc97cf88c7b94dda05db8e283a89a"
+    },
+    "input_panel_hash": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19",
+    "output": "results\\v2_dev\\panel.jsonl"
+  },
+  "validation_summary": {
+    "preflight_code_commit": "c849236e2474d5053a432dbff8b2be6f9d1a7794",
+    "fixed_step_passed": true,
+    "independent_deployments": 200,
+    "independent_cost_checks": 200,
+    "pool_fault_value_checks": 1000,
+    "pool_cache_stale_count": 14
+  },
+  "coverage": {
+    "panel_instances": 240,
+    "jobs": 4320,
+    "rows": 12960,
+    "methods": [
+      "v1.2",
+      "V2",
+      "V2-lite",
+      "V2-pool",
+      "V2-op",
+      "RA-MOMA-exact"
+    ],
+    "offsets": [
+      800,
+      801,
+      802
+    ],
+    "budgets": [
+      0.1,
+      0.5,
+      2.0
+    ],
+    "workers": 26,
+    "threads": 1
+  },
+  "files_sha256": {
+    "src/gcnalns/algorithms/rc_alns_v2.py": "cde63c5667524930e23e5d16276e872b9537f09174201cdcdae2b58de66a5cd6",
+    "config/dev/rc_alns_v2.yaml": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+    "results/v2_dev/PREREG_ZH.md": "72d606602993c9b0540481fe287586da188e212a38ad102d3e71b09be5d7b15f",
+    "results/v2_dev/panel_run.py": "6f166b33353b072165668f8888082a8882beb9290b160fc218bfbeb9f4cd75a1",
+    "results/v2_dev/analyze.py": "6d9728ceb5008aed4d48817a2101846ebe49db4fc05e3e564c5d783e2e3231c5",
+    "results/v2_dev/validate.py": "f914ebd5b26cee86b0687ee4fe522f774e0f41460b1418884bcd37b57b30644f",
+    "results/v2_dev/validation.json": "c6245b19c971d08749c1679c94fa4a70f46a768538d5561d222bae71b58b54f0",
+    "results/v2_dev/validation_manifest.json": "8941c3badd7a5422adb9b844e43bb73a61742810b9534882fd4af4995b596568",
+    "results/v2_dev/pilot_v2op.jsonl": "ad9198d99d10aba8fe99fc1572c6c9bc192d0920b01d5047f3fa793c42c4c9da",
+    "results/v2_dev/pilot_v2op_execution.json": "ef6030a4489652198b32b82c639676fa6ee743d82fd70e743607880af6e1cc9d",
+    "results/v2_dev/pilot_v2op_manifest.json": "5e4829ce9da2dfa95d425ed1dad75eaf7577b2b16bfa0bfcf98c4b1309e318af",
+    "results/v11_search_dev/panel.csv": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19",
+    "results/v2_dev/panel.jsonl": "9a366e9ebefb7057efbc5c548da96b8573c4999ee90879316f0f6056d7fd6ae6",
+    "results/v2_dev/panel_execution.json": "ff545876e2eb4f1ceb5a60281eda57b6483a874d3f094fb68b76c0cc53f22024",
+    "results/v2_dev/analysis.json": "5fab889c48df17b275fee8c96fda8aa2b2204ce868d0aa51b3a7b49a19e35e41",
+    "results/v2_dev/BRIEF_ZH.md": "43587edb5cec1fb298cf99202b67436c0cc3b33ca7c469370972e7b53f72bfa2",
+    "results/v2_dev/rows_compact.csv": "6bc81aee67e190b73b5f5f5b4e22697dda1df9025ef74c9c0ce8fa001a8c070a",
+    "results/v2_dev/SHA256SUMS": "aaa33893d84ed1e4938433d91a4b577c5846c3ca3a1eceb01529c85669621bbc",
+    "results/v2_dev/panel_check.json": "6009a93d323ca572d3b0433ed3a8dc2e3a2b459b98d77a9fbb377f5c376dcff9"
+  },
+  "coverage_check": {
+    "records": 4320,
+    "rows": 12960,
+    "unique_job_keys": 4320,
+    "unique_row_keys": 12960,
+    "methods": {
+      "v1.2": 720,
+      "V2": 720,
+      "V2-lite": 720,
+      "V2-pool": 720,
+      "V2-op": 720,
+      "RA-MOMA-exact": 720
+    },
+    "offsets": {
+      "800": 1440,
+      "801": 1440,
+      "802": 1440
+    },
+    "method_offset_counts": {
+      "v1.2": {
+        "800": 240,
+        "801": 240,
+        "802": 240
+      },
+      "V2": {
+        "800": 240,
+        "801": 240,
+        "802": 240
+      },
+      "V2-lite": {
+        "800": 240,
+        "801": 240,
+        "802": 240
+      },
+      "V2-pool": {
+        "800": 240,
+        "801": 240,
+        "802": 240
+      },
+      "V2-op": {
+        "800": 240,
+        "801": 240,
+        "802": 240
+      },
+      "RA-MOMA-exact": {
+        "800": 240,
+        "801": 240,
+        "802": 240
+      }
+    },
+    "budget_values": [
+      0.1,
+      0.5,
+      2.0
+    ],
+    "forbidden_input_path_count": 0,
+    "bad_records": [],
+    "passed": true
+  },
+  "brief_update_commit": "faaf7ae7bde193c1a05e0361be07f461cbbc28e9"
+}

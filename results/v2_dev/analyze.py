@@ -1,7 +1,7 @@
 """Offline Task N statistics and Chinese brief generator.
 
 The script consumes ``panel.jsonl`` from :mod:`panel_run`, computes the
-pre-registered cluster bootstrap rules, and emits a provenance-free compact
+pre-agreed cluster bootstrap rules, and emits a provenance-free compact
 row file for independent re-analysis.
 """
 from __future__ import annotations
@@ -84,6 +84,34 @@ def bootstrap(ids, clusters, index, method, reference="v1.2", c=2.0):
         "cost_low": None if len(costs) == 0 else float(np.percentile(costs, 2.5)),
         "cost_high": None if len(costs) == 0 else float(np.percentile(costs, 97.5)),
         "valid_cost_bootstrap": int(len(costs)),
+    }
+
+
+def bootstrap_multi(ids, clusters, index, method, reference="v1.2", rates=RATES):
+    """Bootstrap a feasible-rate difference pooled across the three budgets."""
+
+    values = defaultdict(lambda: [0.0, 0.0])
+    for iid in ids:
+        cl = clusters[iid]
+        for rep in range(3):
+            for c in rates:
+                a = index[iid, method, rep, c]
+                b = index[iid, reference, rep, c]
+                values[cl][0] += int(a["feasible"]) - int(b["feasible"])
+                values[cl][1] += 1
+    keys = sorted(values)
+    if not keys:
+        return {"clusters": 0, "feasible_diff_pp": None}
+    arr = np.asarray([values[k] for k in keys], dtype=float)
+    point = arr[:, 0].sum() / arr[:, 1].sum() * 100.0
+    rng = np.random.default_rng(2026)
+    draws = rng.integers(0, len(keys), size=(20_000, len(keys)))
+    fd = arr[draws, 0].sum(axis=1) / arr[draws, 1].sum(axis=1) * 100.0
+    return {
+        "clusters": len(keys),
+        "feasible_diff_pp": float(point),
+        "feasible_low": float(np.percentile(fd, 2.5)),
+        "feasible_high": float(np.percentile(fd, 97.5)),
     }
 
 
@@ -210,7 +238,7 @@ def brief(result):
         "",
         "## 预先约定的规则",
         "",
-        "规则 R1–R4、bootstrap 次数和随机种子见 [`PREREG_ZH.md`](PREREG_ZH.md)。以下结果只按预先约定的差值和基础组合簇区间计算。",
+        "开发阶段的规则 R1–R4、bootstrap 次数和随机种子见 [`预先约定规则`](PREREG_ZH.md)。以下结果只按预先约定的差值和基础组合簇区间计算。",
         "",
         "## 规则对照",
         "",
@@ -234,6 +262,24 @@ def brief(result):
         )
         lines.append(
             f"|{method}|{'通过' if r1 else '不通过'}|{'通过' if r2 else '不通过'}|{'通过' if r3 else '不通过'}|{'通过' if r4 else '不通过'}|{'满足' if r1 and r2 and r3 and r4 else '未满足'}|"
+        )
+    lines += [
+        "",
+        "## 对 v1.2 的差值和簇 bootstrap 95% 区间",
+        "",
+        "三档合并把 c=0.1、0.5、2.0 的预算行合并计算。成本差使用全部实例在 c=2.0 下的共同可行运行。",
+        "",
+        "|方法|三档合并可行率差（百分点）|tight 档 c=2.0 可行率差（百分点）|c=2.0 共同可行成本差|",
+        "|---|---:|---:|---:|",
+    ]
+    for method in V2_METHODS:
+        combined = result["combined_3tier"][method]
+        tight = result["comparisons"][method]["tight_c2_2.0"]
+        all_c2 = result["comparisons"][method]["all_2.0"]
+        lines.append(
+            f"|{method}|{combined['feasible_diff_pp']:.3f} [{combined['feasible_low']:.3f}, {combined['feasible_high']:.3f}]|"
+            f"{tight['feasible_diff_pp']:.3f} [{tight['feasible_low']:.3f}, {tight['feasible_high']:.3f}]|"
+            f"{all_c2['cost_diff_pct']:.3f}% [{all_c2['cost_low']:.3f}%, {all_c2['cost_high']:.3f}%]|"
         )
     lines += ["", "## 可行率和共同可行成本差", ""]
     for method in V2_METHODS:
@@ -262,6 +308,7 @@ def main():
         raise RuntimeError(f"incomplete panel run {len(index)} != {expected}")
     clusters = {iid: row["cluster"] for iid, row in panel.items()}
     comparisons = {}
+    combined_3tier = {}
     for method in V2_METHODS:
         data = {}
         for group, ids in {
@@ -274,6 +321,9 @@ def main():
             for c in RATES:
                 data[f"{group}_{c}"] = bootstrap(ids, clusters, index, method, c=c)
         comparisons[method] = data
+        combined_3tier[method] = bootstrap_multi(
+            sorted(panel), clusters, index, method, rates=RATES
+        )
 
     grouped = {m: group_stats(panel, index, m) for m in V2_METHODS}
     v12_first = first_feasible(index, panel, "v1.2")
@@ -290,6 +340,7 @@ def main():
         "panel_instances": len(panel),
         "rows": len(index),
         "comparisons": comparisons,
+        "combined_3tier": combined_3tier,
         "groups": grouped,
         "trajectory": trajectory_stats(trajectories),
         "first_feasible_cpu": {"v1.2": v12_first, "V2": v2_first},
