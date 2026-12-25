@@ -1,0 +1,125 @@
+{
+  "task": "O",
+  "scope": "development_only",
+  "rules": "results/v21_dev/RULES_ZH.md",
+  "run_commit": "a095fa2f2a2b6d974b60003b4ab2ba2b9f6d88a7",
+  "implementation_commit": "611968408c18a9bd39e92e6a1d82fd4a0c8a2469",
+  "execution": {
+    "jobs": 2160,
+    "workers": 26,
+    "job_cpu_hours": 71.00786892361111,
+    "wall_seconds": 9982.92200000002,
+    "python": "3.12.4",
+    "methods": [
+      "v1.2",
+      "V2-lite",
+      "V2.1"
+    ],
+    "offsets": [
+      900,
+      901,
+      902
+    ],
+    "provenance": {
+      "head": "a095fa2f2a2b6d974b60003b4ab2ba2b9f6d88a7",
+      "files": {
+        "src/gcnalns/algorithms/rc_alns_v21.py": "c6f58ae7e954e6a513b0dec954f3cd5911df1871",
+        "src/gcnalns/algorithms/rc_alns_v2.py": "4fad7c0c4405bd60920a02f58e49c708378f33ad",
+        "src/gcnalns/algorithms/rc_alns_b_v12.py": "d67d1d20244e41e90cfb769d42557e7a732a0fd7",
+        "config/dev/rc_alns_v2.yaml": "074f252a973ab1e205cd230a0df7f14e231667cb",
+        "config/frozen/rc_alns_v12_r3.yaml": "56a36a8efbc2d8d94657e186e27322c0f00f1827",
+        "results/v2_dev/panel_run.py": "3d0e4da1e713df55faff99e999ad2adfe4e716c4",
+        "results/v21_dev/panel_run_v21.py": "710a1718cd97cfc4f270253a298399a89013ae39",
+        "results/v21_dev/analyze_v21.py": "b46e074e686163eed3a0480d0df1869f129d7a81",
+        "results/v21_dev/RULES_ZH.md": "ccdd7ae333c22c2a4ba2957f13dff46ffcaeac7c",
+        "results/v11_search_dev/panel.csv": "c64f4ada99455dceb9cb3d847c6f168f63704670"
+      }
+    }
+  },
+  "coverage_check": {
+    "records": 2160,
+    "rows": 6480,
+    "unique_jobs": 2160,
+    "unique_rows": 6480,
+    "methods": {
+      "V2.1": 720,
+      "v1.2": 720,
+      "V2-lite": 720
+    },
+    "offsets": {
+      "900": 720,
+      "902": 720,
+      "901": 720
+    },
+    "method_offset_counts": {
+      "v1.2": {
+        "900": 240,
+        "901": 240,
+        "902": 240
+      },
+      "V2-lite": {
+        "900": 240,
+        "901": 240,
+        "902": 240
+      },
+      "V2.1": {
+        "900": 240,
+        "901": 240,
+        "902": 240
+      }
+    },
+    "forbidden_input_path_count": 0,
+    "bad_records": [],
+    "passed": true
+  },
+  "analysis_summary": {
+    "offsets": [
+      900,
+      901,
+      902
+    ],
+    "clusters": 137,
+    "methods": {
+      "V2.1": {
+        "rules": {
+          "R1": true,
+          "R2": true,
+          "R3": true,
+          "R4": true
+        },
+        "adopted": true
+      },
+      "V2-lite": {
+        "rules": {
+          "R1": true,
+          "R2": true,
+          "R3": false,
+          "R4": true
+        },
+        "adopted": false
+      },
+      "v1.2": {
+        "rules": null,
+        "adopted": null
+      }
+    },
+    "switch": {
+      "runs": 720,
+      "switched": 693,
+      "median_budget_share": 0.09401939655172414
+    }
+  },
+  "files_sha256": {
+    "src/gcnalns/algorithms/rc_alns_v21.py": "931823bafb23679595484b6aac244de06bc971a65d4563b29294d8b200f5bdf9",
+    "results/v21_dev/RULES_ZH.md": "a226016a3f0912090df6f8366ad419ded2ff9b412e285908c1ec322e0e5fe11f",
+    "results/v21_dev/panel_run_v21.py": "bae76b6ad0149ac40052761daebb5703b6e94ba7b7adea4e85648bd328f235d9",
+    "results/v21_dev/analyze_v21.py": "1ce50e0924e5b2dc5f9c104546c878d091c389800aad5c6f8cf331fb1d3d7481",
+    "results/v11_search_dev/panel.csv": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19",
+    "results/v21_dev/panel.jsonl.gz": "8622f79bbf70db5c2d3a42181c724f4621a885eb1eecebeda423c3ec166ef621",
+    "results/v21_dev/panel_execution.json": "c47251e0f3bfeb0cb92473b8987e77172310d55968bca878ed64aa36a3d6df95",
+    "results/v21_dev/panel_check_v21.json": "a488ea6c1992734b95241a0df2eaa2f798658ecd722c88082aa8a715379d4445",
+    "results/v21_dev/analysis/analysis_v21.json": "db872435b2c06ccca97fde139842528fca80c4b47c511509a7928c1eab3b926f",
+    "results/v21_dev/analysis/ANALYSIS_ZH.md": "f696eba84c087d5c45db26a00096e03bba8afb52e31211d24b52681caf6c302d",
+    "results/v21_dev/SHA256SUMS": "1c37a18549929539433802d4ac2db08856417f0440d5d4ec69ab35730b1ed323"
+  }
+}

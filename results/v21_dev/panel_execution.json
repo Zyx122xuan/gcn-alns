@@ -1,0 +1,32 @@
+{
+ "jobs": 2160,
+ "workers": 26,
+ "job_cpu_hours": 71.00786892361111,
+ "wall_seconds": 9982.92200000002,
+ "python": "3.12.4",
+ "methods": [
+  "v1.2",
+  "V2-lite",
+  "V2.1"
+ ],
+ "offsets": [
+  900,
+  901,
+  902
+ ],
+ "provenance": {
+  "head": "a095fa2f2a2b6d974b60003b4ab2ba2b9f6d88a7",
+  "files": {
+   "src/gcnalns/algorithms/rc_alns_v21.py": "c6f58ae7e954e6a513b0dec954f3cd5911df1871",
+   "src/gcnalns/algorithms/rc_alns_v2.py": "4fad7c0c4405bd60920a02f58e49c708378f33ad",
+   "src/gcnalns/algorithms/rc_alns_b_v12.py": "d67d1d20244e41e90cfb769d42557e7a732a0fd7",
+   "config/dev/rc_alns_v2.yaml": "074f252a973ab1e205cd230a0df7f14e231667cb",
+   "config/frozen/rc_alns_v12_r3.yaml": "56a36a8efbc2d8d94657e186e27322c0f00f1827",
+   "results/v2_dev/panel_run.py": "3d0e4da1e713df55faff99e999ad2adfe4e716c4",
+   "results/v21_dev/panel_run_v21.py": "710a1718cd97cfc4f270253a298399a89013ae39",
+   "results/v21_dev/analyze_v21.py": "b46e074e686163eed3a0480d0df1869f129d7a81",
+   "results/v21_dev/RULES_ZH.md": "ccdd7ae333c22c2a4ba2957f13dff46ffcaeac7c",
+   "results/v11_search_dev/panel.csv": "c64f4ada99455dceb9cb3d847c6f168f63704670"
+  }
+ }
+}
