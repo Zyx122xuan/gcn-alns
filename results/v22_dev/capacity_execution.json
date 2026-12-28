@@ -1,0 +1,26 @@
+{
+ "part": "capacity",
+ "jobs": 2205,
+ "workers": 26,
+ "job_cpu_hours": 48.94828559027778,
+ "wall_seconds": 6903.828000000212,
+ "python": "3.12.4",
+ "provenance": {
+  "head": "b27c96dd0765df6d0931d1c41492e7569504daf5",
+  "files": {
+   "src/gcnalns/algorithms/ba_heft.py": "eed6fef66b2654b03b70bca08d52c943c931cd84",
+   "src/gcnalns/algorithms/rc_alns_v22.py": "f35ab8e04cb92e9a11c8cc7a820af571450bd2af",
+   "src/gcnalns/algorithms/rc_alns_v21.py": "c6f58ae7e954e6a513b0dec954f3cd5911df1871",
+   "src/gcnalns/algorithms/rc_alns_v2.py": "4fad7c0c4405bd60920a02f58e49c708378f33ad",
+   "src/gcnalns/algorithms/rc_alns_b_v12.py": "d67d1d20244e41e90cfb769d42557e7a732a0fd7",
+   "src/gcnalns/reproductions/ra_moma_faithful.py": "58d8bbf9e0c3a3b3a803c900f6eaa0dc02b961df",
+   "config/dev/rc_alns_v2.yaml": "074f252a973ab1e205cd230a0df7f14e231667cb",
+   "config/frozen/rc_alns_v12_r3.yaml": "56a36a8efbc2d8d94657e186e27322c0f00f1827",
+   "results/v2_dev/panel_run.py": "3d0e4da1e713df55faff99e999ad2adfe4e716c4",
+   "results/v22_dev/panel_run_v22.py": "fc67621e8cf070ddb1935b17505010753e6a3291",
+   "results/v22_dev/analyze_v22.py": "10dffab564afba43ba21539149cbeb30ac4366db",
+   "results/v22_dev/RULES_ZH.md": "795c2c20953e3c85a22d9d10e9a8dfe66ae98bd4",
+   "results/v11_search_dev/panel.csv": "c64f4ada99455dceb9cb3d847c6f168f63704670"
+  }
+ }
+}
