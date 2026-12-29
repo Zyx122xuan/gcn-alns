@@ -1,0 +1,642 @@
+{
+  "flips": 8,
+  "instances": 8,
+  "probes": 56,
+  "within_active": 8,
+  "interior_misses": 8,
+  "deadline_misses": 8,
+  "cases": [
+    {
+      "iid": "dev100_CyberShake_high_h6_loose_real",
+      "offset": 962,
+      "node": 38,
+      "first": 0.0,
+      "peak_time": 44.22988888888889,
+      "trigger_tasks": [
+        [
+          51,
+          36
+        ]
+      ],
+      "f1": 227.33533333333344,
+      "f2": 228.8343333333334,
+      "limit": 227.33548959865794,
+      "deadline": 227.33548959865794,
+      "over": 1.4988437346754608,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 43.22988888888889,
+          "end": 227.8343333333334,
+          "oracle": 227.8343333333334,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 44.21988888888889,
+          "end": 228.8243333333334,
+          "oracle": 228.8243333333334,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 44.22888888888889,
+          "end": 228.83333333333343,
+          "oracle": 228.83333333333343,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 44.22938888888889,
+          "end": 228.83383333333342,
+          "oracle": 228.83383333333342,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 44.22988788888889,
+          "end": 228.8343323333334,
+          "oracle": 228.8343323333334,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 44.22988888888889,
+          "end": 228.8343333333334,
+          "oracle": 228.8343333333334,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 44.229889888888884,
+          "end": 227.33533333333344,
+          "oracle": 227.33533333333344,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "dev100_Montage_medium_h7_medium_real",
+      "offset": 962,
+      "node": 75,
+      "first": 0.0,
+      "peak_time": 4.450568957243873,
+      "trigger_tasks": [
+        [
+          50,
+          66
+        ]
+      ],
+      "f1": 48.48854788399851,
+      "f2": 49.98854788399851,
+      "limit": 49.65023349214843,
+      "deadline": 49.65023349214843,
+      "over": 0.3383143918500764,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 3.450568957243873,
+          "end": 48.98854788399851,
+          "oracle": 48.98854788399851,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 4.430630855594661,
+          "end": 49.96860978234929,
+          "oracle": 49.96860978234929,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 4.440568957243873,
+          "end": 49.9785478839985,
+          "oracle": 49.9785478839985,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 4.449568957243873,
+          "end": 49.9875478839985,
+          "oracle": 49.9875478839985,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 4.450567957243873,
+          "end": 49.9885468839985,
+          "oracle": 49.9885468839985,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 4.450568957243873,
+          "end": 49.98854788399851,
+          "oracle": 49.98854788399851,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 4.450569957243873,
+          "end": 48.48854788399851,
+          "oracle": 48.48854788399851,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "train_CyberShake_small_high_r5_loose_draw1_real",
+      "offset": 962,
+      "node": 24,
+      "first": 0.0,
+      "peak_time": 43.547228675344606,
+      "trigger_tasks": [
+        [
+          16,
+          11
+        ]
+      ],
+      "f1": 208.20362418492022,
+      "f2": 209.70362418492022,
+      "limit": 208.71405579840294,
+      "deadline": 208.71405579840294,
+      "over": 0.9895683865172771,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 42.547228675344606,
+          "end": 208.70362418492022,
+          "oracle": 208.70362418492022,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 43.05244448208597,
+          "end": 209.2088399916616,
+          "oracle": 209.2088399916616,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 43.53722867534461,
+          "end": 209.69362418492022,
+          "oracle": 209.69362418492022,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 43.54622867534461,
+          "end": 209.7026241849202,
+          "oracle": 209.7026241849202,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 43.54722767534461,
+          "end": 209.70362318492022,
+          "oracle": 209.70362318492022,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 43.547228675344606,
+          "end": 209.70362418492022,
+          "oracle": 209.70362418492022,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 43.5472296753446,
+          "end": 208.20362418492022,
+          "oracle": 208.20362418492022,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "train_CyberShake_small_low_r5_tight_real",
+      "offset": 961,
+      "node": 2,
+      "first": 0.0,
+      "peak_time": 49.06170882512549,
+      "trigger_tasks": [
+        [
+          5,
+          30
+        ]
+      ],
+      "f1": 105.95791310089089,
+      "f2": 107.45691310089089,
+      "limit": 106.41806636262346,
+      "deadline": 106.41806636262346,
+      "over": 1.0388467382674236,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 48.06170882512549,
+          "end": 106.45691310089089,
+          "oracle": 106.45691310089089,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 48.54228545599178,
+          "end": 106.93748973175718,
+          "oracle": 106.93748973175718,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 49.051708825125495,
+          "end": 107.4469131008909,
+          "oracle": 107.4469131008909,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 49.060708825125495,
+          "end": 107.4559131008909,
+          "oracle": 107.4559131008909,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 49.061707825125495,
+          "end": 107.45691210089089,
+          "oracle": 107.45691210089089,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 49.06170882512549,
+          "end": 107.45691310089089,
+          "oracle": 107.45691310089089,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 49.06170982512549,
+          "end": 105.9569131008909,
+          "oracle": 105.9569131008909,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "train_Montage_small_high_r5_medium_real",
+      "offset": 961,
+      "node": 21,
+      "first": 0.0,
+      "peak_time": 3.880375567790504,
+      "trigger_tasks": [
+        [
+          7,
+          41
+        ]
+      ],
+      "f1": 34.888680842543366,
+      "f2": 35.01004156749835,
+      "limit": 35.00657097124345,
+      "deadline": 35.00657097124345,
+      "over": 0.0034705962548997604,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 2.880375567790504,
+          "end": 34.01004156749835,
+          "oracle": 34.01004156749835,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.870375567790504,
+          "end": 35.00004156749835,
+          "oracle": 35.00004156749835,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.878640269663054,
+          "end": 35.0083062693709,
+          "oracle": 35.0083062693709,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.879375567790504,
+          "end": 35.00904156749835,
+          "oracle": 35.00904156749835,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.8803745677905037,
+          "end": 35.01004056749835,
+          "oracle": 35.01004056749835,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.880375567790504,
+          "end": 35.01004156749835,
+          "oracle": 35.01004156749835,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 3.880376567790504,
+          "end": 33.51004156749835,
+          "oracle": 33.51004156749835,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "train_Montage_small_low_r5_medium_draw2_real",
+      "offset": 960,
+      "node": 27,
+      "first": 0.0,
+      "peak_time": 3.6007063523368203,
+      "trigger_tasks": [
+        [
+          7,
+          41
+        ]
+      ],
+      "f1": 28.105484130114604,
+      "f2": 29.605484130114604,
+      "limit": 28.304798199963408,
+      "deadline": 28.304798199963408,
+      "over": 1.3006859301511966,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 2.6007063523368203,
+          "end": 28.605484130114604,
+          "oracle": 28.605484130114604,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.5590272747226774,
+          "end": 29.56380505250046,
+          "oracle": 29.56380505250046,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.5907063523368206,
+          "end": 29.595484130114603,
+          "oracle": 29.595484130114603,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.5997063523368205,
+          "end": 29.604484130114603,
+          "oracle": 29.604484130114603,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.60070535233682,
+          "end": 29.605483130114603,
+          "oracle": 29.605483130114603,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 3.6007063523368203,
+          "end": 29.605484130114604,
+          "oracle": 29.605484130114604,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 3.6007073523368205,
+          "end": 28.105484130114604,
+          "oracle": 28.105484130114604,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_medium_3",
+      "offset": 961,
+      "node": 103,
+      "first": 4.993160284272355,
+      "peak_time": 8.340028364513666,
+      "trigger_tasks": [
+        [
+          12,
+          26
+        ]
+      ],
+      "f1": 45.530307738714114,
+      "f2": 46.44497414178299,
+      "limit": 46.212208982998035,
+      "deadline": 46.212208982998035,
+      "over": 0.2327651587849573,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 7.340028364513666,
+          "end": 45.44497414178299,
+          "oracle": 45.44497414178299,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 8.314281388043936,
+          "end": 46.419227165313266,
+          "oracle": 46.419227165313266,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 8.330028364513666,
+          "end": 46.434974141782995,
+          "oracle": 46.434974141782995,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 8.339028364513666,
+          "end": 46.443974141782995,
+          "oracle": 46.443974141782995,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 8.340027364513666,
+          "end": 46.444973141782995,
+          "oracle": 46.444973141782995,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 8.340028364513666,
+          "end": 46.44497414178299,
+          "oracle": 46.44497414178299,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 8.340029364513665,
+          "end": 44.94497414178299,
+          "oracle": 44.94497414178299,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_loose_0",
+      "offset": 961,
+      "node": 76,
+      "first": 4.027917692383795,
+      "peak_time": 38.29298823042836,
+      "trigger_tasks": [
+        [
+          47,
+          52
+        ]
+      ],
+      "f1": 127.91352390514109,
+      "f2": 128.518666932238,
+      "limit": 128.39589203638803,
+      "deadline": 128.39589203638803,
+      "over": 0.1227748958499717,
+      "within_active": true,
+      "deadline_miss": true,
+      "probes": [
+        {
+          "t": 37.29298823042836,
+          "end": 127.518666932238,
+          "oracle": 127.518666932238,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 38.23160078250337,
+          "end": 128.45727948431303,
+          "oracle": 128.45727948431303,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 38.28298823042836,
+          "end": 128.50866693223801,
+          "oracle": 128.50866693223801,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 38.29198823042836,
+          "end": 128.51766693223803,
+          "oracle": 128.51766693223803,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 38.29298723042836,
+          "end": 128.518665932238,
+          "oracle": 128.518665932238,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        },
+        {
+          "t": 38.29298823042836,
+          "end": 128.518666932238,
+          "oracle": 128.518666932238,
+          "fail": true,
+          "starts_after_node_activation": true,
+          "off_boundary": false
+        },
+        {
+          "t": 38.292989230428354,
+          "end": 127.01766693223801,
+          "oracle": 127.01766693223801,
+          "fail": false,
+          "starts_after_node_activation": true,
+          "off_boundary": true
+        }
+      ],
+      "interior_miss": true
+    }
+  ]
+}

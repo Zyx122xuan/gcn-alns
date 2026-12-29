@@ -1,0 +1,129 @@
+{
+  "jobs": 720,
+  "instances": 240,
+  "unique_placements_by_instance": 691,
+  "old_checked": 720,
+  "passed": {
+    "F0": 663,
+    "F1": 282,
+    "F2": 274,
+    "F3": 274
+  },
+  "groups": {
+    "medium60": {
+      "n": 180,
+      "passed": {
+        "F0": 172,
+        "F1": 64,
+        "F2": 62,
+        "F3": 62
+      }
+    },
+    "real_medium": {
+      "n": 135,
+      "passed": {
+        "F0": 106,
+        "F1": 59,
+        "F2": 57,
+        "F3": 57
+      }
+    },
+    "small": {
+      "n": 405,
+      "passed": {
+        "F0": 385,
+        "F1": 159,
+        "F2": 155,
+        "F3": 155
+      }
+    },
+    "loose": {
+      "n": 240,
+      "passed": {
+        "F0": 238,
+        "F1": 129,
+        "F2": 126,
+        "F3": 126
+      }
+    },
+    "medium": {
+      "n": 240,
+      "passed": {
+        "F0": 223,
+        "F1": 84,
+        "F2": 80,
+        "F3": 80
+      }
+    },
+    "tight": {
+      "n": 240,
+      "passed": {
+        "F0": 202,
+        "F1": 69,
+        "F2": 68,
+        "F3": 68
+      }
+    },
+    "960": {
+      "n": 240,
+      "passed": {
+        "F0": 226,
+        "F1": 104,
+        "F2": 103,
+        "F3": 103
+      }
+    },
+    "961": {
+      "n": 240,
+      "passed": {
+        "F0": 218,
+        "F1": 89,
+        "F2": 85,
+        "F3": 85
+      }
+    },
+    "962": {
+      "n": 240,
+      "passed": {
+        "F0": 219,
+        "F1": 89,
+        "F2": 86,
+        "F3": 86
+      }
+    }
+  },
+  "changes": {
+    "F0_F1": {
+      "lost": 381,
+      "gained": 0,
+      "worse": 536
+    },
+    "F1_F2": {
+      "lost": 8,
+      "gained": 0,
+      "worse": 73
+    },
+    "F2_F3": {
+      "lost": 0,
+      "gained": 0,
+      "worse": 0
+    }
+  },
+  "with_worse_node": 317,
+  "with_crossing_node": 22,
+  "with_worse_node_from_first": 312,
+  "checks": {
+    "F1_api_decision_differences": 0,
+    "F1_points": 44384,
+    "F2_points": 772984,
+    "F3_points": 4608893,
+    "fast_slow_checks": 972045,
+    "link_objects": 47252,
+    "node_F2_cross": 23,
+    "node_F2_worse": 714,
+    "node_F2_worse_from_first": 691,
+    "node_F3_worse": 0,
+    "nodes": 15789,
+    "task_objects": 44384
+  }
+}

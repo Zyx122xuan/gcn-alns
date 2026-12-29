@@ -1,0 +1,924 @@
+{
+  "package_sha256": "27453753e2355552aa3ccfafb6423209ac00e541217ab43a8e4b6d20ff4352b7",
+  "fixture": "synthetic only",
+  "seed_ra_and_switches": 7,
+  "seed_joint": 2026,
+  "config_model": "critical_times",
+  "ra_capacity": {
+    "cpu_cap": {
+      "excess": [
+        0,
+        1,
+        3
+      ],
+      "evaluations": [
+        [
+          [
+            4.0,
+            20.0,
+            2.0
+          ],
+          true,
+          0.0,
+          20.0
+        ],
+        [
+          [
+            2.0,
+            18.0,
+            2.0
+          ],
+          false,
+          0.0,
+          18.0
+        ],
+        [
+          [
+            4.0,
+            16.0,
+            2.0
+          ],
+          false,
+          0.0,
+          16.0
+        ]
+      ],
+      "tournament_keys": [
+        [
+          0,
+          0.0,
+          20.0
+        ],
+        [
+          1,
+          0.0,
+          18.0
+        ],
+        [
+          1,
+          0.0,
+          16.0
+        ]
+      ],
+      "severe_beats_mild_in_tournament": true,
+      "severe_pareto_dominates_feasible": true,
+      "feasible_survivors_from_one_good_plus_repeated_infeasible": {
+        "50": 0,
+        "150": 0
+      },
+      "nondominated_indices": [
+        1,
+        2
+      ],
+      "stored_feasible_events": 1,
+      "raw_order": {},
+      "raw_replay_error": "node order mismatch",
+      "derived_order_matches_event_cost": true
+    },
+    "mem_cap": {
+      "excess": [
+        0,
+        1,
+        3
+      ],
+      "evaluations": [
+        [
+          [
+            4.0,
+            20.0,
+            2.0
+          ],
+          true,
+          0.0,
+          20.0
+        ],
+        [
+          [
+            2.0,
+            18.0,
+            2.0
+          ],
+          false,
+          0.0,
+          18.0
+        ],
+        [
+          [
+            4.0,
+            16.0,
+            2.0
+          ],
+          false,
+          0.0,
+          16.0
+        ]
+      ],
+      "tournament_keys": [
+        [
+          0,
+          0.0,
+          20.0
+        ],
+        [
+          1,
+          0.0,
+          18.0
+        ],
+        [
+          1,
+          0.0,
+          16.0
+        ]
+      ],
+      "severe_beats_mild_in_tournament": true,
+      "severe_pareto_dominates_feasible": true,
+      "feasible_survivors_from_one_good_plus_repeated_infeasible": {
+        "50": 0,
+        "150": 0
+      },
+      "nondominated_indices": [
+        1,
+        2
+      ],
+      "stored_feasible_events": 1,
+      "raw_order": {},
+      "raw_replay_error": "node order mismatch",
+      "derived_order_matches_event_cost": true
+    }
+  },
+  "ra_operators": {
+    "rates": {
+      "mutation": 0.02,
+      "crossover": 0.1
+    },
+    "probes": {
+      "crossover": {
+        "total": 200,
+        "over_capacity": 42,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 0,
+        "new_none_genes": 0
+      },
+      "mutation": {
+        "total": 100,
+        "over_capacity": 16,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 6,
+        "new_none_genes": 0
+      },
+      "cp_perturb": {
+        "total": 100,
+        "over_capacity": 66,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 17,
+        "new_none_genes": 0
+      },
+      "cp_remove": {
+        "total": 100,
+        "over_capacity": 66,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 0,
+        "new_none_genes": 0
+      },
+      "vm_release": {
+        "total": 100,
+        "over_capacity": 68,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 24,
+        "new_none_genes": 0
+      },
+      "vm_backup": {
+        "total": 100,
+        "over_capacity": 44,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 0,
+        "new_none_genes": 0
+      }
+    },
+    "decoded_duplicate_same_domain_legal_none": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0
+      ]
+    ]
+  },
+  "ra_operators_stress": {
+    "rates": {
+      "mutation": 1.0,
+      "crossover": 0.5
+    },
+    "probes": {
+      "crossover": {
+        "total": 200,
+        "over_capacity": 122,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 0,
+        "new_none_genes": 0
+      },
+      "mutation": {
+        "total": 100,
+        "over_capacity": 93,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 145,
+        "new_none_genes": 0
+      },
+      "cp_perturb": {
+        "total": 100,
+        "over_capacity": 67,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 15,
+        "new_none_genes": 0
+      },
+      "cp_remove": {
+        "total": 100,
+        "over_capacity": 60,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 0,
+        "new_none_genes": 0
+      },
+      "vm_release": {
+        "total": 100,
+        "over_capacity": 69,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 27,
+        "new_none_genes": 0
+      },
+      "vm_backup": {
+        "total": 100,
+        "over_capacity": 37,
+        "invalid_decoded_domain": 0,
+        "dropped_genes": 0,
+        "new_none_genes": 0
+      }
+    },
+    "decoded_duplicate_same_domain_legal_none": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0
+      ]
+    ]
+  },
+  "joint": {
+    "ordinary": {
+      "trials": 256,
+      "capacity": 20,
+      "m_max": 2,
+      "distinct_deployments": 226,
+      "over_capacity": 0,
+      "changed": 245,
+      "accepted_over_capacity": 0,
+      "invalid": 0,
+      "active_repairs": 245,
+      "removed": 518,
+      "removed_3": 89,
+      "removed_1": 83,
+      "removed_2": 84
+    },
+    "no_spare": {
+      "trials": 256,
+      "capacity": 1,
+      "m_max": 2,
+      "distinct_deployments": 118,
+      "over_capacity": 106,
+      "changed": 155,
+      "accepted_over_capacity": 0,
+      "invalid": 0,
+      "active_repairs": 106,
+      "removed": 525,
+      "removed_2": 79,
+      "removed_3": 95,
+      "removed_1": 82
+    },
+    "tight_passive": {
+      "trials": 256,
+      "capacity": 1,
+      "m_max": 1,
+      "distinct_deployments": 50,
+      "over_capacity": 0,
+      "changed": 113,
+      "accepted_over_capacity": 0,
+      "invalid": 0,
+      "active_repairs": 0,
+      "removed": 508,
+      "removed_3": 80,
+      "removed_2": 92,
+      "removed_1": 84
+    }
+  },
+  "identical_removals": {
+    "joint": {
+      "distinct": 60,
+      "backup_count_histogram": {
+        "1": 38,
+        "0": 19,
+        "2": 7
+      }
+    },
+    "insert": {
+      "distinct": 1,
+      "backup_count_histogram": {
+        "0": 64
+      }
+    },
+    "min_cost": {
+      "distinct": 1,
+      "backup_count_histogram": {
+        "0": 64
+      }
+    }
+  },
+  "domain_probe": {
+    "corrupted_active_backup": [
+      [
+        0,
+        1
+      ]
+    ],
+    "generic_mixed_feasible": true,
+    "verify_final_error": "fault-domain collision",
+    "produced_by_operator": false
+  },
+  "switches": {
+    "ordinary": {
+      "Full": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 23,
+          "joint": 33,
+          "criticality": 20,
+          "insert": 31,
+          "congested": 28,
+          "min_cost": 36,
+          "promote": 20,
+          "few": 27,
+          "violated": 22
+        },
+        "steps": 120,
+        "logged_events": 30,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 56,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_joint": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 28,
+          "promote": 37,
+          "violated": 22,
+          "min_cost": 37,
+          "congested": 29,
+          "few": 23,
+          "criticality": 18,
+          "insert": 46
+        },
+        "steps": 120,
+        "logged_events": 25,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 39,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_few": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 32,
+          "joint": 29,
+          "criticality": 25,
+          "insert": 27,
+          "congested": 34,
+          "min_cost": 40,
+          "promote": 24,
+          "violated": 29
+        },
+        "steps": 120,
+        "logged_events": 27,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 43,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_feedback": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 23,
+          "joint": 33,
+          "criticality": 20,
+          "insert": 31,
+          "congested": 28,
+          "min_cost": 36,
+          "promote": 20,
+          "few": 27,
+          "violated": 22
+        },
+        "steps": 120,
+        "logged_events": 30,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 56,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_guide": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 30,
+          "joint": 29,
+          "criticality": 27,
+          "insert": 38,
+          "congested": 37,
+          "min_cost": 53,
+          "few": 26
+        },
+        "steps": 120,
+        "logged_events": 24,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 23,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_seed": {
+        "rounds": [
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 23,
+          "joint": 33,
+          "criticality": 20,
+          "insert": 31,
+          "congested": 28,
+          "min_cost": 36,
+          "promote": 20,
+          "few": 27,
+          "violated": 22
+        },
+        "steps": 120,
+        "logged_events": 21,
+        "r1_trials": 0,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 56,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_exact": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 23,
+          "joint": 33,
+          "criticality": 20,
+          "insert": 31,
+          "congested": 28,
+          "min_cost": 36,
+          "promote": 20,
+          "few": 27,
+          "violated": 22
+        },
+        "steps": 120,
+        "logged_events": 30,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 56,
+          "quick_estimates": 126,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_restart": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 12,
+          "joint": 17,
+          "criticality": 3,
+          "insert": 16,
+          "congested": 13,
+          "min_cost": 16,
+          "promote": 11,
+          "few": 20,
+          "violated": 12
+        },
+        "steps": 60,
+        "logged_events": 18,
+        "r1_trials": 8,
+        "counters": {
+          "evaluated": 63,
+          "with_backup": 21,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "no_r1": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": false,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": false,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": false,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 23,
+          "joint": 33,
+          "criticality": 20,
+          "insert": 31,
+          "congested": 28,
+          "min_cost": 36,
+          "promote": 20,
+          "few": 27,
+          "violated": 22
+        },
+        "steps": 120,
+        "logged_events": 22,
+        "r1_trials": 0,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 56,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      },
+      "passive_only": {
+        "rounds": [
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 1,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 1,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 31,
+          "joint": 30,
+          "violated": 24,
+          "min_cost": 31,
+          "congested": 29,
+          "promote": 29,
+          "insert": 30,
+          "few": 16,
+          "criticality": 20
+        },
+        "steps": 120,
+        "logged_events": 19,
+        "r1_trials": 0,
+        "counters": {
+          "evaluated": 126,
+          "with_backup": 0,
+          "pool_hits_positive": 0,
+          "positive_objective_violations": 0
+        }
+      }
+    },
+    "short_stagnation": {
+      "Full": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 7,
+          "joint": 7,
+          "criticality": 2,
+          "insert": 5,
+          "congested": 5,
+          "min_cost": 6,
+          "promote": 4,
+          "few": 3,
+          "violated": 5
+        },
+        "steps": 22,
+        "logged_events": 0,
+        "r1_trials": 0,
+        "counters": {
+          "evaluated": 32,
+          "with_backup": 27,
+          "pool_hits_positive": 28,
+          "positive_objective_violations": 66,
+          "inner_restarts": 4
+        }
+      },
+      "no_feedback": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 6,
+          "joint": 7,
+          "criticality": 2,
+          "insert": 4,
+          "congested": 6,
+          "min_cost": 4,
+          "promote": 3,
+          "violated": 3,
+          "few": 1
+        },
+        "steps": 18,
+        "logged_events": 0,
+        "r1_trials": 0,
+        "counters": {
+          "evaluated": 28,
+          "with_backup": 23,
+          "pool_hits_positive": 24,
+          "positive_objective_violations": 0,
+          "inner_restarts": 4
+        }
+      },
+      "no_restart": {
+        "rounds": [
+          {
+            "mode": "ba_heft",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          },
+          {
+            "mode": "search",
+            "r1": true,
+            "m_max": 2,
+            "inner_limit": 2
+          }
+        ],
+        "picks": {
+          "random": 5,
+          "joint": 3,
+          "criticality": 1,
+          "insert": 3,
+          "congested": 2,
+          "min_cost": 3,
+          "promote": 4,
+          "few": 2,
+          "violated": 3
+        },
+        "steps": 13,
+        "logged_events": 0,
+        "r1_trials": 0,
+        "counters": {
+          "evaluated": 18,
+          "with_backup": 15,
+          "pool_hits_positive": 16,
+          "positive_objective_violations": 39,
+          "inner_restarts": 2
+        }
+      }
+    },
+    "no_restart_default_limits": {
+      "rounds": [
+        {
+          "mode": "ba_heft",
+          "r1": true,
+          "m_max": 2,
+          "inner_limit": 2
+        },
+        {
+          "mode": "search",
+          "r1": true,
+          "m_max": 2,
+          "inner_limit": 2
+        }
+      ],
+      "picks": {
+        "random": 204,
+        "joint": 165,
+        "criticality": 207,
+        "insert": 278,
+        "congested": 169,
+        "min_cost": 199,
+        "promote": 303,
+        "few": 168,
+        "violated": 197
+      },
+      "steps": 945,
+      "logged_events": 0,
+      "r1_trials": 0,
+      "counters": {
+        "evaluated": 950,
+        "with_backup": 947,
+        "pool_hits_positive": 948,
+        "positive_objective_violations": 2835,
+        "inner_restarts": 2
+      }
+    }
+  }
+}

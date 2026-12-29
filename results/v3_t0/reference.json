@@ -1,0 +1,275 @@
+{
+  "atol": 1e-09,
+  "config_cache_probes": [
+    {
+      "deadline": 12.0,
+      "discrepancy": true,
+      "first": 10.501,
+      "fresh_agree": true,
+      "fresh_context": 14.501,
+      "fresh_schedule": 14.501,
+      "new": 5.0,
+      "old": 1.0,
+      "parameter": "delta_detect",
+      "stale_candidate": 10.501,
+      "verify": {
+        "v1": {
+          "first": {
+            "fault_end": 10.501,
+            "feasible": true,
+            "worst": 10.553214901836212
+          },
+          "fresh": {
+            "fault_end": 14.501,
+            "feasible": false,
+            "worst": 14.553214901836212
+          },
+          "reused": {
+            "fault_end": 10.501,
+            "feasible": true,
+            "worst": 10.553214901836212
+          }
+        },
+        "v1.1": {
+          "first": {
+            "fault_end": 10.501,
+            "feasible": true,
+            "worst": 10.553214901836212
+          },
+          "fresh": {
+            "fault_end": 14.501,
+            "feasible": false,
+            "worst": 14.553214901836212
+          },
+          "reused": {
+            "fault_end": 10.501,
+            "feasible": true,
+            "worst": 10.553214901836212
+          }
+        }
+      }
+    },
+    {
+      "deadline": 12.0,
+      "discrepancy": true,
+      "first": 7.106429803672423,
+      "fresh_agree": true,
+      "fresh_context": 45.10642980367243,
+      "fresh_schedule": 45.10642980367243,
+      "new": 40.0,
+      "old": 2.0,
+      "parameter": "delta_link_rec",
+      "stale_candidate": 7.106429803672423,
+      "verify": {
+        "v1": {
+          "first": {
+            "fault_end": 7.106429803672423,
+            "feasible": true,
+            "worst": 10.553214901836212
+          },
+          "fresh": {
+            "fault_end": 45.10642980367243,
+            "feasible": false,
+            "worst": 45.10642980367243
+          },
+          "reused": {
+            "fault_end": 7.106429803672423,
+            "feasible": true,
+            "worst": 10.553214901836212
+          }
+        },
+        "v1.1": {
+          "first": {
+            "fault_end": 7.106429803672423,
+            "feasible": true,
+            "worst": 10.553214901836212
+          },
+          "fresh": {
+            "fault_end": 45.10642980367243,
+            "feasible": false,
+            "worst": 45.10642980367243
+          },
+          "reused": {
+            "fault_end": 7.106429803672423,
+            "feasible": true,
+            "worst": 10.553214901836212
+          }
+        }
+      }
+    }
+  ],
+  "counts": {
+    "copy": 793,
+    "fast_checks": 9786,
+    "finish_events_checked": 67625,
+    "fixtures": 109,
+    "link": 483,
+    "locked_events_checked": 38986,
+    "lost_copies_checked": 17551,
+    "no_fault": 200,
+    "node": 8510,
+    "nominal_copies": 808,
+    "placements_checked": 3571,
+    "replays": 9986,
+    "unrecoverable": 1336
+  },
+  "first_examples": {},
+  "hand_calculations": [
+    {
+      "expected": 21.5,
+      "fast": 21.5,
+      "fault": {
+        "node": 0
+      },
+      "name": "passive",
+      "oracle": 21.5,
+      "replay": 21.5,
+      "time": 10.0
+    },
+    {
+      "expected": 21.5,
+      "fast": 21.5,
+      "fault": {
+        "copy": [
+          0,
+          0
+        ]
+      },
+      "name": "passive",
+      "oracle": 21.5,
+      "replay": 21.5,
+      "time": 10.0
+    },
+    {
+      "expected": 10.0,
+      "fast": 10.0,
+      "fault": {
+        "node": 0
+      },
+      "name": "passive",
+      "oracle": 10.0,
+      "replay": 10.0,
+      "time": 10.000001
+    },
+    {
+      "expected": 5.0,
+      "fast": 5.0,
+      "fault": {
+        "node": 0
+      },
+      "name": "active",
+      "oracle": 5.0,
+      "replay": 5.0,
+      "time": 10.0
+    },
+    {
+      "expected": 10.0,
+      "fast": 10.0,
+      "fault": {
+        "node": 1
+      },
+      "name": "active",
+      "oracle": 10.0,
+      "replay": 10.0,
+      "time": 5.0
+    },
+    {
+      "expected": 12.0,
+      "fast": 12.0,
+      "fault": {
+        "copy": [
+          0,
+          0
+        ]
+      },
+      "name": "switch_floor",
+      "oracle": 12.0,
+      "replay": 12.0,
+      "time": 10.0
+    },
+    {
+      "expected": 30.0,
+      "fast": 30.0,
+      "fault": {
+        "node": 0
+      },
+      "name": "busy_target",
+      "oracle": 30.0,
+      "replay": 30.0,
+      "time": 10.0
+    },
+    {
+      "expected": 7.5,
+      "fast": 7.5,
+      "fault": {
+        "node": 0
+      },
+      "name": "serial_recoveries",
+      "oracle": 7.5,
+      "replay": 7.5,
+      "time": 2.0
+    },
+    {
+      "expected": 7.5,
+      "fast": 7.5,
+      "fault": {
+        "node": 0
+      },
+      "name": "serial_recoveries",
+      "oracle": 7.5,
+      "replay": 7.5,
+      "time": 4.0
+    },
+    {
+      "expected": "infeasible",
+      "fast": "infeasible",
+      "fault": {
+        "node": 0
+      },
+      "name": "second_recovery_no_cpu",
+      "oracle": "infeasible",
+      "replay": "infeasible",
+      "time": 2.0
+    },
+    {
+      "expected": "infeasible",
+      "fast": "infeasible",
+      "fault": {
+        "node": 0
+      },
+      "name": "no_memory",
+      "oracle": "infeasible",
+      "replay": "infeasible",
+      "time": 3.0
+    },
+    {
+      "expected": 7.106429803672423,
+      "fast": 7.106429803672423,
+      "fault": {
+        "link": [
+          0,
+          1,
+          1
+        ]
+      },
+      "name": "link",
+      "oracle": 7.106429803672423,
+      "replay": 7.106429803672423,
+      "time": 4.053214901836212
+    },
+    {
+      "expected": 7.050994677253435,
+      "fast": 7.050994677253435,
+      "fault": {
+        "node": 0
+      },
+      "name": "failure_of_chosen_source",
+      "oracle": 7.050994677253435,
+      "replay": 7.050994677253435,
+      "time": 3.0
+    }
+  ],
+  "mismatch_counts": {},
+  "random_dags": 100,
+  "seed": 29062026
+}

@@ -1,0 +1,31 @@
+{
+  "source_files_sha256": {
+    "results/v11_search_dev/panel.csv": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19",
+    "results/v23_dev/panel.jsonl.gz": "488d970327b3570c8a5582c2a6c18f599cc7c90b7e3098d7aaf2fe155bdc7436",
+    "config/frozen/rc_alns_v12_r3.yaml": "037e432050479472c1e057f73c2bc059584dc97cf88c7b94dda05db8e283a89a",
+    "config/dev/rc_alns_v2.yaml": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+    "src/gcnalns/core/fault_set.py": "a3b069df9e105b4d0f48bacc6a4df53619508267f8526ddc473fa3b91bab0f81",
+    "src/gcnalns/reproductions/ra_moma_faithful.py": "60388b4b0db7c97a190ff54beef64800610f0d048bfaf2f5da9bfa2a17c95eba",
+    "src/gcnalns/core/recovery.py (LF)": "38989afcedabea556529c8bb44ae6155e6a80d51091b5e38768728f8d377c2c3",
+    "src/gcnalns/core/recovery.py (overlay)": "201f7a4347c1b7333745a5d3ededf7ad26c1928e2f55fde40fda0184ca7e12da"
+  },
+  "package_sha256": "27453753e2355552aa3ccfafb6423209ac00e541217ab43a8e4b6d20ff4352b7",
+  "verified_rows": 720,
+  "F1_by_failure": {
+    "node": 394,
+    "pass": 282,
+    "task+node": 40,
+    "task": 4
+  },
+  "flip_probes": 56,
+  "regression_counts": {
+    "old": {
+      "passed": 50,
+      "failed": 1
+    },
+    "overlay": {
+      "passed": 60,
+      "failed": 1
+    }
+  }
+}
