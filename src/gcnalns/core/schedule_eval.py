@@ -34,6 +34,8 @@ class ScheduleResult:
     # task -> latest finish time given THIS schedule's makespan (for slack)
     sched_lft: dict[int, float] = field(default_factory=dict)
     sched_slack: dict[int, float] = field(default_factory=dict)
+    # F2 only: actual producer for each effective input, including local reads.
+    input_sources: dict[tuple[int, int, int], int] | None = None
 
     def exec_time(self, i: int, k: int, instance: Instance) -> float:
         return instance.workflow.tasks[i].workload / instance.continuum.nodes[k].compute
@@ -51,6 +53,8 @@ def compute_schedule(instance: Instance, solution: Solution, factory: LinkFactor
     pred = {t: wf.predecessors(t) for t in wf.tasks}
 
     res = ScheduleResult()
+    if (cfg if cfg is not None else factory.cfg).get("recovery.model") == "f2":
+        res.input_sources = {}
     node_free: dict[int, float] = {k: 0.0 for k in instance.continuum.nodes}
 
     for i in order:
@@ -67,7 +71,10 @@ def compute_schedule(instance: Instance, solution: Solution, factory: LinkFactor
                 d = wf.data.get((p, i), 0.0)
                 for q in solution.replicas(p):
                     arrive = res.finish[(p, q)] + factory.comm_delay(q, k, d)
-                    best = min(best, arrive)
+                    if arrive < best:
+                        best = arrive
+                        if res.input_sources is not None:
+                            res.input_sources[p, i, k] = q
                 ready = max(ready, best)
             p_ik = exec_time(instance, i, k)
             res.start[(i, k)] = ready

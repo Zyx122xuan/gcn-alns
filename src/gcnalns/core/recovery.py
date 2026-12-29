@@ -137,6 +137,12 @@ def simulate_fault(instance: Instance, solution: Solution, base: ScheduleResult,
                    fault: Fault, factory: LinkFactory, cfg: Config,
                    ablation: dict | None = None, *, order=None) -> float:
     """Return post-fault makespan C_max^omega (or +inf if unrecoverable)."""
+    model = cfg.get("recovery.model", "first_start")
+    if model not in ("first_start", "f2"):
+        raise ValueError(f"Unknown recovery model {model!r}")
+    if model == "f2":
+        from .recovery_ct import simulate_fault as f2_fault
+        return f2_fault(instance, solution, base, fault, factory, cfg, ablation)
     ablation = ablation or {}
     dynamic_resched = ablation.get("dynamic_resched", True)
     wf = instance.workflow
@@ -341,16 +347,32 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     feasibility request can return Rejected. Success always yields the full
     result. A caller supplying a pool owns its lifetime for this instance.
     """
+    model = cfg.get("recovery.model", "first_start")
+    if model not in ("first_start", "f2"):
+        raise ValueError(f"Unknown recovery model {model!r}")
+    f2 = model == "f2"
     accelerated = cfg.get("verifier_impl", "v1") == "v1.1"
+    if f2:
+        from .recovery_ct import valid_structure, all_ends
+        if not (ablation or {}).get("dynamic_resched", True):
+            raise ValueError("F2 requires dynamic rescheduling")
+        if not valid_structure(instance, solution, cfg):
+            if accelerated and feasibility_only:
+                return Rejected()
+            return RecoveryResult(r_max=INF, c_worst=INF, margin=-INF)
     if accelerated:
         from .verify_v11 import indexed
         instance = indexed(instance)
-    if base is None:
+    if base is None or (base.input_sources is not None) != f2:
         base = compute_schedule(instance, solution, factory, cfg)
 
     res = RecoveryResult()
     res.c_base = base.cmax
     res.r_eff = effective_budget(instance, base.cmax)
+    if (f2 and accelerated and feasibility_only and
+            (not base.feasible or base.cmax > instance.deadline + 1e-9
+             or not check_resource_feasibility(instance, solution))):
+        return Rejected()
 
     faults = build_fault_set(instance, solution, base)
     res.n_faults = len(faults)
@@ -359,7 +381,15 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     worst_cmax = base.cmax
     r_max = 0.0
     sum_r = 0.0
-    if accelerated:
+    if f2:
+        if accelerated and feasibility_only and pool is None:
+            pool = OrderedDict()
+        ends = all_ends(instance, solution, base, factory, cfg, faults,
+                        pool if accelerated and feasibility_only else None, res.r_eff,
+                        reference=not accelerated)
+        if ends is None:
+            return Rejected()
+    elif accelerated:
         if feasibility_only and pool is None:
             pool = OrderedDict()
         ends = _accelerated(instance, solution, factory, cfg, base, ablation, faults,
@@ -368,7 +398,7 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
             return Rejected()
     # Preserve floating-point addition order even when E1 visited nodes first.
     for pos, fault in enumerate(faults):
-        c_omega = ends[pos] if accelerated else simulate_fault(
+        c_omega = ends[pos] if accelerated or f2 else simulate_fault(
             instance, solution, base, fault, factory, cfg, ablation=ablation)
         r_omega = INF if c_omega == INF else max(0.0, c_omega - base.cmax)
         res.per_fault[fault.label()] = r_omega

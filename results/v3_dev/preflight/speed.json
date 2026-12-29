@@ -1,0 +1,4211 @@
+{
+  "all": {
+    "early": {
+      "cpu_seconds_median": 0.03515625,
+      "events_per_single_sweep": {
+        "link": 1655,
+        "node": 7328,
+        "skipped": 68360,
+        "task": 1758,
+        "total": 10741
+      },
+      "paired_cpu_speedup_median": 5.777777777777778,
+      "sum_of_case_means_cpu_speedup": 4.563810043920232,
+      "timed_calls": 559,
+      "wall_seconds_median": 0.032521975
+    },
+    "feasible": 20,
+    "layered": {
+      "cpu_seconds_median": 0.125,
+      "events_per_single_sweep": {
+        "link": 3842,
+        "node": 13543,
+        "skipped": 58115,
+        "task": 3601,
+        "total": 20986
+      },
+      "paired_cpu_speedup_median": 2.25,
+      "sum_of_case_means_cpu_speedup": 2.6658386197848025,
+      "timed_calls": 230,
+      "wall_seconds_median": 0.1165545
+    },
+    "n": 45,
+    "unpruned": {
+      "cpu_seconds_median": 0.4375,
+      "events_per_single_sweep": {
+        "link": 3842,
+        "node": 71658,
+        "skipped": 0,
+        "task": 3601,
+        "total": 79101
+      },
+      "paired_cpu_speedup_median": 1.0,
+      "sum_of_case_means_cpu_speedup": 1.0,
+      "timed_calls": 164,
+      "wall_seconds_median": 0.44243755
+    }
+  },
+  "by_decision": {
+    "False": {
+      "early": {
+        "cpu_seconds_median": 0.020833333333333332,
+        "events_per_single_sweep": {
+          "link": 0,
+          "node": 1062,
+          "skipped": 43807,
+          "task": 131,
+          "total": 1193
+        },
+        "paired_cpu_speedup_median": 13.5,
+        "sum_of_case_means_cpu_speedup": 16.869280088951985,
+        "timed_calls": 451,
+        "wall_seconds_median": 0.021402683333333332
+      },
+      "feasible": 0,
+      "layered": {
+        "cpu_seconds_median": 0.1171875,
+        "events_per_single_sweep": {
+          "link": 2187,
+          "node": 7277,
+          "skipped": 33562,
+          "task": 1974,
+          "total": 11438
+        },
+        "paired_cpu_speedup_median": 2.25,
+        "sum_of_case_means_cpu_speedup": 2.959220581402209,
+        "timed_calls": 120,
+        "wall_seconds_median": 0.1165545
+      },
+      "n": 25,
+      "unpruned": {
+        "cpu_seconds_median": 0.4375,
+        "events_per_single_sweep": {
+          "link": 2187,
+          "node": 40839,
+          "skipped": 0,
+          "task": 1974,
+          "total": 45000
+        },
+        "paired_cpu_speedup_median": 1.0,
+        "sum_of_case_means_cpu_speedup": 1.0,
+        "timed_calls": 89,
+        "wall_seconds_median": 0.44243755
+      }
+    },
+    "True": {
+      "early": {
+        "cpu_seconds_median": 0.1484375,
+        "events_per_single_sweep": {
+          "link": 1655,
+          "node": 6266,
+          "skipped": 24553,
+          "task": 1627,
+          "total": 9548
+        },
+        "paired_cpu_speedup_median": 2.0089285714285716,
+        "sum_of_case_means_cpu_speedup": 2.357993963034139,
+        "timed_calls": 108,
+        "wall_seconds_median": 0.143944975
+      },
+      "feasible": 20,
+      "layered": {
+        "cpu_seconds_median": 0.14453125,
+        "events_per_single_sweep": {
+          "link": 1655,
+          "node": 6266,
+          "skipped": 24553,
+          "task": 1627,
+          "total": 9548
+        },
+        "paired_cpu_speedup_median": 2.217261904761905,
+        "sum_of_case_means_cpu_speedup": 2.3651360447449132,
+        "timed_calls": 110,
+        "wall_seconds_median": 0.140460075
+      },
+      "n": 20,
+      "unpruned": {
+        "cpu_seconds_median": 0.484375,
+        "events_per_single_sweep": {
+          "link": 1655,
+          "node": 30819,
+          "skipped": 0,
+          "task": 1627,
+          "total": 34101
+        },
+        "paired_cpu_speedup_median": 1.0,
+        "sum_of_case_means_cpu_speedup": 1.0,
+        "timed_calls": 75,
+        "wall_seconds_median": 0.483247
+      }
+    }
+  },
+  "by_group": {
+    "medium60": {
+      "early": {
+        "cpu_seconds_median": 0.0703125,
+        "events_per_single_sweep": {
+          "link": 555,
+          "node": 3961,
+          "skipped": 21008,
+          "task": 700,
+          "total": 5216
+        },
+        "paired_cpu_speedup_median": 8.333333333333334,
+        "sum_of_case_means_cpu_speedup": 3.566735112936345,
+        "timed_calls": 47,
+        "wall_seconds_median": 0.0691621
+      },
+      "feasible": 7,
+      "layered": {
+        "cpu_seconds_median": 0.28125,
+        "events_per_single_sweep": {
+          "link": 1532,
+          "node": 7412,
+          "skipped": 15780,
+          "task": 1500,
+          "total": 10444
+        },
+        "paired_cpu_speedup_median": 2.04,
+        "sum_of_case_means_cpu_speedup": 2.175523349436393,
+        "timed_calls": 30,
+        "wall_seconds_median": 0.28674305
+      },
+      "n": 15,
+      "unpruned": {
+        "cpu_seconds_median": 0.65625,
+        "events_per_single_sweep": {
+          "link": 1532,
+          "node": 23192,
+          "skipped": 0,
+          "task": 1500,
+          "total": 26224
+        },
+        "paired_cpu_speedup_median": 1.0,
+        "sum_of_case_means_cpu_speedup": 1.0,
+        "timed_calls": 30,
+        "wall_seconds_median": 0.66248445
+      }
+    },
+    "real_medium": {
+      "early": {
+        "cpu_seconds_median": 0.052083333333333336,
+        "events_per_single_sweep": {
+          "link": 937,
+          "node": 2873,
+          "skipped": 43962,
+          "task": 899,
+          "total": 4709
+        },
+        "paired_cpu_speedup_median": 9.333333333333334,
+        "sum_of_case_means_cpu_speedup": 6.599456958970233,
+        "timed_calls": 66,
+        "wall_seconds_median": 0.059620933333333334
+      },
+      "feasible": 7,
+      "layered": {
+        "cpu_seconds_median": 0.125,
+        "events_per_single_sweep": {
+          "link": 1881,
+          "node": 5022,
+          "skipped": 40102,
+          "task": 1666,
+          "total": 8569
+        },
+        "paired_cpu_speedup_median": 4.277777777777778,
+        "sum_of_case_means_cpu_speedup": 3.61271676300578,
+        "timed_calls": 32,
+        "wall_seconds_median": 0.12610495
+      },
+      "n": 15,
+      "unpruned": {
+        "cpu_seconds_median": 0.6640625,
+        "events_per_single_sweep": {
+          "link": 1881,
+          "node": 45124,
+          "skipped": 0,
+          "task": 1666,
+          "total": 48671
+        },
+        "paired_cpu_speedup_median": 1.0,
+        "sum_of_case_means_cpu_speedup": 1.0,
+        "timed_calls": 30,
+        "wall_seconds_median": 0.6783107
+      }
+    },
+    "small": {
+      "early": {
+        "cpu_seconds_median": 0.004629629629629629,
+        "events_per_single_sweep": {
+          "link": 163,
+          "node": 494,
+          "skipped": 3390,
+          "task": 159,
+          "total": 816
+        },
+        "paired_cpu_speedup_median": 5.000000000000001,
+        "sum_of_case_means_cpu_speedup": 3.881551624858509,
+        "timed_calls": 446,
+        "wall_seconds_median": 0.00421221
+      },
+      "feasible": 6,
+      "layered": {
+        "cpu_seconds_median": 0.010416666666666666,
+        "events_per_single_sweep": {
+          "link": 429,
+          "node": 1109,
+          "skipped": 2233,
+          "task": 435,
+          "total": 1973
+        },
+        "paired_cpu_speedup_median": 1.7678571428571426,
+        "sum_of_case_means_cpu_speedup": 1.7600408556848506,
+        "timed_calls": 168,
+        "wall_seconds_median": 0.009837190909090908
+      },
+      "n": 15,
+      "unpruned": {
+        "cpu_seconds_median": 0.020089285714285712,
+        "events_per_single_sweep": {
+          "link": 429,
+          "node": 3342,
+          "skipped": 0,
+          "task": 435,
+          "total": 4206
+        },
+        "paired_cpu_speedup_median": 1.0,
+        "sum_of_case_means_cpu_speedup": 1.0,
+        "timed_calls": 104,
+        "wall_seconds_median": 0.0185246
+      }
+    }
+  },
+  "deployments": [
+    {
+      "deployment": "d35c9dae1b5bca244e698600d3f6525a6b2700e625350c455210e0b26c7c1b48",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 45,
+          "skipped": 1547,
+          "task": 0,
+          "total": 45
+        },
+        "layered": {
+          "link": 104,
+          "node": 538,
+          "skipped": 850,
+          "task": 100,
+          "total": 742
+        },
+        "unpruned": {
+          "link": 104,
+          "node": 1388,
+          "skipped": 0,
+          "task": 100,
+          "total": 1592
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "medium60",
+      "iid": "v5_CyberShake_medium_medium_loose_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 57313200
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 56981700
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 390625000,
+            "wall_ns": 383083100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 390625000,
+            "wall_ns": 381468700
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 718750000,
+            "wall_ns": 717461500
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 875000000,
+            "wall_ns": 862799900
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.03125,
+          "wall": 0.028573725
+        },
+        "layered": {
+          "cpu": 0.390625,
+          "wall": 0.3822759
+        },
+        "unpruned": {
+          "cpu": 0.796875,
+          "wall": 0.7901307
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "7b9a1552332cdfc576e6c87b3176ef71c9a0597b651a484ef32a3146ccc1d4df",
+      "events": {
+        "early": {
+          "link": 101,
+          "node": 650,
+          "skipped": 542,
+          "task": 100,
+          "total": 851
+        },
+        "layered": {
+          "link": 101,
+          "node": 650,
+          "skipped": 542,
+          "task": 100,
+          "total": 851
+        },
+        "unpruned": {
+          "link": 101,
+          "node": 1192,
+          "skipped": 0,
+          "task": 100,
+          "total": 1393
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "medium60",
+      "iid": "v5_Epigenomics_medium_medium_loose_2",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 671875000,
+            "wall_ns": 667897600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 671875000,
+            "wall_ns": 680569800
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 656250000,
+            "wall_ns": 655783400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 656250000,
+            "wall_ns": 661999600
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 843750000,
+            "wall_ns": 849084200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 843750000,
+            "wall_ns": 852403900
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.671875,
+          "wall": 0.6742337
+        },
+        "layered": {
+          "cpu": 0.65625,
+          "wall": 0.6588915
+        },
+        "unpruned": {
+          "cpu": 0.84375,
+          "wall": 0.85074405
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "364f7eb206d25372610c547ef9b8b009a2dcb69f64ab7953e3e7efe6041ef4df",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 75,
+          "skipped": 1368,
+          "task": 0,
+          "total": 75
+        },
+        "layered": {
+          "link": 121,
+          "node": 533,
+          "skipped": 689,
+          "task": 100,
+          "total": 754
+        },
+        "unpruned": {
+          "link": 121,
+          "node": 1222,
+          "skipped": 0,
+          "task": 100,
+          "total": 1443
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "medium60",
+      "iid": "v5_LIGO_medium_high_loose_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 53913200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 51759800
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 312500000,
+            "wall_ns": 317306200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 312500000,
+            "wall_ns": 312187500
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 609375000,
+            "wall_ns": 603902600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 609375000,
+            "wall_ns": 604037200
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0625,
+          "wall": 0.0528365
+        },
+        "layered": {
+          "cpu": 0.3125,
+          "wall": 0.31474685
+        },
+        "unpruned": {
+          "cpu": 0.609375,
+          "wall": 0.6039699
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "74491fe3a75ac93f2e239720b9a53eb35a02efc0b6b5763254994bc0ea52f81a",
+      "events": {
+        "early": {
+          "link": 32,
+          "node": 369,
+          "skipped": 195,
+          "task": 100,
+          "total": 501
+        },
+        "layered": {
+          "link": 32,
+          "node": 369,
+          "skipped": 195,
+          "task": 100,
+          "total": 501
+        },
+        "unpruned": {
+          "link": 32,
+          "node": 564,
+          "skipped": 0,
+          "task": 100,
+          "total": 696
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "medium60",
+      "iid": "v5_Montage_medium_low_loose_2",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 421875000,
+            "wall_ns": 424388100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 421875000,
+            "wall_ns": 422164600
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 437500000,
+            "wall_ns": 428808800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 424541700
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 593750000,
+            "wall_ns": 586595200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 593750000,
+            "wall_ns": 596646200
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.421875,
+          "wall": 0.42327635
+        },
+        "layered": {
+          "cpu": 0.421875,
+          "wall": 0.42667525
+        },
+        "unpruned": {
+          "cpu": 0.59375,
+          "wall": 0.5916207
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "8dfd80631d782da5c83203d2c44a9b57f9e9885322fece82936f9b60990aba3d",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 75,
+          "skipped": 1603,
+          "task": 0,
+          "total": 75
+        },
+        "layered": {
+          "link": 106,
+          "node": 533,
+          "skipped": 939,
+          "task": 100,
+          "total": 739
+        },
+        "unpruned": {
+          "link": 106,
+          "node": 1472,
+          "skipped": 0,
+          "task": 100,
+          "total": 1678
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "medium60",
+      "iid": "v5_SIPHT_medium_medium_loose_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 69167700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 78125000,
+            "wall_ns": 69156500
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 289726400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 283759700
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 578125000,
+            "wall_ns": 579144400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 593750000,
+            "wall_ns": 581884000
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0703125,
+          "wall": 0.0691621
+        },
+        "layered": {
+          "cpu": 0.28125,
+          "wall": 0.28674305
+        },
+        "unpruned": {
+          "cpu": 0.5859375,
+          "wall": 0.5805142
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "3da4f60b23510b73b11f28019d90cc7d651fc6b0806943aec62cf88a1b817d5f",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 72,
+          "skipped": 2537,
+          "task": 0,
+          "total": 72
+        },
+        "layered": {
+          "link": 131,
+          "node": 381,
+          "skipped": 1997,
+          "task": 100,
+          "total": 612
+        },
+        "unpruned": {
+          "link": 131,
+          "node": 2378,
+          "skipped": 0,
+          "task": 100,
+          "total": 2609
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "medium60",
+      "iid": "v5_CyberShake_medium_low_medium_0",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 95077400
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 93494700
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 234375000,
+            "wall_ns": 243360300
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 234375000,
+            "wall_ns": 244114100
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 968750000,
+            "wall_ns": 964520000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 968750000,
+            "wall_ns": 961630900
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.046875,
+          "wall": 0.047143025
+        },
+        "layered": {
+          "cpu": 0.234375,
+          "wall": 0.2437372
+        },
+        "unpruned": {
+          "cpu": 0.96875,
+          "wall": 0.96307545
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "085a7d81511688b9019def4f9fbbc996c9909b09459203fc4c16cb71b31d153a",
+      "events": {
+        "early": {
+          "link": 120,
+          "node": 537,
+          "skipped": 751,
+          "task": 100,
+          "total": 757
+        },
+        "layered": {
+          "link": 120,
+          "node": 537,
+          "skipped": 751,
+          "task": 100,
+          "total": 757
+        },
+        "unpruned": {
+          "link": 120,
+          "node": 1288,
+          "skipped": 0,
+          "task": 100,
+          "total": 1508
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "medium60",
+      "iid": "v5_Epigenomics_medium_high_medium_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 203125000,
+            "wall_ns": 212711000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 203125000,
+            "wall_ns": 211863800
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 218750000,
+            "wall_ns": 211055100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 203125000,
+            "wall_ns": 211657600
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 375000000,
+            "wall_ns": 367840000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 375000000,
+            "wall_ns": 368308800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.203125,
+          "wall": 0.2122874
+        },
+        "layered": {
+          "cpu": 0.2109375,
+          "wall": 0.21135635
+        },
+        "unpruned": {
+          "cpu": 0.375,
+          "wall": 0.3680744
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "480fb503c53996374f727251506188da1222bbf05ec53eb352d6b3045e52255c",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 16,
+          "skipped": 1598,
+          "task": 0,
+          "total": 16
+        },
+        "layered": {
+          "link": 123,
+          "node": 597,
+          "skipped": 794,
+          "task": 100,
+          "total": 820
+        },
+        "unpruned": {
+          "link": 123,
+          "node": 1391,
+          "skipped": 0,
+          "task": 100,
+          "total": 1614
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "medium60",
+      "iid": "v5_LIGO_medium_high_medium_2",
+      "passes": {
+        "early": [
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 59835700
+          },
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 74851800
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 265625000,
+            "wall_ns": 254841000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 265625000,
+            "wall_ns": 272533100
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 437500000,
+            "wall_ns": 442083700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 437500000,
+            "wall_ns": 442791400
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.013888888888888888,
+          "wall": 0.014965277777777779
+        },
+        "layered": {
+          "cpu": 0.265625,
+          "wall": 0.26368705
+        },
+        "unpruned": {
+          "cpu": 0.4375,
+          "wall": 0.44243755
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "096b22ef79d03254defc18d0c80eca4fb4351c3aca8d048b010d57a20b707ad7",
+      "events": {
+        "early": {
+          "link": 36,
+          "node": 598,
+          "skipped": 236,
+          "task": 100,
+          "total": 734
+        },
+        "layered": {
+          "link": 36,
+          "node": 598,
+          "skipped": 236,
+          "task": 100,
+          "total": 734
+        },
+        "unpruned": {
+          "link": 36,
+          "node": 834,
+          "skipped": 0,
+          "task": 100,
+          "total": 970
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "medium60",
+      "iid": "v5_Montage_medium_medium_medium_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 407043200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 421875000,
+            "wall_ns": 408485700
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 407217400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 406320200
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 593750000,
+            "wall_ns": 588572700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 609375000,
+            "wall_ns": 600823600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.4140625,
+          "wall": 0.40776445
+        },
+        "layered": {
+          "cpu": 0.40625,
+          "wall": 0.4067688
+        },
+        "unpruned": {
+          "cpu": 0.6015625,
+          "wall": 0.59469815
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "3909084017b4694a78aa3e0902c11db719bd8e731f33f6cf065f5c977e226ae1",
+      "events": {
+        "early": {
+          "link": 103,
+          "node": 347,
+          "skipped": 1611,
+          "task": 100,
+          "total": 550
+        },
+        "layered": {
+          "link": 103,
+          "node": 347,
+          "skipped": 1611,
+          "task": 100,
+          "total": 550
+        },
+        "unpruned": {
+          "link": 103,
+          "node": 1958,
+          "skipped": 0,
+          "task": 100,
+          "total": 2161
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "medium60",
+      "iid": "v5_SIPHT_medium_low_medium_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 172323600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 172630600
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 171526900
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 173042800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 640625000,
+            "wall_ns": 658190500
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 671875000,
+            "wall_ns": 666778400
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.171875,
+          "wall": 0.1724771
+        },
+        "layered": {
+          "cpu": 0.171875,
+          "wall": 0.17228485
+        },
+        "unpruned": {
+          "cpu": 0.65625,
+          "wall": 0.66248445
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "6667c070c0c63924ac02ef7d836af49610c41442a9291333ba2f727ae2769738",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 76,
+          "skipped": 3215,
+          "task": 0,
+          "total": 76
+        },
+        "layered": {
+          "link": 144,
+          "node": 348,
+          "skipped": 2699,
+          "task": 100,
+          "total": 592
+        },
+        "unpruned": {
+          "link": 144,
+          "node": 3047,
+          "skipped": 0,
+          "task": 100,
+          "total": 3291
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "medium60",
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 59824100
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 59915200
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 118578700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 109375000,
+            "wall_ns": 114530300
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 625000000,
+            "wall_ns": 623150800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 656250000,
+            "wall_ns": 653593500
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.03125,
+          "wall": 0.029934825
+        },
+        "layered": {
+          "cpu": 0.1171875,
+          "wall": 0.1165545
+        },
+        "unpruned": {
+          "cpu": 0.640625,
+          "wall": 0.63837215
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "a5f989bda2b8a83d22f948b0ec333cf18b73c6d877e1d16d5ed17d189aa359d1",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 43,
+          "skipped": 1853,
+          "task": 0,
+          "total": 43
+        },
+        "layered": {
+          "link": 121,
+          "node": 555,
+          "skipped": 1120,
+          "task": 100,
+          "total": 776
+        },
+        "unpruned": {
+          "link": 121,
+          "node": 1675,
+          "skipped": 0,
+          "task": 100,
+          "total": 1896
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "medium60",
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 89967200
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 78125000,
+            "wall_ns": 90167000
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 390625000,
+            "wall_ns": 377572600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 375000000,
+            "wall_ns": 374747100
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 906250000,
+            "wall_ns": 909691400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 906250000,
+            "wall_ns": 911199300
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.04296875,
+          "wall": 0.04503355
+        },
+        "layered": {
+          "cpu": 0.3828125,
+          "wall": 0.37615985
+        },
+        "unpruned": {
+          "cpu": 0.90625,
+          "wall": 0.91044535
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "87d5a24c9729e2c48f0e2e1cc3d5a116544b6a3933db380cea0da45856f611a1",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 38,
+          "skipped": 2096,
+          "task": 0,
+          "total": 38
+        },
+        "layered": {
+          "link": 127,
+          "node": 406,
+          "skipped": 1501,
+          "task": 100,
+          "total": 633
+        },
+        "unpruned": {
+          "link": 127,
+          "node": 1907,
+          "skipped": 0,
+          "task": 100,
+          "total": 2134
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "medium60",
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 78125000,
+            "wall_ns": 71570000
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 70723300
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 250000000,
+            "wall_ns": 267869900
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 265625000,
+            "wall_ns": 266770700
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 906250000,
+            "wall_ns": 909998600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 921875000,
+            "wall_ns": 918561600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.03515625,
+          "wall": 0.035573325
+        },
+        "layered": {
+          "cpu": 0.2578125,
+          "wall": 0.2673203
+        },
+        "unpruned": {
+          "cpu": 0.9140625,
+          "wall": 0.9142801
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "0c3e37276a627e1ed3ec7ff0492b7f80647812524d3d7f5486f3967483d276cd",
+      "events": {
+        "early": {
+          "link": 53,
+          "node": 654,
+          "skipped": 493,
+          "task": 100,
+          "total": 807
+        },
+        "layered": {
+          "link": 53,
+          "node": 654,
+          "skipped": 493,
+          "task": 100,
+          "total": 807
+        },
+        "unpruned": {
+          "link": 53,
+          "node": 1147,
+          "skipped": 0,
+          "task": 100,
+          "total": 1300
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "medium60",
+      "iid": "v5_Montage_medium_low_tight_0",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 500000000,
+            "wall_ns": 505686200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 500000000,
+            "wall_ns": 507071700
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 515625000,
+            "wall_ns": 518135500
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 500000000,
+            "wall_ns": 502681300
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 812500000,
+            "wall_ns": 819213900
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 812500000,
+            "wall_ns": 818512100
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.5,
+          "wall": 0.50637895
+        },
+        "layered": {
+          "cpu": 0.5078125,
+          "wall": 0.5104084
+        },
+        "unpruned": {
+          "cpu": 0.8125,
+          "wall": 0.818863
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "80900a934271f1a97e120ba8474946e72d93a552731e4635f2ef5b7d9d6cab77",
+      "events": {
+        "early": {
+          "link": 110,
+          "node": 366,
+          "skipped": 1363,
+          "task": 100,
+          "total": 576
+        },
+        "layered": {
+          "link": 110,
+          "node": 366,
+          "skipped": 1363,
+          "task": 100,
+          "total": 576
+        },
+        "unpruned": {
+          "link": 110,
+          "node": 1729,
+          "skipped": 0,
+          "task": 100,
+          "total": 1939
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "medium60",
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 250000000,
+            "wall_ns": 236046200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 234375000,
+            "wall_ns": 234462400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 234375000,
+            "wall_ns": 233716100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 234375000,
+            "wall_ns": 234288200
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 812500000,
+            "wall_ns": 822923100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 812500000,
+            "wall_ns": 823061600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.2421875,
+          "wall": 0.2352543
+        },
+        "layered": {
+          "cpu": 0.234375,
+          "wall": 0.23400215
+        },
+        "unpruned": {
+          "cpu": 0.8125,
+          "wall": 0.82299235
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "41b304c1ead09db92c6674a42b13c0cd3ae7b4b975f9dd37548394b07a6b012a",
+      "events": {
+        "early": {
+          "link": 155,
+          "node": 366,
+          "skipped": 1826,
+          "task": 100,
+          "total": 621
+        },
+        "layered": {
+          "link": 155,
+          "node": 366,
+          "skipped": 1826,
+          "task": 100,
+          "total": 621
+        },
+        "unpruned": {
+          "link": 155,
+          "node": 2192,
+          "skipped": 0,
+          "task": 100,
+          "total": 2447
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_CyberShake_low_h21_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 278517000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 279817600
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 279445800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 278860500
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 1203125000,
+            "wall_ns": 1215084300
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 1203125000,
+            "wall_ns": 1196148300
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.28125,
+          "wall": 0.2791673
+        },
+        "layered": {
+          "cpu": 0.28125,
+          "wall": 0.27915315
+        },
+        "unpruned": {
+          "cpu": 1.203125,
+          "wall": 1.2056163
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "85cac93df4aa861463b3b45e574c2f8561e2e035fc3630e0e5cd07579a84ffe9",
+      "events": {
+        "early": {
+          "link": 93,
+          "node": 299,
+          "skipped": 3146,
+          "task": 100,
+          "total": 492
+        },
+        "layered": {
+          "link": 93,
+          "node": 299,
+          "skipped": 3146,
+          "task": 100,
+          "total": 492
+        },
+        "unpruned": {
+          "link": 93,
+          "node": 3445,
+          "skipped": 0,
+          "task": 100,
+          "total": 3638
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_Epigenomics_medium_h7_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 69626600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 78125000,
+            "wall_ns": 69262900
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 69349000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 78125000,
+            "wall_ns": 68410900
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 409239500
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 403723000
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0703125,
+          "wall": 0.06944475
+        },
+        "layered": {
+          "cpu": 0.0703125,
+          "wall": 0.06887995
+        },
+        "unpruned": {
+          "cpu": 0.40625,
+          "wall": 0.40648125
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "ed0edc1d7b1814c0e8d1ac15477c0905696b939793b4434dc679da1c73d8d1ee",
+      "events": {
+        "early": {
+          "link": 111,
+          "node": 339,
+          "skipped": 2247,
+          "task": 100,
+          "total": 550
+        },
+        "layered": {
+          "link": 111,
+          "node": 339,
+          "skipped": 2247,
+          "task": 100,
+          "total": 550
+        },
+        "unpruned": {
+          "link": 111,
+          "node": 2586,
+          "skipped": 0,
+          "task": 100,
+          "total": 2797
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_LIGO_medium_h72_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 134580000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 67480500
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 67351100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 66831900
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 265625000,
+            "wall_ns": 268658400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 265625000,
+            "wall_ns": 270121500
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.052083333333333336,
+          "wall": 0.0673535
+        },
+        "layered": {
+          "cpu": 0.0625,
+          "wall": 0.0670915
+        },
+        "unpruned": {
+          "cpu": 0.265625,
+          "wall": 0.26938995
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "d28d7b5c7a4066b38f49fbc81896a5f69e3d5e4a93f4289f620e6effcea67d4f",
+      "events": {
+        "early": {
+          "link": 207,
+          "node": 465,
+          "skipped": 1170,
+          "task": 100,
+          "total": 772
+        },
+        "layered": {
+          "link": 207,
+          "node": 465,
+          "skipped": 1170,
+          "task": 100,
+          "total": 772
+        },
+        "unpruned": {
+          "link": 207,
+          "node": 1635,
+          "skipped": 0,
+          "task": 100,
+          "total": 1942
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_Montage_medium_h33_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 187500000,
+            "wall_ns": 188443500
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 165978400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 165334200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 156250000,
+            "wall_ns": 166423600
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 421875000,
+            "wall_ns": 420101100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 421875000,
+            "wall_ns": 427905700
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.1796875,
+          "wall": 0.17721095
+        },
+        "layered": {
+          "cpu": 0.1640625,
+          "wall": 0.1658789
+        },
+        "unpruned": {
+          "cpu": 0.421875,
+          "wall": 0.4240034
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "93b4506204a955642489ac0db520c0263f02453ee2bd4bfb27e7412704a3d3a6",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 19,
+          "skipped": 629,
+          "task": 0,
+          "total": 19
+        },
+        "layered": {
+          "link": 81,
+          "node": 395,
+          "skipped": 75,
+          "task": 97,
+          "total": 573
+        },
+        "unpruned": {
+          "link": 81,
+          "node": 470,
+          "skipped": 0,
+          "task": 97,
+          "total": 648
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_SIPHT_high_h78_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 3,
+            "cpu_ns": 78125000,
+            "wall_ns": 63510900
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 65577300
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 187500000,
+            "wall_ns": 178229800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 171875000,
+            "wall_ns": 175984400
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 218750000,
+            "wall_ns": 211543600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 218750000,
+            "wall_ns": 212471700
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0234375,
+          "wall": 0.0215147
+        },
+        "layered": {
+          "cpu": 0.1796875,
+          "wall": 0.1771071
+        },
+        "unpruned": {
+          "cpu": 0.21875,
+          "wall": 0.21200765
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "8332a4a9a82ac3b2a0c972793c40a39cc76144e5b942457f4db3899d0248aae1",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 26,
+          "skipped": 3090,
+          "task": 0,
+          "total": 26
+        },
+        "layered": {
+          "link": 166,
+          "node": 423,
+          "skipped": 2427,
+          "task": 100,
+          "total": 689
+        },
+        "unpruned": {
+          "link": 166,
+          "node": 2850,
+          "skipped": 0,
+          "task": 100,
+          "total": 3116
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_CyberShake_high_h6_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 60706500
+          },
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 59696000
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 280182800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 343750000,
+            "wall_ns": 333574700
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 1031250000,
+            "wall_ns": 1026781600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 1078125000,
+            "wall_ns": 1067373700
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0125,
+          "wall": 0.01204025
+        },
+        "layered": {
+          "cpu": 0.3125,
+          "wall": 0.30687875
+        },
+        "unpruned": {
+          "cpu": 1.0546875,
+          "wall": 1.04707765
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "a9258cf8380e1a3ea4e2c14c0e2354fbc96b0f6d3118fa4f6194e2b76ee7783f",
+      "events": {
+        "early": {
+          "link": 66,
+          "node": 322,
+          "skipped": 7757,
+          "task": 170,
+          "total": 558
+        },
+        "layered": {
+          "link": 66,
+          "node": 322,
+          "skipped": 7757,
+          "task": 170,
+          "total": 558
+        },
+        "unpruned": {
+          "link": 66,
+          "node": 8079,
+          "skipped": 0,
+          "task": 170,
+          "total": 8315
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_Epigenomics_medium_h72_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 109375000,
+            "wall_ns": 115263400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 63599400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 57786800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 57598700
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 703125000,
+            "wall_ns": 696846000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 718750000,
+            "wall_ns": 715166800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.057291666666666664,
+          "wall": 0.059620933333333334
+        },
+        "layered": {
+          "cpu": 0.0625,
+          "wall": 0.05769275
+        },
+        "unpruned": {
+          "cpu": 0.7109375,
+          "wall": 0.7060064
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "54ae959ae863841b28c39d92be3317ce79a3320f8ead6ba5e2114c51262fbc5f",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 26,
+          "skipped": 3550,
+          "task": 0,
+          "total": 26
+        },
+        "layered": {
+          "link": 110,
+          "node": 366,
+          "skipped": 3000,
+          "task": 100,
+          "total": 576
+        },
+        "unpruned": {
+          "link": 110,
+          "node": 3366,
+          "skipped": 0,
+          "task": 100,
+          "total": 3576
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_LIGO_low_h90_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 62225500
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 62240400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 78125000,
+            "wall_ns": 77686900
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 77499300
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 359375000,
+            "wall_ns": 366082200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 359375000,
+            "wall_ns": 368805100
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.00892857142857143,
+          "wall": 0.008890421428571429
+        },
+        "layered": {
+          "cpu": 0.0703125,
+          "wall": 0.0775931
+        },
+        "unpruned": {
+          "cpu": 0.359375,
+          "wall": 0.36744365
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "decace34970251dad66ee4385bbef28a2c45f5d68fd8b9871aeabbfe8d067e12",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 50,
+          "skipped": 3205,
+          "task": 0,
+          "total": 50
+        },
+        "layered": {
+          "link": 215,
+          "node": 299,
+          "skipped": 2641,
+          "task": 100,
+          "total": 614
+        },
+        "unpruned": {
+          "link": 215,
+          "node": 2940,
+          "skipped": 0,
+          "task": 100,
+          "total": 3255
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_Montage_medium_h7_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 78125000,
+            "wall_ns": 65284500
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 78125000,
+            "wall_ns": 64803400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 126998000
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 125211900
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 718750000,
+            "wall_ns": 710728700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 703125000,
+            "wall_ns": 702583000
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0390625,
+          "wall": 0.032521975
+        },
+        "layered": {
+          "cpu": 0.125,
+          "wall": 0.12610495
+        },
+        "unpruned": {
+          "cpu": 0.7109375,
+          "wall": 0.70665585
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "31aded5bde66aff00e8d0d120236ec123d7bc2c786bc758179bcad842e891b69",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 41,
+          "skipped": 786,
+          "task": 0,
+          "total": 41
+        },
+        "layered": {
+          "link": 78,
+          "node": 302,
+          "skipped": 350,
+          "task": 97,
+          "total": 477
+        },
+        "unpruned": {
+          "link": 78,
+          "node": 652,
+          "skipped": 0,
+          "task": 97,
+          "total": 827
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_SIPHT_low_h90_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 78125000,
+            "wall_ns": 77498900
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 78125000,
+            "wall_ns": 76300400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 437500000,
+            "wall_ns": 441506900
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 437500000,
+            "wall_ns": 442356800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 656250000,
+            "wall_ns": 669651600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 671875000,
+            "wall_ns": 686969800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0390625,
+          "wall": 0.038449825
+        },
+        "layered": {
+          "cpu": 0.4375,
+          "wall": 0.44193185
+        },
+        "unpruned": {
+          "cpu": 0.6640625,
+          "wall": 0.6783107
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "0fbf31f4e0dded1528a5c992734871a551f8641170da02ff429a519bc5a46a5f",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 54,
+          "skipped": 3301,
+          "task": 0,
+          "total": 54
+        },
+        "layered": {
+          "link": 159,
+          "node": 293,
+          "skipped": 2796,
+          "task": 107,
+          "total": 559
+        },
+        "unpruned": {
+          "link": 159,
+          "node": 3089,
+          "skipped": 0,
+          "task": 107,
+          "total": 3355
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_CyberShake_medium_h33_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 130206500
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 140625000,
+            "wall_ns": 130238400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 287281700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 296875000,
+            "wall_ns": 291167100
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 1187500000,
+            "wall_ns": 1196919600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 1218750000,
+            "wall_ns": 1207585100
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.1328125,
+          "wall": 0.13022245
+        },
+        "layered": {
+          "cpu": 0.2890625,
+          "wall": 0.2892244
+        },
+        "unpruned": {
+          "cpu": 1.203125,
+          "wall": 1.20225235
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "8cfebaf25381b421ade143dc13341354b3879d5a09728d981e59141301def5a8",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 180,
+          "skipped": 7950,
+          "task": 131,
+          "total": 311
+        },
+        "layered": {
+          "link": 59,
+          "node": 309,
+          "skipped": 7713,
+          "task": 180,
+          "total": 548
+        },
+        "unpruned": {
+          "link": 59,
+          "node": 8022,
+          "skipped": 0,
+          "task": 180,
+          "total": 8261
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_Epigenomics_high_h6_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 89325800
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 89190700
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 62500000,
+            "wall_ns": 73133100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 78125000,
+            "wall_ns": 73358800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 1000000000,
+            "wall_ns": 1007445100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 1031250000,
+            "wall_ns": 1017128800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.046875,
+          "wall": 0.044629125
+        },
+        "layered": {
+          "cpu": 0.0703125,
+          "wall": 0.07324595
+        },
+        "unpruned": {
+          "cpu": 1.015625,
+          "wall": 1.01228695
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "4c0d661fa82d7036fa92eb6e0ee7f095fbdc38e8d0b9caa2d8d0d1fbc27d9ace",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 93,
+          "skipped": 2812,
+          "task": 0,
+          "total": 93
+        },
+        "layered": {
+          "link": 76,
+          "node": 251,
+          "skipped": 2461,
+          "task": 117,
+          "total": 444
+        },
+        "unpruned": {
+          "link": 76,
+          "node": 2712,
+          "skipped": 0,
+          "task": 117,
+          "total": 2905
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_LIGO_low_h21_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 64023100
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 64393000
+          }
+        ],
+        "layered": [
+          {
+            "calls": 2,
+            "cpu_ns": 109375000,
+            "wall_ns": 112120700
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 109375000,
+            "wall_ns": 114868400
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 274330700
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 281250000,
+            "wall_ns": 285448600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.020833333333333332,
+          "wall": 0.021402683333333332
+        },
+        "layered": {
+          "cpu": 0.0546875,
+          "wall": 0.056747275
+        },
+        "unpruned": {
+          "cpu": 0.28125,
+          "wall": 0.27988965
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "57819cbae968c08c89bd714c956c57a9be9bc0f2dade09f90895519d9ba22a6f",
+      "events": {
+        "early": {
+          "link": 215,
+          "node": 283,
+          "skipped": 2023,
+          "task": 100,
+          "total": 598
+        },
+        "layered": {
+          "link": 215,
+          "node": 283,
+          "skipped": 2023,
+          "task": 100,
+          "total": 598
+        },
+        "unpruned": {
+          "link": 215,
+          "node": 2306,
+          "skipped": 0,
+          "task": 100,
+          "total": 2621
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_Montage_high_h6_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 115700200
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 115125500
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 115130100
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 125000000,
+            "wall_ns": 114952400
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 546875000,
+            "wall_ns": 539572600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 546875000,
+            "wall_ns": 545408600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.125,
+          "wall": 0.11541285
+        },
+        "layered": {
+          "cpu": 0.125,
+          "wall": 0.11504125
+        },
+        "unpruned": {
+          "cpu": 0.546875,
+          "wall": 0.5424906
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "b23fb68de4c589fe1a87e384e4a88ebdd90860bbdf11f4e8a1ed3cc99451a3c6",
+      "events": {
+        "early": {
+          "link": 90,
+          "node": 310,
+          "skipped": 470,
+          "task": 98,
+          "total": 498
+        },
+        "layered": {
+          "link": 90,
+          "node": 310,
+          "skipped": 470,
+          "task": 98,
+          "total": 498
+        },
+        "unpruned": {
+          "link": 90,
+          "node": 780,
+          "skipped": 0,
+          "task": 98,
+          "total": 968
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "real_medium",
+      "iid": "dev100_SIPHT_low_h21_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 1,
+            "cpu_ns": 390625000,
+            "wall_ns": 395920400
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 390625000,
+            "wall_ns": 393124500
+          }
+        ],
+        "layered": [
+          {
+            "calls": 1,
+            "cpu_ns": 406250000,
+            "wall_ns": 394220600
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 390625000,
+            "wall_ns": 393007200
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 1,
+            "cpu_ns": 703125000,
+            "wall_ns": 701917800
+          },
+          {
+            "calls": 1,
+            "cpu_ns": 703125000,
+            "wall_ns": 701782300
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.390625,
+          "wall": 0.39452245
+        },
+        "layered": {
+          "cpu": 0.3984375,
+          "wall": 0.3936139
+        },
+        "unpruned": {
+          "cpu": 0.703125,
+          "wall": 0.70185005
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "2034dbb636fc171f8014d7e0494b484c60161b5d323c47b07361f01d3b30768d",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 7,
+          "skipped": 114,
+          "task": 0,
+          "total": 7
+        },
+        "layered": {
+          "link": 17,
+          "node": 60,
+          "skipped": 14,
+          "task": 30,
+          "total": 107
+        },
+        "unpruned": {
+          "link": 17,
+          "node": 74,
+          "skipped": 0,
+          "task": 30,
+          "total": 121
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "small",
+      "iid": "train_CyberShake_small_high_r5_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 20,
+            "cpu_ns": 62500000,
+            "wall_ns": 60784200
+          },
+          {
+            "calls": 18,
+            "cpu_ns": 62500000,
+            "wall_ns": 54575400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 3,
+            "cpu_ns": 78125000,
+            "wall_ns": 78562900
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 52295400
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 3,
+            "cpu_ns": 78125000,
+            "wall_ns": 88213900
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 58824600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.003289473684210526,
+          "wall": 0.003035778947368421
+        },
+        "layered": {
+          "cpu": 0.028125,
+          "wall": 0.02617166
+        },
+        "unpruned": {
+          "cpu": 0.028125,
+          "wall": 0.0294077
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "e6d33e1596633afe4b70a6b68bb8c80e0d93fef9db9b355968c83462f5f26a78",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 14,
+          "skipped": 228,
+          "task": 0,
+          "total": 14
+        },
+        "layered": {
+          "link": 24,
+          "node": 81,
+          "skipped": 113,
+          "task": 24,
+          "total": 129
+        },
+        "unpruned": {
+          "link": 24,
+          "node": 194,
+          "skipped": 0,
+          "task": 24,
+          "total": 242
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "small",
+      "iid": "train_Epigenomics_small_low_r4_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 25,
+            "cpu_ns": 62500000,
+            "wall_ns": 50097400
+          },
+          {
+            "calls": 29,
+            "cpu_ns": 62500000,
+            "wall_ns": 58235600
+          }
+        ],
+        "layered": [
+          {
+            "calls": 8,
+            "cpu_ns": 62500000,
+            "wall_ns": 62695400
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 54621100
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 66177100
+          },
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 65574800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0023148148148148147,
+          "wall": 0.002006166666666667
+        },
+        "layered": {
+          "cpu": 0.008333333333333333,
+          "wall": 0.0078211
+        },
+        "unpruned": {
+          "cpu": 0.0125,
+          "wall": 0.01317519
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "c93f2b59a36fbe51a9f686bc527086f5c1db8df07ce33dcd821920184b152538",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 12,
+          "skipped": 287,
+          "task": 0,
+          "total": 12
+        },
+        "layered": {
+          "link": 31,
+          "node": 82,
+          "skipped": 156,
+          "task": 30,
+          "total": 143
+        },
+        "unpruned": {
+          "link": 31,
+          "node": 238,
+          "skipped": 0,
+          "task": 30,
+          "total": 299
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "small",
+      "iid": "train_LIGO_small_medium_r4_loose_draw1_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 26,
+            "cpu_ns": 62500000,
+            "wall_ns": 59537500
+          },
+          {
+            "calls": 23,
+            "cpu_ns": 62500000,
+            "wall_ns": 52407900
+          }
+        ],
+        "layered": [
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 49315000
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 58894100
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 55868400
+          },
+          {
+            "calls": 4,
+            "cpu_ns": 78125000,
+            "wall_ns": 75044000
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0025510204081632655,
+          "wall": 0.0022846
+        },
+        "layered": {
+          "cpu": 0.011363636363636364,
+          "wall": 0.009837190909090908
+        },
+        "unpruned": {
+          "cpu": 0.020089285714285712,
+          "wall": 0.01870177142857143
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "9f77076da68aa12e8e3d898a2d92949bfd430215e9dd347681816f5a9dbf8529",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 4,
+          "skipped": 116,
+          "task": 0,
+          "total": 4
+        },
+        "layered": {
+          "link": 23,
+          "node": 53,
+          "skipped": 19,
+          "task": 25,
+          "total": 101
+        },
+        "unpruned": {
+          "link": 23,
+          "node": 72,
+          "skipped": 0,
+          "task": 25,
+          "total": 120
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "small",
+      "iid": "train_Montage_small_high_r5_loose_draw2_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 32,
+            "cpu_ns": 62500000,
+            "wall_ns": 50207400
+          },
+          {
+            "calls": 33,
+            "cpu_ns": 62500000,
+            "wall_ns": 51828900
+          }
+        ],
+        "layered": [
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 59327000
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 56392300
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 66224800
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 56522600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.001923076923076923,
+          "wall": 0.0015697892307692308
+        },
+        "layered": {
+          "cpu": 0.00892857142857143,
+          "wall": 0.008265664285714286
+        },
+        "unpruned": {
+          "cpu": 0.009615384615384616,
+          "wall": 0.009442107692307692
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "09d56769e2799d2f2eb66e4f84fd87ea1406559b07490547d83d85002b60138b",
+      "events": {
+        "early": {
+          "link": 25,
+          "node": 58,
+          "skipped": 18,
+          "task": 29,
+          "total": 112
+        },
+        "layered": {
+          "link": 25,
+          "node": 58,
+          "skipped": 18,
+          "task": 29,
+          "total": 112
+        },
+        "unpruned": {
+          "link": 25,
+          "node": 76,
+          "skipped": 0,
+          "task": 29,
+          "total": 130
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "small",
+      "iid": "train_SIPHT_small_high_r3_loose_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 69293000
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 59495900
+          }
+        ],
+        "layered": [
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 68805100
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 58987800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 68144500
+          },
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 68081100
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.009615384615384616,
+          "wall": 0.009906838461538461
+        },
+        "layered": {
+          "cpu": 0.009615384615384616,
+          "wall": 0.009830223076923076
+        },
+        "unpruned": {
+          "cpu": 0.015625,
+          "wall": 0.0170282
+        }
+      },
+      "sla": "loose"
+    },
+    {
+      "deployment": "b9b17a34c1d415800499f09fb330e190268a1624805e4dc8789216daeb6ce5f3",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 11,
+          "skipped": 381,
+          "task": 0,
+          "total": 11
+        },
+        "layered": {
+          "link": 47,
+          "node": 99,
+          "skipped": 216,
+          "task": 30,
+          "total": 176
+        },
+        "unpruned": {
+          "link": 47,
+          "node": 315,
+          "skipped": 0,
+          "task": 30,
+          "total": 392
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "small",
+      "iid": "train_CyberShake_small_medium_r5_medium_draw2_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 25,
+            "cpu_ns": 62500000,
+            "wall_ns": 60466400
+          },
+          {
+            "calls": 26,
+            "cpu_ns": 62500000,
+            "wall_ns": 63009200
+          }
+        ],
+        "layered": [
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 60475200
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 59776400
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 94598100
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 94663800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0024509803921568627,
+          "wall": 0.002421090196078431
+        },
+        "layered": {
+          "cpu": 0.020833333333333332,
+          "wall": 0.02004193333333333
+        },
+        "unpruned": {
+          "cpu": 0.046875,
+          "wall": 0.047315475
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "c52e94c97a9bc337783cfecd152c8d672c15ff81bf98f0750c26ea27a92fb249",
+      "events": {
+        "early": {
+          "link": 24,
+          "node": 67,
+          "skipped": 235,
+          "task": 25,
+          "total": 116
+        },
+        "layered": {
+          "link": 24,
+          "node": 67,
+          "skipped": 235,
+          "task": 25,
+          "total": 116
+        },
+        "unpruned": {
+          "link": 24,
+          "node": 302,
+          "skipped": 0,
+          "task": 25,
+          "total": 351
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "small",
+      "iid": "train_Epigenomics_small_low_r4_medium_draw1_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 9,
+            "cpu_ns": 62500000,
+            "wall_ns": 63485500
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 49367100
+          }
+        ],
+        "layered": [
+          {
+            "calls": 9,
+            "cpu_ns": 62500000,
+            "wall_ns": 62583600
+          },
+          {
+            "calls": 8,
+            "cpu_ns": 62500000,
+            "wall_ns": 56040600
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 70743800
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 53153000
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.0078125,
+          "wall": 0.0070532875
+        },
+        "layered": {
+          "cpu": 0.007352941176470588,
+          "wall": 0.006977894117647059
+        },
+        "unpruned": {
+          "cpu": 0.01785714285714286,
+          "wall": 0.01769954285714286
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "e25ff9f814f834efefefb4d7c348cdf70902a1406e112bc6b9deb69b1d2c3354",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 26,
+          "skipped": 376,
+          "task": 0,
+          "total": 26
+        },
+        "layered": {
+          "link": 30,
+          "node": 118,
+          "skipped": 224,
+          "task": 30,
+          "total": 178
+        },
+        "unpruned": {
+          "link": 30,
+          "node": 342,
+          "skipped": 0,
+          "task": 30,
+          "total": 402
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "small",
+      "iid": "train_LIGO_small_low_r4_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 12,
+            "cpu_ns": 62500000,
+            "wall_ns": 63074300
+          },
+          {
+            "calls": 18,
+            "cpu_ns": 62500000,
+            "wall_ns": 63292000
+          }
+        ],
+        "layered": [
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 60214000
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 60105600
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 55548700
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 55598900
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.004166666666666667,
+          "wall": 0.00421221
+        },
+        "layered": {
+          "cpu": 0.010416666666666666,
+          "wall": 0.010026633333333333
+        },
+        "unpruned": {
+          "cpu": 0.020833333333333332,
+          "wall": 0.0185246
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "29229c5343d5924ef3b2a4bfd1a28e6f1b0db9000410a8a89b9cd96512f0778d",
+      "events": {
+        "early": {
+          "link": 30,
+          "node": 63,
+          "skipped": 65,
+          "task": 25,
+          "total": 118
+        },
+        "layered": {
+          "link": 30,
+          "node": 63,
+          "skipped": 65,
+          "task": 25,
+          "total": 118
+        },
+        "unpruned": {
+          "link": 30,
+          "node": 128,
+          "skipped": 0,
+          "task": 25,
+          "total": 183
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "small",
+      "iid": "train_Montage_small_low_r5_medium_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 59656800
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 51157400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 50850000
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 59098800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 63621500
+          },
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 63431400
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.009615384615384616,
+          "wall": 0.00852416923076923
+        },
+        "layered": {
+          "cpu": 0.009615384615384616,
+          "wall": 0.0084576
+        },
+        "unpruned": {
+          "cpu": 0.0125,
+          "wall": 0.01270529
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "bbb4f10f442c49bea36a03d94231dc93517869404096e81d918d501c7acd539d",
+      "events": {
+        "early": {
+          "link": 27,
+          "node": 48,
+          "skipped": 68,
+          "task": 29,
+          "total": 104
+        },
+        "layered": {
+          "link": 27,
+          "node": 48,
+          "skipped": 68,
+          "task": 29,
+          "total": 104
+        },
+        "unpruned": {
+          "link": 27,
+          "node": 116,
+          "skipped": 0,
+          "task": 29,
+          "total": 172
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "small",
+      "iid": "train_SIPHT_small_low_r3_medium_draw1_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 60444500
+          },
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 48910400
+          }
+        ],
+        "layered": [
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 72131500
+          },
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 60738800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 3,
+            "cpu_ns": 78125000,
+            "wall_ns": 75834700
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 78125000,
+            "wall_ns": 76923200
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.013888888888888888,
+          "wall": 0.012150544444444444
+        },
+        "layered": {
+          "cpu": 0.011363636363636364,
+          "wall": 0.012079118181818182
+        },
+        "unpruned": {
+          "cpu": 0.026041666666666668,
+          "wall": 0.02545965
+        }
+      },
+      "sla": "medium"
+    },
+    {
+      "deployment": "b0e7f25f381929fa89d2c14d4c260615cb31195d84c09f8d7783f8f538a611d3",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 14,
+          "skipped": 415,
+          "task": 0,
+          "total": 14
+        },
+        "layered": {
+          "link": 45,
+          "node": 99,
+          "skipped": 254,
+          "task": 31,
+          "total": 175
+        },
+        "unpruned": {
+          "link": 45,
+          "node": 353,
+          "skipped": 0,
+          "task": 31,
+          "total": 429
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "small",
+      "iid": "train_CyberShake_small_low_r5_tight_draw1_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 16,
+            "cpu_ns": 62500000,
+            "wall_ns": 63334800
+          },
+          {
+            "calls": 15,
+            "cpu_ns": 62500000,
+            "wall_ns": 59542900
+          }
+        ],
+        "layered": [
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 57962000
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 58394900
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 95651100
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 93750000,
+            "wall_ns": 95936600
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.004032258064516129,
+          "wall": 0.003963796774193549
+        },
+        "layered": {
+          "cpu": 0.020833333333333332,
+          "wall": 0.019392816666666667
+        },
+        "unpruned": {
+          "cpu": 0.046875,
+          "wall": 0.047896925
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "42838e283e1fc54db6e94b1d251aa10353f15144484741278900b2f1cfc4ea76",
+      "events": {
+        "early": {
+          "link": 23,
+          "node": 59,
+          "skipped": 258,
+          "task": 26,
+          "total": 108
+        },
+        "layered": {
+          "link": 23,
+          "node": 59,
+          "skipped": 258,
+          "task": 26,
+          "total": 108
+        },
+        "unpruned": {
+          "link": 23,
+          "node": 317,
+          "skipped": 0,
+          "task": 26,
+          "total": 366
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "small",
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 8,
+            "cpu_ns": 62500000,
+            "wall_ns": 56589500
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 49790800
+          }
+        ],
+        "layered": [
+          {
+            "calls": 8,
+            "cpu_ns": 62500000,
+            "wall_ns": 58919000
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 49174500
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 73395500
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 53351800
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.008333333333333333,
+          "wall": 0.00709202
+        },
+        "layered": {
+          "cpu": 0.008333333333333333,
+          "wall": 0.007206233333333333
+        },
+        "unpruned": {
+          "cpu": 0.01785714285714286,
+          "wall": 0.01810675714285714
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "8790d30d4c47751151882250b742faf19655b3a04178c7cb878ffa9a6d983e26",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 39,
+          "skipped": 604,
+          "task": 0,
+          "total": 39
+        },
+        "layered": {
+          "link": 24,
+          "node": 88,
+          "skipped": 485,
+          "task": 46,
+          "total": 158
+        },
+        "unpruned": {
+          "link": 24,
+          "node": 573,
+          "skipped": 0,
+          "task": 46,
+          "total": 643
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "unpruned",
+        "layered",
+        "early"
+      ],
+      "group": "small",
+      "iid": "train_LIGO_small_low_r4_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 13,
+            "cpu_ns": 62500000,
+            "wall_ns": 51157800
+          },
+          {
+            "calls": 14,
+            "cpu_ns": 62500000,
+            "wall_ns": 55164800
+          }
+        ],
+        "layered": [
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 59711700
+          },
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 49888800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 59342100
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 59518900
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.004629629629629629,
+          "wall": 0.003937874074074074
+        },
+        "layered": {
+          "cpu": 0.011363636363636364,
+          "wall": 0.009963681818181818
+        },
+        "unpruned": {
+          "cpu": 0.03125,
+          "wall": 0.02971525
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "54d561a5942b56d2ca7a4cb141019033c303ad8ff20d8246494159ee21d08245",
+      "events": {
+        "early": {
+          "link": 34,
+          "node": 66,
+          "skipped": 79,
+          "task": 25,
+          "total": 125
+        },
+        "layered": {
+          "link": 34,
+          "node": 66,
+          "skipped": 79,
+          "task": 25,
+          "total": 125
+        },
+        "unpruned": {
+          "link": 34,
+          "node": 145,
+          "skipped": 0,
+          "task": 25,
+          "total": 204
+        }
+      },
+      "feasible": true,
+      "first_pass": [
+        "layered",
+        "early",
+        "unpruned"
+      ],
+      "group": "small",
+      "iid": "train_Montage_small_low_r5_tight_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 57023700
+          },
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 56604000
+          }
+        ],
+        "layered": [
+          {
+            "calls": 6,
+            "cpu_ns": 62500000,
+            "wall_ns": 56319300
+          },
+          {
+            "calls": 7,
+            "cpu_ns": 62500000,
+            "wall_ns": 65450800
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 5,
+            "cpu_ns": 62500000,
+            "wall_ns": 72940300
+          },
+          {
+            "calls": 4,
+            "cpu_ns": 62500000,
+            "wall_ns": 58691700
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.010416666666666666,
+          "wall": 0.009468975
+        },
+        "layered": {
+          "cpu": 0.009615384615384616,
+          "wall": 0.00936693076923077
+        },
+        "unpruned": {
+          "cpu": 0.013888888888888888,
+          "wall": 0.014625777777777777
+        }
+      },
+      "sla": "tight"
+    },
+    {
+      "deployment": "1616da53243056debae3cfc1a2fdba194acbd2e15224b3b6c19088128e8e9667",
+      "events": {
+        "early": {
+          "link": 0,
+          "node": 6,
+          "skipped": 146,
+          "task": 0,
+          "total": 6
+        },
+        "layered": {
+          "link": 25,
+          "node": 68,
+          "skipped": 29,
+          "task": 30,
+          "total": 123
+        },
+        "unpruned": {
+          "link": 25,
+          "node": 97,
+          "skipped": 0,
+          "task": 30,
+          "total": 152
+        }
+      },
+      "feasible": false,
+      "first_pass": [
+        "early",
+        "unpruned",
+        "layered"
+      ],
+      "group": "small",
+      "iid": "train_SIPHT_small_medium_r3_tight_draw2_real",
+      "passes": {
+        "early": [
+          {
+            "calls": 11,
+            "cpu_ns": 62500000,
+            "wall_ns": 53392400
+          },
+          {
+            "calls": 12,
+            "cpu_ns": 62500000,
+            "wall_ns": 59556000
+          }
+        ],
+        "layered": [
+          {
+            "calls": 3,
+            "cpu_ns": 62500000,
+            "wall_ns": 64815600
+          },
+          {
+            "calls": 3,
+            "cpu_ns": 78125000,
+            "wall_ns": 65121300
+          }
+        ],
+        "unpruned": [
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 57656600
+          },
+          {
+            "calls": 2,
+            "cpu_ns": 62500000,
+            "wall_ns": 58454400
+          }
+        ]
+      },
+      "seconds_per_call": {
+        "early": {
+          "cpu": 0.005434782608695652,
+          "wall": 0.0049108
+        },
+        "layered": {
+          "cpu": 0.0234375,
+          "wall": 0.02165615
+        },
+        "unpruned": {
+          "cpu": 0.03125,
+          "wall": 0.02902775
+        }
+      },
+      "sla": "tight"
+    }
+  ],
+  "description": "Fresh complete verify calls. Same replay_fast. Two mirrored passes per deployment. Event logging in a separate untimed sweep. Early exits provide feasibility only on rejected deployments. Speedup ratios use unpruned F2 CPU time as numerator.",
+  "min_cpu_ns_per_pass": 62500000,
+  "offset": 960,
+  "sample": "T0 overhead.json",
+  "sample_sha256": "2409c8a9b8e080d5f0b052ea33c17f0b95facfe118ff77d56ab37c524a2c99bc",
+  "source_sha256": {
+    "fault_set.py": "27d2e4089135ed206f46bad630fb34b4a93bd05ed3e96c91a8a563a139d7ec77",
+    "recovery.py": "d1bc623fb318a210a67934c425c897af053ef861328b61a880d7b4c384113fe8",
+    "recovery_ct.py": "593ea90bf023b71b5a232f66575fb0e20907e702f04298577da834c99dc5ac48",
+    "schedule_eval.py": "d595310e9f746b381c8d6b51adda63a3aebe0076998a2f80ed748efa6d570a66"
+  },
+  "workers": 1
+}

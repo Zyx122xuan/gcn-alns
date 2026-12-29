@@ -1,0 +1,57 @@
+{
+  "archived_metrics_sha256": "fb9f7fc7544f5c31da7e2eee9086ebbe6228c6c1928f302670d33a0a516bc160",
+  "cases": [
+    [
+      "dev100_CyberShake_high_h6_loose_real",
+      962
+    ],
+    [
+      "dev100_Montage_medium_h7_medium_real",
+      962
+    ],
+    [
+      "train_CyberShake_small_high_r5_loose_draw1_real",
+      962
+    ],
+    [
+      "train_CyberShake_small_low_r5_tight_real",
+      961
+    ],
+    [
+      "train_Montage_small_high_r5_medium_real",
+      961
+    ],
+    [
+      "train_Montage_small_low_r5_medium_draw2_real",
+      960
+    ],
+    [
+      "v5_CyberShake_medium_low_medium_3",
+      961
+    ],
+    [
+      "v5_Epigenomics_medium_low_loose_0",
+      961
+    ]
+  ],
+  "flips_sha256": "da8c796baeef037f21d3fca9d6df88f1b930346d4e33f8e6ca03c409a224fa51",
+  "model": "f2",
+  "panel_sha256": "488d970327b3570c8a5582c2a6c18f599cc7c90b7e3098d7aaf2fe155bdc7436",
+  "passed": true,
+  "reference": "ct.replay",
+  "timing_rows_sha256": "1dc82d3f6e01dc91b87211a6033fd26ada5c965be2767c05de56ae1609f000d4",
+  "tolerance": 1e-09,
+  "totals": {
+    "F1_feasible": 282,
+    "F2_feasible": 274,
+    "flip_probes": 56,
+    "flips": 8,
+    "jobs": 720,
+    "link": 47165,
+    "node": 15789,
+    "node_events": 772984,
+    "phantoms_removed": 87,
+    "remote_relabeled": 34,
+    "task": 44384
+  }
+}

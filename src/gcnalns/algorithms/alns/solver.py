@@ -128,6 +128,15 @@ class ALNS(Scheduler):
         cache = self._verification_cache
         if cache is not None:
             key = deployment_key(sol)
+            if self.cfg.get("recovery.model") == "f2":
+                from ...core.recovery_ct import valid_structure
+                if not valid_structure(instance, sol, self.cfg):
+                    return verify(instance, sol, factory, self.cfg, sched,
+                                  ablation=self.ablation, feasibility_only=pool is not None)
+                # The same cache is shared across passive and hybrid rounds.
+                # Never reuse results across L/T sensitivity or an SLA change.
+                key = ("f2", instance.iid, instance.deadline, instance.recovery_window,
+                       tuple(sorted(self.cfg["recovery"].items())), key)
             if self._order_sensitive_resources:
                 # Fractional CPU/memory sums may depend on dictionary iteration order.
                 key = (key, tuple(sol.placement))

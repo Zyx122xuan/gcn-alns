@@ -53,8 +53,9 @@ def build_fault_set(instance: Instance, solution: Solution,
 
     # link faults (cross-node effective dependency transfers)
     for (i, j) in instance.workflow.edges:
-        ki = sched.eff_node.get(i)
         kj = sched.eff_node.get(j)
+        ki = (sched.eff_node.get(i) if sched.input_sources is None
+              else sched.input_sources.get((i, j, kj)))
         if ki is None or kj is None or ki == kj:
             continue
         faults.append(Fault(kind="link", i=i, j=j, k=ki, l=kj))
