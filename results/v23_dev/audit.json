@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "panel_sha256": "488d970327b3570c8a5582c2a6c18f599cc7c90b7e3098d7aaf2fe155bdc7436",
+  "pilot": false,
+  "summary": {
+    "V2.2-floor": {
+      "jobs": 720,
+      "rows": 2160,
+      "feasible_rows": 2156,
+      "deployments": 1820,
+      "events": 135374,
+      "reviews": 0,
+      "review_wins": 0
+    },
+    "V2.3": {
+      "jobs": 720,
+      "rows": 2160,
+      "feasible_rows": 2156,
+      "deployments": 1825,
+      "events": 130284,
+      "reviews": 80,
+      "review_wins": 37
+    }
+  },
+  "verifier": "v1",
+  "tolerance": 1e-09,
+  "jobs": 1440,
+  "rows": 4320,
+  "feasible_rows": 4312,
+  "deployments": 3645,
+  "events": 265658,
+  "reviews": 80,
+  "review_wins": 37
+}

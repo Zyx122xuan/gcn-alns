@@ -1,0 +1,439 @@
+{
+ "audit": {
+  "sha256": "488d970327b3570c8a5582c2a6c18f599cc7c90b7e3098d7aaf2fe155bdc7436",
+  "jobs": 1440,
+  "feasible_rows": 4312,
+  "passed": true
+ },
+ "rules": {
+  "T1": true,
+  "T2": false,
+  "T3": true,
+  "T4": true,
+  "T5": true
+ },
+ "choice": "V2.2-floor",
+ "all": {
+  "0.1": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 240,
+    "clusters": 137
+   },
+   "cost": {
+    "point": 0.0020409571746217935,
+    "low": -0.09106953928887665,
+    "high": 0.08926043326277477,
+    "instances": 240,
+    "clusters": 137
+   },
+   "pairs": 720,
+   "both": 718,
+   "gained": 0,
+   "lost": 0,
+   "neither": 2,
+   "adopted": 9,
+   "successes": {
+    "V2.2-floor": 718,
+    "V2.3": 718
+   }
+  },
+  "0.5": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 240,
+    "clusters": 137
+   },
+   "cost": {
+    "point": 0.06850291432962002,
+    "low": -0.14614583875426457,
+    "high": 0.28106464246335455,
+    "instances": 240,
+    "clusters": 137
+   },
+   "pairs": 720,
+   "both": 718,
+   "gained": 0,
+   "lost": 0,
+   "neither": 2,
+   "adopted": 12,
+   "successes": {
+    "V2.2-floor": 718,
+    "V2.3": 718
+   }
+  },
+  "2.0": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 240,
+    "clusters": 137
+   },
+   "cost": {
+    "point": 0.13901674386468035,
+    "low": -0.03505351079903372,
+    "high": 0.3349453252588272,
+    "instances": 240,
+    "clusters": 137
+   },
+   "pairs": 720,
+   "both": 720,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 16,
+   "successes": {
+    "V2.2-floor": 720,
+    "V2.3": 720
+   }
+  }
+ },
+ "groups": {
+  "loose": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 80,
+    "clusters": 80
+   },
+   "cost": {
+    "point": -0.006939540524658563,
+    "low": -0.08418822406776336,
+    "high": 0.04564114522421921,
+    "instances": 80,
+    "clusters": 80
+   },
+   "pairs": 240,
+   "both": 240,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 5,
+   "successes": {
+    "V2.2-floor": 240,
+    "V2.3": 240
+   }
+  },
+  "medium": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 80,
+    "clusters": 80
+   },
+   "cost": {
+    "point": 0.019420957378818392,
+    "low": -0.3244923254785482,
+    "high": 0.2729078018446157,
+    "instances": 80,
+    "clusters": 80
+   },
+   "pairs": 240,
+   "both": 240,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 4,
+   "successes": {
+    "V2.2-floor": 240,
+    "V2.3": 240
+   }
+  },
+  "tight": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 80,
+    "clusters": 80
+   },
+   "cost": {
+    "point": 0.40456881473988127,
+    "low": 0.03898558631748998,
+    "high": 0.913579981640031,
+    "instances": 80,
+    "clusters": 80
+   },
+   "pairs": 240,
+   "both": 240,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 7,
+   "successes": {
+    "V2.2-floor": 240,
+    "V2.3": 240
+   }
+  },
+  "medium60": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 60,
+    "clusters": 60
+   },
+   "cost": {
+    "point": 0.06143591163132351,
+    "low": 0.019021617049180956,
+    "high": 0.1148371666278689,
+    "instances": 60,
+    "clusters": 60
+   },
+   "pairs": 180,
+   "both": 180,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 1,
+   "successes": {
+    "V2.2-floor": 180,
+    "V2.3": 180
+   }
+  },
+  "real_medium": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 45,
+    "clusters": 32
+   },
+   "cost": {
+    "point": 0.45034071128342723,
+    "low": 0.08074150797120572,
+    "high": 0.9663081698013118,
+    "instances": 45,
+    "clusters": 32
+   },
+   "pairs": 135,
+   "both": 135,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 1,
+   "successes": {
+    "V2.2-floor": 135,
+    "V2.3": 135
+   }
+  },
+  "small": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 135,
+    "clusters": 45
+   },
+   "cost": {
+    "point": 0.06972245793992334,
+    "low": -0.20533580370330876,
+    "high": 0.37341924077647776,
+    "instances": 135,
+    "clusters": 45
+   },
+   "pairs": 405,
+   "both": 405,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 14,
+   "successes": {
+    "V2.2-floor": 405,
+    "V2.3": 405
+   }
+  },
+  "CyberShake": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 48,
+    "clusters": 27
+   },
+   "cost": {
+    "point": 0.07731647870986513,
+    "low": -0.5290419628817786,
+    "high": 0.5643269709868308,
+    "instances": 48,
+    "clusters": 27
+   },
+   "pairs": 144,
+   "both": 144,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 4,
+   "successes": {
+    "V2.2-floor": 144,
+    "V2.3": 144
+   }
+  },
+  "Epigenomics": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 48,
+    "clusters": 28
+   },
+   "cost": {
+    "point": 0.2305338262343949,
+    "low": -0.16318857056515426,
+    "high": 0.7838514019062522,
+    "instances": 48,
+    "clusters": 28
+   },
+   "pairs": 144,
+   "both": 144,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 8,
+   "successes": {
+    "V2.2-floor": 144,
+    "V2.3": 144
+   }
+  },
+  "LIGO": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 48,
+    "clusters": 28
+   },
+   "cost": {
+    "point": 0.03701941378786378,
+    "low": 0.006756718960077922,
+    "high": 0.0787680192394137,
+    "instances": 48,
+    "clusters": 28
+   },
+   "pairs": 144,
+   "both": 144,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 1,
+   "successes": {
+    "V2.2-floor": 144,
+    "V2.3": 144
+   }
+  },
+  "Montage": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 48,
+    "clusters": 26
+   },
+   "cost": {
+    "point": 0.036699192569785606,
+    "low": 0.005136065339573634,
+    "high": 0.09211832549731395,
+    "instances": 48,
+    "clusters": 26
+   },
+   "pairs": 144,
+   "both": 144,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 1,
+   "successes": {
+    "V2.2-floor": 144,
+    "V2.3": 144
+   }
+  },
+  "SIPHT": {
+   "rate": {
+    "point": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "instances": 48,
+    "clusters": 28
+   },
+   "cost": {
+    "point": 0.3135148080214924,
+    "low": -0.0002852089530910852,
+    "high": 0.9854711882356355,
+    "instances": 48,
+    "clusters": 28
+   },
+   "pairs": 144,
+   "both": 144,
+   "gained": 0,
+   "lost": 0,
+   "neither": 0,
+   "adopted": 2,
+   "successes": {
+    "V2.2-floor": 144,
+    "V2.3": 144
+   }
+  }
+ },
+ "sensitivity": {},
+ "diagnostics": {
+  "V2.2-floor": {
+   "iterations": 12086230,
+   "search_cpu": 85197.8125,
+   "job_cpu": 85587.9375
+  },
+  "V2.3": {
+   "iterations": 11005826,
+   "search_cpu": 85198.90625,
+   "job_cpu": 85588.90625,
+   "screened": 2414794,
+   "eligible": 1463528,
+   "attempted": 139203,
+   "completed": 139179,
+   "feasible": 117,
+   "improved": 80,
+   "cpu": 6486.5
+  }
+ },
+ "overrun_seconds": {
+  "V2.2-floor": {
+   "0.1": {
+    "median": 0.006250000000000089,
+    "maximum": 0.265625
+   },
+   "0.5": {
+    "median": 0.0,
+    "maximum": 0.171875
+   },
+   "2.0": {
+    "median": 0.0,
+    "maximum": 0.15625
+   }
+  },
+  "V2.3": {
+   "0.1": {
+    "median": 0.006250000000000089,
+    "maximum": 0.3125
+   },
+   "0.5": {
+    "median": 0.0,
+    "maximum": 0.1875
+   },
+   "2.0": {
+    "median": 0.0,
+    "maximum": 0.171875
+   }
+  }
+ },
+ "bootstrap": {
+  "seed": 2026,
+  "draws": 20000,
+  "confidence": 0.95
+ }
+}
