@@ -1,0 +1,54 @@
+{
+  "deployments": 96,
+  "events": 3272,
+  "feasible_rows": 118,
+  "head": "bffccb772f308c0012af482b5e3df1705f815db5",
+  "jobs": 26,
+  "model": "f2",
+  "panel_sha256": "881caf2885a17414f8b6d619ce31c3c3b9b2793c5c1c387513a208e2f7e5538b",
+  "passed": true,
+  "phase": "main",
+  "pilot": true,
+  "r1_improvements": 456,
+  "r1_pairs_replayed": 16,
+  "rows": 118,
+  "summary": {
+    "RA-MOMA-F150": {
+      "deployments": 43,
+      "events": 103,
+      "feasible_rows": 56,
+      "jobs": 8,
+      "r1_improvements": 380,
+      "r1_pairs_replayed": 10,
+      "rows": 56
+    },
+    "RA-MOMA-F50": {
+      "deployments": 12,
+      "events": 57,
+      "feasible_rows": 14,
+      "jobs": 2,
+      "r1_improvements": 76,
+      "r1_pairs_replayed": 6,
+      "rows": 14
+    },
+    "V2.2-floor": {
+      "deployments": 12,
+      "events": 647,
+      "feasible_rows": 18,
+      "jobs": 6,
+      "r1_improvements": 0,
+      "r1_pairs_replayed": 0,
+      "rows": 18
+    },
+    "V3": {
+      "deployments": 29,
+      "events": 2465,
+      "feasible_rows": 30,
+      "jobs": 10,
+      "r1_improvements": 0,
+      "r1_pairs_replayed": 0,
+      "rows": 30
+    }
+  },
+  "tolerance": 1e-09
+}

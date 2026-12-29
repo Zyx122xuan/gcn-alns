@@ -1,0 +1,3318 @@
+{
+  "audits": {
+    "first_start": {
+      "panel_sha256": "1aea1c5d6147c89cc665c6d610e5257dc354d1a6df24431f7fcb1b347b492f59",
+      "audit_sha256": "0c2bd3c1faa38309d932885e9f8877138edba051a5c05514ab570060b1787907",
+      "jobs": 1440,
+      "rows": 4320,
+      "feasible_rows": 4309,
+      "reassessed": 1440,
+      "passed": true
+    },
+    "f2": {
+      "jobs": 3120,
+      "rows": 15840,
+      "feasible_rows": 15811,
+      "panel_sha256": "4660ad3f03a11339cfce8a76a462768a19df2420517b01fa999e01e3a7c08b69",
+      "passed": true,
+      "audit_sha256": "241c7a40bdf79e1c494330bd0366f4830e4699b0c8366be894d7ee34b1666909"
+    }
+  },
+  "design": {
+    "c": 2.0,
+    "seed": 2026,
+    "draws": 20000,
+    "offsets": [
+      970,
+      971,
+      972
+    ],
+    "panel_sha256_lf": "e2f6cdab57cbd545d687e938ab7faa33d7cb8e0ff00312a5371b450292ffbd19",
+    "seen_sha256_lf": "fa5282e14d54e349bb799ce7a8188184ad172ff2cfd3cd0322ffd3b2a01d8550",
+    "confidence": 0.95,
+    "contrasts": {
+      "methods_old": [
+        [
+          "first_start",
+          "V3"
+        ],
+        [
+          "first_start",
+          "V2.2-floor"
+        ]
+      ],
+      "methods_f2": [
+        [
+          "f2",
+          "V3"
+        ],
+        [
+          "f2",
+          "V2.2-floor"
+        ]
+      ],
+      "methods_reassessed": [
+        [
+          "reassessed",
+          "V3"
+        ],
+        [
+          "reassessed",
+          "V2.2-floor"
+        ]
+      ],
+      "search_v3": [
+        [
+          "f2",
+          "V3"
+        ],
+        [
+          "reassessed",
+          "V3"
+        ]
+      ],
+      "search_floor": [
+        [
+          "f2",
+          "V2.2-floor"
+        ],
+        [
+          "reassessed",
+          "V2.2-floor"
+        ]
+      ],
+      "replay_v3": [
+        [
+          "reassessed",
+          "V3"
+        ],
+        [
+          "first_start",
+          "V3"
+        ]
+      ],
+      "replay_floor": [
+        [
+          "reassessed",
+          "V2.2-floor"
+        ],
+        [
+          "first_start",
+          "V2.2-floor"
+        ]
+      ]
+    }
+  },
+  "cohorts": {
+    "decision": {
+      "all": {
+        "instances": 190,
+        "clusters": 116,
+        "flips": {
+          "V3": {
+            "runs": 570,
+            "no_original": 0,
+            "originals": 570,
+            "retained": 188,
+            "lost": 382,
+            "affected_ids": 162,
+            "percent_lost": 67.01754385964912
+          },
+          "V2.2-floor": {
+            "runs": 570,
+            "no_original": 0,
+            "originals": 570,
+            "retained": 213,
+            "lost": 357,
+            "affected_ids": 150,
+            "percent_lost": 62.63157894736842
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.4545528300262833,
+              "low": -3.2912853217872127,
+              "high": -1.5765926024087686,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 570,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 409,
+            "costlier": 143,
+            "tied": 18,
+            "candidate_success": 570,
+            "reference_success": 570,
+            "reference_runs": 570
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.8456975420808654,
+              "low": -3.953357556535048,
+              "high": -1.757077810433318,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 570,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 416,
+            "costlier": 140,
+            "tied": 14,
+            "candidate_success": 570,
+            "reference_success": 570,
+            "reference_runs": 570
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -4.385964912280702,
+              "low": -9.278350515463918,
+              "high": 0.18518518518518517,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.082990953027372,
+              "low": -4.648537573569569,
+              "high": -1.6349148178659754,
+              "instances": 70,
+              "clusters": 58,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 124,
+            "gained": 64,
+            "lost": 89,
+            "neither": 293,
+            "cheaper": 79,
+            "costlier": 41,
+            "tied": 4,
+            "candidate_success": 188,
+            "reference_success": 213,
+            "reference_runs": 570
+          },
+          "search_v3": {
+            "rate": {
+              "point": 67.01754385964912,
+              "low": 61.904761904761905,
+              "high": 72.12806026365348,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.852298934315854,
+              "low": 0.9506633339153782,
+              "high": 2.850099855780527,
+              "instances": 103,
+              "clusters": 78,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 188,
+            "gained": 382,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 68,
+            "costlier": 107,
+            "tied": 13,
+            "candidate_success": 570,
+            "reference_success": 188,
+            "reference_runs": 570
+          },
+          "search_floor": {
+            "rate": {
+              "point": 62.63157894736842,
+              "low": 57.26485148514852,
+              "high": 67.80530065201638,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.7621128447767125,
+              "low": -0.5179508736039502,
+              "high": 2.1017847906023173,
+              "instances": 104,
+              "clusters": 82,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 213,
+            "gained": 357,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 73,
+            "costlier": 63,
+            "tied": 77,
+            "candidate_success": 570,
+            "reference_success": 213,
+            "reference_runs": 570
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -67.01754385964912,
+              "low": -72.12806026365348,
+              "high": -61.904761904761905,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.11248871062507085,
+              "low": 0.06090538009430963,
+              "high": 0.1681368336192342,
+              "instances": 103,
+              "clusters": 78,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 188,
+            "gained": 0,
+            "lost": 382,
+            "neither": 0,
+            "cheaper": 71,
+            "costlier": 117,
+            "tied": 0,
+            "candidate_success": 188,
+            "reference_success": 570,
+            "reference_runs": 570
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -62.63157894736842,
+              "low": -67.80530065201643,
+              "high": -57.264851485148526,
+              "instances": 190,
+              "clusters": 116,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.09733969713203748,
+              "low": 0.049445034127517155,
+              "high": 0.14862469452602461,
+              "instances": 104,
+              "clusters": 82,
+              "valid_draws": 20000
+            },
+            "pairs": 570,
+            "both": 213,
+            "gained": 0,
+            "lost": 357,
+            "neither": 0,
+            "cheaper": 91,
+            "costlier": 122,
+            "tied": 0,
+            "candidate_success": 213,
+            "reference_success": 570,
+            "reference_runs": 570
+          }
+        }
+      },
+      "tight": {
+        "instances": 60,
+        "clusters": 60,
+        "flips": {
+          "V3": {
+            "runs": 180,
+            "no_original": 0,
+            "originals": 180,
+            "retained": 44,
+            "lost": 136,
+            "affected_ids": 56,
+            "percent_lost": 75.55555555555556
+          },
+          "V2.2-floor": {
+            "runs": 180,
+            "no_original": 0,
+            "originals": 180,
+            "retained": 41,
+            "lost": 139,
+            "affected_ids": 53,
+            "percent_lost": 77.22222222222223
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.519298326975027,
+              "low": -5.810669811286431,
+              "high": -1.1450274014561517,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 180,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 122,
+            "costlier": 43,
+            "tied": 15,
+            "candidate_success": 180,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.6116614972880554,
+              "low": -5.974675183569295,
+              "high": -1.2252285145143147,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 180,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 127,
+            "costlier": 41,
+            "tied": 12,
+            "candidate_success": 180,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": 1.6666666666666667,
+              "low": -6.5476190476190474,
+              "high": 10.052910052910052,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -8.07929268816184,
+              "low": -13.497926755546475,
+              "high": -3.0745326398749526,
+              "instances": 13,
+              "clusters": 13,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 21,
+            "gained": 23,
+            "lost": 20,
+            "neither": 116,
+            "cheaper": 14,
+            "costlier": 5,
+            "tied": 2,
+            "candidate_success": 44,
+            "reference_success": 41,
+            "reference_runs": 180
+          },
+          "search_v3": {
+            "rate": {
+              "point": 75.55555555555556,
+              "low": 67.27272727272727,
+              "high": 83.33333333333333,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 5.28759936919034,
+              "low": 1.9505384610310899,
+              "high": 9.080275592102169,
+              "instances": 27,
+              "clusters": 27,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 44,
+            "gained": 136,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 18,
+            "costlier": 23,
+            "tied": 3,
+            "candidate_success": 180,
+            "reference_success": 44,
+            "reference_runs": 180
+          },
+          "search_floor": {
+            "rate": {
+              "point": 77.22222222222223,
+              "low": 67.87878787878788,
+              "high": 85.64102564102564,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.36491013526619026,
+              "low": -5.059014621658237,
+              "high": 5.307112359503256,
+              "instances": 21,
+              "clusters": 21,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 41,
+            "gained": 139,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 16,
+            "costlier": 15,
+            "tied": 10,
+            "candidate_success": 180,
+            "reference_success": 41,
+            "reference_runs": 180
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -75.55555555555556,
+              "low": -83.33333333333333,
+              "high": -67.27272727272727,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.05663670867720897,
+              "low": 0.013867483019324498,
+              "high": 0.10624017041653186,
+              "instances": 27,
+              "clusters": 27,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 44,
+            "gained": 0,
+            "lost": 136,
+            "neither": 0,
+            "cheaper": 18,
+            "costlier": 26,
+            "tied": 0,
+            "candidate_success": 44,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -77.22222222222223,
+              "low": -85.64102564102564,
+              "high": -67.87878787878788,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.028749122465146954,
+              "low": -0.004522915032490632,
+              "high": 0.07076983932638566,
+              "instances": 21,
+              "clusters": 21,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 41,
+            "gained": 0,
+            "lost": 139,
+            "neither": 0,
+            "cheaper": 24,
+            "costlier": 17,
+            "tied": 0,
+            "candidate_success": 41,
+            "reference_success": 180,
+            "reference_runs": 180
+          }
+        }
+      },
+      "medium": {
+        "instances": 60,
+        "clusters": 60,
+        "flips": {
+          "V3": {
+            "runs": 180,
+            "no_original": 0,
+            "originals": 180,
+            "retained": 49,
+            "lost": 131,
+            "affected_ids": 56,
+            "percent_lost": 72.77777777777777
+          },
+          "V2.2-floor": {
+            "runs": 180,
+            "no_original": 0,
+            "originals": 180,
+            "retained": 65,
+            "lost": 115,
+            "affected_ids": 49,
+            "percent_lost": 63.888888888888886
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.601787723072799,
+              "low": -4.016862628414241,
+              "high": -1.360436269740998,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 180,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 134,
+            "costlier": 43,
+            "tied": 3,
+            "candidate_success": 180,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.8661919372803726,
+              "low": -6.054956736418388,
+              "high": -1.8694664124697677,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 180,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 136,
+            "costlier": 42,
+            "tied": 2,
+            "candidate_success": 180,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -8.88888888888889,
+              "low": -18.080017194792433,
+              "high": 0.0,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.461708311274894,
+              "low": -8.144964527401354,
+              "high": 0.7949393232533976,
+              "instances": 17,
+              "clusters": 17,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 28,
+            "gained": 21,
+            "lost": 37,
+            "neither": 94,
+            "cheaper": 13,
+            "costlier": 13,
+            "tied": 2,
+            "candidate_success": 49,
+            "reference_success": 65,
+            "reference_runs": 180
+          },
+          "search_v3": {
+            "rate": {
+              "point": 72.77777777777777,
+              "low": 64.40619921058742,
+              "high": 80.76923076923077,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.6094893053206619,
+              "low": -0.9039660507999131,
+              "high": 2.33705481726792,
+              "instances": 29,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 49,
+            "gained": 131,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 24,
+            "costlier": 25,
+            "tied": 0,
+            "candidate_success": 180,
+            "reference_success": 49,
+            "reference_runs": 180
+          },
+          "search_floor": {
+            "rate": {
+              "point": 63.888888888888886,
+              "low": 54.106280193236714,
+              "high": 73.22404371584699,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.6702245198015426,
+              "low": -0.20787833493285565,
+              "high": 4.329830466192393,
+              "instances": 35,
+              "clusters": 35,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 65,
+            "gained": 115,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 25,
+            "costlier": 16,
+            "tied": 24,
+            "candidate_success": 180,
+            "reference_success": 65,
+            "reference_runs": 180
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -72.77777777777777,
+              "low": -80.76923076923077,
+              "high": -64.40619921058747,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.21006804809233667,
+              "low": 0.10421815952649437,
+              "high": 0.32903486587315617,
+              "instances": 29,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 49,
+            "gained": 0,
+            "lost": 131,
+            "neither": 0,
+            "cheaper": 12,
+            "costlier": 37,
+            "tied": 0,
+            "candidate_success": 49,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -63.888888888888886,
+              "low": -73.22404371584699,
+              "high": -54.106280193236714,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.13670033634680767,
+              "low": 0.06271865464117145,
+              "high": 0.22445731522760135,
+              "instances": 35,
+              "clusters": 35,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 65,
+            "gained": 0,
+            "lost": 115,
+            "neither": 0,
+            "cheaper": 16,
+            "costlier": 49,
+            "tied": 0,
+            "candidate_success": 65,
+            "reference_success": 180,
+            "reference_runs": 180
+          }
+        }
+      },
+      "loose": {
+        "instances": 70,
+        "clusters": 70,
+        "flips": {
+          "V3": {
+            "runs": 210,
+            "no_original": 0,
+            "originals": 210,
+            "retained": 95,
+            "lost": 115,
+            "affected_ids": 50,
+            "percent_lost": 54.76190476190476
+          },
+          "V2.2-floor": {
+            "runs": 210,
+            "no_original": 0,
+            "originals": 210,
+            "retained": 107,
+            "lost": 103,
+            "affected_ids": 48,
+            "percent_lost": 49.04761904761905
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.415712495744632,
+              "low": -1.8830688776477387,
+              "high": -0.9710512551251693,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 210,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 153,
+            "costlier": 57,
+            "tied": 0,
+            "candidate_success": 210,
+            "reference_success": 210,
+            "reference_runs": 210
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.3144475274465546,
+              "low": -1.7278072707635608,
+              "high": -0.9218007481501361,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 210,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 153,
+            "costlier": 57,
+            "tied": 0,
+            "candidate_success": 210,
+            "reference_success": 210,
+            "reference_runs": 210
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -5.714285714285714,
+              "low": -12.612612612612613,
+              "high": 1.0582010582010581,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.2982380118534729,
+              "low": -1.9016368875704452,
+              "high": -0.7271509929948913,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 75,
+            "gained": 20,
+            "lost": 32,
+            "neither": 83,
+            "cheaper": 52,
+            "costlier": 23,
+            "tied": 0,
+            "candidate_success": 95,
+            "reference_success": 107,
+            "reference_runs": 210
+          },
+          "search_v3": {
+            "rate": {
+              "point": 54.76190476190476,
+              "low": 45.12820512820513,
+              "high": 64.02116402116403,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.6456684555764806,
+              "low": 0.31177304585716326,
+              "high": 0.9936442929823676,
+              "instances": 47,
+              "clusters": 47,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 95,
+            "gained": 115,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 26,
+            "costlier": 59,
+            "tied": 10,
+            "candidate_success": 210,
+            "reference_success": 95,
+            "reference_runs": 210
+          },
+          "search_floor": {
+            "rate": {
+              "point": 49.04761904761905,
+              "low": 39.436619718309856,
+              "high": 58.58585858585859,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.2737242671486272,
+              "low": 0.008028791477885516,
+              "high": 0.5577716029813419,
+              "instances": 48,
+              "clusters": 48,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 107,
+            "gained": 103,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 32,
+            "costlier": 32,
+            "tied": 43,
+            "candidate_success": 210,
+            "reference_success": 107,
+            "reference_runs": 210
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -54.76190476190476,
+              "low": -64.02116402116403,
+              "high": -45.12820512820513,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.08436537585999772,
+              "low": 0.015360288863094155,
+              "high": 0.16252486484531276,
+              "instances": 47,
+              "clusters": 47,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 95,
+            "gained": 0,
+            "lost": 115,
+            "neither": 0,
+            "cheaper": 41,
+            "costlier": 54,
+            "tied": 0,
+            "candidate_success": 95,
+            "reference_success": 210,
+            "reference_runs": 210
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -49.04761904761905,
+              "low": -58.58585858585859,
+              "high": -39.436619718309856,
+              "instances": 70,
+              "clusters": 70,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.09864760745469886,
+              "low": 0.032977394157292075,
+              "high": 0.17161543125891612,
+              "instances": 48,
+              "clusters": 48,
+              "valid_draws": 20000
+            },
+            "pairs": 210,
+            "both": 107,
+            "gained": 0,
+            "lost": 103,
+            "neither": 0,
+            "cheaper": 51,
+            "costlier": 56,
+            "tied": 0,
+            "candidate_success": 107,
+            "reference_success": 210,
+            "reference_runs": 210
+          }
+        }
+      },
+      "small": {
+        "instances": 105,
+        "clusters": 44,
+        "flips": {
+          "V3": {
+            "runs": 315,
+            "no_original": 0,
+            "originals": 315,
+            "retained": 111,
+            "lost": 204,
+            "affected_ids": 88,
+            "percent_lost": 64.76190476190476
+          },
+          "V2.2-floor": {
+            "runs": 315,
+            "no_original": 0,
+            "originals": 315,
+            "retained": 114,
+            "lost": 201,
+            "affected_ids": 80,
+            "percent_lost": 63.80952380952381
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.576729221928398,
+              "low": -4.6820069371507325,
+              "high": -2.5496640482473185,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 315,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 225,
+            "costlier": 84,
+            "tied": 6,
+            "candidate_success": 315,
+            "reference_success": 315,
+            "reference_runs": 315
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -4.486500590503135,
+              "low": -6.086804504807139,
+              "high": -2.9277497195230042,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 315,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 238,
+            "costlier": 74,
+            "tied": 3,
+            "candidate_success": 315,
+            "reference_success": 315,
+            "reference_runs": 315
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -0.9523809523809523,
+              "low": -7.037037037037037,
+              "high": 4.984423676012461,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.722946929621752,
+              "low": -6.26445240323586,
+              "high": -1.3199557214870246,
+              "instances": 39,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 75,
+            "gained": 36,
+            "lost": 39,
+            "neither": 165,
+            "cheaper": 42,
+            "costlier": 33,
+            "tied": 0,
+            "candidate_success": 111,
+            "reference_success": 114,
+            "reference_runs": 315
+          },
+          "search_v3": {
+            "rate": {
+              "point": 64.76190476190476,
+              "low": 57.990748668188736,
+              "high": 71.56862745098039,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.9415367976045728,
+              "low": 0.5285088136923524,
+              "high": 3.556192774569272,
+              "instances": 57,
+              "clusters": 36,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 111,
+            "gained": 204,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 49,
+            "costlier": 58,
+            "tied": 4,
+            "candidate_success": 315,
+            "reference_success": 111,
+            "reference_runs": 315
+          },
+          "search_floor": {
+            "rate": {
+              "point": 63.80952380952381,
+              "low": 56.69781931464174,
+              "high": 70.75471698113208,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.8739085883362312,
+              "low": -0.5269717207730314,
+              "high": 2.803071295851387,
+              "instances": 53,
+              "clusters": 36,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 114,
+            "gained": 201,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 48,
+            "costlier": 31,
+            "tied": 35,
+            "candidate_success": 315,
+            "reference_success": 114,
+            "reference_runs": 315
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -64.76190476190476,
+              "low": -71.56862745098039,
+              "high": -57.99074866818874,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.2133324659591469,
+              "low": 0.12961539629427868,
+              "high": 0.3060723358577673,
+              "instances": 57,
+              "clusters": 36,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 111,
+            "gained": 0,
+            "lost": 204,
+            "neither": 0,
+            "cheaper": 24,
+            "costlier": 87,
+            "tied": 0,
+            "candidate_success": 111,
+            "reference_success": 315,
+            "reference_runs": 315
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -63.80952380952381,
+              "low": -70.75471698113208,
+              "high": -56.69781931464174,
+              "instances": 105,
+              "clusters": 44,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.18414996952155271,
+              "low": 0.09691296957049886,
+              "high": 0.2766186481374158,
+              "instances": 53,
+              "clusters": 36,
+              "valid_draws": 20000
+            },
+            "pairs": 315,
+            "both": 114,
+            "gained": 0,
+            "lost": 201,
+            "neither": 0,
+            "cheaper": 33,
+            "costlier": 81,
+            "tied": 0,
+            "candidate_success": 114,
+            "reference_success": 315,
+            "reference_runs": 315
+          }
+        }
+      },
+      "medium60": {
+        "instances": 40,
+        "clusters": 40,
+        "flips": {
+          "V3": {
+            "runs": 120,
+            "no_original": 0,
+            "originals": 120,
+            "retained": 34,
+            "lost": 86,
+            "affected_ids": 36,
+            "percent_lost": 71.66666666666667
+          },
+          "V2.2-floor": {
+            "runs": 120,
+            "no_original": 0,
+            "originals": 120,
+            "retained": 47,
+            "lost": 73,
+            "affected_ids": 35,
+            "percent_lost": 60.833333333333336
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.473881447411665,
+              "low": -3.1814082549928133,
+              "high": -1.5963384794829028,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 120,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 109,
+            "costlier": 11,
+            "tied": 0,
+            "candidate_success": 120,
+            "reference_success": 120,
+            "reference_runs": 120
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.8277966532132268,
+              "low": -2.324305340614726,
+              "high": -1.2572904587770812,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 120,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 104,
+            "costlier": 16,
+            "tied": 0,
+            "candidate_success": 120,
+            "reference_success": 120,
+            "reference_runs": 120
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -10.833333333333334,
+              "low": -19.51219512195122,
+              "high": -2.5,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.143299570673858,
+              "low": -2.9298930348342167,
+              "high": -1.3942170615014042,
+              "instances": 15,
+              "clusters": 15,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 23,
+            "gained": 11,
+            "lost": 24,
+            "neither": 62,
+            "cheaper": 22,
+            "costlier": 1,
+            "tied": 0,
+            "candidate_success": 34,
+            "reference_success": 47,
+            "reference_runs": 120
+          },
+          "search_v3": {
+            "rate": {
+              "point": 71.66666666666667,
+              "low": 61.40350877192982,
+              "high": 81.3953488372093,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.75755124380866,
+              "low": 0.681000008529242,
+              "high": 3.303843151831776,
+              "instances": 22,
+              "clusters": 22,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 34,
+            "gained": 86,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 7,
+            "costlier": 22,
+            "tied": 5,
+            "candidate_success": 120,
+            "reference_success": 34,
+            "reference_runs": 120
+          },
+          "search_floor": {
+            "rate": {
+              "point": 60.833333333333336,
+              "low": 49.572649572649574,
+              "high": 72.0,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.2530610907867057,
+              "low": -0.12618032106512114,
+              "high": 0.6239175136148423,
+              "instances": 25,
+              "clusters": 25,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 47,
+            "gained": 73,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 7,
+            "costlier": 16,
+            "tied": 24,
+            "candidate_success": 120,
+            "reference_success": 47,
+            "reference_runs": 120
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -71.66666666666667,
+              "low": -81.3953488372093,
+              "high": -61.40350877192982,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -0.007399135074982582,
+              "low": -0.019510714451271487,
+              "high": 0.004848287409413509,
+              "instances": 22,
+              "clusters": 22,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 34,
+            "gained": 0,
+            "lost": 86,
+            "neither": 0,
+            "cheaper": 18,
+            "costlier": 16,
+            "tied": 0,
+            "candidate_success": 34,
+            "reference_success": 120,
+            "reference_runs": 120
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -60.833333333333336,
+              "low": -72.0,
+              "high": -49.572649572649574,
+              "instances": 40,
+              "clusters": 40,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -0.0033443514188015162,
+              "low": -0.013265744367152638,
+              "high": 0.007396270431110943,
+              "instances": 25,
+              "clusters": 25,
+              "valid_draws": 20000
+            },
+            "pairs": 120,
+            "both": 47,
+            "gained": 0,
+            "lost": 73,
+            "neither": 0,
+            "cheaper": 26,
+            "costlier": 21,
+            "tied": 0,
+            "candidate_success": 47,
+            "reference_success": 120,
+            "reference_runs": 120
+          }
+        }
+      },
+      "real_medium": {
+        "instances": 45,
+        "clusters": 32,
+        "flips": {
+          "V3": {
+            "runs": 135,
+            "no_original": 0,
+            "originals": 135,
+            "retained": 43,
+            "lost": 92,
+            "affected_ids": 38,
+            "percent_lost": 68.14814814814815
+          },
+          "V2.2-floor": {
+            "runs": 135,
+            "no_original": 0,
+            "originals": 135,
+            "retained": 52,
+            "lost": 83,
+            "affected_ids": 35,
+            "percent_lost": 61.48148148148148
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.1810397443101025,
+              "low": -1.7182628446183414,
+              "high": 2.553608473629665,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 135,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 75,
+            "costlier": 48,
+            "tied": 12,
+            "candidate_success": 135,
+            "reference_success": 135,
+            "reference_runs": 135
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.07804211413319469,
+              "low": -2.0172425431112595,
+              "high": 2.3663437707423287,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 135,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 74,
+            "costlier": 50,
+            "tied": 11,
+            "candidate_success": 135,
+            "reference_success": 135,
+            "reference_runs": 135
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -6.666666666666667,
+              "low": -18.91891891891892,
+              "high": 5.208843954248321,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.4040589310349914,
+              "low": -5.57474470475688,
+              "high": -0.20808419201050313,
+              "instances": 16,
+              "clusters": 14,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 26,
+            "gained": 17,
+            "lost": 26,
+            "neither": 66,
+            "cheaper": 15,
+            "costlier": 7,
+            "tied": 4,
+            "candidate_success": 43,
+            "reference_success": 52,
+            "reference_runs": 135
+          },
+          "search_v3": {
+            "rate": {
+              "point": 68.14814814814815,
+              "low": 55.319148936170215,
+              "high": 79.79797979797979,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.7272110586367415,
+              "low": 0.32604375361143795,
+              "high": 3.5866052465977347,
+              "instances": 24,
+              "clusters": 20,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 43,
+            "gained": 92,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 12,
+            "costlier": 27,
+            "tied": 4,
+            "candidate_success": 135,
+            "reference_success": 43,
+            "reference_runs": 135
+          },
+          "search_floor": {
+            "rate": {
+              "point": 61.48148148148148,
+              "low": 48.27510586811857,
+              "high": 73.6842105263158,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.0236943617419305,
+              "low": -2.991743579706798,
+              "high": 4.970033965279426,
+              "instances": 26,
+              "clusters": 21,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 52,
+            "gained": 83,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 18,
+            "costlier": 16,
+            "tied": 18,
+            "candidate_success": 135,
+            "reference_success": 52,
+            "reference_runs": 135
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -68.14814814814815,
+              "low": -79.79797979797979,
+              "high": -55.319148936170215,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -0.017118016401644013,
+              "low": -0.037304662618739735,
+              "high": 0.005951836481811531,
+              "instances": 24,
+              "clusters": 20,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 43,
+            "gained": 0,
+            "lost": 92,
+            "neither": 0,
+            "cheaper": 29,
+            "costlier": 14,
+            "tied": 0,
+            "candidate_success": 43,
+            "reference_success": 135,
+            "reference_runs": 135
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -61.48148148148148,
+              "low": -73.6842105263158,
+              "high": -48.27510586811864,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.017191880867678568,
+              "low": -0.004120561791710299,
+              "high": 0.04157781298312414,
+              "instances": 26,
+              "clusters": 21,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 52,
+            "gained": 0,
+            "lost": 83,
+            "neither": 0,
+            "cheaper": 32,
+            "costlier": 20,
+            "tied": 0,
+            "candidate_success": 52,
+            "reference_success": 135,
+            "reference_runs": 135
+          }
+        }
+      }
+    },
+    "full": {
+      "all": {
+        "instances": 240,
+        "clusters": 137,
+        "flips": {
+          "V3": {
+            "runs": 720,
+            "no_original": 0,
+            "originals": 720,
+            "retained": 234,
+            "lost": 486,
+            "affected_ids": 203,
+            "percent_lost": 67.5
+          },
+          "V2.2-floor": {
+            "runs": 720,
+            "no_original": 1,
+            "originals": 719,
+            "retained": 255,
+            "lost": 464,
+            "affected_ids": 194,
+            "percent_lost": 64.53407510431154
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.1388888888888889,
+              "low": 0.0,
+              "high": 0.4444444444444444,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.5773880240913596,
+              "low": -3.2768639315613717,
+              "high": -1.8396643204501395,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 719,
+            "gained": 1,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 524,
+            "costlier": 177,
+            "tied": 18,
+            "candidate_success": 720,
+            "reference_success": 719,
+            "reference_runs": 720
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.1388888888888889,
+              "low": 0.0,
+              "high": 0.4444444444444444,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.8254863269354984,
+              "low": -3.7301491056517975,
+              "high": -1.9180279177365496,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 719,
+            "gained": 1,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 529,
+            "costlier": 176,
+            "tied": 14,
+            "candidate_success": 720,
+            "reference_success": 719,
+            "reference_runs": 720
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -2.9166666666666665,
+              "low": -6.969792062888297,
+              "high": 1.0511252359078382,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.9030181735055205,
+              "low": -4.183012400460169,
+              "high": -1.79642283748707,
+              "instances": 85,
+              "clusters": 66,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 153,
+            "gained": 81,
+            "lost": 102,
+            "neither": 384,
+            "cheaper": 93,
+            "costlier": 56,
+            "tied": 4,
+            "candidate_success": 234,
+            "reference_success": 255,
+            "reference_runs": 720
+          },
+          "search_v3": {
+            "rate": {
+              "point": 67.5,
+              "low": 62.905317769130995,
+              "high": 72.1030042918455,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.7952988529384006,
+              "low": 0.9851498284126459,
+              "high": 2.682903854567005,
+              "instances": 126,
+              "clusters": 90,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 234,
+            "gained": 486,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 85,
+            "costlier": 131,
+            "tied": 18,
+            "candidate_success": 720,
+            "reference_success": 234,
+            "reference_runs": 720
+          },
+          "search_floor": {
+            "rate": {
+              "point": 64.44444444444444,
+              "low": 59.74576271186441,
+              "high": 69.0179806362379,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.594805595358293,
+              "low": -0.43036989973868456,
+              "high": 1.6555650037942702,
+              "instances": 129,
+              "clusters": 97,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 255,
+            "gained": 464,
+            "lost": 0,
+            "neither": 1,
+            "cheaper": 90,
+            "costlier": 75,
+            "tied": 90,
+            "candidate_success": 719,
+            "reference_success": 255,
+            "reference_runs": 720
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -67.5,
+              "low": -72.1030042918455,
+              "high": -62.905317769130995,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.1141906566649235,
+              "low": 0.06336904963954537,
+              "high": 0.169562851149034,
+              "instances": 126,
+              "clusters": 90,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 234,
+            "gained": 0,
+            "lost": 486,
+            "neither": 0,
+            "cheaper": 83,
+            "costlier": 151,
+            "tied": 0,
+            "candidate_success": 234,
+            "reference_success": 720,
+            "reference_runs": 720
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -64.44444444444444,
+              "low": -69.0179806362379,
+              "high": -59.74576271186441,
+              "instances": 240,
+              "clusters": 137,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.09712942205512409,
+              "low": 0.04996401096235373,
+              "high": 0.15015156366934782,
+              "instances": 129,
+              "clusters": 97,
+              "valid_draws": 20000
+            },
+            "pairs": 720,
+            "both": 255,
+            "gained": 0,
+            "lost": 464,
+            "neither": 1,
+            "cheaper": 101,
+            "costlier": 154,
+            "tied": 0,
+            "candidate_success": 255,
+            "reference_success": 719,
+            "reference_runs": 720
+          }
+        }
+      },
+      "tight": {
+        "instances": 80,
+        "clusters": 80,
+        "flips": {
+          "V3": {
+            "runs": 240,
+            "no_original": 0,
+            "originals": 240,
+            "retained": 55,
+            "lost": 185,
+            "affected_ids": 75,
+            "percent_lost": 77.08333333333333
+          },
+          "V2.2-floor": {
+            "runs": 240,
+            "no_original": 1,
+            "originals": 239,
+            "retained": 51,
+            "lost": 188,
+            "affected_ids": 73,
+            "percent_lost": 78.66108786610879
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.4166666666666667,
+              "low": 0.0,
+              "high": 1.36986301369863,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.9567806485997155,
+              "low": -5.765878507465728,
+              "high": -2.1045302766782803,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 239,
+            "gained": 1,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 174,
+            "costlier": 50,
+            "tied": 15,
+            "candidate_success": 240,
+            "reference_success": 239,
+            "reference_runs": 240
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.4166666666666667,
+              "low": 0.0,
+              "high": 1.36986301369863,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.7703963537127763,
+              "low": -5.5943293411047454,
+              "high": -1.9323465731067129,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 239,
+            "gained": 1,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 177,
+            "costlier": 50,
+            "tied": 12,
+            "candidate_success": 240,
+            "reference_success": 239,
+            "reference_runs": 240
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": 1.6666666666666667,
+              "low": -4.868913857677903,
+              "high": 8.333333333333334,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -7.334386527112604,
+              "low": -11.658018192579727,
+              "high": -3.2473489065929684,
+              "instances": 17,
+              "clusters": 17,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 26,
+            "gained": 29,
+            "lost": 25,
+            "neither": 160,
+            "cheaper": 18,
+            "costlier": 6,
+            "tied": 2,
+            "candidate_success": 55,
+            "reference_success": 51,
+            "reference_runs": 240
+          },
+          "search_v3": {
+            "rate": {
+              "point": 77.08333333333333,
+              "low": 70.12987012987013,
+              "high": 83.71212121212122,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 4.954594021977125,
+              "low": 2.1470298635595566,
+              "high": 8.055118388716984,
+              "instances": 35,
+              "clusters": 35,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 55,
+            "gained": 185,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 21,
+            "costlier": 31,
+            "tied": 3,
+            "candidate_success": 240,
+            "reference_success": 55,
+            "reference_runs": 240
+          },
+          "search_floor": {
+            "rate": {
+              "point": 78.33333333333333,
+              "low": 70.93023255813954,
+              "high": 85.22739259685461,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.12111050300813826,
+              "low": -3.8383769819248865,
+              "high": 3.7144358204250483,
+              "instances": 29,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 51,
+            "gained": 188,
+            "lost": 0,
+            "neither": 1,
+            "cheaper": 22,
+            "costlier": 17,
+            "tied": 12,
+            "candidate_success": 239,
+            "reference_success": 51,
+            "reference_runs": 240
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -77.08333333333333,
+              "low": -83.71212121212122,
+              "high": -70.12987012987013,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.046777779803843754,
+              "low": 0.012542583331749292,
+              "high": 0.08614378807090307,
+              "instances": 35,
+              "clusters": 35,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 55,
+            "gained": 0,
+            "lost": 185,
+            "neither": 0,
+            "cheaper": 23,
+            "costlier": 32,
+            "tied": 0,
+            "candidate_success": 55,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -78.33333333333333,
+              "low": -85.22739259685463,
+              "high": -70.93023255813954,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.0209763366941098,
+              "low": -0.0037548162666457296,
+              "high": 0.0516971290792708,
+              "instances": 29,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 51,
+            "gained": 0,
+            "lost": 188,
+            "neither": 1,
+            "cheaper": 27,
+            "costlier": 24,
+            "tied": 0,
+            "candidate_success": 51,
+            "reference_success": 239,
+            "reference_runs": 240
+          }
+        }
+      },
+      "medium": {
+        "instances": 80,
+        "clusters": 80,
+        "flips": {
+          "V3": {
+            "runs": 240,
+            "no_original": 0,
+            "originals": 240,
+            "retained": 69,
+            "lost": 171,
+            "affected_ids": 73,
+            "percent_lost": 71.25
+          },
+          "V2.2-floor": {
+            "runs": 240,
+            "no_original": 0,
+            "originals": 240,
+            "retained": 82,
+            "lost": 158,
+            "affected_ids": 67,
+            "percent_lost": 65.83333333333333
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.3619673637409377,
+              "low": -3.5141818922027364,
+              "high": -1.3606791175528905,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 240,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 176,
+            "costlier": 61,
+            "tied": 3,
+            "candidate_success": 240,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.4328300688892925,
+              "low": -5.167678584770859,
+              "high": -1.842634606103113,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 240,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 180,
+            "costlier": 58,
+            "tied": 2,
+            "candidate_success": 240,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -5.416666666666667,
+              "low": -13.333333333333334,
+              "high": 2.4691358024691357,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.880485843879206,
+              "low": -6.4451154012422815,
+              "high": 0.19746747792918454,
+              "instances": 23,
+              "clusters": 23,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 38,
+            "gained": 31,
+            "lost": 44,
+            "neither": 127,
+            "cheaper": 18,
+            "costlier": 18,
+            "tied": 2,
+            "candidate_success": 69,
+            "reference_success": 82,
+            "reference_runs": 240
+          },
+          "search_v3": {
+            "rate": {
+              "point": 71.25,
+              "low": 63.63636363636363,
+              "high": 78.66666666666667,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.4849612199594718,
+              "low": -0.6760025466796779,
+              "high": 1.7765164142792145,
+              "instances": 39,
+              "clusters": 39,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 69,
+            "gained": 171,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 33,
+            "costlier": 35,
+            "tied": 1,
+            "candidate_success": 240,
+            "reference_success": 69,
+            "reference_runs": 240
+          },
+          "search_floor": {
+            "rate": {
+              "point": 65.83333333333333,
+              "low": 57.5748556998557,
+              "high": 73.72549019607843,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.3218440724109861,
+              "low": -0.11834163817383161,
+              "high": 3.3628109171712035,
+              "instances": 46,
+              "clusters": 46,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 82,
+            "gained": 158,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 30,
+            "costlier": 22,
+            "tied": 30,
+            "candidate_success": 240,
+            "reference_success": 82,
+            "reference_runs": 240
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -71.25,
+              "low": -78.66666666666667,
+              "high": -63.63636363636363,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.19746475137119374,
+              "low": 0.10359681343981059,
+              "high": 0.3006786491381043,
+              "instances": 39,
+              "clusters": 39,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 69,
+            "gained": 0,
+            "lost": 171,
+            "neither": 0,
+            "cheaper": 16,
+            "costlier": 53,
+            "tied": 0,
+            "candidate_success": 69,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -65.83333333333333,
+              "low": -73.72549019607843,
+              "high": -57.57485569985578,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.14384890723916846,
+              "low": 0.07644701731408192,
+              "high": 0.22228849107592671,
+              "instances": 46,
+              "clusters": 46,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 82,
+            "gained": 0,
+            "lost": 158,
+            "neither": 0,
+            "cheaper": 18,
+            "costlier": 64,
+            "tied": 0,
+            "candidate_success": 82,
+            "reference_success": 240,
+            "reference_runs": 240
+          }
+        }
+      },
+      "loose": {
+        "instances": 80,
+        "clusters": 80,
+        "flips": {
+          "V3": {
+            "runs": 240,
+            "no_original": 0,
+            "originals": 240,
+            "retained": 110,
+            "lost": 130,
+            "affected_ids": 55,
+            "percent_lost": 54.166666666666664
+          },
+          "V2.2-floor": {
+            "runs": 240,
+            "no_original": 0,
+            "originals": 240,
+            "retained": 122,
+            "lost": 118,
+            "affected_ids": 54,
+            "percent_lost": 49.166666666666664
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.4134160599334256,
+              "low": -1.8377825494234439,
+              "high": -0.9955762245283959,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 240,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 174,
+            "costlier": 66,
+            "tied": 0,
+            "candidate_success": 240,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.2732325582044268,
+              "low": -1.6643881708990873,
+              "high": -0.8860826746156159,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 240,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 172,
+            "costlier": 68,
+            "tied": 0,
+            "candidate_success": 240,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -5.0,
+              "low": -11.24031007751938,
+              "high": 1.1627906976744187,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.2404622083962944,
+              "low": -1.8149352389288045,
+              "high": -0.6972704941813357,
+              "instances": 45,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 89,
+            "gained": 21,
+            "lost": 33,
+            "neither": 97,
+            "cheaper": 57,
+            "costlier": 32,
+            "tied": 0,
+            "candidate_success": 110,
+            "reference_success": 122,
+            "reference_runs": 240
+          },
+          "search_v3": {
+            "rate": {
+              "point": 54.166666666666664,
+              "low": 44.97991967871486,
+              "high": 63.37448559670782,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.6516034062042245,
+              "low": 0.3417951074380779,
+              "high": 0.9784074591872478,
+              "instances": 52,
+              "clusters": 52,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 110,
+            "gained": 130,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 31,
+            "costlier": 65,
+            "tied": 14,
+            "candidate_success": 240,
+            "reference_success": 110,
+            "reference_runs": 240
+          },
+          "search_floor": {
+            "rate": {
+              "point": 49.166666666666664,
+              "low": 40.0,
+              "high": 58.23293172690763,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.22986833116811908,
+              "low": -0.008513065193939398,
+              "high": 0.48664797092101375,
+              "instances": 54,
+              "clusters": 54,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 122,
+            "gained": 118,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 38,
+            "costlier": 36,
+            "tied": 48,
+            "candidate_success": 240,
+            "reference_success": 122,
+            "reference_runs": 240
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -54.166666666666664,
+              "low": -63.37448559670782,
+              "high": -44.97991967871486,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.09710913736863988,
+              "low": 0.030471506358169382,
+              "high": 0.17243292117356998,
+              "instances": 52,
+              "clusters": 52,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 110,
+            "gained": 0,
+            "lost": 130,
+            "neither": 0,
+            "cheaper": 44,
+            "costlier": 66,
+            "tied": 0,
+            "candidate_success": 110,
+            "reference_success": 240,
+            "reference_runs": 240
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -49.166666666666664,
+              "low": -58.23293172690763,
+              "high": -40.0,
+              "instances": 80,
+              "clusters": 80,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.09822836940703841,
+              "low": 0.0349569076397481,
+              "high": 0.16958197760620844,
+              "instances": 54,
+              "clusters": 54,
+              "valid_draws": 20000
+            },
+            "pairs": 240,
+            "both": 122,
+            "gained": 0,
+            "lost": 118,
+            "neither": 0,
+            "cheaper": 56,
+            "costlier": 66,
+            "tied": 0,
+            "candidate_success": 122,
+            "reference_success": 240,
+            "reference_runs": 240
+          }
+        }
+      },
+      "small": {
+        "instances": 135,
+        "clusters": 45,
+        "flips": {
+          "V3": {
+            "runs": 405,
+            "no_original": 0,
+            "originals": 405,
+            "retained": 147,
+            "lost": 258,
+            "affected_ids": 110,
+            "percent_lost": 63.7037037037037
+          },
+          "V2.2-floor": {
+            "runs": 405,
+            "no_original": 0,
+            "originals": 405,
+            "retained": 144,
+            "lost": 261,
+            "affected_ids": 104,
+            "percent_lost": 64.44444444444444
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.5769111313935613,
+              "low": -4.520501320773829,
+              "high": -2.6748209051005185,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 405,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 293,
+            "costlier": 106,
+            "tied": 6,
+            "candidate_success": 405,
+            "reference_success": 405,
+            "reference_runs": 405
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -4.24980903713788,
+              "low": -5.572774770175927,
+              "high": -2.968794800769973,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 405,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 304,
+            "costlier": 98,
+            "tied": 3,
+            "candidate_success": 405,
+            "reference_success": 405,
+            "reference_runs": 405
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": 0.7407407407407407,
+              "low": -3.950617283950617,
+              "high": 5.698005698005698,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -3.384857813125875,
+              "low": -5.2888837466442995,
+              "high": -1.7393678741718785,
+              "instances": 51,
+              "clusters": 34,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 100,
+            "gained": 47,
+            "lost": 44,
+            "neither": 214,
+            "cheaper": 53,
+            "costlier": 47,
+            "tied": 0,
+            "candidate_success": 147,
+            "reference_success": 144,
+            "reference_runs": 405
+          },
+          "search_v3": {
+            "rate": {
+              "point": 63.7037037037037,
+              "low": 57.5,
+              "high": 69.84126984126983,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.9381634344965062,
+              "low": 0.7008460843022924,
+              "high": 3.3127746558835605,
+              "instances": 73,
+              "clusters": 41,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 147,
+            "gained": 258,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 62,
+            "costlier": 76,
+            "tied": 9,
+            "candidate_success": 405,
+            "reference_success": 147,
+            "reference_runs": 405
+          },
+          "search_floor": {
+            "rate": {
+              "point": 64.44444444444444,
+              "low": 58.333333333333336,
+              "high": 70.44456264775413,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.6236400524355278,
+              "low": -0.47942506733567253,
+              "high": 2.01724767374102,
+              "instances": 69,
+              "clusters": 42,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 144,
+            "gained": 261,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 61,
+            "costlier": 39,
+            "tied": 44,
+            "candidate_success": 405,
+            "reference_success": 144,
+            "reference_runs": 405
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -63.7037037037037,
+              "low": -69.84126984126983,
+              "high": -57.5,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.20440836196138432,
+              "low": 0.12462109141521677,
+              "high": 0.2920812126701951,
+              "instances": 73,
+              "clusters": 41,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 147,
+            "gained": 0,
+            "lost": 258,
+            "neither": 0,
+            "cheaper": 33,
+            "costlier": 114,
+            "tied": 0,
+            "candidate_success": 147,
+            "reference_success": 405,
+            "reference_runs": 405
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -64.44444444444444,
+              "low": -70.44456264775414,
+              "high": -58.333333333333336,
+              "instances": 135,
+              "clusters": 45,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.17497973025417743,
+              "low": 0.09114137757830539,
+              "high": 0.26661763404627475,
+              "instances": 69,
+              "clusters": 42,
+              "valid_draws": 20000
+            },
+            "pairs": 405,
+            "both": 144,
+            "gained": 0,
+            "lost": 261,
+            "neither": 0,
+            "cheaper": 41,
+            "costlier": 103,
+            "tied": 0,
+            "candidate_success": 144,
+            "reference_success": 405,
+            "reference_runs": 405
+          }
+        }
+      },
+      "medium60": {
+        "instances": 60,
+        "clusters": 60,
+        "flips": {
+          "V3": {
+            "runs": 180,
+            "no_original": 0,
+            "originals": 180,
+            "retained": 44,
+            "lost": 136,
+            "affected_ids": 55,
+            "percent_lost": 75.55555555555556
+          },
+          "V2.2-floor": {
+            "runs": 180,
+            "no_original": 1,
+            "originals": 179,
+            "retained": 59,
+            "lost": 120,
+            "affected_ids": 55,
+            "percent_lost": 67.0391061452514
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.5555555555555556,
+              "low": 0.0,
+              "high": 1.8518518518518519,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.3972818589625025,
+              "low": -2.9595688704484306,
+              "high": -1.762663815341655,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 179,
+            "gained": 1,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 156,
+            "costlier": 23,
+            "tied": 0,
+            "candidate_success": 180,
+            "reference_success": 179,
+            "reference_runs": 180
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.5555555555555556,
+              "low": 0.0,
+              "high": 1.8518518518518519,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.7984065597816596,
+              "low": -2.1943356888920325,
+              "high": -1.368419894355416,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 179,
+            "gained": 1,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 151,
+            "costlier": 28,
+            "tied": 0,
+            "candidate_success": 180,
+            "reference_success": 179,
+            "reference_runs": 180
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -8.333333333333334,
+              "low": -15.591397849462366,
+              "high": -1.3071895424836601,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -1.981325187888319,
+              "low": -2.6715663325953485,
+              "high": -1.3266528075035402,
+              "instances": 18,
+              "clusters": 18,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 27,
+            "gained": 17,
+            "lost": 32,
+            "neither": 104,
+            "cheaper": 25,
+            "costlier": 2,
+            "tied": 0,
+            "candidate_success": 44,
+            "reference_success": 59,
+            "reference_runs": 180
+          },
+          "search_v3": {
+            "rate": {
+              "point": 75.55555555555556,
+              "low": 67.29559748427673,
+              "high": 83.33333333333333,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.4920227360245422,
+              "low": 0.47214835890755635,
+              "high": 2.77028908531984,
+              "instances": 29,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 44,
+            "gained": 136,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 11,
+            "costlier": 28,
+            "tied": 5,
+            "candidate_success": 180,
+            "reference_success": 44,
+            "reference_runs": 180
+          },
+          "search_floor": {
+            "rate": {
+              "point": 66.66666666666667,
+              "low": 57.94808743169399,
+              "high": 75.0,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.20831484640818185,
+              "low": -0.13561909911913808,
+              "high": 0.5489224127598671,
+              "instances": 34,
+              "clusters": 34,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 59,
+            "gained": 120,
+            "lost": 0,
+            "neither": 1,
+            "cheaper": 11,
+            "costlier": 20,
+            "tied": 28,
+            "candidate_success": 179,
+            "reference_success": 59,
+            "reference_runs": 180
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -75.55555555555556,
+              "low": -83.33333333333333,
+              "high": -67.29559748427673,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -0.004239837577973641,
+              "low": -0.013999431998048392,
+              "high": 0.005264623412162592,
+              "instances": 29,
+              "clusters": 29,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 44,
+            "gained": 0,
+            "lost": 136,
+            "neither": 0,
+            "cheaper": 21,
+            "costlier": 23,
+            "tied": 0,
+            "candidate_success": 44,
+            "reference_success": 180,
+            "reference_runs": 180
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -66.66666666666667,
+              "low": -75.0,
+              "high": -57.94808743169404,
+              "instances": 60,
+              "clusters": 60,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.0002677986768564531,
+              "low": -0.008347524122065611,
+              "high": 0.009000631732253423,
+              "instances": 34,
+              "clusters": 34,
+              "valid_draws": 20000
+            },
+            "pairs": 180,
+            "both": 59,
+            "gained": 0,
+            "lost": 120,
+            "neither": 1,
+            "cheaper": 28,
+            "costlier": 31,
+            "tied": 0,
+            "candidate_success": 59,
+            "reference_success": 179,
+            "reference_runs": 180
+          }
+        }
+      },
+      "real_medium": {
+        "instances": 45,
+        "clusters": 32,
+        "flips": {
+          "V3": {
+            "runs": 135,
+            "no_original": 0,
+            "originals": 135,
+            "retained": 43,
+            "lost": 92,
+            "affected_ids": 38,
+            "percent_lost": 68.14814814814815
+          },
+          "V2.2-floor": {
+            "runs": 135,
+            "no_original": 0,
+            "originals": 135,
+            "retained": 52,
+            "lost": 83,
+            "affected_ids": 35,
+            "percent_lost": 61.48148148148148
+          }
+        },
+        "comparisons": {
+          "methods_old": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.18103974431010258,
+              "low": -1.7396068458065668,
+              "high": 2.5358010642567694,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 135,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 75,
+            "costlier": 48,
+            "tied": 12,
+            "candidate_success": 135,
+            "reference_success": 135,
+            "reference_runs": 135
+          },
+          "methods_f2": {
+            "rate": {
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.07804211413319465,
+              "low": -2.0358498882187526,
+              "high": 2.369827692660382,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 135,
+            "gained": 0,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 74,
+            "costlier": 50,
+            "tied": 11,
+            "candidate_success": 135,
+            "reference_success": 135,
+            "reference_runs": 135
+          },
+          "methods_reassessed": {
+            "rate": {
+              "point": -6.666666666666667,
+              "low": -18.954248366013072,
+              "high": 5.185185185185185,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -2.404058931034992,
+              "low": -5.6294965681161795,
+              "high": -0.20178426982680314,
+              "instances": 16,
+              "clusters": 14,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 26,
+            "gained": 17,
+            "lost": 26,
+            "neither": 66,
+            "cheaper": 15,
+            "costlier": 7,
+            "tied": 4,
+            "candidate_success": 43,
+            "reference_success": 52,
+            "reference_runs": 135
+          },
+          "search_v3": {
+            "rate": {
+              "point": 68.14814814814815,
+              "low": 55.81395348837209,
+              "high": 79.84496124031008,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.727211058636742,
+              "low": 0.32447071978886277,
+              "high": 3.5693314287260938,
+              "instances": 24,
+              "clusters": 20,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 43,
+            "gained": 92,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 12,
+            "costlier": 27,
+            "tied": 4,
+            "candidate_success": 135,
+            "reference_success": 43,
+            "reference_runs": 135
+          },
+          "search_floor": {
+            "rate": {
+              "point": 61.48148148148148,
+              "low": 48.36601307189542,
+              "high": 73.85620915032679,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 1.0236943617419305,
+              "low": -2.9848232417960507,
+              "high": 5.033840730396768,
+              "instances": 26,
+              "clusters": 21,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 52,
+            "gained": 83,
+            "lost": 0,
+            "neither": 0,
+            "cheaper": 18,
+            "costlier": 16,
+            "tied": 18,
+            "candidate_success": 135,
+            "reference_success": 52,
+            "reference_runs": 135
+          },
+          "replay_v3": {
+            "rate": {
+              "point": -68.14814814814815,
+              "low": -79.84496124031008,
+              "high": -55.81395348837209,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": -0.017118016401644013,
+              "low": -0.037573553716443046,
+              "high": 0.0059122725611436,
+              "instances": 24,
+              "clusters": 20,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 43,
+            "gained": 0,
+            "lost": 92,
+            "neither": 0,
+            "cheaper": 29,
+            "costlier": 14,
+            "tied": 0,
+            "candidate_success": 43,
+            "reference_success": 135,
+            "reference_runs": 135
+          },
+          "replay_floor": {
+            "rate": {
+              "point": -61.48148148148148,
+              "low": -73.85620915032679,
+              "high": -48.36601307189542,
+              "instances": 45,
+              "clusters": 32,
+              "valid_draws": 20000
+            },
+            "cost": {
+              "point": 0.017191880867678564,
+              "low": -0.004395896021951564,
+              "high": 0.04194434805871334,
+              "instances": 26,
+              "clusters": 21,
+              "valid_draws": 20000
+            },
+            "pairs": 135,
+            "both": 52,
+            "gained": 0,
+            "lost": 83,
+            "neither": 0,
+            "cheaper": 32,
+            "costlier": 20,
+            "tied": 0,
+            "candidate_success": 52,
+            "reference_success": 135,
+            "reference_runs": 135
+          }
+        }
+      }
+    }
+  }
+}

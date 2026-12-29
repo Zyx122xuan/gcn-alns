@@ -1,0 +1,137 @@
+{
+  "panel_sha256": "4660ad3f03a11339cfce8a76a462768a19df2420517b01fa999e01e3a7c08b69",
+  "post_hoc": true,
+  "c": 2.0,
+  "cohorts": {
+    "decision": {
+      "ba_failed": [],
+      "ba_cpu_median_with_r1": 0.6171875,
+      "methods": {
+        "V3": {
+          "jobs": 570,
+          "feasible": 570,
+          "search_cpu_median": 60.0,
+          "seconds_to_winner_median": 45.84375,
+          "no_active": 306,
+          "active_tasks_median": 0.0,
+          "first_ba_exact_match": 570,
+          "last_ba_exact_match": 570,
+          "seed_feasible": 570,
+          "improved_on_ba_r1": 551,
+          "retained_ba_r1": 19,
+          "recovered_from_ba_failure": 0
+        },
+        "V2.2-floor": {
+          "jobs": 570,
+          "feasible": 570,
+          "search_cpu_median": 60.0,
+          "seconds_to_winner_median": 39.2421875,
+          "no_active": 388,
+          "active_tasks_median": 0.0,
+          "first_ba_exact_match": 570,
+          "last_ba_exact_match": 570,
+          "seed_feasible": 570,
+          "improved_on_ba_r1": 530,
+          "retained_ba_r1": 40,
+          "recovered_from_ba_failure": 0
+        },
+        "RA-MOMA-F50": {
+          "jobs": 570,
+          "feasible": 570,
+          "search_cpu_median": 60.046875,
+          "seconds_to_winner_median": 57.234375,
+          "no_active": 131,
+          "active_tasks_median": 8.0,
+          "free_r1_cpu_median": 0.140625,
+          "timed_r1_completed": 561,
+          "evaluations_median": 2838.5
+        },
+        "RA-MOMA-F150": {
+          "jobs": 570,
+          "feasible": 570,
+          "search_cpu_median": 60.046875,
+          "seconds_to_winner_median": 57.5703125,
+          "no_active": 139,
+          "active_tasks_median": 10.0,
+          "free_r1_cpu_median": 0.171875,
+          "timed_r1_completed": 560,
+          "evaluations_median": 2828.5
+        }
+      },
+      "vs_floor": {
+        "instances": 190,
+        "median_pct": -1.6137084457916209,
+        "mean_pct": -2.8456975420808663,
+        "cheaper": 142,
+        "costlier": 46,
+        "tied": 2
+      }
+    },
+    "full": {
+      "ba_failed": [
+        "v5_SIPHT_medium_high_tight_3"
+      ],
+      "ba_cpu_median_with_r1": 0.609375,
+      "methods": {
+        "V3": {
+          "jobs": 720,
+          "feasible": 720,
+          "search_cpu_median": 60.0,
+          "seconds_to_winner_median": 45.7421875,
+          "no_active": 396,
+          "active_tasks_median": 0.0,
+          "first_ba_exact_match": 717,
+          "last_ba_exact_match": 717,
+          "seed_feasible": 717,
+          "improved_on_ba_r1": 698,
+          "retained_ba_r1": 19,
+          "recovered_from_ba_failure": 3
+        },
+        "V2.2-floor": {
+          "jobs": 720,
+          "feasible": 719,
+          "search_cpu_median": 60.0,
+          "seconds_to_winner_median": 38.9375,
+          "no_active": 495,
+          "active_tasks_median": 0,
+          "first_ba_exact_match": 717,
+          "last_ba_exact_match": 717,
+          "seed_feasible": 717,
+          "improved_on_ba_r1": 676,
+          "retained_ba_r1": 41,
+          "recovered_from_ba_failure": 2
+        },
+        "RA-MOMA-F50": {
+          "jobs": 720,
+          "feasible": 720,
+          "search_cpu_median": 60.046875,
+          "seconds_to_winner_median": 57.1015625,
+          "no_active": 151,
+          "active_tasks_median": 9.0,
+          "free_r1_cpu_median": 0.140625,
+          "timed_r1_completed": 710,
+          "evaluations_median": 2852.5
+        },
+        "RA-MOMA-F150": {
+          "jobs": 720,
+          "feasible": 720,
+          "search_cpu_median": 60.046875,
+          "seconds_to_winner_median": 57.453125,
+          "no_active": 160,
+          "active_tasks_median": 13.0,
+          "free_r1_cpu_median": 0.1875,
+          "timed_r1_completed": 702,
+          "evaluations_median": 2831.0
+        }
+      },
+      "vs_floor": {
+        "instances": 240,
+        "median_pct": -1.7568338229275708,
+        "mean_pct": -2.8254863269354984,
+        "cheaper": 181,
+        "costlier": 57,
+        "tied": 2
+      }
+    }
+  }
+}
