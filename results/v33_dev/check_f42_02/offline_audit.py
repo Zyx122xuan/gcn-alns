@@ -213,9 +213,14 @@ def check_deployments(row, verified, evaluate):
         saved["quarter"] = quarter, row["quarter_solution"]
     for phase, (stamp, raw) in saved.items():
         layout = content_hash(raw)
-        if layout not in verified:
-            verified[layout] = evaluate(raw)
-        assert verified[layout] == stamp, (phase, verified[layout], stamp)
+        # The journal layout digest sorts mapping keys. Billing sums floating
+        # point terms in iteration order, so replay every distinct ordering.
+        replay_id = hashlib.sha256(json.dumps(raw, sort_keys=False, separators=(",", ":"),
+                                              allow_nan=False).encode("utf8")).hexdigest()
+        if replay_id not in verified:
+            verified[replay_id] = evaluate(raw)
+        assert verified[replay_id] == stamp, (phase, verified[replay_id], stamp)
+        assert stamp["layout"] == layout
     return {phase: stamp["layout"] for phase, (stamp, _) in saved.items()}
 
 

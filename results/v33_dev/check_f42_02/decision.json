@@ -1,0 +1,152 @@
+{
+  "comparisons": {
+    "v33": {
+      "medium60_pct": -2.0824938676047204,
+      "interval_97_5_pct": [
+        -4.04754092267022,
+        -0.5521033921769554
+      ],
+      "family_pct": {
+        "CyberShake": -5.233063686229359,
+        "Epigenomics": -0.08220141890137823,
+        "LIGO": -1.4109627700063498,
+        "Montage": -0.02380894245007026,
+        "SIPHT": -3.6624325204364445
+      },
+      "small_pct": -0.24031391945590924,
+      "rates": {
+        "medium60": {
+          "v33": {
+            "instances": 15,
+            "successes": 150
+          },
+          "v32": {
+            "instances": 15,
+            "successes": 150
+          }
+        },
+        "small": {
+          "v33": {
+            "instances": 12,
+            "successes": 60
+          },
+          "v32": {
+            "instances": 12,
+            "successes": 60
+          }
+        }
+      },
+      "unpaired": [],
+      "paired_seeds": {
+        "medium60": 150,
+        "small": 60
+      },
+      "median_pct": {
+        "medium60": -0.2846808441333798,
+        "small": -1.9684544708147436e-05
+      },
+      "signs": {
+        "medium60": {
+          "cheaper": 14,
+          "equal": 0,
+          "costlier": 1,
+          "unavailable": 0
+        },
+        "small": {
+          "cheaper": 6,
+          "equal": 2,
+          "costlier": 4,
+          "unavailable": 0
+        }
+      },
+      "gates": {
+        "lower_cost_and_interval": true,
+        "every_family": true,
+        "small_guard": true,
+        "feasible_instances": true
+      },
+      "passed": true
+    },
+    "v33_noearly": {
+      "medium60_pct": -1.956121059510442,
+      "interval_97_5_pct": [
+        -3.6465772060231534,
+        -0.5731301149097293
+      ],
+      "family_pct": {
+        "CyberShake": -5.2531715657297084,
+        "Epigenomics": -0.07354026874007898,
+        "LIGO": -1.5432517401847903,
+        "Montage": -0.02380894245007026,
+        "SIPHT": -2.886832780447562
+      },
+      "small_pct": -1.1012483531563986,
+      "rates": {
+        "medium60": {
+          "v33_noearly": {
+            "instances": 15,
+            "successes": 150
+          },
+          "v32": {
+            "instances": 15,
+            "successes": 150
+          }
+        },
+        "small": {
+          "v33_noearly": {
+            "instances": 12,
+            "successes": 60
+          },
+          "v32": {
+            "instances": 12,
+            "successes": 60
+          }
+        }
+      },
+      "unpaired": [],
+      "paired_seeds": {
+        "medium60": 150,
+        "small": 60
+      },
+      "median_pct": {
+        "medium60": -0.43070632175295276,
+        "small": -0.08326500637475213
+      },
+      "signs": {
+        "medium60": {
+          "cheaper": 14,
+          "equal": 0,
+          "costlier": 1,
+          "unavailable": 0
+        },
+        "small": {
+          "cheaper": 8,
+          "equal": 2,
+          "costlier": 2,
+          "unavailable": 0
+        }
+      },
+      "gates": {
+        "lower_cost_and_interval": true,
+        "every_family": true,
+        "small_guard": true,
+        "feasible_instances": true
+      },
+      "passed": true
+    }
+  },
+  "medium60_common_means": {
+    "v32": 485.0604234457942,
+    "v33": 473.9924797639527,
+    "v33_noearly": 474.7078192374664
+  },
+  "passed": [
+    "v33",
+    "v33_noearly"
+  ],
+  "selected": "v33",
+  "bootstrap_draws": 100000,
+  "bootstrap_seed": 20261231,
+  "manifest_sha256": "6068c521ec37e977c89c42842148c6384d9bb11f111b86754148f45a476e7c7c",
+  "audit_sha256": "c6fa6633d88e3af244f3b9f0b2b0c480310537463df162125977e650bdf72c20"
+}
