@@ -12,8 +12,21 @@ import numpy as np
 
 from ..config import Config
 from ..core.model import Instance, Solution
+from ..core.recovery import effective_budget, estimate_rmax, verify
 from ..core.schedule_eval import ScheduleResult, exec_time
 from ..data.links import LinkFactory
+
+
+def sla_metrics(instance, sol, sched, factory, cfg):
+    """Risk, deadline excess, window excess. In F4 both peaks are independent."""
+    if cfg.get("recovery.model") == "f4":
+        result = verify(instance, sol, factory, cfg, sched)
+        risk, completion = result.r_max, result.c_worst
+    else:
+        risk = estimate_rmax(instance, sol, sched, factory, cfg)
+        completion = sched.cmax
+    return (risk, max(0., completion - instance.deadline),
+            max(0., risk - effective_budget(instance, sched.cmax)))
 
 
 def avg_link(instance: Instance, factory: LinkFactory, samples: int = 200
@@ -140,6 +153,12 @@ def passive_recovery_risk(instance: Instance, sol: Solution,
     rcv = cfg["recovery"]
     det, replan = rcv["delta_detect"], rcv["delta_replan"]
     risks: dict[int, float] = {}
+    if cfg.get("recovery.model") == "f4":
+        from ..algorithms.placement import candidate_f4
+        commits = {i: {k: sched.finish[i, k] for k in repl}
+                   for i, repl in sol.placement.items()}
+        return {i: det + replan + candidate_f4(instance, cfg, i, repl[0], commits).read_time
+                for i, repl in sol.placement.items() if repl and not sol.is_active(i)}
     for i, repl in sol.placement.items():
         if sol.is_active(i) or not repl:
             continue

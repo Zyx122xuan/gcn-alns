@@ -25,6 +25,7 @@ from pathlib import Path
 
 from ..algorithms.registry import get_scheduler
 from ..config import Config, FROZEN_CONFIG_PATH, load_config
+from ..core.model import Solution
 from ..data.instance_builder import load_instance
 from ..data.links import get_factory
 from ..data.protocol import load_protocol
@@ -38,6 +39,7 @@ from ..utils.provenance import (
 
 # Algorithms whose output depends on the random seed -> repeated.
 STOCHASTIC = {"RC-ALNS", "RC-ALNS-B", "ALNS", "GCN-ALNS", "Standard-GA", "RA-MOMA", "RA-MOMA-exact"}
+STOCHASTIC.update({"RC-ALNS-v3", "RC-ALNS-v3.1", "RC-ALNS-v3.2", "Longest-First-Search+R1"})
 STOCHASTIC.update(base + suffix for base in ("Standard-GA", "RA-MOMA")
                   for suffix in ("+RA", "+RA+R1"))
 
@@ -76,6 +78,22 @@ def _worker_init() -> None:
         os.environ[var] = "1"
 
 
+def _schedule_one(sched, inst):
+    """Expose missing results of the two original methods as failed F4.2 records."""
+    if (sched.name not in {"RC-ALNS-v3", "Longest-First+R1"}
+            or inst.meta.get("f4", {}).get("revision") != "4.2"):
+        return sched.schedule(inst)
+    try:
+        sol = sched.schedule(inst)
+    except RuntimeError as exc:
+        if not str(exc).startswith(("no capacity for task ", "no capacity for F4 HEFT task ")):
+            raise
+        return Solution(meta={"found_feasible": False, "failure": "no_capacity"})
+    if sol is None:
+        return Solution(meta={"found_feasible": False, "failure": "no_verified_result"})
+    return sol
+
+
 def _run_one(task: tuple) -> dict:
     """Solve + evaluate a single ``(algorithm, instance, rep)`` work item."""
     name, label, inst_path, rep, ablation, model_path, cfg_data, tag, context = task
@@ -91,7 +109,7 @@ def _run_one(task: tuple) -> dict:
     factory = get_factory(inst, cfg)
     sched = make_scheduler(name, cfg, seed=rep, ablation=ablation,
                            model_path=model_path)
-    sol = sched.schedule(inst)
+    sol = _schedule_one(sched, inst)
     rec = evaluate(inst, sol, cfg, algorithm=label, factory=factory,
                    scheduler=sched, rep=rep)
     rec["tag"] = tag

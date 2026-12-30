@@ -153,6 +153,7 @@ class Start(v12._Start):
         if pool:
             # E1 keeps newest failures at the front.  Only node/task keys are
             # eligible for the v2 feedback simulation.
+            replay = None
             candidates = [x for x in pool if x and x[0] in ("node", "task")]
             for pooled_key in candidates[: self.v2_options.k]:
                 fault = None
@@ -173,22 +174,25 @@ class Start(v12._Start):
                         continue
                     fault = Fault(kind="task", i=task, k=replicas[replica_index])
                 sim_start = time.process_time()
-                end = simulate_fault(
-                    self.view,
-                    sol,
-                    sched,
-                    fault,
-                    fac,
-                    self.cfg,
-                    order=self.ordr,
-                )
+                if self.cfg.get("f4.revision") == "4.2":
+                    from ..core.recovery_f4 import FastReplay, fault_peaks
+                    if replay is None:
+                        replay = FastReplay(self.view, sol, sched, self.cfg)
+                    end, delay = fault_peaks(replay, fault)
+                    violation = max(end - inst.deadline, delay - inst.recovery_window)
+                elif self.cfg.get("recovery.model") == "f4":
+                    from ..core.recovery_f4 import simulate_fault_f4
+                    end, elapsed = simulate_fault_f4(
+                        self.view, sol, sched, fault, fac, self.cfg)
+                    # These maxima can occur at different fault times.
+                    violation = max(end - inst.deadline, elapsed - inst.recovery_window)
+                else:
+                    end = simulate_fault(
+                        self.view, sol, sched, fault, fac, self.cfg, order=self.ordr)
+                    violation = (math.inf if end == math.inf
+                                 else max(0.0, end - sched.cmax) - reff)
                 self.pool_cpu_seconds += time.process_time() - sim_start
                 self.pool_simulations += 1
-                violation = (
-                    math.inf
-                    if end == math.inf
-                    else max(0.0, end - sched.cmax) - reff
-                )
                 if violation > 1e-9 and violation > best[0]:
                     best = (violation, pooled_key)
         self.vio[key] = best
@@ -203,7 +207,7 @@ def violated_removal(start: Start, inst: Instance, sol: Solution, key):
     """Remove tasks involved in the selected pooled node/task scenario."""
 
     q = _q(inst, start.cfg, start.rng)
-    if key is None or not key or key[0] == "link":
+    if key is None or not key or key[0] in ("link", "external"):
         return random_removal(inst, sol, start.cfg, start.rng)
     if key[0] == "node":
         tasks = [i for i, replicas in sol.placement.items() if key[1] in replicas]
@@ -260,11 +264,15 @@ def promote_repair(
     return sol
 
 
-def _record_failed_pool_key(start: Start, sol: Solution, e: list) -> None:
+def _record_failed_pool_key(start: Start, sol: Solution, e: list, result=None) -> None:
     """Expose the newest E1 failure to ``violated`` after a rejected check."""
 
     pool = getattr(start._verification_cache, "pool", None)
-    if pool:
+    if start.cfg.get("recovery.model") == "f4":
+        # A failed read is not a pooled node/task violation. A cached
+        # rejection can also refer to a different key than the pool head.
+        e[6] = getattr(result, "failure_key", None)
+    elif pool:
         newest = next(iter(pool))
         e[6] = newest
     start.pool_rejections += 1
@@ -342,7 +350,7 @@ def search(start: Start, instance: Instance):
         # failures remain a full-verifier concern and are marked infeasible
         # without fabricating a recovery amount.
         start.vio.pop(deployment_key(sol), None)
-        _record_failed_pool_key(start, sol, e)
+        _record_failed_pool_key(start, sol, e, result)
         e[4] = False
         return False
 

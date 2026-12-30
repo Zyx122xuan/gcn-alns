@@ -86,7 +86,8 @@ class RAMOMAFaithful(RAMOMAExact):
             cpu, wall = self.clock.read(stop=False)
             if cpu <= self.clock.limits[-1] and (not self.events or cost < self.events[-1][2]):
                 self.events.append((cpu, wall, cost, sol.clone(), self.evaluations))
-        violation = max(0., sched.cmax-self.instance.deadline)+max(0., result.r_max-result.r_eff)
+        end = result.c_worst if self.cfg.get("recovery.model") == "f4" else sched.cmax
+        violation = max(0., end-self.instance.deadline)+max(0., result.r_max-result.r_eff)
         return (sched.cmax, price(), result.r_max), bool(result.feasible), violation, price()
 
     def schedule(self, instance, *, on_generation=None):

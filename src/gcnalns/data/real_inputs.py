@@ -133,6 +133,8 @@ def base_case(cfg, key, pools, manifest, refs, bounds, *, sampling=None, fd_sour
 
 
 def apply_scenario(base, scenario, lock):
+    if "f4" in base.meta:
+        raise ValueError("Use apply_f4_sla for F4 profiles instead of legacy beta/floor locks")
     selected = lock["selection"][scenario]
     t = base.meta["t_ref"]
     return replace(base, iid=base.iid.removesuffix("_real")+f"_{scenario}_real",
@@ -157,12 +159,15 @@ def generate_batch(cfg, out, scale, n, load, seed, scenarios, iid_prefix, overwr
     if res_source == "alibaba" and cfg.get("real_v1.frozen_mapping") is None:
         frozen = load_config("results/real_v1/p5/real_config.yaml")
         cfg["real_v1"]["frozen_mapping"] = frozen.get("real_v1.frozen_mapping")
-        cfg.data["sla"] = frozen["sla"]
+        if cfg.get("recovery.model") != "f4":
+            cfg.data["sla"] = frozen["sla"]
     cfg.data["schedule"] = dict(cfg["real_v1"]["schedule"])
     plan = cfg.get("real_v1.protocol")
     if cluster_cap is not None:
         plan["cluster_cap"] = cluster_cap
     root = Path(dax_dir or DAX)
+    if cfg.get("recovery.model") == "f4" and wf_source == "dax":
+        cfg["f4"]["inputs"]["dax_dir"] = str(root)
     sources = (sorted(root.glob("*.json")) if wf_source == "wfcommons" else
                [root/file for file in plan["files"][scale]] if wf_source == "dax"
                else cfg["workflow_types"])

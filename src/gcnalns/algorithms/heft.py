@@ -20,6 +20,7 @@ from ..core.dag import compute_structural, schedule_order
 from ..core.model import Instance, Solution
 from ..data.links import LinkFactory, get_factory
 from .base import Scheduler, topo_node_order
+from .placement import PlacementLoad, candidate_f4
 
 
 def _avg_compute(instance: Instance) -> float:
@@ -77,8 +78,8 @@ def _greedy_eft_place(instance: Instance, factory: LinkFactory,
 
     sol = Solution()
     node_free = {k: 0.0 for k in nodes}
-    used_cpu = {k: 0.0 for k in nodes}
-    used_mem = {k: 0.0 for k in nodes}
+    load = PlacementLoad(instance)
+    commits = {}
     finish: dict[int, float] = {}
     where: dict[int, int] = {}
 
@@ -87,22 +88,27 @@ def _greedy_eft_place(instance: Instance, factory: LinkFactory,
         best_k, best_eft, best_start = None, float("inf"), 0.0
         best_metric = float("inf")
         for k, node in nodes.items():
-            if used_cpu[k] + task.resource > node.res_cpu + 1e-9:
+            if not load.fits(i, k):
                 continue
-            if used_mem[k] + task.mem > node.res_mem + 1e-9:
-                continue
-            est = node_free[k]
-            for p in pred[i]:
-                d = wf.data.get((p, i), 0.0)
-                est = max(est, finish[p] + factory.comm_delay(where[p], k, d))
-            p_ik = task.workload / node.compute
-            eft = est + p_ik
+            if load.f4:
+                c = candidate_f4(instance, factory.cfg, i, k, commits)
+                est = max(node_free[k], c.ready)
+                eft = est + c.duration
+            else:
+                est = node_free[k]
+                for p in pred[i]:
+                    d = wf.data.get((p, i), 0.0)
+                    est = max(est, finish[p] + factory.comm_delay(where[p], k, d))
+                p_ik = task.workload / node.compute
+                eft = est + p_ik
             metric = eft + (oct_table.get((i, k), 0.0) if oct_table else 0.0)
             if extra_metric is not None:
                 metric += extra_metric(i, k, eft)
             if metric < best_metric:
                 best_metric, best_eft, best_start, best_k = metric, eft, est, k
         if best_k is None:  # capacity exhausted: fall back to earliest-free node
+            if load.f4:
+                raise RuntimeError(f"no capacity for F4 HEFT task {i}")
             best_k = min(nodes, key=lambda k: node_free[k])
             node = nodes[best_k]
             est = node_free[best_k]
@@ -114,8 +120,9 @@ def _greedy_eft_place(instance: Instance, factory: LinkFactory,
         sol.placement[i] = [best_k]
         sol.mode[i] = False
         node_free[best_k] = best_eft
-        used_cpu[best_k] += task.resource
-        used_mem[best_k] += task.mem
+        load.add(i, best_k)
+        if load.f4:
+            commits[i] = {best_k: best_eft}
         finish[i] = best_eft
         where[i] = best_k
 

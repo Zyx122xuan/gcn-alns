@@ -16,6 +16,7 @@ from ..core.schedule_eval import (
 )
 from ..data.links import get_factory
 from .base import Scheduler, topo_node_order
+from .placement import candidate_f4
 from .replicas import add_active_replicas
 
 CONSTRUCTIVE = ("HEFT", "PEFT", "Reactive-Only", "Critical-Path Backup",
@@ -56,12 +57,21 @@ def _candidates(inst, sol, base, result):
     faults = build_fault_set(inst, sol, base)
     if not faults:
         return []
-    worst = min(faults, key=lambda f: (-result.per_fault[f.label()], f.label()))
+    if "f4" in inst.meta:
+        if not result.per_fault:
+            return []
+        def violation(f):
+            label = f.label()
+            return max(result.per_fault[label] - inst.recovery_window,
+                       result.per_fault_cmax[label] - inst.deadline)
+        worst = min(faults, key=lambda f: (-violation(f), f.label()))
+    else:
+        worst = min(faults, key=lambda f: (-result.per_fault[f.label()], f.label()))
     if worst.kind == "node":
         hit = [i for i, nodes in sol.placement.items() if worst.k in nodes]
-    elif worst.kind == "task":
+    elif worst.kind in ("task", "upload"):
         hit = [worst.i]
-    elif worst.kind == "link":
+    elif worst.kind in ("link", "external"):
         hit = [worst.j]
     else:
         raise ValueError(worst.kind)
@@ -79,8 +89,12 @@ def _promote(inst, sol, task, base, factory, cfg):
         for k in sol.replicas(i):
             free[k] = base.finish[i, k]
     pred = wf.predecessors(task)
+    if cfg.get("recovery.model") == "f4":
+        commits = {p: {q: base.finish[p, q] for q in sol.replicas(p)} for p in pred}
 
     def finish(i, k):
+        if cfg.get("recovery.model") == "f4":
+            return candidate_f4(inst, cfg, i, k, commits).finish(free[k])
         ready = free[k]
         for p in pred:
             size = wf.data.get((p, i), 0.)
@@ -134,7 +148,9 @@ def ra_repair(instance: Instance, solution: Solution, cfg: Config,
             calls += 1
             if time.process_time() > limit:
                 return done("budget")
-            if result.r_max < res.r_max and sched.cmax <= instance.deadline:
+            improved = (result.margin > res.margin if cfg.get("recovery.model") == "f4"
+                        else result.r_max < res.r_max)
+            if improved and sched.cmax <= instance.deadline:
                 changes.append((task, res.r_max, result.r_max, sched.cmax))
                 trial.meta["found_feasible"] = bool(result.feasible)
                 current, base, res, cost = trial, sched, result, price

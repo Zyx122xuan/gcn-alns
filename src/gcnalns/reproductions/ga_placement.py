@@ -22,9 +22,9 @@ from ..algorithms.replicas import add_active_replicas
 from ..core.cost import compute_cost
 from ..core.dag import compute_structural
 from ..core.model import Instance, Solution
-from ..core.recovery import effective_budget, estimate_rmax
 from ..core.schedule_eval import compute_schedule
 from ..data.links import get_factory
+from ._shared import sla_metrics
 
 
 class StandardGA(Scheduler):
@@ -66,11 +66,8 @@ class StandardGA(Scheduler):
     def _fitness(self, instance: Instance, factory, sol: Solution
                  ) -> tuple[float, bool]:
         sched = compute_schedule(instance, sol, factory, self.cfg)
-        r_eff = effective_budget(instance, sched.cmax)
-        est_r = estimate_rmax(instance, sol, sched, factory, self.cfg)
+        _, dead_viol, rec_viol = sla_metrics(instance, sol, sched, factory, self.cfg)
         bd = compute_cost(instance, sol, sched, factory, self.cfg)
-        dead_viol = max(0.0, sched.cmax - instance.deadline)
-        rec_viol = max(0.0, est_r - r_eff)
         obj = bd.total + self.w_dead * dead_viol + self.w_pen * rec_viol
         feasible = dead_viol <= 1e-9 and rec_viol <= 1e-9
         return obj, feasible

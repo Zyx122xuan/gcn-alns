@@ -24,13 +24,13 @@ import math
 import time
 
 from ..algorithms.base import Scheduler, topo_node_order
+from ..algorithms.placement import PlacementLoad, candidate_f4
 from ..algorithms.replicas import add_active_replicas
 from ..core.dag import compute_structural, schedule_order
 from ..core.model import Instance, Solution
-from ..core.recovery import effective_budget, estimate_rmax
 from ..core.schedule_eval import compute_schedule, exec_time
 from ..data.links import get_factory
-from ._shared import DynamicSubDeadlines, passive_recovery_risk
+from ._shared import DynamicSubDeadlines, passive_recovery_risk, sla_metrics
 
 
 class RECRD(Scheduler):
@@ -84,31 +84,34 @@ class RECRD(Scheduler):
 
         sol = Solution()
         node_free = {k: 0.0 for k in nodes}
-        used_cpu = {k: 0.0 for k in nodes}
-        used_mem = {k: 0.0 for k in nodes}
+        load, commits = PlacementLoad(instance), {}
         finish: dict[int, float] = {}
         where: dict[int, int] = {}
         flagged: set[int] = set()
 
         for i in order:
-            task = wf.tasks[i]
             cands: list[tuple[int, float, float, float, float]] = []  # k, eft, est, cost, R
             for k, node in nodes.items():
-                if used_cpu[k] + task.resource > node.res_cpu + 1e-9:
+                if not load.fits(i, k):
                     continue
-                if used_mem[k] + task.mem > node.res_mem + 1e-9:
-                    continue
-                est = node_free[k]
-                for pr in pred[i]:
-                    d = wf.data.get((pr, i), 0.0)
-                    est = max(est, finish[pr] + factory.comm_delay(where[pr], k, d))
                 p_ik = exec_time(instance, i, k)
-                eft = est + p_ik
-                cost = node.cost_coef * p_ik
+                if load.f4:
+                    c = candidate_f4(instance, self.cfg, i, k, commits)
+                    est = max(node_free[k], c.ready)
+                    eft, cost = est + c.duration, c.price
+                else:
+                    est = node_free[k]
+                    for pr in pred[i]:
+                        d = wf.data.get((pr, i), 0.0)
+                        est = max(est, finish[pr] + factory.comm_delay(where[pr], k, d))
+                    eft = est + p_ik
+                    cost = node.cost_coef * p_ik
                 rel = math.exp(-node.failure_rate * p_ik)
                 cands.append((k, eft, est, cost, rel))
 
             if not cands:  # capacity exhausted -> earliest-free fallback
+                if load.f4:
+                    raise RuntimeError(f"no capacity for F4 RECR-D task {i}")
                 best_k = min(nodes, key=lambda k: node_free[k])
                 node = nodes[best_k]
                 est = node_free[best_k]
@@ -142,8 +145,9 @@ class RECRD(Scheduler):
             sol.placement[i] = [best_k]
             sol.mode[i] = False
             node_free[best_k] = best_eft
-            used_cpu[best_k] += task.resource
-            used_mem[best_k] += task.mem
+            load.add(i, best_k)
+            if load.f4:
+                commits[i] = {best_k: best_eft}
             finish[i] = best_eft
             where[i] = best_k
             # Alg.3 trigger: sub-deadline missed or reliability below Theta.
@@ -162,10 +166,8 @@ class RECRD(Scheduler):
         batch_frac = float(p["trm_batch_frac"])
         for _ in range(max_rounds):
             sched = compute_schedule(instance, sol, factory, self.cfg)
-            r_eff = effective_budget(instance, sched.cmax)
-            est_r = estimate_rmax(instance, sol, sched, factory, self.cfg)
-            deadline_ok = sched.cmax <= instance.deadline + 1e-9
-            if deadline_ok and est_r <= r_eff + 1e-9:
+            _, late, short = sla_metrics(instance, sol, sched, factory, self.cfg)
+            if late <= 1e-9 and short <= 1e-9:
                 return  # estimated-feasible; final judgement by verify()
             risks = passive_recovery_risk(instance, sol, sched, factory, self.cfg)
             ranked = [i for i, r in sorted(risks.items(), key=lambda kv: kv[1],

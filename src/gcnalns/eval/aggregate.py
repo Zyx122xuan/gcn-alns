@@ -34,6 +34,9 @@ _NUMERIC = [
 _FEASIBLE_ONLY = ["safety_margin", "r_max", "avg_recovery", "c_worst",
                   "cost_total", "first_feasible_iter"]
 
+_F42_TIMES = ["worst_task_delay", "task_delay_slack", "worst_resumption",
+              "worst_result_wait", "deadline_slack", "worst_delay"]
+
 # The by-algorithm/scale/scenario summary CSVs describe the *main comparison*
 # only. Other studies (budget sweep, hard-tier, model A/B, ablation, ...) reuse
 # the plain ALNS / GCN-ALNS labels or add suffixes and would otherwise pollute
@@ -58,7 +61,18 @@ def load_runs(raw_dir: str | Path) -> pd.DataFrame:
 
 
 def summarize(df: pd.DataFrame, group_keys: list[str]) -> pd.DataFrame:
-    cols = [c for c in _NUMERIC if c in df.columns]
+    # r_max has a different definition in F4.2. Never average it with
+    # resumption or with the older workflow-delay records, even if unlabelled.
+    times = []
+    if "model" in df and df["model"].eq("f4.2").any():
+        if "model" not in group_keys:
+            group_keys = ["model", *group_keys]
+        times = _F42_TIMES
+    cols = [c for c in _NUMERIC + times if c in df.columns]
+    if times:
+        # Unrecoverable plans can contain JSON-safe "inf" strings.
+        df = df.copy()
+        df[cols] = df[cols].apply(pd.to_numeric, errors="coerce")
     grouped = df.groupby(group_keys, dropna=False)[cols]
     summary = grouped.agg(["mean", "std", "count"])
     summary.columns = [f"{m}_{stat}" for m, stat in summary.columns]
@@ -71,7 +85,7 @@ def summarize(df: pd.DataFrame, group_keys: list[str]) -> pd.DataFrame:
     # runs) does not wipe out the other feasible-only metrics.
     if "feasible" in df.columns:
         feas = df[df["feasible"].astype(bool)].copy()
-        fcols = [c for c in _FEASIBLE_ONLY if c in feas.columns]
+        fcols = [c for c in _FEASIBLE_ONLY + times if c in feas.columns]
         if fcols and not feas.empty:
             feas[fcols] = (feas[fcols].apply(pd.to_numeric, errors="coerce")
                            .replace([np.inf, -np.inf], np.nan))

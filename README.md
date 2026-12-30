@@ -5,11 +5,86 @@ Scheduling for DAG Workflows in the Computing Continuum (RLC-HFTSP)** and the
 **GCN-ALNS** solver, together with the full experimental pipeline (baselines,
 ablations, sensitivity and scalability studies).
 
-The system jointly decides, for every DAG task: the deployment node(s), the
-fault-tolerance mode (active backup vs. passive recompute), active-replica
-placement, and the post-fault dynamic rescheduling policy, so that the
-worst-case recovery delay of any controllable single-point fault never exceeds
-the SLA effective recovery budget `Delta_bar(chi)`, while minimizing total cost.
+The search chooses execution nodes and active replication or passive
+recomputation for each task. A fixed priority rule and recovery policy
+determine the schedule. Historical profiles constrain additional workflow
+duration and charge a delay penalty. F4 profiles have a separate recovery promise.
+
+## F4.2 development model
+
+[F4.2 恢复延期与核验](docs/MODEL_F42_ZH.md) · [部署、资源与恢复选点](docs/MODEL_F41_ZH.md) · [数据路径与计费](docs/F41_IO_ZH.md)
+
+[快速验证与单例计时](docs/FAST_F42_ZH.md) · [按任务时长加备份的基线](docs/LONGEST_FIRST_F42_ZH.md)
+
+[V3.1 搜索与原 V3](docs/V31_F42_ZH.md) · [BA-HEFT 低价及组合基线](docs/BA_RULES_F42_ZH.md) · [搜索主机的最长优先基线](docs/LONGEST_FIRST_SEARCH_F42_ZH.md)
+
+[V3.2 必要备份判定、恢复节点和关键依赖链](docs/V32_F42_ZH.md) · 显式选择 `RC-ALNS-v3.2`，保留 V3、V3.1 及原默认算法列表。
+
+Use `load_f42_config()` for both loading and evaluation. W bounds the extra
+time until an interrupted task's first committed result relative to its
+normal first commit. A device upload can interrupt that task. Input read
+failures affect the deadline only. Time to resume and time to the first
+result are diagnostics. The provisional tight, medium and loose W limits
+are 0.35, 0.60 and 1.50 times the same single-copy HEFT reference used for D.
+
+The following command audits one fixed chain. It meets the 12.070 s
+delivery deadline and fails W because 4.040 s exceeds 3.621 s.
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path src).Path
+python -B -m gcnalns.experiments.verify_f4 --f42 --check-grid
+```
+
+## F4.1 profile
+
+[F4.1 问题建模与核验](docs/MODEL_F41_ZH.md) · [数据路径与计费](docs/F41_IO_ZH.md) · [输入与定价](docs/F4_INPUTS_ZH.md)
+
+Use `load_f41_config()` for loading and evaluation. Recovery placement
+accounts for assigned work. Remote reads include same-tier transfers.
+Devices upload outputs to edge storage and wait for confirmation. Each node
+has one serial slot. The F4 resumption definition and W values are unchanged.
+The new prices and load weight are provisional. The command below audits
+one fixed deployment without running a search or a batch.
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path src).Path
+python -B -m gcnalns.experiments.verify_f4 --f41 --check-grid
+```
+
+## F4 development model
+
+[F4 问题建模与核验](docs/MODEL_F4_ZH.md) · [输入与定价](docs/F4_INPUTS_ZH.md) · [存储与账单](docs/F4_IO_ZH.md)
+
+Use `load_f4_config()` for both loading and evaluation. F4 bounds final
+delivery and actual resumption independently. Healthy queues continue
+during detection when their inputs are available. Confirmed outputs
+survive on independent tier stores. The objective includes nominal
+compute, storage and cross-tier transfer charges. Service tiers, demand
+proxies and prices are provisional. No formal F4 results are claimed.
+
+To audit the built-in fixed two-task example without search or a batch run:
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path src).Path
+python -B -m gcnalns.experiments.verify_f4 --check-grid
+```
+
+## F3 development model
+
+See [F3 建模与验证说明](docs/MODEL_F3_ZH.md) for the equations, assumptions,
+event coverage and verification examples. Use `load_f3_config()` for both
+loading and scheduling. This opts into separate CPU and memory utilization,
+a dispatch pause during detection, on-demand recovery transfers and
+per-receiver source billing. Historical F2 configurations remain available.
+To check a single deployment without running a search, from the repo root:
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path src).Path
+python -B -m gcnalns.experiments.verify_f3 results/real_v1/v5/supplement/real_medium/instances/dev100_CyberShake_high_h6_loose_real.json
+```
+
+The command uses a single BA-HEFT placement unless given a JSON deployment
+via `--deployment`. Legacy trace snapshots require the local Alibaba window table.
 
 ## Budget v2 development panel
 

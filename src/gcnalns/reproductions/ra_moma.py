@@ -41,9 +41,9 @@ from ..algorithms.heft import _greedy_eft_place
 from ..core.cost import compute_cost
 from ..core.dag import compute_structural
 from ..core.model import Instance, Solution
-from ..core.recovery import effective_budget, estimate_rmax
 from ..core.schedule_eval import compute_schedule, exec_time
 from ..data.links import get_factory
+from ._shared import sla_metrics
 
 NONE = -1  # beta gene value meaning "no backup"
 
@@ -89,11 +89,8 @@ class RAMOMA(Scheduler):
         """Return (obj_vector=(makespan,cost,risk), feasible, violation, cost)."""
         factory = self.factory
         sched = compute_schedule(self.instance, sol, factory, self.cfg)
-        r_eff = effective_budget(self.instance, sched.cmax)
-        est_r = estimate_rmax(self.instance, sol, sched, factory, self.cfg)
+        est_r, dead_viol, rec_viol = sla_metrics(self.instance, sol, sched, factory, self.cfg)
         bd = compute_cost(self.instance, sol, sched, factory, self.cfg)
-        dead_viol = max(0.0, sched.cmax - self.instance.deadline)
-        rec_viol = max(0.0, est_r - r_eff)
         feasible = dead_viol <= 1e-9 and rec_viol <= 1e-9
         obj = (sched.cmax, bd.total, est_r)  # makespan, cost, risk (all minimised)
         return obj, feasible, dead_viol + rec_viol, bd.total
@@ -308,8 +305,12 @@ class RAMOMA(Scheduler):
     def _low_util_nodes(self, child) -> list[int]:
         used = {k: 0.0 for k in self.nodes}
         for idx, i in enumerate(self.tasks):
-            used[self.node_ids[int(child[0][idx])]] += \
-                self.instance.workflow.tasks[i].resource
+            k = self.node_ids[int(child[0][idx])]
+            cores = self.instance.workflow.tasks[i].resource
+            if "f4" in self.instance.meta:
+                used[k] = max(used[k], cores)
+            else:
+                used[k] += cores
         hosting = {k: used[k] / max(self.nodes[k].cpu_cap, 1e-9)
                    for k in self.nodes if used[k] > 0}
         if not hosting:

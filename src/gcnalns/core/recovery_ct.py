@@ -1,6 +1,6 @@
-"""F2 recovery model adapted from the Task T critical-time replay.
+"""Critical-time recovery models adapted from the Task T replay.
 
-Switched on by ``recovery.model: f2``. The default model is unchanged.
+Select ``recovery.model: f2`` or ``recovery.model: f3``. The default model is unchanged.
 
 A fault object is a deployed task copy, a node, or the transfer that feeds an effective
 consumer copy. simulate(...) returns the largest post-fault makespan over the critical times
@@ -16,6 +16,12 @@ Data are read from the copy that delivers first, as in compute_schedule, so a re
 fault returns the base schedule. If the copy a consumer was reading from is lost, a surviving copy
 serves it no earlier than t + detect + switch + sync. A task without a surviving copy is recomputed
 on the node of lowest RecCost, no earlier than t + detect + replan.
+
+F3 additionally stops all new task starts during detection, even at t=0.
+When recovery selects a new host, each positive-size remote input starts
+transmission no earlier than the placement decision. Local producers and
+inputs already at the original host remain usable. There is no speculative
+prefetch to new hosts or cache reuse across different dependency edges.
 """
 from __future__ import annotations
 
@@ -25,7 +31,7 @@ from copy import deepcopy
 
 from ..config import Config
 from .dag import schedule_order
-from .schedule_eval import exec_time
+from .schedule_eval import exec_time, require_utilization
 
 INF, EPS = float("inf"), 1e-9
 
@@ -34,6 +40,13 @@ def with_f2(cfg):
     """Copy of a configuration with this model switched on."""
     data = deepcopy(cfg.data)
     data["recovery"]["model"] = "f2"
+    return Config(data)
+
+
+def with_f3(cfg):
+    """Enable F3 timing on a copy, leaving capacity and billing settings untouched."""
+    data = deepcopy(cfg.data)
+    data["recovery"]["model"] = "f3"
     return Config(data)
 
 
@@ -59,6 +72,9 @@ class Context:
     """Everything about one deployment that does not depend on the fault."""
 
     def __init__(self, inst, sol, base, fac, cfg, plan=None):
+        if cfg.get("recovery.model") == "f4":
+            raise ValueError("Use recovery_f4.Replay for F4 scenarios")
+        require_utilization(inst, cfg)
         # plan = (instance, links) used to choose recovery nodes. Robustness runs pass the nominal
         # ones, so that the choice cannot see the perturbed times.
         self.plan_inst, self.plan_fac = plan or (inst, fac)
@@ -69,6 +85,7 @@ class Context:
         for i, j in dict.fromkeys(map(tuple, wf.edges)):
             self.pred[j].append((i, wf.data.get((i, j), 0.0)))
         self.rc, self.w = cfg["recovery"], cfg["rec_cost"]
+        self.f3 = self.rc.get("model") == "f3"
         self.copies = {i: list(sol.replicas(i)) for i in self.order}
         self.hosted = {}
         self.cpu, self.mem = dict.fromkeys(self.nodes, 0.0), dict.fromkeys(self.nodes, 0.0)
@@ -84,6 +101,12 @@ class Context:
         self.static = {}
         # Used only by replay_fast. Copies on one node have the same rank order and start order.
         self.rank = {i: r for r, i in enumerate(self.order)}
+        if self.f3:
+            # A detection pause can affect even tasks *before* the failed task
+            # in the priority order, on machines unrelated to the recovery.
+            events = sorted((s, self.rank[i]) for (i, _), s in base.start.items())
+            self.start_times = [s for s, _ in events]
+            self.start_ranks = [r for _, r in events]
         self.run = {(i, k): exec_time(inst, i, k) for i in self.order for k in self.copies[i]}
         self.ranks = {k: [self.rank[i] for i in v] for k, v in self.hosted.items()}
         self.starts = {k: [base.start[i, k] for i in v] for k, v in self.hosted.items()}
@@ -110,6 +133,8 @@ def replay(c, t, *, copy=None, node=None, link=None):
     base, fac, nodes, rc = c.base, c.fac, c.nodes, c.rc
     switch = t+rc["delta_detect"]+rc["delta_switch"]+rc["delta_sync"]
     replan = t+rc["delta_detect"]+rc["delta_replan"]
+    pause = c.f3 and (copy is not None or node is not None or link is not None)
+    resume = t+rc["delta_detect"] if pause else 0.0
     fin, lost, free = {}, set(), dict.fromkeys(nodes, 0.0)
     todo = []
     for i in c.order:
@@ -137,6 +162,11 @@ def replay(c, t, *, copy=None, node=None, link=None):
         for p, d in c.pred[i]:
             if link == (p, i, k):
                 a = t+rc["delta_link_rec"]+fac.comm_delay(c.src[i, k, p], k, d)
+            elif c.f3 and moved and d > 0 and k not in c.copies[i]:
+                # Apply the send bound to each remote producer before choosing
+                # the first arrival. A local copy need not be sent at all.
+                a = min((max(f, replan) if q != k else f)+fac.comm_delay(q, k, d)
+                        for q, f in fin[p].items())
             else:
                 # floor only when the copy this consumer was reading from is gone
                 floor = switch if (not moved and (p, c.src[i, k, p]) in lost
@@ -148,7 +178,7 @@ def replay(c, t, *, copy=None, node=None, link=None):
     recovered = set()
     for i in c.order:
         for k in pending.get(i, ()):
-            s = max(free[k], ready(i, k, False))
+            s = max(free[k], ready(i, k, False), resume)
             fin[i][k] = free[k] = s+exec_time(c.inst, i, k)
         if not fin[i]:
             task, static = c.inst.workflow.tasks[i], c.static_cost(i)
@@ -190,8 +220,18 @@ def replay_fast(c, t, *, copy=None, node=None, link=None, targets=None):
     elif node is not None:
         lost = {(i, node) for i in c.hosted[node] if bf[i, node] >= cut}
         first = min(c.rank[i] for i, _ in lost) if lost else len(order)
-    else:
+    elif link is not None:
         lost, first = set(), c.rank[link[1]]
+    else:
+        return base.cmax
+    resume = t+rc["delta_detect"] if c.f3 else 0.0
+    if c.f3:
+        # Only starts in [cut, resume) are delayed directly. Changes then
+        # propagate to later tasks by dependency or by the local queue.
+        left = bisect_left(c.start_times, cut)
+        right = bisect_left(c.start_times, resume)
+        if left < right:
+            first = min(first, min(c.start_ranks[left:right]))
     fin, recovered, free, cpu, mem, cmax = {}, set(), {}, {}, {}, 0.0
 
     def tail(k, r):
@@ -209,6 +249,9 @@ def replay_fast(c, t, *, copy=None, node=None, link=None, targets=None):
         for p, d in c.pred[i]:
             if link == (p, i, k):
                 a = t+rc["delta_link_rec"]+fac.comm_delay(src[i, k, p], k, d)
+            elif c.f3 and moved and d > 0 and k not in c.copies[i]:
+                a = min((max(f, replan) if q != k else f)+fac.comm_delay(q, k, d)
+                        for q, f in (fin[p] if p in fin else c.done[p]).items())
             else:
                 floor = switch if (not moved and p in fin and p not in recovered
                                    and (p, src[i, k, p]) in lost) else 0.0
@@ -232,10 +275,10 @@ def replay_fast(c, t, *, copy=None, node=None, link=None, targets=None):
                 if k != node:
                     free[k] = max(t, tail(k, r))
             elif (bs[i, k] < cut and (link is None or (i, k) != link[1:])
-                  or not reached and k not in free):
+                  or not reached and k not in free and bs[i, k] >= resume):
                 out[k] = bf[i, k]
             else:
-                f = max(tail(k, r), ready(i, k, False))+run[i, k]
+                f = max(tail(k, r), ready(i, k, False), resume)+run[i, k]
                 out[k] = f
                 if f == bf[i, k]:
                     free.pop(k, None)
@@ -291,12 +334,16 @@ def grid(c, k):
 
 
 def simulate_all_times(c, k, replay=replay_fast):
-    """Unpruned F2. Used by the reference path, including at time zero."""
+    """Unpruned critical-time grid including time zero."""
     return max(replay(c, t, node=k) for t in grid(c, k))
 
 
 def _screen_node(c, f, stop=None):
-    # Between consecutive host finishes, the identities of the lost copies,
+    if c.f3:
+        # The global dispatch pause invalidates F2's destination-only pruning.
+        # Test zero first for early rejection, then cover the entire grid.
+        return replay_fast(c, 0., node=f.k), grid(c, f.k)[1:]
+    # F2: Between consecutive host finishes, the identities of the lost copies,
     # surviving locations and RecCost placements are constant. Only freezing
     # a job on a recovery destination can change the insertion queue. A
     # nominally started job elsewhere only used data already produced, and
@@ -345,7 +392,7 @@ def simulate(c, fault, replay=replay_fast):
         d = next(d for p, d in c.pred[fault.j] if p == fault.i)
         q = c.src[fault.j, fault.l, fault.i]
         if q != fault.k or q == fault.l:
-            raise ValueError("F2 link does not match the actual remote source")
+            raise ValueError(f"{'F3' if c.f3 else 'F2'} link does not match the actual remote source")
         return replay(c, b.finish[fault.i, q]+c.fac.comm_delay(q, fault.l, d),
                       link=(fault.i, fault.j, fault.l))
     raise ValueError(fault.kind)
@@ -354,12 +401,12 @@ def simulate(c, fault, replay=replay_fast):
 def simulate_fault(inst, sol, base, fault, fac, cfg, ablation=None):
     """No caching on base or solution. Changes to L/T cannot read stale state."""
     if not (ablation or {}).get("dynamic_resched", True):
-        raise ValueError("F2 has no local-recovery ablation")
+        raise ValueError(f"{cfg.get('recovery.model', 'f2').upper()} has no local-recovery ablation")
     return simulate(Context(inst, sol, base, fac, cfg), fault)
 
 
 def all_ends(inst, sol, base, factory, cfg, faults, pool, r_eff, *, reference=False):
-    """Pool witnesses, local completions/task/link checks, then remaining F2 events.
+    """Pool witnesses, initial node/task/link checks, then remaining events.
     Only a feasibility-only caller supplies a pool and may receive None.
     The successful result is always complete, with one worst time per object.
     """

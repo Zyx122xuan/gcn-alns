@@ -22,7 +22,7 @@ from ...core.fault_set import build_fault_set
 from ...core.model import Instance, Solution
 from ...core.protection import check_protection_policy, forced_protection_mode
 from ...core.recovery import effective_budget, estimate_rmax, verify
-from ...core.schedule_eval import compute_schedule
+from ...core.schedule_eval import CRITICAL_TIME_MODELS, compute_schedule, require_utilization
 from ...data.links import get_factory
 from ..base import Scheduler
 from ..baselines import CriticalityHybrid
@@ -34,6 +34,28 @@ from .operators import DESTROY_OPS, REPAIR_OPS, worst_node_removal
 def deployment_key(sol: Solution):
     """Task order is immaterial. Replica order, absent modes and empty lists are not."""
     return tuple((i, tuple(sol.placement[i]), sol.mode.get(i)) for i in sorted(sol.placement))
+
+
+def _model_scope(inst, cfg, ablation):
+    """Keep a small cache key even for large inputs with the same public ID.
+
+    Capacity and tier-price sensitivity change node data in memory. Node order
+    also breaks ties in recovery placement, so use the original mapping order.
+    """
+    from hashlib import sha256
+
+    wf = inst.workflow
+    inputs = (
+        [(k, n.res_cpu, n.res_mem, n.compute, n.layer, n.cost_coef, n.failure_rate,
+          n.queue_wait, n.fault_domain) for k, n in inst.continuum.nodes.items()],
+        [(i, t.resource, t.mem, t.workload, t.ranku, t.criticality) for i, t in wf.tasks.items()],
+        [(i, j, wf.data.get((i, j), 0.)) for i, j in wf.edges],
+        cfg.get("links"), cfg.get("schedule"), cfg.get("rec_cost"), cfg.get("cost"),
+        cfg.get("alns.m_max"), ablation,
+    )
+    if cfg.get("recovery.model") == "f4":
+        inputs += (inst.meta["f4"], cfg["f4"])
+    return sha256(repr(inputs).encode()).digest()
 
 
 class _ScreenCache(dict):
@@ -101,9 +123,17 @@ class ALNS(Scheduler):
         """
         sched = compute_schedule(instance, sol, factory, self.cfg)
         r_eff = effective_budget(instance, sched.cmax)
-        est_r = estimate_rmax(instance, sol, sched, factory, self.cfg)
+        if self.cfg.get("recovery.model") == "f4":
+            # The legacy slack proxy measures completion delay. F4 has two
+            # independent peaks and the old proxy cannot screen either one.
+            result = self._verify_deployment(instance, sol, factory, sched)
+            est_r, end = result.r_max, result.c_worst
+        else:
+            result = None
+            est_r = estimate_rmax(instance, sol, sched, factory, self.cfg)
+            end = sched.cmax
         bd = compute_cost(instance, sol, sched, factory, self.cfg)
-        dead_viol = max(0.0, sched.cmax - instance.deadline)
+        dead_viol = max(0.0, end - instance.deadline)
         rec_viol = max(0.0, est_r - r_eff)
         obj = bd.total + self.w_dead * dead_viol
         if self.ablation.get("recovery_penalty", True):
@@ -113,6 +143,10 @@ class ALNS(Scheduler):
         viol = dead_viol + rec_viol
         est_feasible = ((dead_viol <= 1e-9) and (est_r <= r_eff + 1e-9)
                         and check_protection_policy(instance, sol, self.ablation, self.m_max))
+        if result is not None and not result.feasible:
+            est_feasible = False
+            if viol <= 1e-9:
+                obj = viol = math.inf
         return obj, bd.total, sched, est_r, r_eff, est_feasible, viol
 
     def _search_objective(self, obj, viol, cost, have_feasible):
@@ -128,22 +162,29 @@ class ALNS(Scheduler):
         cache = self._verification_cache
         if cache is not None:
             key = deployment_key(sol)
-            if self.cfg.get("recovery.model") == "f2":
+            model = self.cfg.get("recovery.model")
+            if model in CRITICAL_TIME_MODELS:
                 from ...core.recovery_ct import valid_structure
+                require_utilization(instance, self.cfg)
                 if not valid_structure(instance, sol, self.cfg):
                     return verify(instance, sol, factory, self.cfg, sched,
                                   ablation=self.ablation, feasibility_only=pool is not None)
                 # The same cache is shared across passive and hybrid rounds.
                 # Never reuse results across L/T sensitivity or an SLA change.
-                key = ("f2", instance.iid, instance.deadline, instance.recovery_window,
+                key = (model, instance.iid, instance.deadline, instance.recovery_window,
                        tuple(sorted(self.cfg["recovery"].items())), key)
-            if self._order_sensitive_resources:
+                if model in ("f3", "f4"):
+                    key = (key, _model_scope(instance, self.cfg, self.ablation))
+            if model == "f4" or self._order_sensitive_resources:
                 # Fractional CPU/memory sums may depend on dictionary iteration order.
+                # F4 also keeps exact per-object metrics in their original order.
                 key = (key, tuple(sol.placement))
             entry = cache.get(key)
-            # A partial rejection cannot serve a request for exact risk or cost.
+            # A partial rejection or a successful one-sided F4.2 check
+            # cannot serve a request for a two-sided diagnostic report.
             if entry is not None and (pool is not None or
-                                      not getattr(entry[1], "feasibility_only", False)):
+                                      not (getattr(entry[1], "feasibility_only", False)
+                                           or getattr(entry[1], "screened", False))):
                 self.verification_hits += 1
                 order, result = entry
                 if order == tuple(sol.placement) or getattr(result, "feasibility_only", False):

@@ -17,6 +17,7 @@ import numpy as np
 
 from ..config import Config
 from ..core.model import Node
+from .capacity import separate_utilization
 
 
 def _hash_mod(s: str, m: int) -> int:
@@ -45,6 +46,7 @@ def build_nodes(machines: list[dict], cfg: Config, *, capacity_mode: str | None 
                 bounds=None) -> dict[int, Node]:
     """Map a snapshot. Hybrid's reference is supplied externally, never fit on the sample."""
     lay = cfg["layering"]
+    separate = separate_utilization(cfg)
     mode = lay.get("capacity_mode", "synthetic") if capacity_mode is None else capacity_mode
     source = lay.get("fd_source", "hash") if fd_source is None else fd_source
     if source not in ("hash", "trace1", "trace2"):
@@ -137,5 +139,8 @@ def build_nodes(machines: list[dict], cfg: Config, *, capacity_mode: str | None 
             cost_coef=float(layers_cfg[layer]["cost_coef"]),
             layer=layer,
             fault_domain=fd,
+            queue_wait=float(m.get("queue_wait", 0.0)),
+            cpu_util=float(cpu_util[idx]) if separate else None,
+            mem_util=float(mem_util[idx]) if separate else None,
         )
     return nodes

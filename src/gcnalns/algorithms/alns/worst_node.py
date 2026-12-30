@@ -43,6 +43,8 @@ def _replay(instance, sol, base, node, factory, cfg, ablation, spared=None):
     include both data arrivals and same-node serialization, including
     serialization by a non-effective backup. Never used to certify feasibility.
     """
+    if cfg.get("recovery.model") == "f4":
+        raise ValueError("The legacy worst_node diagnostic does not support F4 recovery rules")
     wf = instance.workflow
     nodes = instance.continuum.nodes
     rc = cfg["recovery"]

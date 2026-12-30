@@ -29,6 +29,7 @@ class RAMOMAExact(RAMOMA):
         # Preserve RA-MOMA's original cost objective. The independent final
         # assessment includes recovery cost for every method.
         cost = compute_cost(self.instance, sol, sched, self.factory, self.cfg).total
-        violation = (max(0., sched.cmax-self.instance.deadline)
+        end = result.c_worst if self.cfg.get("recovery.model") == "f4" else sched.cmax
+        violation = (max(0., end-self.instance.deadline)
                      + max(0., result.r_max-result.r_eff))
         return (sched.cmax, cost, result.r_max), bool(result.feasible), violation, cost

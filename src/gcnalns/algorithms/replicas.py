@@ -3,16 +3,13 @@ from __future__ import annotations
 
 from ..config import Config
 from ..core.model import Instance, Solution
+from .placement import PlacementLoad
 
 
 def footprint(instance: Instance, sol: Solution) -> tuple[dict[int, float], dict[int, float]]:
-    used_cpu = {k: 0.0 for k in instance.continuum.nodes}
-    used_mem = {k: 0.0 for k in instance.continuum.nodes}
-    for i, repl in sol.placement.items():
-        for k in repl:
-            used_cpu[k] += instance.workflow.tasks[i].resource
-            used_mem[k] += instance.workflow.tasks[i].mem
-    return used_cpu, used_mem
+    load = PlacementLoad(instance)
+    load.reserve(sol)
+    return load.cpu, load.mem
 
 
 def add_active_replicas(instance: Instance, sol: Solution, tasks: set[int],
@@ -24,11 +21,11 @@ def add_active_replicas(instance: Instance, sol: Solution, tasks: set[int],
     cannot satisfy fault-domain isolation stay passive. RA alone supplies
     finish_time(task, node) to select by EFT among these same eligible nodes.
     """
-    used_cpu, used_mem = footprint(instance, sol)
+    load = PlacementLoad(instance)
+    load.reserve(sol)
     nodes = instance.continuum.nodes
 
     for i in tasks:
-        task = instance.workflow.tasks[i]
         primary = sol.placement.get(i, [])
         if not primary:
             continue
@@ -39,21 +36,19 @@ def add_active_replicas(instance: Instance, sol: Solution, tasks: set[int],
             cands = [k for k in nodes
                      if k not in chosen
                      and nodes[k].fault_domain not in domains
-                     and used_cpu[k] + task.resource <= nodes[k].res_cpu + 1e-9
-                     and used_mem[k] + task.mem <= nodes[k].res_mem + 1e-9]
+                     and load.fits(i, k)]
             if not cands:
                 break
             # prefer fast yet uncongested nodes so the backup is a real
             # alternative (close finish time to the primary), tie-break low failure
             if finish_time is None:
-                k = max(cands, key=lambda k: (nodes[k].compute / (1.0 + used_cpu[k]),
+                k = max(cands, key=lambda k: (nodes[k].compute / (1.0 + load.cpu[k]),
                                               -nodes[k].failure_rate))
             else:
                 k = min(cands, key=lambda k: (finish_time(i, k), k))
             chosen.append(k)
             domains.add(nodes[k].fault_domain)
-            used_cpu[k] += task.resource
-            used_mem[k] += task.mem
+            load.add(i, k)
         if len(chosen) >= 2:
             sol.placement[i] = chosen
             sol.mode[i] = True

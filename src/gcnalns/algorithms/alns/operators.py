@@ -176,10 +176,7 @@ def _choose_active_replicas(repairer: Repairer, sol, i, primary_k, where, finish
             # rejects any remaining capacity/SLA violation.
             available = [k for k in nodes if k not in chosen
                          and (not isolate or nodes[k].fault_domain not in domains)]
-            task = inst.workflow.tasks[i]
-            cands = [k for k in available
-                     if used_cpu[k] + task.resource <= nodes[k].res_cpu + 1e-9
-                     and used_mem[k] + task.mem <= nodes[k].res_mem + 1e-9]
+            cands = [k for k in available if repairer.load.fits(i, k)]
             if not cands:
                 cands = available
         if not cands:
@@ -202,16 +199,9 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
     where: dict[int, int] = {}
     finish: dict[int, float] = {}
     node_free: dict[int, float] = {k: 0.0 for k in instance.continuum.nodes}
-    used_cpu: dict[int, float] = {k: 0.0 for k in instance.continuum.nodes}
-    used_mem: dict[int, float] = {k: 0.0 for k in instance.continuum.nodes}
-
-    # seed resource usage from kept tasks so capacity screening is accurate
-    for i, repl in sol.placement.items():
-        if i in removed_set:
-            continue
-        for k in repl:
-            used_cpu[k] += instance.workflow.tasks[i].resource
-            used_mem[k] += instance.workflow.tasks[i].mem
+    load = repairer.reset_placement()
+    load.reserve(sol, removed_set)
+    used_cpu, used_mem = load.cpu, load.mem
 
     for i in order:
         if i not in removed_set:
@@ -220,8 +210,7 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
                 continue
             # de-count then re-apply to refresh tentative timing
             for k in repl:
-                used_cpu[k] -= instance.workflow.tasks[i].resource
-                used_mem[k] -= instance.workflow.tasks[i].mem
+                load.remove(i, k)
             active = sol.mode.get(i, False)
             if forced_mode == "all-passive":
                 repl, active = repl[:1], False
@@ -248,6 +237,9 @@ def _repair_core(instance: Instance, partial: Solution, removed: list[int],
         try:
             cands = [k for k in instance.continuum.nodes
                      if repairer.feasible_node(i, k, used_cpu, used_mem, where, finish, node_free)]
+            if load.f4 and not cands:
+                # Keep a capacity-valid trial even if the deadline screen fails.
+                cands = [k for k in instance.continuum.nodes if load.fits(i, k)]
             if not cands:
                 cands = [min(node_free, key=lambda k: node_free[k])]
             scores = score_fn(repairer, i, cands, where, finish, node_free, used_cpu)
@@ -299,6 +291,8 @@ def _score_recdelay(r, i, cands, where, finish, node_free, used_cpu):
 
 
 def _score_cost(r, i, cands, where, finish, node_free, used_cpu):
+    if r.load.f4:
+        return {k: r.candidate(i, k).price for k in cands}
     return {k: r.inst.continuum.nodes[k].cost_coef * exec_time(r.inst, i, k)
             for k in cands}
 

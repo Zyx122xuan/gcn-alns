@@ -19,6 +19,8 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG_PATH = REPO_ROOT / "config" / "default.yaml"
 FROZEN_CONFIG_PATH = REPO_ROOT / "config" / "frozen" / "rc_alns_v1.yaml"
+# These revisions share host-aware reads, edge commits and static load scoring.
+F4_HOST_REVISIONS = ("4.1", "4.2")
 
 
 def _coerce_inf(obj: Any) -> Any:
@@ -62,6 +64,66 @@ def load_config(path: str | os.PathLike[str] | None = None) -> Config:
     with open(cfg_path, "r", encoding="utf-8") as fh:
         raw = yaml.safe_load(fh)
     return Config(_coerce_inf(raw))
+
+
+def load_f3_config() -> Config:
+    """Fresh development profile for V3, V2.2, RA-MOMA and BA-HEFT.
+
+    The v2 file carries both search phases. Keep the historical inputs,
+    parameters and price levels intact, and opt in to all three model changes.
+    Pass this config to both the instance loader and the solver.
+    """
+    from copy import deepcopy
+
+    cfg = deepcopy(load_config(REPO_ROOT / "config/dev/rc_alns_v2.yaml"))
+    cfg.data["v2"].update(pool=True, guide=True, lite=True, k=5, objective_feedback=True)
+    cfg.data["recovery"]["model"] = "f3"
+    cfg.data["resources"] = {"utilization": "separate"}
+    cfg.data["cost"]["communication_billing"] = "selected_source"
+    return cfg
+
+
+def load_f4_config() -> Config:
+    """Isolated F4 development profile. Timings and tariffs are scenario inputs."""
+    from .core.f4_io import io_defaults
+    from .data.f4_inputs import input_defaults
+
+    cfg = load_f3_config()
+    cfg.data["recovery"]["model"] = "f4"
+    cfg.data["cost"].update(communication_billing="durable", reserve_cost_coef=0.,
+                            recovery_cost_weight=0.)
+    cfg.data["f4"] = {"inputs": input_defaults(), "io": io_defaults()}
+    # These illustrative service tiers are not fitted to a solver or an experiment.
+    # Explicit mode takes D and W in seconds from a user-supplied instance.
+    cfg.data["sla"] = {"mode": "reference", "scenarios": {
+        "tight": {"alpha": 1.75, "resume_s": 5.},
+        "medium": {"alpha": 2., "resume_s": 15.},
+        "loose": {"alpha": 3., "resume_s": 45.},
+    }}
+    return cfg
+
+
+def load_f41_config() -> Config:
+    """F4.1 uses the F4 recovery clock, with host-aware I/O and load scoring."""
+    from .core.f4_io import io41_defaults
+
+    cfg = load_f4_config()
+    cfg["f4"].update(revision="4.1", io=io41_defaults(), recovery_load_weight=1.)
+    return cfg
+
+
+def load_f42_config() -> Config:
+    """F4.2 bounds the extra delay of an interrupted task's first commit."""
+    cfg = load_f41_config()
+    cfg["f4"]["revision"] = "4.2"
+    # Provisional fractions of the same single-copy HEFT reference used for D.
+    # There is no historical minimum delay floor.
+    cfg.data["sla"] = {"mode": "reference", "scenarios": {
+        "tight": {"alpha": 1.75, "beta": .35},
+        "medium": {"alpha": 2., "beta": .60},
+        "loose": {"alpha": 3., "beta": 1.50},
+    }}
+    return cfg
 
 
 def load_real_config(path: str | os.PathLike[str] | None = None) -> Config:

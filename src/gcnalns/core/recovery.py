@@ -1,5 +1,9 @@
 """Recovery simulator / verifier (Modeling doc sec.8, Spec sec.8-13, 5.2).
 
+F4 dispatches to recovery_f4. Its independent recovery limit applies to
+resumption in F4/F4.1 and to interrupted-task result delay in F4.2.
+The workflow-delay equations below describe the older profiles only.
+
 THE correctness gate. Every algorithm calls this verifier so SLA feasibility is
 judged identically. For a solution chi and each controllable single-point fault
 omega in Omega(chi) it computes the post-fault makespan C_max^omega via a
@@ -11,7 +15,7 @@ fault-aware forward re-simulation, then:
     feasible  = complete deployment with CPU/memory capacity respected,
                 C_max^0 <= D  and  R_max <= R_eff
 
-Deterministic fault timing (Spec sec.9):
+Default first_start timing (Spec sec.9). For F2 and F3 see recovery_ct.
 * task instance fault: t_omega = planned finish of that instance
 * node fault:          t_omega = earliest start among that node's instances
 * link fault:          t_omega = planned transfer completion time
@@ -37,10 +41,12 @@ from .model import Instance, Solution
 from .protection import check_protection_policy
 from .verify_v11 import Rejected
 from .schedule_eval import (
+    CRITICAL_TIME_MODELS,
     ScheduleResult,
     check_resource_feasibility,
     compute_schedule,
     exec_time,
+    require_utilization,
 )
 
 INF = float("inf")
@@ -138,11 +144,16 @@ def simulate_fault(instance: Instance, solution: Solution, base: ScheduleResult,
                    ablation: dict | None = None, *, order=None) -> float:
     """Return post-fault makespan C_max^omega (or +inf if unrecoverable)."""
     model = cfg.get("recovery.model", "first_start")
-    if model not in ("first_start", "f2"):
+    if model == "f4":
+        from .recovery_f4 import simulate_fault_f4
+        if not (ablation or {}).get("dynamic_resched", True):
+            raise ValueError("F4 requires dynamic rescheduling")
+        return simulate_fault_f4(instance, solution, base, fault, factory, cfg)[0]
+    if model in CRITICAL_TIME_MODELS:
+        from .recovery_ct import simulate_fault as critical_fault
+        return critical_fault(instance, solution, base, fault, factory, cfg, ablation)
+    if model != "first_start":
         raise ValueError(f"Unknown recovery model {model!r}")
-    if model == "f2":
-        from .recovery_ct import simulate_fault as f2_fault
-        return f2_fault(instance, solution, base, fault, factory, cfg, ablation)
     ablation = ablation or {}
     dynamic_resched = ablation.get("dynamic_resched", True)
     wf = instance.workflow
@@ -262,7 +273,9 @@ def simulate_fault(instance: Instance, solution: Solution, base: ScheduleResult,
 # Full verification over Omega(S)
 # ---------------------------------------------------------------------------
 def effective_budget(instance: Instance, c_base: float) -> float:
-    """Delta_bar(chi) = min(R^max, D - C_base)."""
+    """Every F4 revision has a separate W independent of deadline slack."""
+    if "f4" in instance.meta:
+        return instance.recovery_window
     return min(instance.recovery_window, instance.deadline - c_base)
 
 
@@ -275,6 +288,9 @@ def estimate_rmax(instance: Instance, solution: Solution, sched: ScheduleResult,
     Omega(S). Used only to steer ALNS; the final incumbent is always confirmed
     by the exact :func:`verify`.
     """
+    if cfg.get("recovery.model") == "f4":
+        # The historical workflow-delay proxy does not implement either F4 clock.
+        return verify(instance, solution, factory, cfg, sched).r_max
     wf = instance.workflow
     rcv = cfg["recovery"]
     det, replan = rcv["delta_detect"], rcv["delta_replan"]
@@ -344,18 +360,22 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     ``ablation`` is consulted only for the *Dynamic Resched* switch so the
     quick search evaluation and the final verification agree; all other
     feasibility logic is identical for every method. Only an explicit v1.1
-    feasibility request can return Rejected. Success always yields the full
-    result. A caller supplying a pool owns its lifetime for this instance.
+    feasibility request can return Rejected. A successful one-sided F4.2
+    screen supplies D/W peaks only and is marked screened. Call without
+    feasibility_only for the full report. The caller owns the pool.
     """
     model = cfg.get("recovery.model", "first_start")
-    if model not in ("first_start", "f2"):
+    if model == "f4":
+        from .recovery_f4 import verify_f4
+        return verify_f4(instance, solution, factory, cfg, ablation, feasibility_only, pool)
+    critical = model in CRITICAL_TIME_MODELS
+    if model != "first_start" and not critical:
         raise ValueError(f"Unknown recovery model {model!r}")
-    f2 = model == "f2"
     accelerated = cfg.get("verifier_impl", "v1") == "v1.1"
-    if f2:
+    if critical:
         from .recovery_ct import valid_structure, all_ends
         if not (ablation or {}).get("dynamic_resched", True):
-            raise ValueError("F2 requires dynamic rescheduling")
+            raise ValueError(f"{model.upper()} requires dynamic rescheduling")
         if not valid_structure(instance, solution, cfg):
             if accelerated and feasibility_only:
                 return Rejected()
@@ -363,13 +383,15 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     if accelerated:
         from .verify_v11 import indexed
         instance = indexed(instance)
-    if base is None or (base.input_sources is not None) != f2:
+    if base is None or (base.input_sources is not None) != critical:
         base = compute_schedule(instance, solution, factory, cfg)
+    else:
+        require_utilization(instance, cfg)
 
     res = RecoveryResult()
     res.c_base = base.cmax
     res.r_eff = effective_budget(instance, base.cmax)
-    if (f2 and accelerated and feasibility_only and
+    if (critical and accelerated and feasibility_only and
             (not base.feasible or base.cmax > instance.deadline + 1e-9
              or not check_resource_feasibility(instance, solution))):
         return Rejected()
@@ -381,7 +403,7 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
     worst_cmax = base.cmax
     r_max = 0.0
     sum_r = 0.0
-    if f2:
+    if critical:
         if accelerated and feasibility_only and pool is None:
             pool = OrderedDict()
         ends = all_ends(instance, solution, base, factory, cfg, faults,
@@ -398,7 +420,7 @@ def verify(instance: Instance, solution: Solution, factory: LinkFactory,
             return Rejected()
     # Preserve floating-point addition order even when E1 visited nodes first.
     for pos, fault in enumerate(faults):
-        c_omega = ends[pos] if accelerated or f2 else simulate_fault(
+        c_omega = ends[pos] if accelerated or critical else simulate_fault(
             instance, solution, base, fault, factory, cfg, ablation=ablation)
         r_omega = INF if c_omega == INF else max(0.0, c_omega - base.cmax)
         res.per_fault[fault.label()] = r_omega

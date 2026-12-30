@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import itertools
+from copy import deepcopy
 from pathlib import Path
 
 from ..config import Config, load_config
@@ -19,6 +20,7 @@ from ..core.dag import compute_structural
 from ..core.model import Continuum, Instance, Node, Task, Workflow
 from ..utils.io import load_json, save_json
 from . import synthetic
+from .capacity import resolve_utilization, separate_utilization
 from .layering import build_nodes
 from .links import build_continuum, get_factory
 from .sla import generate_sla
@@ -44,15 +46,44 @@ def build_workflow(raw: dict, cfg: Config) -> Workflow:
     return Workflow(name=raw["name"], tasks=tasks, edges=edges, data=data)
 
 
+def _prepare_f4(inst: Instance, cfg: Config, factory) -> Instance:
+    from .f4_inputs import apply_f4_inputs
+    from .sla import apply_f4_sla
+
+    apply_f4_inputs(inst, cfg)
+    compute_structural(inst.workflow, inst.continuum, cfg, factory)
+    apply_f4_sla(inst, cfg)
+    return inst
+
+
 def build_instance(raw_workflow: dict, machines: list[dict], cfg: Config,
                    iid: str, scenario: str = "medium",
-                   meta: dict | None = None, *, node_options: dict | None = None) -> Instance:
+                   meta: dict | None = None, *, node_options: dict | None = None,
+                   deadline: float | None = None, recovery_window: float | None = None) -> Instance:
+    f4 = cfg.get("recovery.model") == "f4"
+    if not f4 and meta is not None and "f4" in meta:
+        raise ValueError("F4 snapshots require an explicit F4 configuration")
+    if f4 and cfg.get("sla.mode") == "explicit":
+        if deadline is None or recovery_window is None:
+            raise ValueError("F4 explicit mode requires both deadline and recovery_window")
+    elif deadline is not None or recovery_window is not None:
+        raise ValueError("Explicit limits require F4 explicit mode")
     wf = build_workflow(raw_workflow, cfg)
+    if f4 and node_options is None:
+        node_options = {"capacity_mode": "synthetic", "fd_source": "hash"}
     nodes = build_nodes(machines, cfg, **(node_options or {}))
+    if f4 and cfg.get("f4.inputs.price_mode") == "provided":
+        for k, node in nodes.items():
+            node.cost_coef = machines[k].get("cost_coef", node.cost_coef)
     materialize = len(nodes) <= 60
     continuum, factory = build_continuum(nodes, cfg, materialize=materialize)
     inst = Instance(iid=iid, workflow=wf, continuum=continuum,
-                    deadline=0.0, recovery_window=0.0, meta=meta or {})
+                    deadline=0.0 if deadline is None else deadline,
+                    recovery_window=0.0 if recovery_window is None else recovery_window,
+                    meta=meta or {})
+    if f4:
+        inst.meta = dict(deepcopy(inst.meta), sla_scenario=scenario, workflow_type=wf.name)
+        return _prepare_f4(inst, cfg, factory)
     compute_structural(wf, continuum, cfg, factory)
     t_ref, deadline, rwin = generate_sla(inst, cfg, scenario)
     inst.deadline = deadline
@@ -79,6 +110,8 @@ def instance_to_dict(inst: Instance, materialize_links: bool = False,
             "compute": n.compute, "cpu_cap": n.cpu_cap, "mem_cap": n.mem_cap,
             "load": n.load, "load_var": n.load_var, "failure_rate": n.failure_rate,
             "cost_coef": n.cost_coef, "layer": n.layer, "fault_domain": n.fault_domain,
+            **({"queue_wait": n.queue_wait} if n.queue_wait else {}),
+            **({"cpu_util": n.cpu_util, "mem_util": n.mem_util} if n.cpu_util is not None else {}),
         } for k, n in inst.continuum.nodes.items()},
         "deadline": inst.deadline,
         "recovery_window": inst.recovery_window,
@@ -99,7 +132,10 @@ def instance_to_dict(inst: Instance, materialize_links: bool = False,
     return d
 
 
-def instance_from_dict(d: dict) -> Instance:
+def instance_from_dict(d: dict, cfg: Config | None = None) -> Instance:
+    f4 = cfg is not None and cfg.get("recovery.model") == "f4"
+    if not f4 and "f4" in d.get("meta", {}):
+        raise ValueError("F4 snapshots require an explicit F4 configuration")
     tasks = {int(t): Task(tid=int(t), workload=v["workload"],
                           resource=v.get("resource", 1.0), mem=v.get("mem", 1.0))
              for t, v in d["tasks"].items()}
@@ -110,20 +146,30 @@ def instance_from_dict(d: dict) -> Instance:
         data[(int(i), int(j))] = float(v)
     wf = Workflow(name=d["workflow_name"], tasks=tasks, edges=edges, data=data)
     nodes = {}
+    utilization = resolve_utilization(d, cfg)
     for k, n in d["nodes"].items():
+        cpu_util, mem_util = utilization[k] if utilization else (None, None)
         nodes[int(k)] = Node(
             nid=int(k), compute=n["compute"], cpu_cap=n["cpu_cap"], mem_cap=n["mem_cap"],
             load=n["load"], load_var=n["load_var"], failure_rate=n["failure_rate"],
-            cost_coef=n["cost_coef"], layer=n["layer"], fault_domain=n["fault_domain"])
+            cost_coef=n["cost_coef"], layer=n["layer"], fault_domain=n["fault_domain"],
+            queue_wait=n.get("queue_wait", 0.0), cpu_util=cpu_util, mem_util=mem_util)
     continuum = Continuum(nodes=nodes, links={})
-    return Instance(iid=d["iid"], workflow=wf, continuum=continuum,
-                    deadline=d["deadline"], recovery_window=d["recovery_window"],
-                    meta=d.get("meta", {}))
+    inst = Instance(
+        iid=d["iid"], workflow=wf, continuum=continuum,
+        deadline=d["deadline"], recovery_window=d["recovery_window"], meta=d.get("meta", {}),
+    )
+    if f4:
+        inst.meta = deepcopy(inst.meta)
+        return _prepare_f4(inst, cfg, get_factory(inst, cfg))
+    return inst
 
 
 def load_instance(path: str | Path, cfg: Config | None = None) -> Instance:
-    inst = instance_from_dict(load_json(path))
     cfg = cfg or load_config()
+    inst = instance_from_dict(load_json(path), cfg)
+    if cfg.get("recovery.model") == "f4":
+        return inst
     factory = get_factory(inst, cfg)
     compute_structural(inst.workflow, inst.continuum, cfg, factory)
     return inst
@@ -141,6 +187,11 @@ def generate_instances(cfg: Config, out: str | Path, *, scale: str = "small",
     """Generate a batch; protocol preparation uses a separate seed/ID namespace."""
     if wf_source != "synthetic" or res_source != "synthetic":
         from .real_inputs import generate_batch
+        if cfg.get("recovery.model") == "f4" and wf_source == "dax":
+            # The workflow parser and F4 file accounting must read the same XML.
+            cfg = deepcopy(cfg)
+            dax_dir = dax_dir or cfg.get("f4.inputs.dax_dir")
+            cfg["f4"]["inputs"]["dax_dir"] = dax_dir
         return generate_batch(cfg, Path(out), scale, n, load, seed, scenarios, iid_prefix, overwrite,
                               wf_source, dax_dir, res_source, alibaba_cache, fd_source, sampling,
                               cluster_cap, capacity_mode)
@@ -151,6 +202,11 @@ def generate_instances(cfg: Config, out: str | Path, *, scale: str = "small",
     n_nodes = cfg["scales"]["resource_nodes"][scale]
     load_level = cfg["scales"]["load_levels"][load]
     wf_types = cfg["workflow_types"]
+    # The development profile inherits a real-trace speed mapping requiring
+    # calibrated layer references. Fully synthetic machines have no such inputs.
+    options = None
+    if separate_utilization(cfg):
+        options = dict(capacity_mode=capacity_mode or "synthetic", fd_source=fd_source or "hash")
     scenarios = list(scenarios) if scenarios else ["tight", "medium", "loose"]
     unknown = [s for s in scenarios if s not in cfg["sla"]["scenarios"]]
     if unknown:
@@ -171,7 +227,7 @@ def generate_instances(cfg: Config, out: str | Path, *, scale: str = "small",
                 raise ValueError(f"Refusing to overwrite frozen instance: {path}")
             inst = build_instance(raw_wf, machines, cfg, iid, scenario,
                                   meta={"scale": scale, "load": load,
-                                        "seed": instance_seed})
+                                        "seed": instance_seed}, node_options=options)
             save_json(instance_to_dict(inst, materialize_links=(n_nodes <= 60), cfg=cfg),
                       path)
             paths.append(path)

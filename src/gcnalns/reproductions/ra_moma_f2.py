@@ -1,4 +1,4 @@
-"""Constraint-aware adaptation of RA-MOMA for the F2 recovery model.
+"""Constraint-aware adaptation of RA-MOMA for critical-time recovery models.
 
 The original Task R baseline remains in ra_moma_faithful. Keep its chromosome,
 operators, three search objectives and CPU clock. Use feasible-first dominance
@@ -10,8 +10,9 @@ from __future__ import annotations
 import math
 
 from ..algorithms.base import topo_node_order
+from ..algorithms.replicas import footprint
 from ..core.cost import compute_cost
-from ..core.schedule_eval import check_fault_domain, compute_schedule
+from ..core.schedule_eval import CRITICAL_TIME_MODELS, check_fault_domain, compute_schedule
 from .ra_moma_faithful import RAMOMAFaithful
 
 EPS = 1e-9
@@ -23,17 +24,12 @@ def _excess(value, bound, scale):
 
 def capacity_violation(instance, sol):
     """Sum of relative per-node CPU and memory overages, including backups."""
-    usage = {}
-    for i, replicas in sol.placement.items():
-        task = instance.workflow.tasks[i]
-        for k in replicas:
-            cpu, mem = usage.get(k, (0.0, 0.0))
-            usage[k] = cpu + task.resource, mem + task.mem
+    cpu, mem = footprint(instance, sol)
     total = 0.0
-    for k, (cpu, mem) in usage.items():
+    for k in dict.fromkeys(k for hosts in sol.placement.values() for k in hosts):
         node = instance.continuum.nodes[k]
-        total += _excess(cpu, node.res_cpu, node.res_cpu)
-        total += _excess(mem, node.res_mem, node.res_mem)
+        total += _excess(cpu[k], node.res_cpu, node.res_cpu)
+        total += _excess(mem[k], node.res_mem, node.res_mem)
     return total
 
 
@@ -43,9 +39,13 @@ class RAMOMAF2(RAMOMAFaithful):
     name = "RA-MOMA-F2"
 
     def __init__(self, cfg, seed=0, *, pop_size=50, intensify_size=5):
-        if cfg.get("recovery.model") != "f2":
-            raise ValueError("RAMOMAF2 requires recovery.model=f2")
+        if cfg.get("recovery.model") not in CRITICAL_TIME_MODELS:
+            raise ValueError("RAMOMAF2 requires recovery.model=f2, f3 or f4")
         super().__init__(cfg, seed, pop_size=pop_size, intensify_size=intensify_size)
+        model = cfg.get("recovery.model").upper()
+        if model == "F4" and cfg.get("f4.revision"):
+            model = "F" + cfg.get("f4.revision")
+        self.name = "RA-MOMA-" + model
 
     @staticmethod
     def _dominates(a, b):
@@ -85,11 +85,17 @@ class RAMOMAF2(RAMOMAFaithful):
         result = self.verifier._verify_deployment(inst, sol, fac, sched)
         self.evaluations += 1
         price = compute_cost(inst, sol, sched, fac, cfg).total
-        violation = (
-            capacity_violation(inst, sol)
-            + _excess(sched.cmax, inst.deadline, inst.deadline)
-            + _excess(result.r_max, result.r_eff, inst.recovery_window)
-        )
+        f4 = cfg.get("recovery.model") == "f4"
+        violation = capacity_violation(inst, sol)
+        if f4 and violation:
+            # F4 stops before fault simulation for resource-infeasible genes.
+            # Preserve capacity gradients instead of treating every such gene
+            # as having the same infinite temporal violation.
+            violation += _excess(sched.cmax, inst.deadline, inst.deadline)
+        else:
+            end = result.c_worst if f4 else sched.cmax
+            violation += _excess(end, inst.deadline, inst.deadline)
+            violation += _excess(result.r_max, result.r_eff, inst.recovery_window)
         feasible = bool(result.feasible) and violation == 0
         if not feasible and not violation:
             # Fail closed for any additional hard constraint of the verifier.

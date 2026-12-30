@@ -20,6 +20,7 @@ from ...core.dag import schedule_order
 from ...core.model import Instance, Solution
 from ...core.schedule_eval import exec_time
 from ...data.links import LinkFactory
+from ..placement import PlacementLoad, candidate_f4
 
 GCNScoreFn = Callable[[int, int], float]
 
@@ -47,6 +48,20 @@ class Repairer:
         self.n_eval = 0
         self.n_pruned = 0
         self.screened_inputs = None
+        self.reset_placement()
+
+    def reset_placement(self):
+        self.load = PlacementLoad(self.inst)
+        self.commits = {}
+        self._scores_f4 = {}
+        return self.load
+
+    def candidate(self, i, k):
+        # Only score a task after all of its predecessors have been placed.
+        # Commits do not change again during this topological insertion.
+        if (i, k) not in self._scores_f4:
+            self._scores_f4[i, k] = candidate_f4(self.inst, self.cfg, i, k, self.commits)
+        return self._scores_f4[i, k]
 
     # -- per-candidate quantities -------------------------------------------
     def _comm_in(self, i: int, k: int, where: dict[int, int],
@@ -57,6 +72,9 @@ class Repairer:
         caller only needs ``comm_in`` (e.g. slack-based ``rec_risk``), and
         ``ready`` is returned as 0.0 to avoid a misleading empty-dict argument.
         """
+        if self.load.f4:
+            c = self.candidate(i, k)
+            return (c.ready if finish is not None else 0.), c.read_time
         if self.screened_inputs is not None and finish is not None:
             known = self.screened_inputs.get((i, k))
             if known is not None:
@@ -83,6 +101,15 @@ class Repairer:
 
     def rec_risk(self, i: int, k: int, comm_in: float) -> float:
         """Estimated passive recovery risk (Spec sec.13)."""
+        if self.load.f4:
+            # Local heuristic for a passive copy. Concurrent reads bound
+            # restart in F4/F4.1. In F4.2 approximate a process failure just
+            # before commit, assuming an immediate in-place retry once ready.
+            # Exact verification accounts for relocation, queues and sources.
+            restart = self.rcv["delta_detect"] + self.rcv["delta_replan"] + comm_in
+            if self.cfg.get("f4.revision") == "4.2":
+                return restart + self.candidate(i, k).duration
+            return restart
         node = self.inst.continuum.nodes[k]
         p_ik = exec_time(self.inst, i, k)
         slack = self.inst.workflow.tasks[i].slack
@@ -98,15 +125,17 @@ class Repairer:
         ready, comm_in = self._comm_in(i, k, where, finish)
         start = max(node_free.get(k, 0.0), ready)
         p_ik = exec_time(self.inst, i, k)
-        ect = start + p_ik
-        # compute cost + incoming communication cost (cross-node predecessor
-        # edges only), consistent with the global C_comm = sum rho_kl * d_ij.
-        comm_cost = self.cfg["cost"]["comm_cost_coef"] * sum(
-            self.inst.workflow.data.get((p, i), 0.0)
-            for p in self.pred[i]
-            if where.get(p) is not None and where.get(p) != k
-        )
-        cost = node.cost_coef * p_ik + comm_cost
+        if self.load.f4:
+            c = self.candidate(i, k)
+            ect, cost = start + c.duration, c.price
+        else:
+            ect = start + p_ik
+            comm_cost = self.cfg["cost"]["comm_cost_coef"] * sum(
+                self.inst.workflow.data.get((p, i), 0.0)
+                for p in self.pred[i]
+                if where.get(p) is not None and where.get(p) != k
+            )
+            cost = node.cost_coef * p_ik + comm_cost
         risk = self.inst.workflow.tasks[i].criticality * self._pfail(i, k)
         recrisk = self.rec_risk(i, k, comm_in)
         load = used_cpu.get(k, 0.0) / max(node.cpu_cap, 1e-9)
@@ -162,10 +191,10 @@ class Repairer:
         self.n_eval += 1
         task = self.inst.workflow.tasks[i]
         node = self.inst.continuum.nodes[k]
-        if used_cpu.get(k, 0.0) + task.resource > node.res_cpu + 1e-9:
-            self.n_pruned += 1
-            return False
-        if used_mem.get(k, 0.0) + task.mem > node.res_mem + 1e-9:
+        fits = (self.load.fits(i, k) if self.load.f4 else
+                (used_cpu.get(k, 0.) + task.resource <= node.res_cpu + 1e-9 and
+                 used_mem.get(k, 0.) + task.mem <= node.res_mem + 1e-9))
+        if not fits:
             self.n_pruned += 1
             return False
         if forbid_domains and node.fault_domain in forbid_domains:
@@ -173,7 +202,8 @@ class Repairer:
             return False
         # no-fault deadline pre-screen: eft is a lower bound on i's finish
         ready, _ = self._comm_in(i, k, where, finish)
-        eft = max(node_free.get(k, 0.0), ready) + exec_time(self.inst, i, k)
+        duration = self.candidate(i, k).duration if self.load.f4 else exec_time(self.inst, i, k)
+        eft = max(node_free.get(k, 0.0), ready) + duration
         if eft > self.inst.deadline + 1e-9:
             self.n_pruned += 1
             return False
@@ -188,16 +218,23 @@ def _apply_place(repairer: Repairer, sol: Solution, i: int, nodes: list[int],
                  active: bool, where, finish, node_free, used_cpu, used_mem) -> None:
     """Commit a placement for task i and update tentative state."""
     inst = repairer.inst
-    task = inst.workflow.tasks[i]
     fins = {}
     for k in nodes:
         ready, _ = repairer._comm_in(i, k, where, finish)
         start = max(node_free.get(k, 0.0), ready)
-        fin = start + exec_time(inst, i, k)
+        duration = (repairer.candidate(i, k).duration if repairer.load.f4
+                    else exec_time(inst, i, k))
+        fin = start + duration
         fins[k] = fin
         node_free[k] = fin
-        used_cpu[k] = used_cpu.get(k, 0.0) + task.resource
-        used_mem[k] = used_mem.get(k, 0.0) + task.mem
+        if repairer.load.f4:
+            repairer.load.add(i, k)
+        else:
+            task = inst.workflow.tasks[i]
+            used_cpu[k] = used_cpu.get(k, 0.) + task.resource
+            used_mem[k] = used_mem.get(k, 0.) + task.mem
+    if repairer.load.f4:
+        repairer.commits[i] = fins
     eff_k = min(fins, key=lambda k: fins[k])
     finish[i] = fins[eff_k]
     where[i] = eff_k

@@ -30,6 +30,26 @@ def get_scheduler(name: str):
     """Return the Scheduler class for ``name`` (incl. ALNS / GCN-ALNS)."""
     if name in _BASE:
         return _BASE[name]
+    if name == "Longest-First+R1":
+        from .longest_first import LongestFirst
+        return LongestFirst
+    if name == "Longest-First-Search+R1":
+        from .longest_first_search import LongestFirstSearch
+        return LongestFirstSearch
+    if name.startswith("BA-HEFT"):
+        from .ba_rules_f42 import BAHeftR1, BAHeftCheap, BAHeftR1Cheap, BAHeftBestOfThree
+        for method in (BAHeftR1, BAHeftCheap, BAHeftR1Cheap, BAHeftBestOfThree):
+            if method.name == name:
+                return method
+    if name == "RC-ALNS-v3":
+        from .rc_alns_v3 import RCALNSV3
+        return RCALNSV3
+    if name == "RC-ALNS-v3.1":
+        from .rc_alns_v31 import RCALNSV31
+        return RCALNSV31
+    if name == "RC-ALNS-v3.2":
+        from .rc_alns_v32 import RCALNSV32
+        return RCALNSV32
     if name.endswith(("+RA", "+RA+R1")):
         from .ra_repair import repair_scheduler
         return repair_scheduler(name)

@@ -63,57 +63,50 @@ def joint_repair(inst, sol, removed, repairer, m_max, rng, *, parent=None):
     Callers without a parent use first fit for the reservation. Return None when
     no complete reservation is found. No deliberately overfull fallback is used.
     """
-    nodes, tasks, removed = inst.continuum.nodes, inst.workflow.tasks, set(removed)
+    nodes, removed = inst.continuum.nodes, set(removed)
     where, finish = {}, {}
     free = dict.fromkeys(nodes, 0.0)
-    cpu, mem = dict(free), dict(free)
-    for i, hosts in sol.placement.items():
-        if i in removed:
-            continue
-        for k in hosts:
-            cpu[k] += tasks[i].resource
-            mem[k] += tasks[i].mem
+    load = repairer.reset_placement()
+    load.reserve(sol, removed)
     order = schedule_order(inst.workflow, repairer.cfg)
     reserved = {}
     for i in order:
         if i not in removed:
             continue
-        t = tasks[i]
         if parent is not None:
             k = parent.placement[i][0]
-            if cpu[k]+t.resource > nodes[k].res_cpu+1e-9 or mem[k]+t.mem > nodes[k].res_mem+1e-9:
+            if not load.fits(i, k):
                 return None
         else:
-            k = next((k for k, node in nodes.items()
-                      if cpu[k]+t.resource <= node.res_cpu+1e-9
-                      and mem[k]+t.mem <= node.res_mem+1e-9), None)
+            k = next((k for k in nodes if load.fits(i, k)), None)
             if k is None:
                 return None
         reserved[i] = k
-        cpu[k] += t.resource
-        mem[k] += t.mem
+        load.add(i, k)
     for i in order:
-        t = tasks[i]
         if i not in removed:
             hosts, active = sol.placement[i], sol.mode[i]
             for k in hosts:
-                cpu[k] -= t.resource
-                mem[k] -= t.mem
+                load.remove(i, k)
         else:
             k = reserved[i]
-            cpu[k] -= t.resource
-            mem[k] -= t.mem
+            load.remove(i, k)
             hosts = []
             for _ in range(2 if m_max > 1 and rng.random() < 0.5 else 1):
                 domains = {nodes[k].fault_domain for k in hosts}
                 pool = [k for k, n in nodes.items() if n.fault_domain not in domains
-                        and cpu[k]+t.resource <= n.res_cpu+1e-9 and mem[k]+t.mem <= n.res_mem+1e-9]
+                        and load.fits(i, k)]
                 if not pool:
                     break
                 cheap = rng.random() < 0.5
                 size = max(1, int(len(pool)*rng.random()))
                 pool = [pool[x] for x in rng.permutation(len(pool))[:size]]
-                if cheap:
+                if load.f4:
+                    def metric(k):
+                        c = repairer.candidate(i, k)
+                        return c.price if cheap else c.finish(free[k])
+                    hosts.append(min(pool, key=metric))
+                elif cheap:
                     hosts.append(min(pool, key=lambda k: nodes[k].cost_coef*exec_time(inst, i, k)))
                 else:
                     hosts.append(min(pool, key=lambda k: max(
@@ -121,7 +114,7 @@ def joint_repair(inst, sol, removed, repairer, m_max, rng, *, parent=None):
             if not hosts:
                 return None
             active = len(hosts) > 1
-        _apply_place(repairer, sol, i, hosts, active, where, finish, free, cpu, mem)
+        _apply_place(repairer, sol, i, hosts, active, where, finish, free, load.cpu, load.mem)
     sol.order = topo_node_order(inst, sol, repairer.cfg)
     return sol if check_resource_feasibility(inst, sol) else None
 
@@ -146,6 +139,43 @@ class V3Round(Start):
         late, short = max(0.0, sched.cmax-inst.deadline), max(0.0, -r_eff)
         return (price+self.w_dead*late+self.w_pen*short, price, sched, 0.0, r_eff,
                 late <= 1e-9, late+short)
+
+    def _begin_iteration(self):
+        if self.pending:
+            self.iterations.append(time.process_time()-self.clock.start)
+        self.pending = True
+        self.clock.read()
+        self.event_step += 1
+
+    def _joint(self, inst, cur, cand, removed, repairer):
+        return joint_repair(inst, cand, removed, repairer, self.m_max, self.rng, parent=cur)
+
+    def _proposal(self, inst, fac, cur, cur_e, names, weights):
+        """Return the candidate and the operators that should receive credit."""
+        rng = self.rng
+        picks = [self._roulette(n, w) for n, w in zip(names, weights)]
+        destroy, repair = picks
+        budget = max(effective_budget(inst, min(cur_e[2].cmax, inst.deadline)), 0.0)
+        repairer = Repairer(inst, fac, self.cfg, budget, None, ablation=self.ablation)
+        cand = cur.clone()
+        self._begin_iteration()
+        if destroy == "few":
+            removed = few_removal(cand, rng)
+        elif destroy == "violated":
+            removed = violated_removal(self, inst, cand, cur_e[6])
+        else:
+            removed = DESTROY_OPS[destroy](inst, cand, self.cfg, rng, None)
+        if repair == "joint":
+            if self._joint(inst, cur, cand, removed, repairer) is None:
+                # This is possible with an infeasible starting solution.
+                # Keep the normal weight/temperature/iteration accounting.
+                self.joint_rejections += 1
+                cand = None
+        elif repair == "promote":
+            promote_repair(self, inst, cand, removed, repairer, fac)
+        else:
+            REPAIR_OPS[repair](inst, cand, removed, repairer, self.m_max)
+        return cand, picks
 
     def _search(self, inst):
         t0 = time.perf_counter()
@@ -209,7 +239,7 @@ class V3Round(Start):
                             self.first_feasible_iter = self.event_step
                     return
                 self.vio.pop(deployment_key(sol), None)
-                _record_failed_pool_key(self, sol, e)
+                _record_failed_pool_key(self, sol, e, result)
                 e[4] = False
 
         cur = self._initial_solution(inst, fac, None, None)
@@ -219,32 +249,7 @@ class V3Round(Start):
         temperature, stale, restarts = self.T0, 0, self.restarts
         for step in range(1, self.max_iter+1):
             now, record = value(cur_e), value(best_e)
-            picks = [self._roulette(n, w) for n, w in zip(names, weights)]
-            destroy, repair = picks
-            budget = max(effective_budget(inst, min(cur_e[2].cmax, inst.deadline)), 0.0)
-            repairer = Repairer(inst, fac, self.cfg, budget, None, ablation=self.ablation)
-            cand = cur.clone()
-            if self.pending:
-                self.iterations.append(time.process_time()-self.clock.start)
-            self.pending = True
-            self.clock.read()
-            self.event_step += 1
-            if destroy == "few":
-                removed = few_removal(cand, rng)
-            elif destroy == "violated":
-                removed = violated_removal(self, inst, cand, cur_e[6])
-            else:
-                removed = DESTROY_OPS[destroy](inst, cand, self.cfg, rng, None)
-            if repair == "joint":
-                if joint_repair(inst, cand, removed, repairer, self.m_max, rng, parent=cur) is None:
-                    # This is possible with an infeasible starting solution.
-                    # Keep the normal weight/temperature/iteration accounting.
-                    self.joint_rejections += 1
-                    cand = None
-            elif repair == "promote":
-                promote_repair(self, inst, cand, removed, repairer, fac)
-            else:
-                REPAIR_OPS[repair](inst, cand, removed, repairer, self.m_max)
+            cand, picks = self._proposal(inst, fac, cur, cur_e, names, weights)
             e = evaluate(cand) if cand is not None else None
             limit = max(now-1e-9,
                         now-max(temperature, 1e-9)*math.log(max(rng.random(), 1e-300)))
@@ -289,8 +294,10 @@ class V3Round(Start):
 class RCALNSV3(RCALNSV22):
     name = "RC-ALNS-v3"
 
-    def __init__(self, v2_cfg, v12_cfg, seed=0, *, options=None):
-        super().__init__(v2_cfg, v12_cfg, seed)
+    def __init__(self, v2_cfg, v12_cfg=None, seed=0, *, options=None):
+        # The single F4 profile carries both sets of switches. Historical
+        # callers continue to supply two separate configurations.
+        super().__init__(v2_cfg, v2_cfg if v12_cfg is None else v12_cfg, seed)
         self.v3 = options or V3Options()
         if self.v3.m_max not in (1, 2):
             raise ValueError("V3 requires one or two replicas")

@@ -12,6 +12,7 @@ the modeling document:
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from math import isclose, isfinite
 from typing import Optional
 
 # ---------------------------------------------------------------------------
@@ -26,7 +27,7 @@ class Task:
     tid: int
     workload: float            # w_i, computation workload (MI)
     resource: float = 1.0      # sigma_i, resource demand (cores)
-    mem: float = 1.0           # memory demand (GB)
+    mem: float = 1.0           # in the same units as mem_cap (normalized for Alibaba)
     # Structural attributes (filled by dag analysis, independent of placement)
     criticality: float = 0.0   # h_i in [0, 1]
     ranku: float = 0.0         # upward rank
@@ -46,8 +47,8 @@ class Node:
     nid: int
     compute: float             # c_k / f_k, compute capability (MI/s)
     cpu_cap: float             # R_k^cap (cores)
-    mem_cap: float             # memory capacity (GB)
-    load: float                # u_k current utilization [0, 1]
+    mem_cap: float             # memory capacity (normalized units for Alibaba)
+    load: float                # aggregate utilization used for scoring and legacy capacity
     load_var: float            # load variance / volatility
     failure_rate: float        # lambda_k (s^-1)
     cost_coef: float           # rho_k unit compute cost ($/s)
@@ -55,15 +56,29 @@ class Node:
     fault_domain: str          # fd_k
     queue_wait: float = 0.0    # estimated queueing delay (s)
     degree: int = 0            # topological degree in physical network
+    cpu_util: float | None = None
+    mem_util: float | None = None
+
+    def __post_init__(self):
+        if not isfinite(self.queue_wait) or self.queue_wait < 0:
+            raise ValueError(f"Invalid queue_wait on node {self.nid}")
+        if self.cpu_util is None and self.mem_util is None:
+            return  # Historical nodes retain the aggregate-load model.
+        for u in (self.cpu_util, self.mem_util):
+            if u is None or not 0.0 <= u <= 1.0:
+                raise ValueError(f"Node {self.nid} needs both cpu_util and mem_util in [0, 1]")
+        if not isclose(self.load, (self.cpu_util+self.mem_util)/2, abs_tol=1e-9, rel_tol=0):
+            raise ValueError(f"Node {self.nid} load does not match CPU and memory utilization")
+        if not all(isfinite(x) and x > 0 for x in (self.cpu_cap, self.mem_cap)):
+            raise ValueError(f"Invalid capacity on node {self.nid}")
 
     @property
     def res_cpu(self) -> float:
-        """Remaining CPU capacity = cap * (1 - load)."""
-        return self.cpu_cap * (1.0 - self.load)
+        return self.cpu_cap * (1.0 - (self.load if self.cpu_util is None else self.cpu_util))
 
     @property
     def res_mem(self) -> float:
-        return self.mem_cap * (1.0 - self.load)
+        return self.mem_cap * (1.0 - (self.load if self.mem_util is None else self.mem_util))
 
 
 @dataclass
