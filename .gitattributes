@@ -17,6 +17,7 @@ results/real_v1/v5/lo/*.csv -text
 results/v31_dev/pilot_f42_01/** -text
 results/v32_dev/pilot_f42_01/** -text
 results/v33_dev/pilot_f42_01/** -text
+results/v33_dev/check_f42_02/** -text
 # Preserve the source bytes used by the frozen development input checks.
 results/real_v1/v5/medium60/instances/*.json text eol=crlf
 data/real/dev195_inputs.json text eol=lf

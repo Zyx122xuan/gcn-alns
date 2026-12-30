@@ -1,0 +1,3634 @@
+{
+  "inputs": {
+    "train_Epigenomics_small_high_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Epigenomics_small_high_r4_tight_draw1_real.json",
+      "sha": "62cf59c8a3a1f1316b2702f075bcc8225820197f6ab0045da268318dc0600c36",
+      "n": 24,
+      "family": "Epigenomics",
+      "size": "small",
+      "load": "high",
+      "window": 107,
+      "sla": "tight"
+    },
+    "train_Epigenomics_small_low_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Epigenomics_small_low_r4_tight_draw1_real.json",
+      "sha": "9bb07e68252ec691675c0300f204c36527e100fc7cfcf3952853e0dd0c6a7af2",
+      "n": 24,
+      "family": "Epigenomics",
+      "size": "small",
+      "load": "low",
+      "window": 90,
+      "sla": "tight"
+    },
+    "train_Epigenomics_small_medium_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Epigenomics_small_medium_r4_tight_draw1_real.json",
+      "sha": "3b0270c630bf202810bd4e827b7f280da345bda6c02b36c6c4de4258f4ed8df3",
+      "n": 24,
+      "family": "Epigenomics",
+      "size": "small",
+      "load": "medium",
+      "window": 72,
+      "sla": "tight"
+    },
+    "train_LIGO_small_high_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_LIGO_small_high_r4_tight_draw1_real.json",
+      "sha": "d82942c66f63067e271a79bdacb5061660f01ad0230196c0fbeb3eaff1c9a966",
+      "n": 30,
+      "family": "LIGO",
+      "size": "small",
+      "load": "high",
+      "window": 107,
+      "sla": "tight"
+    },
+    "train_LIGO_small_low_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_LIGO_small_low_r4_tight_draw1_real.json",
+      "sha": "26615ee743f8b0d147bcd4fa7ef9272113ccb557865a836eb214dfa73941b81c",
+      "n": 30,
+      "family": "LIGO",
+      "size": "small",
+      "load": "low",
+      "window": 90,
+      "sla": "tight"
+    },
+    "train_LIGO_small_medium_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_LIGO_small_medium_r4_tight_draw1_real.json",
+      "sha": "09ca0a35c60bc1aed51f4791b07bc8684f4ecea493cef86ad611637b671ce2e8",
+      "n": 30,
+      "family": "LIGO",
+      "size": "small",
+      "load": "medium",
+      "window": 72,
+      "sla": "tight"
+    },
+    "train_Montage_small_high_r5_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Montage_small_high_r5_tight_draw1_real.json",
+      "sha": "0d73cf347da658ee0f0d70211d30cffb4ccd438cd2faf49f343ea35dda08276c",
+      "n": 25,
+      "family": "Montage",
+      "size": "small",
+      "load": "high",
+      "window": 107,
+      "sla": "tight"
+    },
+    "train_Montage_small_low_r5_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Montage_small_low_r5_tight_draw1_real.json",
+      "sha": "c76a8a17fbbfecd86e3b4690dcb31491cae1a5a87cb781fa7dfff21304de70b2",
+      "n": 25,
+      "family": "Montage",
+      "size": "small",
+      "load": "low",
+      "window": 90,
+      "sla": "tight"
+    },
+    "train_Montage_small_medium_r5_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Montage_small_medium_r5_tight_draw1_real.json",
+      "sha": "770a313e5be1cdbd2cf813f4e4d57b31e4ad7ce76f72ac44acbf3743686a6784",
+      "n": 25,
+      "family": "Montage",
+      "size": "small",
+      "load": "medium",
+      "window": 72,
+      "sla": "tight"
+    },
+    "train_SIPHT_small_high_r3_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_SIPHT_small_high_r3_tight_draw1_real.json",
+      "sha": "9d9192306e415edbffdefbb6c98f0740cb29608b4425bd99647b6b9885616528",
+      "n": 29,
+      "family": "SIPHT",
+      "size": "small",
+      "load": "high",
+      "window": 107,
+      "sla": "tight"
+    },
+    "train_SIPHT_small_low_r3_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_SIPHT_small_low_r3_tight_draw1_real.json",
+      "sha": "4324074a37ea0502ad9a76c2b8aa5be70edcdea36ca43ef8c3ca1ca7a52e1e8b",
+      "n": 29,
+      "family": "SIPHT",
+      "size": "small",
+      "load": "low",
+      "window": 90,
+      "sla": "tight"
+    },
+    "train_SIPHT_small_medium_r3_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_SIPHT_small_medium_r3_tight_draw1_real.json",
+      "sha": "61cae5d7f7390f1c26240730a80e64beee75e6772d2849f8aa0eaa07057f29d6",
+      "n": 29,
+      "family": "SIPHT",
+      "size": "small",
+      "load": "medium",
+      "window": 72,
+      "sla": "tight"
+    },
+    "v5_CyberShake_medium_high_tight_3": {
+      "path": "results/real_v1/v5/medium60/instances/v5_CyberShake_medium_high_tight_3.json",
+      "sha": "2c3fe47f0187d5795cb5593a295bc9bf693a3811c8526165d06f8781f8013119",
+      "n": 100,
+      "family": "CyberShake",
+      "size": "medium60",
+      "load": "high",
+      "window": 84,
+      "sla": "tight"
+    },
+    "v5_CyberShake_medium_low_tight_2": {
+      "path": "results/real_v1/v5/medium60/instances/v5_CyberShake_medium_low_tight_2.json",
+      "sha": "0a85fcb8bab6940adbe8d7ede6b1e83f599d6ee90234c8426c1e9d86d637fce4",
+      "n": 100,
+      "family": "CyberShake",
+      "size": "medium60",
+      "load": "low",
+      "window": 0,
+      "sla": "tight"
+    },
+    "v5_CyberShake_medium_medium_tight_1": {
+      "path": "results/real_v1/v5/medium60/instances/v5_CyberShake_medium_medium_tight_1.json",
+      "sha": "e1788ad22a351a6694a2caaf91cf4511b33f54cd21239b6d87d3af76a8c75ddc",
+      "n": 100,
+      "family": "CyberShake",
+      "size": "medium60",
+      "load": "medium",
+      "window": 7,
+      "sla": "tight"
+    },
+    "v5_Epigenomics_medium_low_tight_1": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Epigenomics_medium_low_tight_1.json",
+      "sha": "17367201ac13b44d026823cdc91c2cdc55c16670f600d573ceefefb72589468e",
+      "n": 100,
+      "family": "Epigenomics",
+      "size": "medium60",
+      "load": "low",
+      "window": 26,
+      "sla": "tight"
+    },
+    "v5_Epigenomics_medium_medium_tight_0": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Epigenomics_medium_medium_tight_0.json",
+      "sha": "dc4148de1f05f6f4778146e445e0c1dff80a105f5ffe1205187aa8dbe38011b6",
+      "n": 100,
+      "family": "Epigenomics",
+      "size": "medium60",
+      "load": "medium",
+      "window": 49,
+      "sla": "tight"
+    },
+    "v5_Epigenomics_medium_medium_tight_3": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Epigenomics_medium_medium_tight_3.json",
+      "sha": "bc56087c46ac55d559fdd2e5723cdba0d936bd28cf86faf9efeb5881449a1647",
+      "n": 100,
+      "family": "Epigenomics",
+      "size": "medium60",
+      "load": "medium",
+      "window": 7,
+      "sla": "tight"
+    },
+    "v5_LIGO_medium_low_tight_0": {
+      "path": "results/real_v1/v5/medium60/instances/v5_LIGO_medium_low_tight_0.json",
+      "sha": "6c9e4faf98bab0167b2cb8ec002fb9689a1c6709f59cbc3c49bc3204acd5eed3",
+      "n": 100,
+      "family": "LIGO",
+      "size": "medium60",
+      "load": "low",
+      "window": 0,
+      "sla": "tight"
+    },
+    "v5_LIGO_medium_low_tight_3": {
+      "path": "results/real_v1/v5/medium60/instances/v5_LIGO_medium_low_tight_3.json",
+      "sha": "32c4e46028eafa1ea90916bf184450aaf2adeca83cbd4453b205998bca1e7bfd",
+      "n": 100,
+      "family": "LIGO",
+      "size": "medium60",
+      "load": "low",
+      "window": 26,
+      "sla": "tight"
+    },
+    "v5_LIGO_medium_medium_tight_2": {
+      "path": "results/real_v1/v5/medium60/instances/v5_LIGO_medium_medium_tight_2.json",
+      "sha": "88e94abe4a28aa85e852acd64b5d46cfe66546dc7066e105e79f73ae3f1ab2ed",
+      "n": 100,
+      "family": "LIGO",
+      "size": "medium60",
+      "load": "medium",
+      "window": 49,
+      "sla": "tight"
+    },
+    "v5_Montage_medium_low_tight_0": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Montage_medium_low_tight_0.json",
+      "sha": "27860c15a561c3cd82c962f67d29c9ee99f2c63f33ecec33008f2c16bc9b8a1c",
+      "n": 100,
+      "family": "Montage",
+      "size": "medium60",
+      "load": "low",
+      "window": 0,
+      "sla": "tight"
+    },
+    "v5_Montage_medium_low_tight_3": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Montage_medium_low_tight_3.json",
+      "sha": "bdf5149060416979c8a509095812e86b08d68cd23c4a84436523357a579d79fe",
+      "n": 100,
+      "family": "Montage",
+      "size": "medium60",
+      "load": "low",
+      "window": 26,
+      "sla": "tight"
+    },
+    "v5_Montage_medium_medium_tight_2": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Montage_medium_medium_tight_2.json",
+      "sha": "b50e1775b0a87f96fc363e080cb7e421397ad318511a1a0ede4a66a2a162b164",
+      "n": 100,
+      "family": "Montage",
+      "size": "medium60",
+      "load": "medium",
+      "window": 49,
+      "sla": "tight"
+    },
+    "v5_SIPHT_medium_high_tight_3": {
+      "path": "results/real_v1/v5/medium60/instances/v5_SIPHT_medium_high_tight_3.json",
+      "sha": "46301c1ea4c5b777183f32ad876589de99e3023db1b098d07d24ce80a5d01981",
+      "n": 100,
+      "family": "SIPHT",
+      "size": "medium60",
+      "load": "high",
+      "window": 84,
+      "sla": "tight"
+    },
+    "v5_SIPHT_medium_low_tight_2": {
+      "path": "results/real_v1/v5/medium60/instances/v5_SIPHT_medium_low_tight_2.json",
+      "sha": "37f3f288a0ba37ff701a0a8c9548553d3de50efab93181630cee063b55c6cec4",
+      "n": 100,
+      "family": "SIPHT",
+      "size": "medium60",
+      "load": "low",
+      "window": 0,
+      "sla": "tight"
+    },
+    "v5_SIPHT_medium_medium_tight_1": {
+      "path": "results/real_v1/v5/medium60/instances/v5_SIPHT_medium_medium_tight_1.json",
+      "sha": "5a87ce8aa8c5f2d7368424407568ef1cbc6f93e8ef048d8e4ffb5c7aed449e57",
+      "n": 100,
+      "family": "SIPHT",
+      "size": "medium60",
+      "load": "medium",
+      "window": 7,
+      "sla": "tight"
+    }
+  },
+  "diagnostic_only": [
+    "v5_CyberShake_medium_high_tight_0",
+    "v5_Epigenomics_medium_high_tight_2",
+    "v5_LIGO_medium_high_tight_1",
+    "v5_Montage_medium_high_tight_1",
+    "v5_SIPHT_medium_high_tight_0"
+  ],
+  "jobs": [
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_medium_tight_1",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_3",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1108,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1108,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_3",
+      "seed": 1108,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_medium_tight_2",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_3",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_low_tight_2",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_low_tight_0",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_medium_tight_1",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_low_tight_1",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_medium_tight_0",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_3",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1106,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1106,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_low_tight_2",
+      "seed": 1106,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1107,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1107,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1107,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_Montage_medium_medium_tight_2",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_3",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1110,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1110,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1110,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1109,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1109,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_low_tight_0",
+      "seed": 1109,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1103,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 1105,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1102,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v33_noearly"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 1104,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 1101,
+      "method": "v33_noearly"
+    }
+  ],
+  "methods": {
+    "v32": "RC-ALNS-v3.2",
+    "v33": "RC-ALNS-v3.3",
+    "v33_noearly": "RC-ALNS-v3.3 (early_r1=False)"
+  },
+  "seeds": {
+    "medium60": [
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107,
+      1108,
+      1109,
+      1110
+    ],
+    "small": [
+      1101,
+      1102,
+      1103,
+      1104,
+      1105
+    ]
+  },
+  "rates": [
+    0.1,
+    0.5,
+    2.0
+  ],
+  "previous_sha": "845d5932221c220c6919887c2bb0e13808edbaf8745b247f10495a2e3889c18d",
+  "python": "3.12.4",
+  "numpy": "1.26.4",
+  "config_hash": "d69dbd62dbd3a852c12ebabe9a70ad467bf570a909f5a0f54ceba14c0e5c9d39",
+  "options": {
+    "v32": {
+      "group_probability": 0.2,
+      "wide_joint_probability": 0.2,
+      "wide_joint_fraction": 0.5,
+      "scarcity_probability": 0.15,
+      "chain_probability": 0.15
+    },
+    "v33": {
+      "group_probability": 0.2,
+      "wide_joint_probability": 0.2,
+      "wide_joint_fraction": 0.5,
+      "scarcity_probability": 0.15,
+      "chain_probability": 0.15,
+      "enabled": true,
+      "refresh": false,
+      "early_r1": true,
+      "reset_after": 50,
+      "refresh_after": 25,
+      "penalty_factor": 1.05,
+      "penalty_max": 10000.0
+    },
+    "v33_noearly": {
+      "group_probability": 0.2,
+      "wide_joint_probability": 0.2,
+      "wide_joint_fraction": 0.5,
+      "scarcity_probability": 0.15,
+      "chain_probability": 0.15,
+      "enabled": true,
+      "refresh": false,
+      "early_r1": false,
+      "reset_after": 50,
+      "refresh_after": 25,
+      "penalty_factor": 1.05,
+      "penalty_max": 10000.0
+    }
+  },
+  "code": {
+    "src/gcnalns/__init__.py": "ec59fd2bf075157aed2fadf7f4cec69fedffc73bc9c59b85a37afdda548a1024",
+    "src/gcnalns/ablations/v11.py": "225255b636c16ec701ebd6dcb1fb80b8b5589b7f802644476cd109f17537ecea",
+    "src/gcnalns/ablations/v12.py": "dae8dc733c5190b5a6b8667ddbf1275763f7034442dee89cb172bdf714572cfe",
+    "src/gcnalns/ablations/v12_a1.py": "e137d21c5c059727bda455a89ffd6e0d50caed905bd89c59887a4062fe3506c3",
+    "src/gcnalns/ablations/v21.py": "4b0cc2ec2aa0ab66ba3a32bd3f36d4df5bcadfc7194145461d448f48f8a38e4a",
+    "src/gcnalns/algorithms/__init__.py": "cd4b0482b6fc2447ca855fc9eafac152f6ac3d6fc3086f0354fd4d76659943ff",
+    "src/gcnalns/algorithms/alns/__init__.py": "3fe50c5f40ea9141e9db823893418a5c150cc06ed4511588c53bab51b91bc67a",
+    "src/gcnalns/algorithms/alns/insertion.py": "fa1f973bf7d8b78bd995a013f54ba98c42ea5a2e4c9f4366b3d908b77fc79bc1",
+    "src/gcnalns/algorithms/alns/operators.py": "8ea08e1ae1e3851238c774fc16a9dfe2dbeb82c8dac4a5a53fb4af5eacd8adf3",
+    "src/gcnalns/algorithms/alns/pruning.py": "61615d37910f74724c769446e955b6a01ff97e015202a847dc88ab52810c4712",
+    "src/gcnalns/algorithms/alns/solver.py": "a3333bd059a780e08999353cb61e3c331da857c94f42bac4ff72f7350d489334",
+    "src/gcnalns/algorithms/alns/worst_node.py": "4521086cf72c65c5d0ea224c39a5029ccbf1205c46fdd9fe4828628187469279",
+    "src/gcnalns/algorithms/ba_heft.py": "0af75437f03131b44d2580ccf4257184df5debb24b9b2b3d8104a94b2d228be3",
+    "src/gcnalns/algorithms/ba_rules_f42.py": "1b68ac20188e1cd74ca3e25f51f2410ab9c9297cf1c27edf19b8a9a4c337adfa",
+    "src/gcnalns/algorithms/base.py": "bef420d971fa589c0a723fa06a2d9a17cabdaa5a353229727d839469b8aeaa0b",
+    "src/gcnalns/algorithms/baselines.py": "149dc24790cfc3f11bccec2db19d777aeb9c4c1423ea436cb49b44ec57341175",
+    "src/gcnalns/algorithms/gcn_alns.py": "b44739d53bf4ba1bae77d61214fe0eb3e72d5661d19f499c333438b649411022",
+    "src/gcnalns/algorithms/heft.py": "ad6388cd0441a55906245af390d2ba8b2ae4ea09c2f06ac011f719f4457e11e6",
+    "src/gcnalns/algorithms/longest_first.py": "fdc37350ae9f9a123bd69d9143cde78e014acfcff353f65d4e12224082e699f1",
+    "src/gcnalns/algorithms/longest_first_search.py": "2b2673d8c6870fc2b81db4c17443e92fab779a215203229f4e1a1abe9ea67349",
+    "src/gcnalns/algorithms/placement.py": "5d4415f60d6ff33f3bc4e262851467949a3b86591b5b4ec486399f568a49cdc1",
+    "src/gcnalns/algorithms/ra_repair.py": "26e527bda8f7a70c130af126fd4a96ac47d4a0bdd47a2608e277db7ea0bc9f2e",
+    "src/gcnalns/algorithms/rc_alns.py": "ccda43a5369f40345b53916d495dcff794799dcbd2693bdd8ab0c3abfff91663",
+    "src/gcnalns/algorithms/rc_alns_b.py": "3957b01d88b54bf13e0e0da72acfaf26d8e9f890393e0a9b5515dc21122a1be0",
+    "src/gcnalns/algorithms/rc_alns_b_v12.py": "80679c4daaff58573df33584fd10d1babcf4ce2abfcffaacf2778ad35fa5f685",
+    "src/gcnalns/algorithms/rc_alns_v2.py": "744c1553c2d8ca1ceb6224a16df76bb79d44bd5175e01d0eba00750992d3cd34",
+    "src/gcnalns/algorithms/rc_alns_v21.py": "931823bafb23679595484b6aac244de06bc971a65d4563b29294d8b200f5bdf9",
+    "src/gcnalns/algorithms/rc_alns_v22.py": "4fda104a1eab73c49569e0de44612b336801fc414dc8f4ee0acb30767f5d3c92",
+    "src/gcnalns/algorithms/rc_alns_v23.py": "d2f8ad9137a49959e728001230762a1219d0acd1bcea2893e24da21376c986a6",
+    "src/gcnalns/algorithms/rc_alns_v3.py": "3cae26a3f5b6fc5c3d0183d2a71bbcdb1e915ea01bce3f4e641c45e55f73fcbc",
+    "src/gcnalns/algorithms/rc_alns_v31.py": "c716d497f5267337f1313d2684677a940f5e934b06873daac02bc1db95953116",
+    "src/gcnalns/algorithms/rc_alns_v32.py": "2fbfb8a3e63b5e64cfd0c616aa16d7d0fe054dda04c6e7577083ee16a0ac9793",
+    "src/gcnalns/algorithms/rc_alns_v33.py": "a482b520cac4666220fa9a95359d39b52b3e5e15b84f56c0ac3773703edb53a5",
+    "src/gcnalns/algorithms/registry.py": "3b357dfd4511224376f6384d3ae98ac203162b1ce09451f280f3e319fd21ac8c",
+    "src/gcnalns/algorithms/replica_groups.py": "3dd63f0d3fb516a9e724c52b328b126f180e02032c2db4e7b0f6b3bbd49ef769",
+    "src/gcnalns/algorithms/replicas.py": "c474bfcff238d57ff1603fd5aeb5ab52d17b4c17227e957030af8618d4355945",
+    "src/gcnalns/algorithms/v32_chain.py": "1a246fa7aa97f5aa0d3397429b51fa7a03654a4c44b4586c11404d3d66f3204d",
+    "src/gcnalns/algorithms/v32_profile.py": "beeaa4e40a320268d003a1abcb9cbc9fc05eb3aea5ca37a51b98c8f3ead02cbf",
+    "src/gcnalns/algorithms/v32_scarcity.py": "ecb945dd88531b5634d970c6743090707400004b0fd3545d89ca72e903fd9fb3",
+    "src/gcnalns/algorithms/v33_refresh.py": "2cf9543a4fd3d791caf44d84038e5281f2325a8584b9ee94e311103a7e88e480",
+    "src/gcnalns/config.py": "8255cf1b4016e3065a4df23e0077568e54bff813482d4523eba74c89761115f4",
+    "src/gcnalns/core/__init__.py": "ab4fcae9b185cf95fd31cac47fa0b26b10fbae69bf53ac722416d43a1e252973",
+    "src/gcnalns/core/cost.py": "a7dd3e4477e3926757b9a6b76fcde0843b1d2a912185dcfc77a2a80b654abe0a",
+    "src/gcnalns/core/dag.py": "8432d8aeeaa4e4bd59d9eeb1596adce24f730c9e06eb1cb74a64a8b606103be8",
+    "src/gcnalns/core/f4_io.py": "f18fc0eea8c78e17aa4ce2ecc71342f98572e9f4b12658650c0978f29e5847c0",
+    "src/gcnalns/core/fast_f42.py": "e20c9f60c8c9c1822d5a14ea49a59f65981db6db2a1645682a436c7de6d29deb",
+    "src/gcnalns/core/fault_set.py": "4f67c55774f1e2ccedd8ff5a0d28a897007c728bfea0cd9f31192e5ece56c321",
+    "src/gcnalns/core/model.py": "8047223ced869083e3624b69f1580ada9aa07a5a50eb8f270f315b2d629654f5",
+    "src/gcnalns/core/protection.py": "bac8d85dcf75cee270ef7b338668657f90408d7c3a40acfde5d8db05bd073a65",
+    "src/gcnalns/core/recovery.py": "9882b4a5937d8d23f76b3498fc97b7760bc64b9e5c2ffc0aad0ad88df7a6d6c0",
+    "src/gcnalns/core/recovery_ct.py": "81c6a5716b5cccf5a47bbc6044e488da994dd248cbdeffa0189cd0a5bff51ca5",
+    "src/gcnalns/core/recovery_f4.py": "8f64676eb58958c8fa4403335ff3d6bcfebf983e2b7d1ce5aac3e9753126936b",
+    "src/gcnalns/core/resources_f4.py": "cb73dada56805d19c1110195de871606cfbe02691da71f1a0cfafcc35195b3de",
+    "src/gcnalns/core/schedule_eval.py": "7424e570ae61aa7b4b96782e03a2c30ab008c67d6a57cd6c6ca7a590ca92d3c2",
+    "src/gcnalns/core/verify_v11.py": "434c9b8d7653f17528935ec62f89cbffd5af337cd37db7ff930d9a90637c6032",
+    "src/gcnalns/data/__init__.py": "c13eda982676def3916e1a6a94f9551a5c6560ad0a8e7ea6147f17bc52188197",
+    "src/gcnalns/data/alibaba_parser.py": "dfcda40b377b6526a298c58752a53c39f16a7d3902dfac268c13621692707a6a",
+    "src/gcnalns/data/alibaba_snapshot.py": "8093becb0972f8d21ef0cfebd1e61ecc89361407fbdaa10411d52955280098d8",
+    "src/gcnalns/data/capacity.py": "89ddfe4e024b38bc548eb7959c0f1866abc67c7e6469c01f7de88fee944337c3",
+    "src/gcnalns/data/dax_parser.py": "e0ec93d75699a928297b9bbe06013224c0ea048c4e48725299219a5578078a88",
+    "src/gcnalns/data/f4_inputs.py": "50ffa9bf1c7e59b89a913cc290bd028258c95e39dbfc972a39de760b1da0c179",
+    "src/gcnalns/data/formal_pools.py": "85da3db868dd94b60810d8088a27b42df5804138f1ed3223fd848f7026867ae5",
+    "src/gcnalns/data/instance_builder.py": "888e934088908a6205052fea33326a20648f3648159d4586dbf5ddf5611a5cc9",
+    "src/gcnalns/data/layering.py": "d52875e9738c35991743d46b6b987839ec514e618ef2cafce4464719f8909bd6",
+    "src/gcnalns/data/links.py": "f67b50e53498f95a525ebf7b008c217268c4041342ee41570a8807546261f4c1",
+    "src/gcnalns/data/pegasus_parser.py": "045f7d20c96a7d71467ae50980008d4cc80a313ea3d3c98c4d534d9231b63fa0",
+    "src/gcnalns/data/protocol.py": "77555b85a8bcf64b27b3d38b14bcdaf7772e823b4aa4b85917b7c50f84bb6a89",
+    "src/gcnalns/data/real_inputs.py": "e733bb37d92ff1d982f47f4f9645e6c4690fb21429a1db805a79e8f9c8797766",
+    "src/gcnalns/data/sla.py": "6c2e27bebf67056d2a6907117a290bd1b58e3e2f6d5621e72fb4e6164e441cb8",
+    "src/gcnalns/data/synthetic.py": "5672a31b3a69f8a7d312151c848188f76138debef40a4218a7863fd8a43d4487",
+    "src/gcnalns/data/wfinstances.py": "d178c0930633304b5b8a0857c4531413e88e645b65bec530b54a707806cd0b6a",
+    "src/gcnalns/eval/__init__.py": "d6ace831bca9191f98e869c2112d598803854c808c3d107ea0d14605fadaf962",
+    "src/gcnalns/eval/aggregate.py": "6c0a5b28da5e0ada0ad6500c7dd85c6340247887898b97a6993bf4fa9846723b",
+    "src/gcnalns/eval/metrics.py": "f80176085e938b4573e2d43ae8a35308020ecd84c2222bc198d34fc4c9a9c298",
+    "src/gcnalns/experiments/__init__.py": "e2682ef29163eea7366b1db2cb326558e0902b764c13067ed55f3eca20c5d95e",
+    "src/gcnalns/experiments/budget_panel.py": "c18ee9f45461cb32020bf2e1477d39f4db03cd633ab0163ff1e12ec44e91973a",
+    "src/gcnalns/experiments/budget_rc.py": "87ebf3189d5a3476010f56791a2137f0a230334492b1708a4ca45cae95ea70db",
+    "src/gcnalns/experiments/budget_report.py": "36e253853af2eb2ba6fa801b25ceb5dc8ce1d842c54730970d3b9ab395eba3a7",
+    "src/gcnalns/experiments/budget_report_v2b.py": "e3ac314fb01991c4b004e7469a6ee3642beb053da9c7a205411143664dfb8617",
+    "src/gcnalns/experiments/budget_report_v2c.py": "37c77b665721fb96311ce37965e3d3bbd92f115a6fe7b4aaa078973e305f5806",
+    "src/gcnalns/experiments/check_fast_f42.py": "e3db73c1a3f02e9f607cd04113f75803d8355bc7481e3050efd75d97ba1f690c",
+    "src/gcnalns/experiments/finish_budget_v2b.py": "7ae8ef27d29f30639098b3d24b0d3d409b2cf4b95a20325c9d48d0da7e7c3fe5",
+    "src/gcnalns/experiments/fuzz_fast_f42.py": "0563ec5bf65879c276df485fae6127cbffda156a969513e3b0c19f0bd0bfce1d",
+    "src/gcnalns/experiments/run_ablation.py": "7a93f4503ba8febc93cf42ff39b74e897e2af25952e79a1b0ff0423e485b02c7",
+    "src/gcnalns/experiments/run_budget.py": "b6a6030cff9a9ca0c2f21dc8bb1d3d3e8037c9e524e717c359cea2161c369772",
+    "src/gcnalns/experiments/run_budget_v2.py": "1305aefedb68e0bee1402b0617790d533891f91eb1bf2b38cc2c43688b769f70",
+    "src/gcnalns/experiments/run_budget_v2b.py": "f422bb2dfd82ed2ffbf6a4be5a86454ff526a899bf5aa3031cd43504cc5e6c55",
+    "src/gcnalns/experiments/run_budget_v2c.py": "a491a7bb5ddc87df46c24ae2ceaf94a94036d685a9efa9dc5f4acfe837e78736",
+    "src/gcnalns/experiments/run_main.py": "5d480b77d3f45ace1e7bcd9d43994f579a2110bbfd4da62294dcacf306697f2f",
+    "src/gcnalns/experiments/run_model_ab.py": "70fc420febf1270b3ba79a8cca348b59093bd225445b58af9ebc0be705364ce5",
+    "src/gcnalns/experiments/run_scalability.py": "2ae1f66ee046d954cc2f6b82e20c2eaeb7f27db7e9ba5cce6916edef49f47154",
+    "src/gcnalns/experiments/run_sensitivity.py": "4d44c5551c56ce049a8c9dbd768bb9357fb250e3b0beb5b08ee8646ed01e554d",
+    "src/gcnalns/experiments/runner.py": "8e9bf7924805f07e0ca853b3e93acb3d2c33211f5f50b22de682e7974d9801fc",
+    "src/gcnalns/experiments/time_f42.py": "52004ac663c15882c177a0eba8147d907ba9af93223cca0d4f4c677843bab5b8",
+    "src/gcnalns/experiments/verify_f3.py": "a28a5f8c7eabd00c0dc23f793d3deb9669949a842f9ff202fa9b0242e232f85b",
+    "src/gcnalns/experiments/verify_f4.py": "bcbdf7fb4ea2f2aac3df8d515cc6bf9f6c5c14ae185c0b844c0abb5ce4f26fc3",
+    "src/gcnalns/gcn/__init__.py": "b2da2975741935bfbb36d4632d08ae19839da0691ae99d2922c89eecd9ffded5",
+    "src/gcnalns/gcn/dataset.py": "2a86e51022fc103f7acbb33bd59fae9949988818d5d1ff8dc0bbe190589c5a35",
+    "src/gcnalns/gcn/features.py": "836ed41a28a0f6b0056cb392fde5587db41d61e39f604a1b451dbfdcbd081234",
+    "src/gcnalns/gcn/infer.py": "a43c69fc2d66758f20d8093f23346cdb392f847430228f2a70070d691466d5dd",
+    "src/gcnalns/gcn/model.py": "bd23a1684cf9c36a04e78ade3cb0c9c9a1ed770f7902f3609ba2de84d89931b1",
+    "src/gcnalns/gcn/samples.py": "441d29086791d405eb6166bbe0a4ea9423673fbaa207667a986df7a80412a4b5",
+    "src/gcnalns/gcn/train.py": "da42f6e1eb6450b2a31c94740f9d3fd132c30861b90924f04c2f50e7db6abf4c",
+    "src/gcnalns/reproductions/__init__.py": "874451f9c76de7f335b944b1867c08a59f80d23d4e2791118deb76ccc57fd36d",
+    "src/gcnalns/reproductions/_shared.py": "9644b0c8ee0d9a87cb536303b6ff34472480a552fc72b05f2df8f4b251b28acb",
+    "src/gcnalns/reproductions/ga_placement.py": "9bca54b4ab9aeef084f025bed29b69975f98d8d3c8cb22e76672ce624b5e6ff8",
+    "src/gcnalns/reproductions/hfwpf.py": "02e936365586ae2a6cb5c45c300d0a357757a33f7c34c02d369cedd66997b7b8",
+    "src/gcnalns/reproductions/ra_moma.py": "a002050538f9f2e80d5446e366ee43c1eb3fbc375c6f1c03e315b6b9b4aa2885",
+    "src/gcnalns/reproductions/ra_moma_exact.py": "0fbccd349a7bc01a57c52ea7f74f1d591c2f112d3c4562113caa8e0d6a19a8e7",
+    "src/gcnalns/reproductions/ra_moma_f2.py": "00b77f09f287c73afe0e93f6d65c997051197b2c4d5fadad18fbc8b40a303659",
+    "src/gcnalns/reproductions/ra_moma_faithful.py": "04c1143dda7f799ae016d83c230cd644d9d57204333e3e8b07c0a0df46adf9b1",
+    "src/gcnalns/reproductions/recr_d.py": "d8400a1d93a06e22874ec606e3fd7faee67652e5f079659e8d45a2fd87819ff3",
+    "src/gcnalns/utils/__init__.py": "f0e8d7f1eb89871e856daf09191d5a7dc2f70589986605dafdfe1b19c8bea517",
+    "src/gcnalns/utils/io.py": "d6ed70173a4a54ef60db757b0f5e531f3f04cfc15b9ba280a9186f086b452543",
+    "src/gcnalns/utils/provenance.py": "b121f5f7f47364ffef7a48d9941621c65ab11424618a0a427d273b21a8383fc5",
+    "src/gcnalns/utils/seeding.py": "a9d4acb9abd4d716d9a68611e37fbbf99efa69e39936d69384c25b1ca033bec4",
+    "src/gcnalns/viz/__init__.py": "9c02fc4482ef86659e6aefa75bba9759b416b798509fa58e38442364fe26d775",
+    "src/gcnalns/viz/dashboard.py": "12411765b53e9f70c9d2c8de5ec3e897b737bd7e674ac0049576c00810d31460",
+    "src/gcnalns/viz/plots.py": "9c8a0c54f885b11f81a89817c7ce557a9995b290222cb28b6dba6796455d7481",
+    "config/dev/rc_alns_v2.yaml": "449c1b2b8f66e0bd4cdd3e354e4e12b2541ad53b2cbaa1a36d1f3f073f1fdfd2",
+    "results/v33_dev/check_f42_02/run.py": "d8df964361213338cdb493ab767fd64b43e22584ac700f8e676c07ad3a9b4834",
+    "results/v33_dev/check_f42_02/decide.py": "650623e77a2baaca037635fa9e04ae256205d0e4b42863ee5acd618ebb551529",
+    "results/v33_dev/check_f42_02/PLAN_ZH.md": "e48e7149cea7fed8a82806c27c60cd4c27b6c1b769aa5606fe2e0d54db669269"
+  },
+  "workers": 30,
+  "total_cpu_s": 99720,
+  "solver_commit": "99da5addf05a97d18f2a9def2fba79d1e709f0cd",
+  "locked_utc": "2026-12-30T17:20:23.706818+00:00"
+}
