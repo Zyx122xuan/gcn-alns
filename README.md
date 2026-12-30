@@ -20,6 +20,16 @@ duration and charge a delay penalty. F4 profiles have a separate recovery promis
 
 [V3.2 必要备份判定、恢复节点和关键依赖链](docs/V32_F42_ZH.md) · 显式选择 `RC-ALNS-v3.2`，保留 V3、V3.1 及原默认算法列表。
 
+The [195 development inputs](docs/F4_INPUTS_ZH.md#dev195) can be loaded from
+a clean checkout. The repository includes the [CPU and memory measurements](data/real/dev195_utilization.csv.gz)
+for the exact machine/window pairs used by this panel and [derived file volumes](data/real/dev195_inputs.json)
+for its five Pegasus workflows. No full Alibaba table or DAX download is needed.
+Verify the inputs from the repository root without running a search:
+
+```shell
+python -B tools/dev195_inputs.py
+```
+
 Use `load_f42_config()` for both loading and evaluation. W bounds the extra
 time until an interrupted task's first committed result relative to its
 normal first commit. A device upload can interrupt that task. Input read
@@ -84,7 +94,8 @@ python -B -m gcnalns.experiments.verify_f3 results/real_v1/v5/supplement/real_me
 ```
 
 The command uses a single BA-HEFT placement unless given a JSON deployment
-via `--deployment`. Legacy trace snapshots require the local Alibaba window table.
+via `--deployment`. Snapshots requesting machine/window pairs outside the
+195-instance panel still require the local Alibaba window table.
 
 ## Budget v2 development panel
 

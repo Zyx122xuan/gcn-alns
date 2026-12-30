@@ -15,9 +15,13 @@ from pathlib import Path
 
 from ..config import Config, F4_HOST_REVISIONS, REPO_ROOT
 from ..core.model import Instance
+from ..utils.io import load_json
+from ..utils.provenance import content_hash
+from .capacity import DEV_INPUTS
 from .dax_parser import read_jobs, transfers
 
 LAYERS = ("cloud", "edge", "device")
+DAX_DIR = REPO_ROOT / "data/raw/pegasus_dax"
 
 
 def input_defaults() -> dict:
@@ -27,7 +31,7 @@ def input_defaults() -> dict:
         layer_multiplier=dict.fromkeys(LAYERS, 1.0),
         demand_mode="unit_proxy", cpu_range=[1., 4.], mem_range=[0.5, 6.],
         reference_runtime_s=10., reference_mb=100., resident_share=0.05,
-        dax_dir=str(REPO_ROOT / "data/raw/pegasus_dax"), dax_layer="cloud",
+        dax_dir=str(DAX_DIR), dax_layer="cloud",
         entry_layer="edge", entry_mb=1., result_mb=1.,
     )
 
@@ -39,13 +43,31 @@ def _number(value, field, *, positive=False):
     return value
 
 
+def dax_graph_hash(wf):
+    """Bind derived file volumes to the same task IDs, edges and producer volumes."""
+    return content_hash([sorted(wf.tasks), sorted(wf.edges), sorted(wf.data.items())])
+
+
 def _from_dax(inst, opts):
     """Match a DAX by content, job order and dependencies, including control edges."""
     wf, meta = inst.workflow, inst.meta
     name = meta.get("file")
     if not name or Path(name).name != name or not name.endswith(".xml"):
         raise ValueError("F4 requires a DAX filename in meta.file")
-    blob = (Path(opts["dax_dir"]) / name).read_bytes()
+    path = Path(opts["dax_dir"]) / name
+    if path.parent == DAX_DIR and not path.exists():
+        # The five development workflows were extracted with the XML checks below.
+        entry = load_json(DEV_INPUTS)["dax"].get(name)
+        if entry is None:
+            raise FileNotFoundError(f"Missing original DAX outside development panel: {path}")
+        if entry["sha256"] != meta.get("sha256"):
+            raise ValueError(f"DAX SHA-256 mismatch for {name}")
+        if entry["graph_sha256"] != dax_graph_hash(wf):
+            raise ValueError("DAX task IDs, edges or producer volumes do not match the snapshot")
+        external = {k: [{"layer": opts["dax_layer"], "mb": mb}] if mb else []
+                    for k, mb in entry["external_mb"].items()}
+        return entry["output_mb"], external
+    blob = path.read_bytes()
     if hashlib.sha256(blob).hexdigest() != meta.get("sha256"):
         raise ValueError(f"DAX SHA-256 mismatch for {name}")
     root = ET.fromstring(blob)
