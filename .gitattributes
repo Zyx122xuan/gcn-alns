@@ -13,3 +13,6 @@ scripts/lo_*.py text eol=lf
 results/real_v1/v5/lo/*.md text eol=lf
 results/real_v1/v5/lo/*.json -text
 results/real_v1/v5/lo/*.csv -text
+# Pilot manifests and replay checks use the original file bytes.
+results/v31_dev/pilot_f42_01/** -text
+results/v32_dev/pilot_f42_01/** -text

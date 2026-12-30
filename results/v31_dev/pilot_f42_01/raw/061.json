@@ -1,0 +1,2503 @@
+[
+  {
+    "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+    "method": "v3",
+    "seed": 970,
+    "name": "RC-ALNS-v3",
+    "n": 29,
+    "sla": {
+      "mode": "reference",
+      "t_ref": 1334.1080040824306,
+      "alpha": 1.75,
+      "tier": "tight",
+      "beta": 0.35,
+      "deadline_s": 2334.6890071442535,
+      "task_delay_s": 466.93780142885066
+    },
+    "input_kind": "dax_parent",
+    "final": {
+      "feasible": true,
+      "cmax": 2297.3954183257247,
+      "delay": 444.28535615176224,
+      "nominal": 1853.1100621739624,
+      "backups": 1,
+      "objects": 113,
+      "events": 614,
+      "layout": "7614757be329433a97d190e8a20ddc58a0149322679bd0cf0d24ca6c1d36b7e0",
+      "cost": 3248.037575438978,
+      "compute": 3238.913142142978,
+      "comm": 8.083598145999996,
+      "storage": 1.0408351499999993
+    },
+    "solution": {
+      "placement": {
+        "21": [
+          44,
+          18
+        ],
+        "25": [
+          1
+        ],
+        "22": [
+          21
+        ],
+        "18": [
+          29
+        ],
+        "11": [
+          21
+        ],
+        "17": [
+          16
+        ],
+        "10": [
+          16
+        ],
+        "8": [
+          16
+        ],
+        "24": [
+          16
+        ],
+        "28": [
+          16
+        ],
+        "7": [
+          16
+        ],
+        "19": [
+          16
+        ],
+        "27": [
+          16
+        ],
+        "13": [
+          16
+        ],
+        "5": [
+          21
+        ],
+        "0": [
+          44
+        ],
+        "23": [
+          16
+        ],
+        "16": [
+          16
+        ],
+        "20": [
+          16
+        ],
+        "6": [
+          16
+        ],
+        "14": [
+          21
+        ],
+        "26": [
+          16
+        ],
+        "3": [
+          16
+        ],
+        "4": [
+          21
+        ],
+        "1": [
+          16
+        ],
+        "2": [
+          16
+        ],
+        "9": [
+          16
+        ],
+        "12": [
+          16
+        ],
+        "15": [
+          21
+        ]
+      },
+      "mode": {
+        "21": true,
+        "25": false,
+        "22": false,
+        "18": false,
+        "11": false,
+        "17": false,
+        "10": false,
+        "8": false,
+        "24": false,
+        "28": false,
+        "7": false,
+        "19": false,
+        "27": false,
+        "13": false,
+        "5": false,
+        "0": false,
+        "23": false,
+        "16": false,
+        "20": false,
+        "6": false,
+        "14": false,
+        "26": false,
+        "3": false,
+        "4": false,
+        "1": false,
+        "2": false,
+        "9": false,
+        "12": false,
+        "15": false
+      },
+      "order": {
+        "0": [],
+        "1": [
+          25
+        ],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [
+          19,
+          20,
+          23,
+          26,
+          24,
+          27,
+          13,
+          1,
+          2,
+          7,
+          9,
+          3,
+          10,
+          8,
+          17,
+          6,
+          12,
+          16,
+          28
+        ],
+        "17": [],
+        "18": [
+          21
+        ],
+        "19": [],
+        "20": [],
+        "21": [
+          22,
+          11,
+          15,
+          14,
+          4,
+          5
+        ],
+        "22": [],
+        "23": [],
+        "24": [],
+        "25": [],
+        "26": [],
+        "27": [],
+        "28": [],
+        "29": [
+          18
+        ],
+        "30": [],
+        "31": [],
+        "32": [],
+        "33": [],
+        "34": [],
+        "35": [],
+        "36": [],
+        "37": [],
+        "38": [],
+        "39": [],
+        "40": [],
+        "41": [],
+        "42": [],
+        "43": [],
+        "44": [
+          21,
+          0
+        ],
+        "45": [],
+        "46": [],
+        "47": [],
+        "48": [],
+        "49": []
+      }
+    },
+    "meta": {},
+    "observed_cpu_s": 58.015625,
+    "cpu_s": 58.0,
+    "wall_s": 58.193479399895296,
+    "limit": 58.0,
+    "initial": {
+      "feasible": true,
+      "cmax": 1497.9257760295848,
+      "delay": 324.01620501359736,
+      "nominal": 1334.1080040824306,
+      "backups": 2,
+      "objects": 108,
+      "events": 491,
+      "layout": "dd2b6d75ac7f703fb33cab335050c9dff10be7e5534aaa2bbf42875cec62226e",
+      "cost": 4194.493479133936,
+      "compute": 4190.884115451936,
+      "comm": 2.3173735239999997,
+      "storage": 1.2919901579999993
+    },
+    "initial_solution": {
+      "placement": {
+        "21": [
+          38,
+          1
+        ],
+        "18": [
+          9
+        ],
+        "19": [
+          10
+        ],
+        "20": [
+          32
+        ],
+        "22": [
+          38
+        ],
+        "25": [
+          1,
+          22
+        ],
+        "23": [
+          38
+        ],
+        "26": [
+          38
+        ],
+        "24": [
+          41
+        ],
+        "27": [
+          27
+        ],
+        "13": [
+          2
+        ],
+        "1": [
+          34
+        ],
+        "2": [
+          31
+        ],
+        "7": [
+          0
+        ],
+        "9": [
+          24
+        ],
+        "3": [
+          45
+        ],
+        "10": [
+          29
+        ],
+        "8": [
+          30
+        ],
+        "17": [
+          42
+        ],
+        "6": [
+          36
+        ],
+        "12": [
+          26
+        ],
+        "16": [
+          23
+        ],
+        "11": [
+          11
+        ],
+        "15": [
+          30
+        ],
+        "14": [
+          42
+        ],
+        "4": [
+          36
+        ],
+        "5": [
+          11
+        ],
+        "0": [
+          30
+        ],
+        "28": [
+          38
+        ]
+      },
+      "mode": {
+        "21": true,
+        "18": false,
+        "19": false,
+        "20": false,
+        "22": false,
+        "25": true,
+        "23": false,
+        "26": false,
+        "24": false,
+        "27": false,
+        "13": false,
+        "1": false,
+        "2": false,
+        "7": false,
+        "9": false,
+        "3": false,
+        "10": false,
+        "8": false,
+        "17": false,
+        "6": false,
+        "12": false,
+        "16": false,
+        "11": false,
+        "15": false,
+        "14": false,
+        "4": false,
+        "5": false,
+        "0": false,
+        "28": false
+      },
+      "order": {
+        "0": [
+          7
+        ],
+        "1": [
+          21,
+          25
+        ],
+        "2": [
+          13
+        ],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [
+          18
+        ],
+        "10": [
+          19
+        ],
+        "11": [
+          11,
+          5
+        ],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": [],
+        "21": [],
+        "22": [
+          25
+        ],
+        "23": [
+          16
+        ],
+        "24": [
+          9
+        ],
+        "25": [],
+        "26": [
+          12
+        ],
+        "27": [
+          27
+        ],
+        "28": [],
+        "29": [
+          10
+        ],
+        "30": [
+          8,
+          15,
+          0
+        ],
+        "31": [
+          2
+        ],
+        "32": [
+          20
+        ],
+        "33": [],
+        "34": [
+          1
+        ],
+        "35": [],
+        "36": [
+          6,
+          4
+        ],
+        "37": [],
+        "38": [
+          21,
+          22,
+          23,
+          26,
+          28
+        ],
+        "39": [],
+        "40": [],
+        "41": [
+          24
+        ],
+        "42": [
+          17,
+          14
+        ],
+        "43": [],
+        "44": [],
+        "45": [
+          3
+        ],
+        "46": [],
+        "47": [],
+        "48": [],
+        "49": []
+      }
+    },
+    "iterations": 4870,
+    "rounds": [
+      {
+        "index": 0,
+        "mode": "ba_heft",
+        "start": 0.0,
+        "end": 0.484375,
+        "steps": 0,
+        "hits": 1,
+        "misses": 32,
+        "records": 28,
+        "closed": true,
+        "removed": 27
+      },
+      {
+        "index": 1,
+        "mode": "search",
+        "start": 0.484375,
+        "end": 10.0,
+        "steps": 1000,
+        "hits": 1,
+        "misses": 129,
+        "records": 35,
+        "closed": true,
+        "removed": 1
+      },
+      {
+        "index": 2,
+        "mode": "search",
+        "start": 10.0,
+        "end": 21.125,
+        "steps": 1000,
+        "hits": 3,
+        "misses": 226,
+        "records": 17,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 3,
+        "mode": "search",
+        "start": 21.125,
+        "end": 35.140625,
+        "steps": 1000,
+        "hits": 5,
+        "misses": 392,
+        "records": 27,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 4,
+        "mode": "search",
+        "start": 35.140625,
+        "end": 49.328125,
+        "steps": 1000,
+        "hits": 7,
+        "misses": 409,
+        "records": 57,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 5,
+        "mode": "search",
+        "start": 49.328125,
+        "end": 58.0,
+        "steps": 870,
+        "hits": 0,
+        "misses": 117,
+        "records": 47,
+        "closed": false,
+        "removed": 0
+      }
+    ],
+    "log": [
+      {
+        "round": 0,
+        "cpu": 0.140625,
+        "cost": 4911.550488491397,
+        "step": 0,
+        "backups": 29,
+        "source": null,
+        "layout": "fa95f47ff256877615529849712623cc64ba6a8c603def21cf40d10dc499b5c9"
+      },
+      {
+        "round": 0,
+        "cpu": 0.171875,
+        "cost": 4480.806159880971,
+        "step": 0,
+        "backups": 28,
+        "source": null,
+        "layout": "232013bc7da2c5a582925ba4e7f876b1ef0b22089e24c819179fb4991fe5b95b"
+      },
+      {
+        "round": 0,
+        "cpu": 0.171875,
+        "cost": 4264.372199964048,
+        "step": 0,
+        "backups": 27,
+        "source": null,
+        "layout": "b696a74447adc59be78e640591458df25647470024a3c33a57505df24e26e5e6"
+      },
+      {
+        "round": 0,
+        "cpu": 0.1875,
+        "cost": 4243.580660641733,
+        "step": 0,
+        "backups": 26,
+        "source": null,
+        "layout": "360486c0f8f80b784d86a75dd929e1232a5cdf0006202a0b74492ae3de24377f"
+      },
+      {
+        "round": 0,
+        "cpu": 0.203125,
+        "cost": 4224.239676359415,
+        "step": 0,
+        "backups": 25,
+        "source": null,
+        "layout": "b15f7a274678b2f17762b2af09390e97779f8be7401878bd82d102691e0c13da"
+      },
+      {
+        "round": 0,
+        "cpu": 0.234375,
+        "cost": 4209.750658190681,
+        "step": 0,
+        "backups": 24,
+        "source": null,
+        "layout": "31bd672bdf1d33d013208ddcd45719aa4ffc12f9fc39d508545a7ccbadd04ac8"
+      },
+      {
+        "round": 0,
+        "cpu": 0.25,
+        "cost": 4207.140731684137,
+        "step": 0,
+        "backups": 23,
+        "source": null,
+        "layout": "c90fe0508e56b6d356e94c791dc4898fb4d0f552143524575a2bb286e5a70730"
+      },
+      {
+        "round": 0,
+        "cpu": 0.25,
+        "cost": 4205.635327549597,
+        "step": 0,
+        "backups": 22,
+        "source": null,
+        "layout": "4cc53e350b1c804fc2cd42f558ea79cfc4fb52e8b78a5611577cd051a9dd7676"
+      },
+      {
+        "round": 0,
+        "cpu": 0.265625,
+        "cost": 4204.6462157584865,
+        "step": 0,
+        "backups": 21,
+        "source": null,
+        "layout": "0428e87204f252b131ce4f289d56ca5ac5404531f0d857e0376535bbab1f89d3"
+      },
+      {
+        "round": 0,
+        "cpu": 0.28125,
+        "cost": 4203.881801163217,
+        "step": 0,
+        "backups": 20,
+        "source": null,
+        "layout": "4173ba1aa89532df7c8d44255a47ed0fcced07171fe6b58674eef492dd67b1c9"
+      },
+      {
+        "round": 0,
+        "cpu": 0.296875,
+        "cost": 4203.188785297426,
+        "step": 0,
+        "backups": 19,
+        "source": null,
+        "layout": "ced7ef6c7e6c5f8b89aa0f463d22429c23c4350dbfe5172f6edf2f236ad0cd2c"
+      },
+      {
+        "round": 0,
+        "cpu": 0.296875,
+        "cost": 4202.470175204385,
+        "step": 0,
+        "backups": 18,
+        "source": null,
+        "layout": "3ab4b82c6460c270dfa23f63de924fb769a3299a85dac2f106021d312303d819"
+      },
+      {
+        "round": 0,
+        "cpu": 0.3125,
+        "cost": 4201.753862235203,
+        "step": 0,
+        "backups": 17,
+        "source": null,
+        "layout": "a640b6ae5c62d3a5f60594166c027355b53c7052372181d534a7014994e33fc3"
+      },
+      {
+        "round": 0,
+        "cpu": 0.328125,
+        "cost": 4201.043494466285,
+        "step": 0,
+        "backups": 16,
+        "source": null,
+        "layout": "7aca908fbd1baef8610278b85d566f2bc4d30a5442edfc637a4c1e7a1465ded1"
+      },
+      {
+        "round": 0,
+        "cpu": 0.328125,
+        "cost": 4200.348216146541,
+        "step": 0,
+        "backups": 15,
+        "source": null,
+        "layout": "aed53e0fa132617b946df58141b70b5f9c2eccbc10b7b3db7948098966348b21"
+      },
+      {
+        "round": 0,
+        "cpu": 0.34375,
+        "cost": 4199.725478300429,
+        "step": 0,
+        "backups": 14,
+        "source": null,
+        "layout": "0998570b604b3553e14264a58902754c2b95151b81d1516494d27d6472940b95"
+      },
+      {
+        "round": 0,
+        "cpu": 0.359375,
+        "cost": 4199.166271457096,
+        "step": 0,
+        "backups": 13,
+        "source": null,
+        "layout": "bccad5cd38b5e5221fcb51d78e8fc6e012e3a31ce9ec4801abb58926486cc3ee"
+      },
+      {
+        "round": 0,
+        "cpu": 0.375,
+        "cost": 4198.655947801204,
+        "step": 0,
+        "backups": 12,
+        "source": null,
+        "layout": "8e175ce0f5a276299cc295e575c262914cb5121ff24d79900f643383a954881e"
+      },
+      {
+        "round": 0,
+        "cpu": 0.375,
+        "cost": 4198.14957893812,
+        "step": 0,
+        "backups": 11,
+        "source": null,
+        "layout": "fd89dd1f3c5c3a3401308080b3f731a0bca01c9681b312e714aae3f97c3a53aa"
+      },
+      {
+        "round": 0,
+        "cpu": 0.390625,
+        "cost": 4197.645307585828,
+        "step": 0,
+        "backups": 10,
+        "source": null,
+        "layout": "5b48a2f36ca191a38645632967fb638a6d2ec3ed8b25caf91d6ef7b80b204b07"
+      },
+      {
+        "round": 0,
+        "cpu": 0.40625,
+        "cost": 4197.1476446971665,
+        "step": 0,
+        "backups": 9,
+        "source": null,
+        "layout": "f0f273e5bb830af718061cf8d9f3b29cea9dee4b53d2588ec53dd2f97e5234f7"
+      },
+      {
+        "round": 0,
+        "cpu": 0.40625,
+        "cost": 4196.661330958853,
+        "step": 0,
+        "backups": 8,
+        "source": null,
+        "layout": "a5ff1676f914e6184ecc072cb5f75dc44f745bd69274c8fc26f666d1e3f6e697"
+      },
+      {
+        "round": 0,
+        "cpu": 0.421875,
+        "cost": 4196.196558201103,
+        "step": 0,
+        "backups": 7,
+        "source": null,
+        "layout": "8b1c9e4bb4b8458a23d90cd4953fb1efcb92763d809604e41f800a1793d3e14d"
+      },
+      {
+        "round": 0,
+        "cpu": 0.4375,
+        "cost": 4195.733923861544,
+        "step": 0,
+        "backups": 6,
+        "source": null,
+        "layout": "8259d81e212b4065e76022d48b3227086fa674b1f8bcd09b459468a5da24d27a"
+      },
+      {
+        "round": 0,
+        "cpu": 0.453125,
+        "cost": 4195.324039736964,
+        "step": 0,
+        "backups": 5,
+        "source": null,
+        "layout": "549d2879054d4db06a2f28af438ab1cc86e1431dca2613eca7f186f9629509f8"
+      },
+      {
+        "round": 0,
+        "cpu": 0.453125,
+        "cost": 4194.925878128395,
+        "step": 0,
+        "backups": 4,
+        "source": null,
+        "layout": "4d6a8b8cd5beba7ae35cfd2beba5287b1e2bf7ec431366ceccdbbc3711847e39"
+      },
+      {
+        "round": 0,
+        "cpu": 0.46875,
+        "cost": 4194.539584895338,
+        "step": 0,
+        "backups": 3,
+        "source": null,
+        "layout": "63fd30a057c3f2a0146cfe0e148f438af0587cb2ee846d66d5231f2e2fbd5165"
+      },
+      {
+        "round": 0,
+        "cpu": 0.484375,
+        "cost": 4194.493479133936,
+        "step": 0,
+        "backups": 2,
+        "source": null,
+        "layout": "dd2b6d75ac7f703fb33cab335050c9dff10be7e5534aaa2bbf42875cec62226e"
+      },
+      {
+        "round": 1,
+        "cpu": 0.6875,
+        "cost": 4440.798520344655,
+        "step": 11,
+        "backups": 5,
+        "source": null,
+        "layout": "01ba2ab8ad9ad3868ab3ae717de9ce53bfc7c132a41a7d85003736193832ae3e"
+      },
+      {
+        "round": 1,
+        "cpu": 0.703125,
+        "cost": 4440.744910375059,
+        "step": 12,
+        "backups": 5,
+        "source": null,
+        "layout": "a13b9eb1d3a933178e3c01ef158ec4aed6e3973a1967df69147898bb9ba4fd41"
+      },
+      {
+        "round": 1,
+        "cpu": 0.71875,
+        "cost": 4440.713138966968,
+        "step": 13,
+        "backups": 5,
+        "source": null,
+        "layout": "4172a2036e983d8d02f7bf55ddff7aba84bb21633da9009620c1c21c08bb192a"
+      },
+      {
+        "round": 1,
+        "cpu": 0.765625,
+        "cost": 4440.444638861184,
+        "step": 18,
+        "backups": 5,
+        "source": null,
+        "layout": "154a925b26328c8042b53258825a154df073b931928411a7a439ae5ed19f168f"
+      },
+      {
+        "round": 1,
+        "cpu": 0.796875,
+        "cost": 4440.444165574105,
+        "step": 19,
+        "backups": 5,
+        "source": null,
+        "layout": "b95fdecb559d0bc6b399051fbab72cf319366dfe28e3eb276f15dafc5f74aad8"
+      },
+      {
+        "round": 1,
+        "cpu": 0.84375,
+        "cost": 4439.098727438268,
+        "step": 23,
+        "backups": 5,
+        "source": null,
+        "layout": "81e223a0de3796b2cef5d3e86d29a8d3df8341f85e97b68cbe129f3c13eedfa8"
+      },
+      {
+        "round": 1,
+        "cpu": 0.890625,
+        "cost": 4438.121591576687,
+        "step": 26,
+        "backups": 4,
+        "source": null,
+        "layout": "5bc81ce1d2c9b39d22d542a98dcba297f39683f3eefef0dc029a677e8e694b7a"
+      },
+      {
+        "round": 1,
+        "cpu": 0.921875,
+        "cost": 4437.816489186147,
+        "step": 28,
+        "backups": 4,
+        "source": null,
+        "layout": "67054d0389978233cfeb07f8763c920d609ed183038dda3bf2129876f6ad471a"
+      },
+      {
+        "round": 1,
+        "cpu": 0.953125,
+        "cost": 4433.283970558235,
+        "step": 31,
+        "backups": 4,
+        "source": null,
+        "layout": "2de034facff27337da85642f26f753e546aebbbed423e224d968d39fcf7dc4ac"
+      },
+      {
+        "round": 1,
+        "cpu": 1.171875,
+        "cost": 4432.514233560303,
+        "step": 45,
+        "backups": 4,
+        "source": null,
+        "layout": "3d31b621e92e56efb98273196deed73bcf087164f60e664aca9313351c259a81"
+      },
+      {
+        "round": 1,
+        "cpu": 1.375,
+        "cost": 4428.367643099763,
+        "step": 60,
+        "backups": 5,
+        "source": null,
+        "layout": "70e499b7182afe07b253000356cd53e3770c0e6c44032a32fbe530a2f16a2a3c"
+      },
+      {
+        "round": 1,
+        "cpu": 1.40625,
+        "cost": 4427.801120863356,
+        "step": 62,
+        "backups": 4,
+        "source": null,
+        "layout": "4e673d02d6af35bde6cf3d8e3ec8209581d593faae9ef5b51da3b3d993a6ee05"
+      },
+      {
+        "round": 1,
+        "cpu": 1.421875,
+        "cost": 4427.713865094594,
+        "step": 63,
+        "backups": 4,
+        "source": null,
+        "layout": "6d76fe387575aa68226b299279e14ddc8084a7aa67d170725143e9d094b42a94"
+      },
+      {
+        "round": 1,
+        "cpu": 1.5,
+        "cost": 4427.241808978882,
+        "step": 68,
+        "backups": 4,
+        "source": null,
+        "layout": "d47a3a652fa9a6d06920d48cb1dee8cbf2fd8bc1a9e4666b9164932260b68250"
+      },
+      {
+        "round": 1,
+        "cpu": 1.53125,
+        "cost": 4427.1991363047255,
+        "step": 69,
+        "backups": 3,
+        "source": null,
+        "layout": "7a25d20f90596dde152dee405a88d2f9cdd990c6ebb51bf3a986a8a2bbe93fae"
+      },
+      {
+        "round": 1,
+        "cpu": 1.546875,
+        "cost": 4427.17922072061,
+        "step": 70,
+        "backups": 3,
+        "source": null,
+        "layout": "b16b479a59a075a4d6aadf14aa8a6f794f2f86fb7ff563ac144729a11356c534"
+      },
+      {
+        "round": 1,
+        "cpu": 1.765625,
+        "cost": 4366.61730260671,
+        "step": 87,
+        "backups": 3,
+        "source": null,
+        "layout": "dd9cb9919a823fa0e8a0b622592e6836c325ef666a5a9c8f8f34084de748c36a"
+      },
+      {
+        "round": 1,
+        "cpu": 1.828125,
+        "cost": 4366.56163630139,
+        "step": 92,
+        "backups": 3,
+        "source": null,
+        "layout": "4cba5d3223c2bc4739dc6efc5a99ab61bf2d7dbe96a7475a28697176c2b92d68"
+      },
+      {
+        "round": 1,
+        "cpu": 1.859375,
+        "cost": 4366.429006356066,
+        "step": 94,
+        "backups": 3,
+        "source": null,
+        "layout": "e84243391716fc8274d7875b8c731d418c3005b0699a66ddf3c3313316e7d899"
+      },
+      {
+        "round": 1,
+        "cpu": 1.890625,
+        "cost": 4366.119864104581,
+        "step": 96,
+        "backups": 3,
+        "source": null,
+        "layout": "21d0b69f7a5e5d6d042f471ca4c897ba0cacf32c9a2f2b280368a0692a2151e5"
+      },
+      {
+        "round": 1,
+        "cpu": 1.921875,
+        "cost": 4366.095957698925,
+        "step": 98,
+        "backups": 3,
+        "source": null,
+        "layout": "e38cbc482cb3270687624399dac42ff1ee4e73f6136ac2200d9251584c287a68"
+      },
+      {
+        "round": 1,
+        "cpu": 2.109375,
+        "cost": 3940.3730879731847,
+        "step": 111,
+        "backups": 2,
+        "source": null,
+        "layout": "5a00baf719c2125ab68af9bff7d0d346389a0accf78e1fe0c0bda466e3858f0f"
+      },
+      {
+        "round": 1,
+        "cpu": 2.140625,
+        "cost": 3940.3644674184393,
+        "step": 113,
+        "backups": 2,
+        "source": null,
+        "layout": "55bdbca39379a78d86bdc9da2e7a9265cdcbb6a2c284717dca53327b9ec0469f"
+      },
+      {
+        "round": 1,
+        "cpu": 2.71875,
+        "cost": 3939.9728225047384,
+        "step": 152,
+        "backups": 3,
+        "source": null,
+        "layout": "24a6c207514604274126b65ed51be094326b381fccee100855a2029cc4662eba"
+      },
+      {
+        "round": 1,
+        "cpu": 2.828125,
+        "cost": 3934.2161476843735,
+        "step": 160,
+        "backups": 3,
+        "source": null,
+        "layout": "1b26e98ea7ffdd35594439febebf16fda0563c631c5b2958fc4cd027239479b5"
+      },
+      {
+        "round": 1,
+        "cpu": 3.171875,
+        "cost": 3934.191865574821,
+        "step": 183,
+        "backups": 3,
+        "source": null,
+        "layout": "5fe52b1de4a20f0d9a9cac98fa5e9d050035c11e4f69499d05eb8db50af531e9"
+      },
+      {
+        "round": 1,
+        "cpu": 3.1875,
+        "cost": 3934.113033372672,
+        "step": 184,
+        "backups": 3,
+        "source": null,
+        "layout": "5e4c6eff4bd042e14e935d79d4f5b9ed1bb2dc9a14c6c055aeba1f9cbf961183"
+      },
+      {
+        "round": 1,
+        "cpu": 3.234375,
+        "cost": 3929.460879157848,
+        "step": 187,
+        "backups": 3,
+        "source": null,
+        "layout": "513655ee97e1ca5efcaa99e37c4552d21cc6458685a7e278e89e16e4e2b3da70"
+      },
+      {
+        "round": 1,
+        "cpu": 3.25,
+        "cost": 3929.3244532682106,
+        "step": 188,
+        "backups": 3,
+        "source": null,
+        "layout": "603e4bdf759b51c52ea0832c41d65ca66ec1b4f17baf27eb7fb7552b8a3bfecb"
+      },
+      {
+        "round": 1,
+        "cpu": 3.265625,
+        "cost": 3929.254498560823,
+        "step": 189,
+        "backups": 3,
+        "source": null,
+        "layout": "ae6eda7412fe017b604ec8d02fbafb0089d20b4180f3daf948260442c22af214"
+      },
+      {
+        "round": 1,
+        "cpu": 3.296875,
+        "cost": 3929.2459643246125,
+        "step": 191,
+        "backups": 3,
+        "source": null,
+        "layout": "e1610906923545c6924d654fe601482160b4062e201481b4a6b2d71af0042674"
+      },
+      {
+        "round": 1,
+        "cpu": 3.359375,
+        "cost": 3929.2389624373673,
+        "step": 195,
+        "backups": 3,
+        "source": null,
+        "layout": "04fa8b8029b6eae233cf5fc3bfb01c14e5dc194eef5cee19e92eaaac68d29074"
+      },
+      {
+        "round": 1,
+        "cpu": 3.5,
+        "cost": 3929.1756869804267,
+        "step": 206,
+        "backups": 2,
+        "source": null,
+        "layout": "6c05f8c202a9ba5a9e0c7770960361fd13f329749a29a6b689d5083a3b267755"
+      },
+      {
+        "round": 1,
+        "cpu": 3.609375,
+        "cost": 3929.14888995882,
+        "step": 219,
+        "backups": 2,
+        "source": null,
+        "layout": "9cf1e884ceb0567ef552794563eb56a8eb661956ee08e94a848780180fc9b1df"
+      },
+      {
+        "round": 1,
+        "cpu": 10.0,
+        "cost": 3337.056608051027,
+        "step": 1000,
+        "backups": 1,
+        "source": null,
+        "layout": "6918f0e76917571e2ab45e5607185cde86f83c258e0f91a31bdd20287fccc8b3"
+      },
+      {
+        "round": 2,
+        "cpu": 10.5625,
+        "cost": 3506.74485911239,
+        "step": 44,
+        "backups": 4,
+        "source": null,
+        "layout": "ee7cdda5cfc3fc9fe17397adb5fd3a2d7120b83b9a9837a88081ddea05f23bc8"
+      },
+      {
+        "round": 2,
+        "cpu": 10.6875,
+        "cost": 3282.123375251631,
+        "step": 51,
+        "backups": 5,
+        "source": null,
+        "layout": "f6feaf0ec0c1222d437f1f5165e97133c94ba04faeec7e820a4e2cbdb7af9dd2"
+      },
+      {
+        "round": 2,
+        "cpu": 10.71875,
+        "cost": 3281.7039504906593,
+        "step": 53,
+        "backups": 5,
+        "source": null,
+        "layout": "0e85643fba6702420aa229c89a3e85e72ab9675fa105a0832eb3d5883b705436"
+      },
+      {
+        "round": 2,
+        "cpu": 10.90625,
+        "cost": 3277.6267981712267,
+        "step": 69,
+        "backups": 5,
+        "source": null,
+        "layout": "24d0c2ef6da5989903059d725961c92211cc6bc229ef20531b8f6a5671ada9d5"
+      },
+      {
+        "round": 2,
+        "cpu": 10.9375,
+        "cost": 3276.310083240356,
+        "step": 72,
+        "backups": 4,
+        "source": null,
+        "layout": "9bca8a47f6e50ddb1af91fb35dd28a3ce9a8794ab4ea911363d7e65c84a9787a"
+      },
+      {
+        "round": 2,
+        "cpu": 11.046875,
+        "cost": 3275.7116507761293,
+        "step": 82,
+        "backups": 3,
+        "source": null,
+        "layout": "c0e6df394df0c61c2796477697f427e9fe357eb7503b92b3dbab04018391abc5"
+      },
+      {
+        "round": 2,
+        "cpu": 11.09375,
+        "cost": 3273.1497887084315,
+        "step": 85,
+        "backups": 2,
+        "source": null,
+        "layout": "b8c6bb503a099f197097214a35f315ba8cd261fbec6ed4cfb1a9abddfbbf38cb"
+      },
+      {
+        "round": 2,
+        "cpu": 11.109375,
+        "cost": 3273.082689962043,
+        "step": 86,
+        "backups": 2,
+        "source": null,
+        "layout": "5d3a8120deddd33afc376f7e1ddff908955d56ae3e0a70fe0acce6a3d20edae1"
+      },
+      {
+        "round": 2,
+        "cpu": 11.28125,
+        "cost": 3273.0062309993336,
+        "step": 100,
+        "backups": 2,
+        "source": null,
+        "layout": "1362de45365017e6035bb3800cc9818bc65055e0d30d42acbcc7b62de5dc9182"
+      },
+      {
+        "round": 2,
+        "cpu": 11.625,
+        "cost": 3272.698308293282,
+        "step": 123,
+        "backups": 1,
+        "source": null,
+        "layout": "e7c6a2e000a83c8e121e83d62df7fe085fac2017a73ea74035f997fb44c1edef"
+      },
+      {
+        "round": 2,
+        "cpu": 11.65625,
+        "cost": 3272.628775350229,
+        "step": 125,
+        "backups": 1,
+        "source": null,
+        "layout": "82833ba401364b543f558e640bc057fdb85f3fbab2afce7b072e266bea63a0cd"
+      },
+      {
+        "round": 2,
+        "cpu": 11.828125,
+        "cost": 3272.6005200034074,
+        "step": 138,
+        "backups": 1,
+        "source": null,
+        "layout": "b4b36cee2bbceff753cb794dbc75bfc3686d8c73c28b701d97305cea2c649c09"
+      },
+      {
+        "round": 2,
+        "cpu": 12.296875,
+        "cost": 3271.7482126022956,
+        "step": 177,
+        "backups": 1,
+        "source": null,
+        "layout": "6684ca26770b650b75766c3a2c294ab963a54b698ef3df634c79ae0b5d6fe294"
+      },
+      {
+        "round": 2,
+        "cpu": 12.328125,
+        "cost": 3271.7414836488265,
+        "step": 180,
+        "backups": 1,
+        "source": null,
+        "layout": "9b63393d7f153e1d1278ab6bd57675b61fdf918112a1444cd91431c3bb0978cd"
+      },
+      {
+        "round": 2,
+        "cpu": 12.6875,
+        "cost": 3271.5048358424237,
+        "step": 207,
+        "backups": 1,
+        "source": null,
+        "layout": "1a00174b1af971b37c1c9732c6827c59f0ad7a0cbf9c28e51b6aa4f1b6fdabb6"
+      },
+      {
+        "round": 2,
+        "cpu": 12.78125,
+        "cost": 3271.0204981619017,
+        "step": 215,
+        "backups": 1,
+        "source": null,
+        "layout": "9596962d52a2fb1970b0d5244aa1f0ea2ee920ac88457b72cc1306f0679df3ba"
+      },
+      {
+        "round": 2,
+        "cpu": 12.8125,
+        "cost": 3271.019976599997,
+        "step": 216,
+        "backups": 1,
+        "source": null,
+        "layout": "a76bd59c5b428f63cdef41c297c562f77320be1ffe9650b3922a2ebdc508618b"
+      },
+      {
+        "round": 3,
+        "cpu": 21.28125,
+        "cost": 4459.640711386341,
+        "step": 5,
+        "backups": 3,
+        "source": null,
+        "layout": "b2aa7fcc401ec6fc2d394ca55e6af1860ab066b31c07981386a797de2f6b7ec9"
+      },
+      {
+        "round": 3,
+        "cpu": 21.5,
+        "cost": 4023.0480584199886,
+        "step": 20,
+        "backups": 3,
+        "source": null,
+        "layout": "bb84d0db46ccea8ec5d8c8925b470b6692b3236cff097af8a32d78bcdb579e68"
+      },
+      {
+        "round": 3,
+        "cpu": 21.53125,
+        "cost": 4022.5047327215248,
+        "step": 22,
+        "backups": 2,
+        "source": null,
+        "layout": "e7da72058ece09eccc80b5b7af01ed33b4133751fcf745fc7c39ed6068b271fb"
+      },
+      {
+        "round": 3,
+        "cpu": 22.09375,
+        "cost": 4018.989320904988,
+        "step": 62,
+        "backups": 5,
+        "source": null,
+        "layout": "8610befd9f9beb74a37005699dc3abc26546a9cb6cb665db075e7947045c55c7"
+      },
+      {
+        "round": 3,
+        "cpu": 22.15625,
+        "cost": 4017.357385781378,
+        "step": 65,
+        "backups": 2,
+        "source": null,
+        "layout": "516ccb6874b8087592c08f391f26bb7cd6e4b2e1eabdc3f7853d6bf8b30767b3"
+      },
+      {
+        "round": 3,
+        "cpu": 22.234375,
+        "cost": 4017.1249449814914,
+        "step": 69,
+        "backups": 2,
+        "source": null,
+        "layout": "2bbad346bad561386750c6077e829babe50dd21fcfbb99097f6e26eddfca8545"
+      },
+      {
+        "round": 3,
+        "cpu": 22.796875,
+        "cost": 4006.802804001614,
+        "step": 103,
+        "backups": 3,
+        "source": null,
+        "layout": "601b4dc7c8ebffa44d92591052f69439d9c1937e00006543137b3b6a3c9218af"
+      },
+      {
+        "round": 3,
+        "cpu": 22.859375,
+        "cost": 4006.2427921520634,
+        "step": 107,
+        "backups": 2,
+        "source": null,
+        "layout": "5c739a618c9564833bbeeab1c93703c90d23111d7bbe36966faa35aa11abedb1"
+      },
+      {
+        "round": 3,
+        "cpu": 22.921875,
+        "cost": 4006.1636435020414,
+        "step": 112,
+        "backups": 2,
+        "source": null,
+        "layout": "392d25602d7ab1540d0168216d41ca50f9d39f6d2c4da2ac61e2bee5e48a140b"
+      },
+      {
+        "round": 3,
+        "cpu": 23.21875,
+        "cost": 4000.1589945722785,
+        "step": 128,
+        "backups": 3,
+        "source": null,
+        "layout": "3fc25954ee95bfc19118a7b3f36594d3a778320d1c5d17794ebcb38b10527df9"
+      },
+      {
+        "round": 3,
+        "cpu": 23.234375,
+        "cost": 4000.014244185681,
+        "step": 129,
+        "backups": 3,
+        "source": null,
+        "layout": "a0a7b5db794ace027788ad3cb82f70200dc329bed011ef30c05c100cffbda4c1"
+      },
+      {
+        "round": 3,
+        "cpu": 23.28125,
+        "cost": 4000.0140544358233,
+        "step": 132,
+        "backups": 3,
+        "source": null,
+        "layout": "61d1dad8512aa71bdb2916f15a49d43c2342d28c0189b92ec4a42eaffc1f5c81"
+      },
+      {
+        "round": 3,
+        "cpu": 24.15625,
+        "cost": 3993.91280557303,
+        "step": 199,
+        "backups": 2,
+        "source": null,
+        "layout": "68739825ea16f608d115d48a7e6e17ad0f303104cacc283ecbf8f49098a2918f"
+      },
+      {
+        "round": 3,
+        "cpu": 24.28125,
+        "cost": 3993.5452673641566,
+        "step": 209,
+        "backups": 2,
+        "source": null,
+        "layout": "9630b295b598e7731edb6e7b1124021ca0a5462f219f1a2411959d33f37d8e9f"
+      },
+      {
+        "round": 3,
+        "cpu": 24.703125,
+        "cost": 3993.21528354221,
+        "step": 237,
+        "backups": 2,
+        "source": null,
+        "layout": "827aa4d3a2fada29edcd7f548b7ef61caaed0921685d84ec982bf376ee716b69"
+      },
+      {
+        "round": 3,
+        "cpu": 24.8125,
+        "cost": 3993.0880760154464,
+        "step": 246,
+        "backups": 2,
+        "source": null,
+        "layout": "d752c3a0f5f2ce560c4e85e4e93c91cbfe2e62fda94420141056025453f0aa62"
+      },
+      {
+        "round": 3,
+        "cpu": 24.953125,
+        "cost": 3993.0064885712973,
+        "step": 252,
+        "backups": 2,
+        "source": null,
+        "layout": "4ebfa72192ad5b8366027a1d5a9c2c8e9971e06ecbd7d078f7787e5378b403d6"
+      },
+      {
+        "round": 3,
+        "cpu": 25.6875,
+        "cost": 3992.9450306912777,
+        "step": 302,
+        "backups": 2,
+        "source": null,
+        "layout": "e42059e89a0c454522e3cebd22e5cfdea04ee2f919d5d9ae9f3f771e206b8ea4"
+      },
+      {
+        "round": 3,
+        "cpu": 27.59375,
+        "cost": 3358.3075847456203,
+        "step": 489,
+        "backups": 1,
+        "source": null,
+        "layout": "52c3325a1b4be1588ccb052955f4b71db1dea38ad347544a44d1fc4453a46ba3"
+      },
+      {
+        "round": 3,
+        "cpu": 27.671875,
+        "cost": 3358.275471761333,
+        "step": 498,
+        "backups": 1,
+        "source": null,
+        "layout": "066d52d4fd137780d5e0191a1217a0916a844df17ce4fb89734485efacc51606"
+      },
+      {
+        "round": 3,
+        "cpu": 27.75,
+        "cost": 3358.26427684991,
+        "step": 503,
+        "backups": 1,
+        "source": null,
+        "layout": "14c28a816cade2594f7ff2e8284c979b25a490d9f5bd99ac3df2c5a1afa800b0"
+      },
+      {
+        "round": 3,
+        "cpu": 27.984375,
+        "cost": 3358.0639883187014,
+        "step": 518,
+        "backups": 1,
+        "source": null,
+        "layout": "79d7be5372bf9fca784198dd300d6fc65de4b683aae19e73b9124ebdd413e632"
+      },
+      {
+        "round": 3,
+        "cpu": 28.078125,
+        "cost": 3358.052780388618,
+        "step": 527,
+        "backups": 1,
+        "source": null,
+        "layout": "4f189071c946de16910f47764ab8bcf7102d48c40edc1df14a0d68fdedc774a6"
+      },
+      {
+        "round": 3,
+        "cpu": 28.125,
+        "cost": 3358.041245670422,
+        "step": 530,
+        "backups": 1,
+        "source": null,
+        "layout": "5220c9bdda693b0988404f9fda402e09676f65d377483df004b03faec9aca4d1"
+      },
+      {
+        "round": 3,
+        "cpu": 28.875,
+        "cost": 3357.895220153464,
+        "step": 593,
+        "backups": 1,
+        "source": null,
+        "layout": "e12360ce8b279ad72a5ddc75bcaa41693989b48847a520b05d4416759544066d"
+      },
+      {
+        "round": 3,
+        "cpu": 28.90625,
+        "cost": 3357.8897054227,
+        "step": 594,
+        "backups": 1,
+        "source": null,
+        "layout": "7011c4629cfb6adc547f59e201ccbdbf0ca7a48483e676a65fe5542f74672b62"
+      },
+      {
+        "round": 3,
+        "cpu": 28.96875,
+        "cost": 3357.8834781127357,
+        "step": 599,
+        "backups": 1,
+        "source": null,
+        "layout": "223e4306255c0272eaf061a5a04dc92b2e30214cfdca42995f2de24ec26d8725"
+      },
+      {
+        "round": 4,
+        "cpu": 35.8125,
+        "cost": 3309.4990779008267,
+        "step": 60,
+        "backups": 6,
+        "source": null,
+        "layout": "a169688c4e9b9fa970bf9a27ddc9c6db17a4563830a37183018975b8470610b9"
+      },
+      {
+        "round": 4,
+        "cpu": 35.84375,
+        "cost": 3307.7034852660777,
+        "step": 61,
+        "backups": 6,
+        "source": null,
+        "layout": "bcc0d3c7898a27de601f69cbce45e4a5bb58a5330f07e84a84eb2fa4e4172409"
+      },
+      {
+        "round": 4,
+        "cpu": 35.875,
+        "cost": 3306.7410387693185,
+        "step": 64,
+        "backups": 5,
+        "source": null,
+        "layout": "245b75e0495f7818f7ee3f30803edbe497d5c0be9ba0f54f4fd19b90601f6467"
+      },
+      {
+        "round": 4,
+        "cpu": 35.90625,
+        "cost": 3306.189028319359,
+        "step": 65,
+        "backups": 5,
+        "source": null,
+        "layout": "5f1d815e77dfdf1b43ea6b2cd0cccfdb2b9505cff7b2b3d10d914b87df1098d6"
+      },
+      {
+        "round": 4,
+        "cpu": 35.921875,
+        "cost": 3306.0660681906525,
+        "step": 66,
+        "backups": 5,
+        "source": null,
+        "layout": "13573da89f3f8e40d3fb2454a1f4587b15f104a1dd0cf6191fd1bcd731a7c878"
+      },
+      {
+        "round": 4,
+        "cpu": 35.9375,
+        "cost": 3304.5359575835205,
+        "step": 67,
+        "backups": 4,
+        "source": null,
+        "layout": "228ef10b408698cf792ec353a8c3c43aefa0b71334ea51957273070e4bdc90b3"
+      },
+      {
+        "round": 4,
+        "cpu": 36.28125,
+        "cost": 3304.418157934407,
+        "step": 92,
+        "backups": 4,
+        "source": null,
+        "layout": "1a0ec02791248805ef190f88815ee899bc446b4c4e982704568cec3b32426737"
+      },
+      {
+        "round": 4,
+        "cpu": 36.515625,
+        "cost": 3304.2961326152817,
+        "step": 113,
+        "backups": 3,
+        "source": null,
+        "layout": "8fac43f9aa25e845d389b9a12357e95ce78af1069e9dfdbf64bb0f7abf45a0bf"
+      },
+      {
+        "round": 4,
+        "cpu": 36.5625,
+        "cost": 3304.215523520493,
+        "step": 118,
+        "backups": 3,
+        "source": null,
+        "layout": "b57839256996c9a91e0c79c46c504ad8df7ddce05f4d845ce6e4c040e1f59ca1"
+      },
+      {
+        "round": 4,
+        "cpu": 36.734375,
+        "cost": 3304.1738650085836,
+        "step": 130,
+        "backups": 3,
+        "source": null,
+        "layout": "7e719cfdf318587d96924c33b5b8fb044ecd8558512c8c0990913344db9f50e9"
+      },
+      {
+        "round": 4,
+        "cpu": 36.75,
+        "cost": 3303.6585808115856,
+        "step": 131,
+        "backups": 2,
+        "source": null,
+        "layout": "3e4a689ee142e1f58cfa41142eadcf52e8dcad0c23ca4d66f0dc1e48b98960ad"
+      },
+      {
+        "round": 4,
+        "cpu": 36.890625,
+        "cost": 3302.790197082785,
+        "step": 138,
+        "backups": 1,
+        "source": null,
+        "layout": "7023f268e773acf01315e4eab332f00bb88f516b2d906b14c14c85e70dc5c7b2"
+      },
+      {
+        "round": 4,
+        "cpu": 37.953125,
+        "cost": 3299.8022294195694,
+        "step": 208,
+        "backups": 1,
+        "source": null,
+        "layout": "52ab7658f708fa15bcfdc8d529287e79870456fbc47b78d617961d2fbee82152"
+      },
+      {
+        "round": 4,
+        "cpu": 37.984375,
+        "cost": 3299.7073671148914,
+        "step": 209,
+        "backups": 1,
+        "source": null,
+        "layout": "f4d81680f189f63d5ccf5e8fe763d1952e8a2a11e24babdea55a91f63ed6d5c1"
+      },
+      {
+        "round": 4,
+        "cpu": 38.046875,
+        "cost": 3299.705035427602,
+        "step": 214,
+        "backups": 1,
+        "source": null,
+        "layout": "7cfb19ffe7adf06765d0a154dc7cd0441617bdcd219bd30d0eacdf12d89f397d"
+      },
+      {
+        "round": 4,
+        "cpu": 38.1875,
+        "cost": 3299.505007744426,
+        "step": 223,
+        "backups": 1,
+        "source": null,
+        "layout": "ce727e7e056fbd1217a3182997e181dd9a9a07ae4df980f5205d0fb123911371"
+      },
+      {
+        "round": 4,
+        "cpu": 38.328125,
+        "cost": 3293.6075931051537,
+        "step": 231,
+        "backups": 2,
+        "source": null,
+        "layout": "3fca307a7ed2789a7296e754970989598ee0a3035d419d36358def8c905539ac"
+      },
+      {
+        "round": 4,
+        "cpu": 38.359375,
+        "cost": 3293.5379078465717,
+        "step": 233,
+        "backups": 1,
+        "source": null,
+        "layout": "1ee3f92401b78a715876d308961b475efcb63df78ee89c3391783ae7a8927125"
+      },
+      {
+        "round": 4,
+        "cpu": 38.375,
+        "cost": 3293.3342889264845,
+        "step": 234,
+        "backups": 1,
+        "source": null,
+        "layout": "f434483dc7b2a29de499aee9105320f3557b8a42797bf0ffa3ecdab30b2b8d6e"
+      },
+      {
+        "round": 4,
+        "cpu": 38.4375,
+        "cost": 3293.3055927422033,
+        "step": 239,
+        "backups": 1,
+        "source": null,
+        "layout": "7e89d38dba7f0e68e0302c9306758833d02e7466f4894e0bed58c15877442b32"
+      },
+      {
+        "round": 4,
+        "cpu": 38.484375,
+        "cost": 3293.2300925423333,
+        "step": 243,
+        "backups": 1,
+        "source": null,
+        "layout": "bbd16f356952357c35c4bb335914521c767d71717de0a3e9c6a39eda5167f9fd"
+      },
+      {
+        "round": 4,
+        "cpu": 38.8125,
+        "cost": 3293.2025738547864,
+        "step": 268,
+        "backups": 2,
+        "source": null,
+        "layout": "3c5d6aa7029fd1416bd6a04c0399da6fa2d74d6752756da09f2dde28408c336e"
+      },
+      {
+        "round": 4,
+        "cpu": 39.140625,
+        "cost": 3292.76049275336,
+        "step": 292,
+        "backups": 2,
+        "source": null,
+        "layout": "f0077491d571792e3dea4d6579c19fd3a172ba8efcf7512fa7b3f921aaaafc7d"
+      },
+      {
+        "round": 4,
+        "cpu": 39.1875,
+        "cost": 3292.7191843136507,
+        "step": 296,
+        "backups": 2,
+        "source": null,
+        "layout": "791993e6bfc82f0a053c16a4964f4ccb53e65f214f698a2695c5fdae058077cf"
+      },
+      {
+        "round": 4,
+        "cpu": 39.25,
+        "cost": 3292.710153828042,
+        "step": 300,
+        "backups": 2,
+        "source": null,
+        "layout": "31b8229da7fa9d3bce20041bec2fc6bdd88363bb0ec384adc5c8715b3f438ef5"
+      },
+      {
+        "round": 4,
+        "cpu": 39.421875,
+        "cost": 3292.653703159564,
+        "step": 313,
+        "backups": 1,
+        "source": null,
+        "layout": "156eef1070990a0ff29e0dec8ff0f9935d61af428f41ec9faf8146350918ab9f"
+      },
+      {
+        "round": 4,
+        "cpu": 39.453125,
+        "cost": 3292.6502318500084,
+        "step": 315,
+        "backups": 1,
+        "source": null,
+        "layout": "72eff0a2a4b2102ff9fa3722f8ddacfd4715c6f2077a5621cb052b865ad4051d"
+      },
+      {
+        "round": 4,
+        "cpu": 39.671875,
+        "cost": 3292.6003042762945,
+        "step": 332,
+        "backups": 1,
+        "source": null,
+        "layout": "03290386a71b70ba445a2615bf9f665358c73083808b7fb6b78fb5e996f38ac0"
+      },
+      {
+        "round": 4,
+        "cpu": 39.703125,
+        "cost": 3292.448143094371,
+        "step": 333,
+        "backups": 4,
+        "source": null,
+        "layout": "321c86437c8d4ce0433d7b08fa9a9ce6fea5800fd85ae5b8a4c4388f88069800"
+      },
+      {
+        "round": 4,
+        "cpu": 39.921875,
+        "cost": 3292.125322713059,
+        "step": 347,
+        "backups": 3,
+        "source": null,
+        "layout": "eca46fe21c854f800ab525aec42ac5151cd429233f4b749ecce180e5f24c27bc"
+      },
+      {
+        "round": 4,
+        "cpu": 39.9375,
+        "cost": 3291.5323483825373,
+        "step": 348,
+        "backups": 3,
+        "source": null,
+        "layout": "c6bcdd71f5cad963f79ae82f6d9ae27698f95188a9ef1def250d788ae572ff69"
+      },
+      {
+        "round": 4,
+        "cpu": 40.015625,
+        "cost": 3291.4543545125202,
+        "step": 352,
+        "backups": 3,
+        "source": null,
+        "layout": "e3234b1494807cc6e906cb8c4ea5c0b5168bcb1430c234aabdf270ebd7268699"
+      },
+      {
+        "round": 4,
+        "cpu": 40.078125,
+        "cost": 3288.2901099244564,
+        "step": 356,
+        "backups": 3,
+        "source": null,
+        "layout": "b1a166235ec015814c0b1127713e8cdff49eaeacd5eb72801fdb5299cd7b3efd"
+      },
+      {
+        "round": 4,
+        "cpu": 40.15625,
+        "cost": 3288.1994771097334,
+        "step": 364,
+        "backups": 3,
+        "source": null,
+        "layout": "59c40793b318004354947e9a8da4963374617e683c9a83509144262118f90555"
+      },
+      {
+        "round": 4,
+        "cpu": 40.265625,
+        "cost": 3288.1712911097575,
+        "step": 372,
+        "backups": 3,
+        "source": null,
+        "layout": "34bfdf29d952954041288c84f81bf266ce73d5d5418ef77c3fcc60bed2122768"
+      },
+      {
+        "round": 4,
+        "cpu": 40.28125,
+        "cost": 3288.099089258659,
+        "step": 373,
+        "backups": 3,
+        "source": null,
+        "layout": "5037801b74dec5254924a383b21ef89defd628e488c358c598bce63ad9cd36d8"
+      },
+      {
+        "round": 4,
+        "cpu": 40.359375,
+        "cost": 3288.00490498267,
+        "step": 379,
+        "backups": 3,
+        "source": null,
+        "layout": "2ae0eac67c05290173c317f7d767b7069213cd0055f24c523728975c38f94d28"
+      },
+      {
+        "round": 4,
+        "cpu": 40.421875,
+        "cost": 3286.48205630418,
+        "step": 384,
+        "backups": 2,
+        "source": null,
+        "layout": "9121fa6bbf6308b6906ac4c1fffdec7bb441668ee7bd8daa8c2d79b80ab2db86"
+      },
+      {
+        "round": 4,
+        "cpu": 40.765625,
+        "cost": 3286.4722583496873,
+        "step": 413,
+        "backups": 2,
+        "source": null,
+        "layout": "90491c01acd89ea81495c267aea369f91c444abde651a4181f36032380c096bf"
+      },
+      {
+        "round": 4,
+        "cpu": 40.8125,
+        "cost": 3285.994174585247,
+        "step": 415,
+        "backups": 2,
+        "source": null,
+        "layout": "265585a5dcbecd8d3b19675b5110b066811312dac76babdd3c385d5d94c30a55"
+      },
+      {
+        "round": 4,
+        "cpu": 40.828125,
+        "cost": 3285.9774354119554,
+        "step": 416,
+        "backups": 2,
+        "source": null,
+        "layout": "c8f2e3bfd21607c6165f35895ae71f347523284e19db0efc66ca3d2cad31d835"
+      },
+      {
+        "round": 4,
+        "cpu": 40.890625,
+        "cost": 3285.1870627729045,
+        "step": 418,
+        "backups": 1,
+        "source": null,
+        "layout": "4a560f6a6d6afabab21a50aaf56de6fa9c1707f5c21e033ca4fce5675d6f4327"
+      },
+      {
+        "round": 4,
+        "cpu": 40.921875,
+        "cost": 3285.1822023767804,
+        "step": 420,
+        "backups": 1,
+        "source": null,
+        "layout": "f15a1991beb0d546ffe894a3a4ab3d112fef054b9ce5fc4a5cb2fa47eadaab2a"
+      },
+      {
+        "round": 4,
+        "cpu": 43.125,
+        "cost": 3248.1966884186168,
+        "step": 580,
+        "backups": 1,
+        "source": null,
+        "layout": "02e59b42500d7f9024fa1ee178a0c2d96a70189b406bcca4c8c65cb8b135ddff"
+      },
+      {
+        "round": 4,
+        "cpu": 43.15625,
+        "cost": 3248.193509574775,
+        "step": 582,
+        "backups": 1,
+        "source": null,
+        "layout": "578b1be5925527321e6291feb0549704f55caa70fdd4fe0d046d21a83868d0f8"
+      },
+      {
+        "round": 4,
+        "cpu": 43.234375,
+        "cost": 3248.189880569803,
+        "step": 588,
+        "backups": 1,
+        "source": null,
+        "layout": "b359c876230415bd0a7bcc91e1df58fbaa2b818a7de82faf9d888f29626e5dba"
+      },
+      {
+        "round": 4,
+        "cpu": 43.28125,
+        "cost": 3248.188706831851,
+        "step": 590,
+        "backups": 1,
+        "source": null,
+        "layout": "6a325668dde7de6ebfe155bfeb223a44f0c13ed6dd169d7ab5f09d12ac949f37"
+      },
+      {
+        "round": 4,
+        "cpu": 43.296875,
+        "cost": 3248.177521944427,
+        "step": 591,
+        "backups": 1,
+        "source": null,
+        "layout": "74a417ecd84b89f788634abcacc19479645d216ce52c248c450e18ff808481d1"
+      },
+      {
+        "round": 4,
+        "cpu": 43.375,
+        "cost": 3248.1292926893625,
+        "step": 595,
+        "backups": 1,
+        "source": null,
+        "layout": "168b498571accc038df2e1b5961568922619f539d9f271eccb2d50aa50771af7"
+      },
+      {
+        "round": 4,
+        "cpu": 43.703125,
+        "cost": 3248.114941293444,
+        "step": 615,
+        "backups": 1,
+        "source": null,
+        "layout": "193594f1718196ebd3b3ad01674d18f81f630e887d7c93cad7078b0788313e92"
+      },
+      {
+        "round": 4,
+        "cpu": 44.65625,
+        "cost": 3248.0872248335813,
+        "step": 682,
+        "backups": 1,
+        "source": null,
+        "layout": "f17e121d5642e3051641c4e4aa4ef18be58ef6e2a2b39eb160dce7775e314eb6"
+      },
+      {
+        "round": 4,
+        "cpu": 45.1875,
+        "cost": 3248.0858830328484,
+        "step": 726,
+        "backups": 1,
+        "source": null,
+        "layout": "92453101f1ffa6681f5b3ddc602f40125372859c346e6c4194a621a473bcfa86"
+      },
+      {
+        "round": 4,
+        "cpu": 45.25,
+        "cost": 3248.0540776828225,
+        "step": 733,
+        "backups": 1,
+        "source": null,
+        "layout": "4067426f22af6119e5e5b31814ae28a17cdca81527a4343b5687298cc9d628b5"
+      },
+      {
+        "round": 4,
+        "cpu": 45.40625,
+        "cost": 3248.0521640514835,
+        "step": 741,
+        "backups": 1,
+        "source": null,
+        "layout": "f41fa9398be6a52abfdbdc1623b4c39de68e642fc2a834df1d2e14aafa490ab5"
+      },
+      {
+        "round": 4,
+        "cpu": 45.53125,
+        "cost": 3248.041816563474,
+        "step": 751,
+        "backups": 1,
+        "source": null,
+        "layout": "d8cc1621f64b214ac3aa3ab07c445899c5000751208b534813db403c949b815a"
+      },
+      {
+        "round": 4,
+        "cpu": 45.671875,
+        "cost": 3248.0383037633233,
+        "step": 760,
+        "backups": 1,
+        "source": null,
+        "layout": "e6f8c449148a757202abed3714916969afceae140c00cd608a7f1c6cb9283be4"
+      },
+      {
+        "round": 4,
+        "cpu": 46.046875,
+        "cost": 3248.037575438978,
+        "step": 785,
+        "backups": 1,
+        "source": null,
+        "layout": "7614757be329433a97d190e8a20ddc58a0149322679bd0cf0d24ca6c1d36b7e0"
+      },
+      {
+        "round": 5,
+        "cpu": 49.828125,
+        "cost": 4771.787523381292,
+        "step": 39,
+        "backups": 6,
+        "source": null,
+        "layout": "fd11215928a13f231df22b8a8847aa020cc56537f9f699871ddda55e0c5c4632"
+      },
+      {
+        "round": 5,
+        "cpu": 49.84375,
+        "cost": 4771.709192886196,
+        "step": 40,
+        "backups": 6,
+        "source": null,
+        "layout": "72cc4eb1c162be5c4f9071462bc21a786056224413e79aa00d71c579980eee58"
+      },
+      {
+        "round": 5,
+        "cpu": 49.859375,
+        "cost": 4771.167544956275,
+        "step": 41,
+        "backups": 5,
+        "source": null,
+        "layout": "0f4da503afd97d61dfd51c2e9232c7a6fb70472a0a03c39b9568864151a84f08"
+      },
+      {
+        "round": 5,
+        "cpu": 49.890625,
+        "cost": 4770.788804079567,
+        "step": 43,
+        "backups": 5,
+        "source": null,
+        "layout": "2dea5a835cb33c11c1cb1ac05c9412d54060c12ad7c34779afda0ef60ebba917"
+      },
+      {
+        "round": 5,
+        "cpu": 49.9375,
+        "cost": 4764.765843820465,
+        "step": 45,
+        "backups": 5,
+        "source": null,
+        "layout": "622160fca2c29e9f014a480c20bf09c954cd8f17b9f4135f2d7a1eaf4b5967e3"
+      },
+      {
+        "round": 5,
+        "cpu": 50.0,
+        "cost": 4764.73065799544,
+        "step": 48,
+        "backups": 5,
+        "source": null,
+        "layout": "191fc1b1c8edf7fc104f5341296177c1949db5ccabad77c44429eb275db36a38"
+      },
+      {
+        "round": 5,
+        "cpu": 50.03125,
+        "cost": 4763.66906252269,
+        "step": 50,
+        "backups": 5,
+        "source": null,
+        "layout": "d9b15eeb05fe07b4c54b61ea47d02f3475957e1fac54c2161c38647bfd4a274a"
+      },
+      {
+        "round": 5,
+        "cpu": 50.046875,
+        "cost": 4760.150090865771,
+        "step": 51,
+        "backups": 5,
+        "source": null,
+        "layout": "905978d9ead3019ca8fe127b74243cecc02d0ab154c29584bb12a0ff4c310163"
+      },
+      {
+        "round": 5,
+        "cpu": 50.09375,
+        "cost": 4759.553891267323,
+        "step": 53,
+        "backups": 4,
+        "source": null,
+        "layout": "79fb30b1539890d075449f8f48ec9726cd51da086736379cfa7e47f44b47091b"
+      },
+      {
+        "round": 5,
+        "cpu": 50.125,
+        "cost": 4759.522162026748,
+        "step": 56,
+        "backups": 4,
+        "source": null,
+        "layout": "ecf2fbccc90bb601fcc4537c15937c04d527dfc70fea06d28e41499452fde0dd"
+      },
+      {
+        "round": 5,
+        "cpu": 50.203125,
+        "cost": 4759.48989968879,
+        "step": 60,
+        "backups": 4,
+        "source": null,
+        "layout": "5a82710c7ce6b97c28b81fc07608f77f7ca9da64c6b394b3b48b9dfa5ddc3051"
+      },
+      {
+        "round": 5,
+        "cpu": 50.25,
+        "cost": 4759.329111443868,
+        "step": 64,
+        "backups": 4,
+        "source": null,
+        "layout": "59fd761cd9aabd7de349c305f43b42d09ffdabe857739cda5ae21043ca13def9"
+      },
+      {
+        "round": 5,
+        "cpu": 50.296875,
+        "cost": 4759.329111443867,
+        "step": 67,
+        "backups": 4,
+        "source": null,
+        "layout": "59fd761cd9aabd7de349c305f43b42d09ffdabe857739cda5ae21043ca13def9"
+      },
+      {
+        "round": 5,
+        "cpu": 50.359375,
+        "cost": 4759.291864571971,
+        "step": 73,
+        "backups": 4,
+        "source": null,
+        "layout": "2005cebe7e4c9176316143470c3817d10d8fac8d5d61a3f50b5334b3a51690bd"
+      },
+      {
+        "round": 5,
+        "cpu": 50.4375,
+        "cost": 4758.901672596135,
+        "step": 77,
+        "backups": 4,
+        "source": null,
+        "layout": "2c93cd1d9f8845a2e1fcfb9f2890b955c0424d061746a376a2460ea75b98f119"
+      },
+      {
+        "round": 5,
+        "cpu": 50.609375,
+        "cost": 4758.901672596133,
+        "step": 86,
+        "backups": 4,
+        "source": null,
+        "layout": "2c93cd1d9f8845a2e1fcfb9f2890b955c0424d061746a376a2460ea75b98f119"
+      },
+      {
+        "round": 5,
+        "cpu": 50.765625,
+        "cost": 4659.140026637313,
+        "step": 94,
+        "backups": 4,
+        "source": null,
+        "layout": "c3128af2438eab4d263c1e14102b5cd76d76d4a53e0c9f24fd24e1a83fcd1980"
+      },
+      {
+        "round": 5,
+        "cpu": 50.78125,
+        "cost": 4658.929498671354,
+        "step": 95,
+        "backups": 4,
+        "source": null,
+        "layout": "ecccbc9a777e259b4672ec72e0db5e6b282c9b625ae3a13aefbb8371098bdaee"
+      },
+      {
+        "round": 5,
+        "cpu": 50.8125,
+        "cost": 4658.929498671353,
+        "step": 97,
+        "backups": 4,
+        "source": null,
+        "layout": "ecccbc9a777e259b4672ec72e0db5e6b282c9b625ae3a13aefbb8371098bdaee"
+      },
+      {
+        "round": 5,
+        "cpu": 50.828125,
+        "cost": 4444.051657955783,
+        "step": 98,
+        "backups": 3,
+        "source": null,
+        "layout": "4991797bf8202883767db2487fc3ef4fb19927c0461ce1c685fadc1512346eb3"
+      },
+      {
+        "round": 5,
+        "cpu": 50.890625,
+        "cost": 4443.899382443509,
+        "step": 104,
+        "backups": 3,
+        "source": null,
+        "layout": "5f93fe7686df237c4acdf8c914257ae7f5dcdfa70de6e43fbf11a63b6c84b7a5"
+      },
+      {
+        "round": 5,
+        "cpu": 51.0625,
+        "cost": 4443.649878976813,
+        "step": 114,
+        "backups": 3,
+        "source": null,
+        "layout": "0c2c6273c55a628da88b6006f070e34e2121bf3ce1024999352130526c56ceae"
+      },
+      {
+        "round": 5,
+        "cpu": 51.09375,
+        "cost": 4429.1356745345,
+        "step": 118,
+        "backups": 3,
+        "source": null,
+        "layout": "57b2e3b6ba930f404dbe28b7e92eae0ec6e57798933bd6ed71eaa07184cd50a6"
+      },
+      {
+        "round": 5,
+        "cpu": 51.21875,
+        "cost": 4429.127931582231,
+        "step": 126,
+        "backups": 3,
+        "source": null,
+        "layout": "2642179dfc7f4a1edd40d4df5cdc014e5ce5897c0da05f8728896cbef388b701"
+      },
+      {
+        "round": 5,
+        "cpu": 51.515625,
+        "cost": 4429.0883461517205,
+        "step": 146,
+        "backups": 3,
+        "source": null,
+        "layout": "7b0a1b3047243b2b0e18e600c67df643e83b9789add8402ae178e25d65b30060"
+      },
+      {
+        "round": 5,
+        "cpu": 51.625,
+        "cost": 4429.038001916199,
+        "step": 153,
+        "backups": 3,
+        "source": null,
+        "layout": "68847d2de46583d3d232a390b4e72deb597e07773d1b8516c5d85788efd917a1"
+      },
+      {
+        "round": 5,
+        "cpu": 51.703125,
+        "cost": 4428.930610320675,
+        "step": 157,
+        "backups": 3,
+        "source": null,
+        "layout": "0ff28743fdce2d334cf33e5dc44248638b4683096d275df5404945e092a614e6"
+      },
+      {
+        "round": 5,
+        "cpu": 51.8125,
+        "cost": 4129.277056829144,
+        "step": 163,
+        "backups": 3,
+        "source": null,
+        "layout": "41288f076451695b36ba23ec153136e2da64507405d5611d68ce9f85072d1990"
+      },
+      {
+        "round": 5,
+        "cpu": 52.0,
+        "cost": 4095.58114966791,
+        "step": 175,
+        "backups": 3,
+        "source": null,
+        "layout": "17f2066423798492e116b4adb3dab6413bd48e4df073963f517ffebacf1e6cf9"
+      },
+      {
+        "round": 5,
+        "cpu": 52.03125,
+        "cost": 4095.4900959885886,
+        "step": 177,
+        "backups": 3,
+        "source": null,
+        "layout": "d8c00554d3ab1fa4ebb55501a1728086b24b7146d7453d1372a832b526259f2f"
+      },
+      {
+        "round": 5,
+        "cpu": 52.09375,
+        "cost": 4094.7064068600885,
+        "step": 181,
+        "backups": 2,
+        "source": null,
+        "layout": "987e7d9a5f8a2441134978da9622178f9d7412b46e2381558433152bd4b60882"
+      },
+      {
+        "round": 5,
+        "cpu": 52.265625,
+        "cost": 4094.702271398495,
+        "step": 192,
+        "backups": 2,
+        "source": null,
+        "layout": "02b95b5c9b30d8e2ca4522f7af7c72dd18e95a52a695e85473bc2c24c9d069bf"
+      },
+      {
+        "round": 5,
+        "cpu": 52.3125,
+        "cost": 4062.38049786405,
+        "step": 194,
+        "backups": 5,
+        "source": null,
+        "layout": "f1ef2e8562e5f46f68bc04cd2b7f55827faa9ee397aa3af7820630ee95e0ad92"
+      },
+      {
+        "round": 5,
+        "cpu": 52.359375,
+        "cost": 4061.8889121611846,
+        "step": 198,
+        "backups": 4,
+        "source": null,
+        "layout": "7e7ce74fec315cce9cb3cacec98b7a140e8f1cbca067e7b5aa2e960b91dbbb3f"
+      },
+      {
+        "round": 5,
+        "cpu": 52.375,
+        "cost": 4061.888912161184,
+        "step": 199,
+        "backups": 4,
+        "source": null,
+        "layout": "7e7ce74fec315cce9cb3cacec98b7a140e8f1cbca067e7b5aa2e960b91dbbb3f"
+      },
+      {
+        "round": 5,
+        "cpu": 52.46875,
+        "cost": 4059.9891535211527,
+        "step": 205,
+        "backups": 3,
+        "source": null,
+        "layout": "332a9cfb7047248f099abe114a2001c7493a21a1eabb9227a7a7f784b14c3f32"
+      },
+      {
+        "round": 5,
+        "cpu": 52.65625,
+        "cost": 4059.3441903576127,
+        "step": 220,
+        "backups": 3,
+        "source": null,
+        "layout": "7ac29c421610a06ed393d0dbc54d6842ef492cb20b4571f0c99ed1bfa1379088"
+      },
+      {
+        "round": 5,
+        "cpu": 52.734375,
+        "cost": 4059.060423316196,
+        "step": 227,
+        "backups": 3,
+        "source": null,
+        "layout": "53d5aec6f8cc814f0b4e9c61958825fcb12264a8617916dbeda9c949ff355483"
+      },
+      {
+        "round": 5,
+        "cpu": 52.765625,
+        "cost": 4059.051622415261,
+        "step": 228,
+        "backups": 3,
+        "source": null,
+        "layout": "5dcd5b985228c9d32726fbe454c3ab4f3dcbac71413c73e886eb4c70d7ef35e7"
+      },
+      {
+        "round": 5,
+        "cpu": 52.796875,
+        "cost": 4059.048484430217,
+        "step": 229,
+        "backups": 3,
+        "source": null,
+        "layout": "727be43509903a9a772e97f4a4e7f497faa5ec50be59ab91d59f9905a5f90318"
+      },
+      {
+        "round": 5,
+        "cpu": 53.625,
+        "cost": 4058.9131546751646,
+        "step": 319,
+        "backups": 2,
+        "source": null,
+        "layout": "da5b84a178e49640e5cd3137dc983a230a4651957902ba287f301b5621543f35"
+      },
+      {
+        "round": 5,
+        "cpu": 54.109375,
+        "cost": 4049.8890104833845,
+        "step": 377,
+        "backups": 4,
+        "source": null,
+        "layout": "0bcef84527b16915fd812eabe6b9f5c0d30a63e8c870354209c8be5a2d556871"
+      },
+      {
+        "round": 5,
+        "cpu": 54.28125,
+        "cost": 4049.219121582826,
+        "step": 398,
+        "backups": 3,
+        "source": null,
+        "layout": "2139521b2ec52f542320bd393c518d0101fb35f6e7f63fdbcda2516849e15eb3"
+      },
+      {
+        "round": 5,
+        "cpu": 54.453125,
+        "cost": 4048.928732888146,
+        "step": 419,
+        "backups": 2,
+        "source": null,
+        "layout": "99a707597b654cf648960c28626a1c2608579ff3c8aa0efe5d6feeeccecd492a"
+      },
+      {
+        "round": 5,
+        "cpu": 54.484375,
+        "cost": 4048.8769878683083,
+        "step": 422,
+        "backups": 2,
+        "source": null,
+        "layout": "5206f541b5b20d26f823ab6749b4288a510d95136b007d5cc8aea48db609f082"
+      },
+      {
+        "round": 5,
+        "cpu": 54.984375,
+        "cost": 4048.0651147800622,
+        "step": 480,
+        "backups": 2,
+        "source": null,
+        "layout": "7caf7ebfc2fb291c863cc4a8980a79495d5e5e49ffefb69666a964317b51af24"
+      },
+      {
+        "round": 5,
+        "cpu": 56.3125,
+        "cost": 4047.9818149557573,
+        "step": 652,
+        "backups": 2,
+        "source": null,
+        "layout": "a5b26fbaa0311dc2225666584a4a29b067041adb6aeab7ea1d950e62c17e4a45"
+      }
+    ],
+    "checkpoints": {
+      "0.5": {
+        "cpu": 12.8125,
+        "best_round": 2,
+        "step": 216,
+        "feasible": true,
+        "cmax": 2266.1258484043187,
+        "delay": 452.6747187786052,
+        "nominal": 1813.4511296257135,
+        "backups": 1,
+        "objects": 114,
+        "events": 678,
+        "layout": "a76bd59c5b428f63cdef41c297c562f77320be1ffe9650b3922a2ebdc508618b",
+        "cost": 3271.019976599997,
+        "compute": 3262.029450581997,
+        "comm": 7.949690867999999,
+        "storage": 1.0408351499999995
+      },
+      "2.0": {
+        "cpu": 46.046875,
+        "best_round": 4,
+        "step": 785,
+        "feasible": true,
+        "cmax": 2297.3954183257247,
+        "delay": 444.28535615176224,
+        "nominal": 1853.1100621739624,
+        "backups": 1,
+        "objects": 113,
+        "events": 614,
+        "layout": "7614757be329433a97d190e8a20ddc58a0149322679bd0cf0d24ca6c1d36b7e0",
+        "cost": 3248.037575438978,
+        "compute": 3238.913142142978,
+        "comm": 8.083598145999996,
+        "storage": 1.0408351499999993
+      }
+    }
+  }
+]

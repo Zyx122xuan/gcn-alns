@@ -1,0 +1,569 @@
+[
+  {
+    "iid": "train_CyberShake_small_medium_r5_tight_draw1_real",
+    "method": "v32",
+    "seed": 970,
+    "name": "RC-ALNS-v3.2",
+    "n": 30,
+    "sla": {
+      "mode": "reference",
+      "t_ref": 516.6598850624662,
+      "alpha": 1.75,
+      "tier": "tight",
+      "beta": 0.35,
+      "deadline_s": 904.1547988593159,
+      "task_delay_s": 180.83095977186315
+    },
+    "input_kind": "dax_parent",
+    "final": {
+      "feasible": false,
+      "cmax": 960.9763375764661,
+      "delay": 9.018505457997549,
+      "nominal": 516.6598850624662,
+      "backups": 30,
+      "objects": 159,
+      "events": 2620,
+      "layout": "484ddb66866aba7db3107782461399dff7fee7fe906562ba8ce6578ff520ebdb",
+      "cost": null
+    },
+    "solution": {
+      "placement": {
+        "2": [
+          30,
+          12
+        ],
+        "13": [
+          41,
+          16
+        ],
+        "11": [
+          30,
+          12
+        ],
+        "24": [
+          41,
+          16
+        ],
+        "14": [
+          39,
+          42
+        ],
+        "16": [
+          6,
+          44
+        ],
+        "3": [
+          41,
+          16
+        ],
+        "5": [
+          39,
+          42
+        ],
+        "7": [
+          6,
+          44
+        ],
+        "9": [
+          9,
+          20
+        ],
+        "22": [
+          46,
+          26
+        ],
+        "18": [
+          21,
+          40
+        ],
+        "28": [
+          22,
+          5
+        ],
+        "20": [
+          8,
+          28
+        ],
+        "26": [
+          24,
+          10
+        ],
+        "17": [
+          35,
+          45
+        ],
+        "15": [
+          4,
+          27
+        ],
+        "23": [
+          46,
+          21
+        ],
+        "12": [
+          30,
+          41
+        ],
+        "21": [
+          8,
+          24
+        ],
+        "19": [
+          22,
+          5
+        ],
+        "27": [
+          35,
+          45
+        ],
+        "29": [
+          28,
+          10
+        ],
+        "6": [
+          39,
+          9
+        ],
+        "25": [
+          1,
+          36
+        ],
+        "10": [
+          46,
+          26
+        ],
+        "8": [
+          6,
+          16
+        ],
+        "4": [
+          42,
+          26
+        ],
+        "1": [
+          16,
+          39
+        ],
+        "0": [
+          30,
+          12
+        ]
+      },
+      "mode": {
+        "2": true,
+        "13": true,
+        "11": true,
+        "24": true,
+        "14": true,
+        "16": true,
+        "3": true,
+        "5": true,
+        "7": true,
+        "9": true,
+        "22": true,
+        "18": true,
+        "28": true,
+        "20": true,
+        "26": true,
+        "17": true,
+        "15": true,
+        "23": true,
+        "12": true,
+        "21": true,
+        "19": true,
+        "27": true,
+        "29": true,
+        "6": true,
+        "25": true,
+        "10": true,
+        "8": true,
+        "4": true,
+        "1": true,
+        "0": true
+      },
+      "order": {
+        "0": [],
+        "1": [
+          25
+        ],
+        "2": [],
+        "3": [],
+        "4": [
+          15
+        ],
+        "5": [
+          28,
+          19
+        ],
+        "6": [
+          16,
+          7,
+          8
+        ],
+        "7": [],
+        "8": [
+          20,
+          21
+        ],
+        "9": [
+          9,
+          6
+        ],
+        "10": [
+          26,
+          29
+        ],
+        "11": [],
+        "12": [
+          2,
+          11,
+          0
+        ],
+        "13": [],
+        "14": [],
+        "15": [],
+        "16": [
+          13,
+          24,
+          3,
+          8,
+          1
+        ],
+        "17": [],
+        "18": [],
+        "19": [],
+        "20": [
+          9
+        ],
+        "21": [
+          18,
+          23
+        ],
+        "22": [
+          28,
+          19
+        ],
+        "23": [],
+        "24": [
+          26,
+          21
+        ],
+        "25": [],
+        "26": [
+          22,
+          10,
+          4
+        ],
+        "27": [
+          15
+        ],
+        "28": [
+          20,
+          29
+        ],
+        "29": [],
+        "30": [
+          2,
+          11,
+          12,
+          0
+        ],
+        "31": [],
+        "32": [],
+        "33": [],
+        "34": [],
+        "35": [
+          17,
+          27
+        ],
+        "36": [
+          25
+        ],
+        "37": [],
+        "38": [],
+        "39": [
+          14,
+          5,
+          6,
+          1
+        ],
+        "40": [
+          18
+        ],
+        "41": [
+          13,
+          24,
+          3,
+          12
+        ],
+        "42": [
+          14,
+          5,
+          4
+        ],
+        "43": [],
+        "44": [
+          16,
+          7
+        ],
+        "45": [
+          17,
+          27
+        ],
+        "46": [
+          22,
+          23,
+          10
+        ],
+        "47": [],
+        "48": [],
+        "49": []
+      }
+    },
+    "meta": {
+      "found_feasible": false,
+      "v32": {
+        "policy": {
+          "group_probability": 0.2,
+          "wide_joint_probability": 0.2,
+          "wide_joint_fraction": 0.5,
+          "scarcity_probability": 0.15,
+          "chain_probability": 0.15
+        },
+        "budget_cpu_s": 60.0,
+        "cpu_s": 60.0,
+        "seed_cost": null,
+        "cost": null,
+        "first_feasible_round": null,
+        "rounds": [
+          {
+            "number": 0,
+            "start": "ba_heft",
+            "warm_from": null,
+            "group_moves": 0,
+            "wide_joint_moves": 0,
+            "largest_joint": 0,
+            "construction_failed": false,
+            "bound_rejections": 1,
+            "protected_repairs": 0,
+            "scarcity_attempts": 0,
+            "scarcity_moves": 0,
+            "chain_attempts": 0,
+            "chain_moves": 0,
+            "targeted_attempts": 0,
+            "delay_hints": 0,
+            "deadline_hints": 0,
+            "cost": null,
+            "source": null,
+            "improved": false,
+            "iterations": 0,
+            "completed": true
+          },
+          {
+            "number": 1,
+            "start": "independent",
+            "warm_from": null,
+            "group_moves": 129,
+            "wide_joint_moves": 26,
+            "largest_joint": 15,
+            "construction_failed": false,
+            "bound_rejections": 0,
+            "protected_repairs": 39,
+            "scarcity_attempts": 125,
+            "scarcity_moves": 125,
+            "chain_attempts": 152,
+            "chain_moves": 133,
+            "targeted_attempts": 35,
+            "delay_hints": 4,
+            "deadline_hints": 31,
+            "cost": null,
+            "source": null,
+            "improved": false,
+            "iterations": 1000,
+            "completed": true
+          },
+          {
+            "number": 2,
+            "start": "independent",
+            "warm_from": null,
+            "group_moves": 127,
+            "wide_joint_moves": 22,
+            "largest_joint": 15,
+            "construction_failed": false,
+            "bound_rejections": 0,
+            "protected_repairs": 34,
+            "scarcity_attempts": 147,
+            "scarcity_moves": 147,
+            "chain_attempts": 169,
+            "chain_moves": 133,
+            "targeted_attempts": 46,
+            "delay_hints": 8,
+            "deadline_hints": 38,
+            "cost": null,
+            "source": null,
+            "improved": false,
+            "iterations": 1000,
+            "completed": true
+          },
+          {
+            "number": 3,
+            "start": "independent",
+            "warm_from": null,
+            "group_moves": 133,
+            "wide_joint_moves": 29,
+            "largest_joint": 15,
+            "construction_failed": false,
+            "bound_rejections": 0,
+            "protected_repairs": 34,
+            "scarcity_attempts": 145,
+            "scarcity_moves": 145,
+            "chain_attempts": 167,
+            "chain_moves": 125,
+            "targeted_attempts": 38,
+            "delay_hints": 4,
+            "deadline_hints": 34,
+            "cost": null,
+            "source": null,
+            "improved": false,
+            "iterations": 1000,
+            "completed": true
+          },
+          {
+            "number": 4,
+            "start": "independent",
+            "warm_from": null,
+            "group_moves": 4,
+            "wide_joint_moves": 1,
+            "largest_joint": 11,
+            "construction_failed": false,
+            "bound_rejections": 0,
+            "protected_repairs": 3,
+            "scarcity_attempts": 12,
+            "scarcity_moves": 12,
+            "chain_attempts": 10,
+            "chain_moves": 9,
+            "targeted_attempts": 3,
+            "delay_hints": 0,
+            "deadline_hints": 3,
+            "cost": null,
+            "source": null,
+            "improved": false,
+            "iterations": 57,
+            "completed": false
+          }
+        ],
+        "winning_round": null,
+        "search_iterations": 3057,
+        "search_improvements": 0,
+        "mandatory_tasks": [
+          2,
+          13
+        ],
+        "recovery_candidates": {
+          "0": 50,
+          "1": 50,
+          "2": 0,
+          "3": 50,
+          "4": 50,
+          "5": 50,
+          "6": 50,
+          "7": 50,
+          "8": 50,
+          "9": 50,
+          "10": 50,
+          "11": 50,
+          "12": 50,
+          "13": 0,
+          "14": 50,
+          "15": 50,
+          "16": 50,
+          "17": 50,
+          "18": 50,
+          "19": 50,
+          "20": 50,
+          "21": 50,
+          "22": 50,
+          "23": 50,
+          "24": 50,
+          "25": 50,
+          "26": 50,
+          "27": 50,
+          "28": 50,
+          "29": 50
+        }
+      }
+    },
+    "observed_cpu_s": 60.0,
+    "cpu_s": 60.0,
+    "wall_s": 60.22919460013509,
+    "limit": 60.0,
+    "iterations": 3057,
+    "rounds": [
+      {
+        "index": 0,
+        "mode": "ba_heft",
+        "start": 0.0,
+        "end": 0.15625,
+        "steps": 0,
+        "hits": 0,
+        "misses": 1,
+        "records": 0,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 1,
+        "mode": "search",
+        "start": 0.15625,
+        "end": 20.375,
+        "steps": 1000,
+        "hits": 1,
+        "misses": 865,
+        "records": 0,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 2,
+        "mode": "search",
+        "start": 20.375,
+        "end": 39.625,
+        "steps": 1000,
+        "hits": 1,
+        "misses": 823,
+        "records": 0,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 3,
+        "mode": "search",
+        "start": 39.625,
+        "end": 58.859375,
+        "steps": 1000,
+        "hits": 3,
+        "misses": 843,
+        "records": 0,
+        "closed": true,
+        "removed": 0
+      },
+      {
+        "index": 4,
+        "mode": "search",
+        "start": 58.859375,
+        "end": 60.0,
+        "steps": 57,
+        "hits": 1,
+        "misses": 38,
+        "records": 0,
+        "closed": false,
+        "removed": 0
+      }
+    ],
+    "log": [],
+    "checkpoints": {
+      "0.5": null,
+      "2.0": null
+    }
+  }
+]
