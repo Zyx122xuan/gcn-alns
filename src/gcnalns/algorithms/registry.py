@@ -50,6 +50,9 @@ def get_scheduler(name: str):
     if name == "RC-ALNS-v3.2":
         from .rc_alns_v32 import RCALNSV32
         return RCALNSV32
+    if name == "RC-ALNS-v3.3":
+        from .rc_alns_v33 import RCALNSV33
+        return RCALNSV33
     if name.endswith(("+RA", "+RA+R1")):
         from .ra_repair import repair_scheduler
         return repair_scheduler(name)

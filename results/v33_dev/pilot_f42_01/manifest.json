@@ -1,0 +1,701 @@
+{
+  "inputs": {
+    "train_Epigenomics_small_high_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Epigenomics_small_high_r4_tight_draw1_real.json",
+      "sha": "62cf59c8a3a1f1316b2702f075bcc8225820197f6ab0045da268318dc0600c36",
+      "n": 24,
+      "family": "Epigenomics",
+      "sla": "tight",
+      "size": "small",
+      "load": "high",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_Epigenomics_small_low_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Epigenomics_small_low_r4_tight_draw1_real.json",
+      "sha": "9bb07e68252ec691675c0300f204c36527e100fc7cfcf3952853e0dd0c6a7af2",
+      "n": 24,
+      "family": "Epigenomics",
+      "sla": "tight",
+      "size": "small",
+      "load": "low",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_Epigenomics_small_medium_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Epigenomics_small_medium_r4_tight_draw1_real.json",
+      "sha": "3b0270c630bf202810bd4e827b7f280da345bda6c02b36c6c4de4258f4ed8df3",
+      "n": 24,
+      "family": "Epigenomics",
+      "sla": "tight",
+      "size": "small",
+      "load": "medium",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_LIGO_small_high_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_LIGO_small_high_r4_tight_draw1_real.json",
+      "sha": "d82942c66f63067e271a79bdacb5061660f01ad0230196c0fbeb3eaff1c9a966",
+      "n": 30,
+      "family": "LIGO",
+      "sla": "tight",
+      "size": "small",
+      "load": "high",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_LIGO_small_low_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_LIGO_small_low_r4_tight_draw1_real.json",
+      "sha": "26615ee743f8b0d147bcd4fa7ef9272113ccb557865a836eb214dfa73941b81c",
+      "n": 30,
+      "family": "LIGO",
+      "sla": "tight",
+      "size": "small",
+      "load": "low",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_LIGO_small_medium_r4_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_LIGO_small_medium_r4_tight_draw1_real.json",
+      "sha": "09ca0a35c60bc1aed51f4791b07bc8684f4ecea493cef86ad611637b671ce2e8",
+      "n": 30,
+      "family": "LIGO",
+      "sla": "tight",
+      "size": "small",
+      "load": "medium",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_Montage_small_high_r5_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Montage_small_high_r5_tight_draw1_real.json",
+      "sha": "0d73cf347da658ee0f0d70211d30cffb4ccd438cd2faf49f343ea35dda08276c",
+      "n": 25,
+      "family": "Montage",
+      "sla": "tight",
+      "size": "small",
+      "load": "high",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_Montage_small_low_r5_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Montage_small_low_r5_tight_draw1_real.json",
+      "sha": "c76a8a17fbbfecd86e3b4690dcb31491cae1a5a87cb781fa7dfff21304de70b2",
+      "n": 25,
+      "family": "Montage",
+      "sla": "tight",
+      "size": "small",
+      "load": "low",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_Montage_small_medium_r5_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_Montage_small_medium_r5_tight_draw1_real.json",
+      "sha": "770a313e5be1cdbd2cf813f4e4d57b31e4ad7ce76f72ac44acbf3743686a6784",
+      "n": 25,
+      "family": "Montage",
+      "sla": "tight",
+      "size": "small",
+      "load": "medium",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_SIPHT_small_high_r3_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_SIPHT_small_high_r3_tight_draw1_real.json",
+      "sha": "9d9192306e415edbffdefbb6c98f0740cb29608b4425bd99647b6b9885616528",
+      "n": 29,
+      "family": "SIPHT",
+      "sla": "tight",
+      "size": "small",
+      "load": "high",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_SIPHT_small_low_r3_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_SIPHT_small_low_r3_tight_draw1_real.json",
+      "sha": "4324074a37ea0502ad9a76c2b8aa5be70edcdea36ca43ef8c3ca1ca7a52e1e8b",
+      "n": 29,
+      "family": "SIPHT",
+      "sla": "tight",
+      "size": "small",
+      "load": "low",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "train_SIPHT_small_medium_r3_tight_draw1_real": {
+      "path": "data/protocols/real_v1_gcn3/train/train_SIPHT_small_medium_r3_tight_draw1_real.json",
+      "sha": "61cae5d7f7390f1c26240730a80e64beee75e6772d2849f8aa0eaa07057f29d6",
+      "n": 29,
+      "family": "SIPHT",
+      "sla": "tight",
+      "size": "small",
+      "load": "medium",
+      "source": "pegasus_dax+alibaba_v2018"
+    },
+    "v5_CyberShake_medium_high_tight_0": {
+      "path": "results/real_v1/v5/medium60/instances/v5_CyberShake_medium_high_tight_0.json",
+      "sha": "94ec556fb15e3507b814fb48656e4813ad1ff238feee162b463ee9816109741a",
+      "n": 100,
+      "family": "CyberShake",
+      "sla": "tight",
+      "size": "medium60",
+      "load": "high",
+      "source": "synthetic_dag+alibaba_v2018"
+    },
+    "v5_Epigenomics_medium_high_tight_2": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Epigenomics_medium_high_tight_2.json",
+      "sha": "a1ab1279555eede74428dfff608927ddef1f61107136c57c2189fb23bc03eb2d",
+      "n": 100,
+      "family": "Epigenomics",
+      "sla": "tight",
+      "size": "medium60",
+      "load": "high",
+      "source": "synthetic_dag+alibaba_v2018"
+    },
+    "v5_LIGO_medium_high_tight_1": {
+      "path": "results/real_v1/v5/medium60/instances/v5_LIGO_medium_high_tight_1.json",
+      "sha": "7559f2b54d4508fac8a74188aca229bfc56a677b8843e88edc153e36d344a5d4",
+      "n": 100,
+      "family": "LIGO",
+      "sla": "tight",
+      "size": "medium60",
+      "load": "high",
+      "source": "synthetic_dag+alibaba_v2018"
+    },
+    "v5_Montage_medium_high_tight_1": {
+      "path": "results/real_v1/v5/medium60/instances/v5_Montage_medium_high_tight_1.json",
+      "sha": "8832f478989ab45e204710c14c9f43cb114b19657daf007f66d110445b31a79e",
+      "n": 100,
+      "family": "Montage",
+      "sla": "tight",
+      "size": "medium60",
+      "load": "high",
+      "source": "synthetic_dag+alibaba_v2018"
+    },
+    "v5_SIPHT_medium_high_tight_0": {
+      "path": "results/real_v1/v5/medium60/instances/v5_SIPHT_medium_high_tight_0.json",
+      "sha": "504d4e3b72a78812a2e0977140c16c42641a513e1873f0f756158f58f42a0101",
+      "n": 100,
+      "family": "SIPHT",
+      "sla": "tight",
+      "size": "medium60",
+      "load": "high",
+      "source": "synthetic_dag+alibaba_v2018"
+    }
+  },
+  "jobs": [
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seed": 973,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seed": 973,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seed": 973,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seed": 973,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seed": 973,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seed": 973,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seed": 973,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seed": 973,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seed": 973,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seed": 973,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seed": 973,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seed": 973,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seed": 973,
+      "method": "v32"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seed": 973,
+      "method": "v33"
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seed": 973,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_high_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_low_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_high_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_low_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_high_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_low_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_high_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_low_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v32"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33"
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seed": 970,
+      "method": "v33_refresh"
+    }
+  ],
+  "methods": {
+    "v32": "RC-ALNS-v3.2",
+    "v33": "RC-ALNS-v3.3",
+    "v33_refresh": "RC-ALNS-v3.3 (refresh)"
+  },
+  "rates": [
+    0.1,
+    0.5,
+    2.0
+  ],
+  "previous_sha": "bc7aff68a882cdfea8e518aea70c4974c8e34df022306fefad19cde051790448",
+  "prior_runs_sha": "6ee4c637d9d18e218dc2a9f9f35dc7d453463943fc6eba28f804364b4389288c",
+  "prior_v32_cost_970": {
+    "train_SIPHT_small_high_r3_tight_draw1_real": 3543.6691069377107,
+    "train_SIPHT_small_low_r3_tight_draw1_real": 3230.8201808655476,
+    "train_SIPHT_small_medium_r3_tight_draw1_real": 3441.4212086553725,
+    "v5_CyberShake_medium_high_tight_0": 492.88870678655445,
+    "v5_Epigenomics_medium_high_tight_2": 382.1177953629492,
+    "v5_LIGO_medium_high_tight_1": 549.5027063780458,
+    "v5_Montage_medium_high_tight_1": 417.38355056247525,
+    "v5_SIPHT_medium_high_tight_0": 581.7996566821454,
+    "train_Epigenomics_small_high_r4_tight_draw1_real": 14294.643742300863,
+    "train_Epigenomics_small_low_r4_tight_draw1_real": 14500.037186465552,
+    "train_Epigenomics_small_medium_r4_tight_draw1_real": 13815.309083090548,
+    "train_LIGO_small_high_r4_tight_draw1_real": 5192.736030538939,
+    "train_LIGO_small_low_r4_tight_draw1_real": 4647.388360909508,
+    "train_LIGO_small_medium_r4_tight_draw1_real": 4308.46617345093,
+    "train_Montage_small_high_r5_tight_draw1_real": 93.06796101443038,
+    "train_Montage_small_low_r5_tight_draw1_real": 98.94911303370013,
+    "train_Montage_small_medium_r5_tight_draw1_real": 95.1076747818628
+  },
+  "python": "3.12.4",
+  "config_hash": "d69dbd62dbd3a852c12ebabe9a70ad467bf570a909f5a0f54ceba14c0e5c9d39",
+  "options": {
+    "v32": {
+      "group_probability": 0.2,
+      "wide_joint_probability": 0.2,
+      "wide_joint_fraction": 0.5,
+      "scarcity_probability": 0.15,
+      "chain_probability": 0.15
+    },
+    "v33": {
+      "group_probability": 0.2,
+      "wide_joint_probability": 0.2,
+      "wide_joint_fraction": 0.5,
+      "scarcity_probability": 0.15,
+      "chain_probability": 0.15,
+      "enabled": true,
+      "refresh": false,
+      "early_r1": true,
+      "reset_after": 50,
+      "refresh_after": 25,
+      "penalty_factor": 1.05,
+      "penalty_max": 10000.0
+    },
+    "v33_refresh": {
+      "group_probability": 0.2,
+      "wide_joint_probability": 0.2,
+      "wide_joint_fraction": 0.5,
+      "scarcity_probability": 0.15,
+      "chain_probability": 0.15,
+      "enabled": true,
+      "refresh": true,
+      "early_r1": true,
+      "reset_after": 50,
+      "refresh_after": 25,
+      "penalty_factor": 1.05,
+      "penalty_max": 10000.0
+    }
+  },
+  "code": {
+    "src/gcnalns/__init__.py": "8a1d4b9d3a9e1e7f695f86fe852c586b641486e254306846bcc619a2e3b7b131",
+    "src/gcnalns/ablations/v11.py": "225255b636c16ec701ebd6dcb1fb80b8b5589b7f802644476cd109f17537ecea",
+    "src/gcnalns/ablations/v12.py": "dae8dc733c5190b5a6b8667ddbf1275763f7034442dee89cb172bdf714572cfe",
+    "src/gcnalns/ablations/v12_a1.py": "e137d21c5c059727bda455a89ffd6e0d50caed905bd89c59887a4062fe3506c3",
+    "src/gcnalns/ablations/v21.py": "4b0cc2ec2aa0ab66ba3a32bd3f36d4df5bcadfc7194145461d448f48f8a38e4a",
+    "src/gcnalns/algorithms/__init__.py": "314438df460487f70b0864cb7f26fe08ddd942da909eca2ae34a08482c81f7fc",
+    "src/gcnalns/algorithms/alns/__init__.py": "ca4bcc649e3e746b9cdc341fbdbade03430ca9430d44aeb4fb200c48ea63a0c6",
+    "src/gcnalns/algorithms/alns/insertion.py": "6c9720753594ee5d5235da1606f9ea11977e07ef95b619e78eb01b5f65bd0477",
+    "src/gcnalns/algorithms/alns/operators.py": "0b65861a9cfea84506201d6b0dc8a2b534cbb39a0cb6fcd144790beda6ae1da1",
+    "src/gcnalns/algorithms/alns/pruning.py": "61615d37910f74724c769446e955b6a01ff97e015202a847dc88ab52810c4712",
+    "src/gcnalns/algorithms/alns/solver.py": "69b996dc2564d68aac69423b8543c429eec56286fdad9adb595536a8666026b8",
+    "src/gcnalns/algorithms/alns/worst_node.py": "4521086cf72c65c5d0ea224c39a5029ccbf1205c46fdd9fe4828628187469279",
+    "src/gcnalns/algorithms/ba_heft.py": "0af75437f03131b44d2580ccf4257184df5debb24b9b2b3d8104a94b2d228be3",
+    "src/gcnalns/algorithms/ba_rules_f42.py": "1b68ac20188e1cd74ca3e25f51f2410ab9c9297cf1c27edf19b8a9a4c337adfa",
+    "src/gcnalns/algorithms/base.py": "06c43d04d98bac750c61213e32f353443176d882a8bce7d28f5ac2183e1d57dd",
+    "src/gcnalns/algorithms/baselines.py": "c68fa6c6f7df33f4b8c94b6075e4da147083ee1197a4c93d29e6de7dac66c0f9",
+    "src/gcnalns/algorithms/gcn_alns.py": "f0323fa3ccef14a954f4dca179c0bc36391148eaf7e9bc5cb80445532ce13697",
+    "src/gcnalns/algorithms/heft.py": "ad23e87f584c8bece635a6eace14e1319f2fd30a512379cf35596f49bd50cc12",
+    "src/gcnalns/algorithms/longest_first.py": "fdc37350ae9f9a123bd69d9143cde78e014acfcff353f65d4e12224082e699f1",
+    "src/gcnalns/algorithms/longest_first_search.py": "2b2673d8c6870fc2b81db4c17443e92fab779a215203229f4e1a1abe9ea67349",
+    "src/gcnalns/algorithms/placement.py": "5d4415f60d6ff33f3bc4e262851467949a3b86591b5b4ec486399f568a49cdc1",
+    "src/gcnalns/algorithms/ra_repair.py": "d23340984bbfa0d2175a0c43214261a88c9286ce14cf5a5b8669f13ad78e2172",
+    "src/gcnalns/algorithms/rc_alns.py": "a123ee99ad1e224a19645005468d309dbe4750f82e48d691e1415d78464f8c28",
+    "src/gcnalns/algorithms/rc_alns_b.py": "3957b01d88b54bf13e0e0da72acfaf26d8e9f890393e0a9b5515dc21122a1be0",
+    "src/gcnalns/algorithms/rc_alns_b_v12.py": "84f7d5f36b31c5de684246274fdc2a915545d972a7291c72682eebcbc27036ac",
+    "src/gcnalns/algorithms/rc_alns_v2.py": "744c1553c2d8ca1ceb6224a16df76bb79d44bd5175e01d0eba00750992d3cd34",
+    "src/gcnalns/algorithms/rc_alns_v21.py": "931823bafb23679595484b6aac244de06bc971a65d4563b29294d8b200f5bdf9",
+    "src/gcnalns/algorithms/rc_alns_v22.py": "4fda104a1eab73c49569e0de44612b336801fc414dc8f4ee0acb30767f5d3c92",
+    "src/gcnalns/algorithms/rc_alns_v23.py": "d2f8ad9137a49959e728001230762a1219d0acd1bcea2893e24da21376c986a6",
+    "src/gcnalns/algorithms/rc_alns_v3.py": "3cae26a3f5b6fc5c3d0183d2a71bbcdb1e915ea01bce3f4e641c45e55f73fcbc",
+    "src/gcnalns/algorithms/rc_alns_v31.py": "c716d497f5267337f1313d2684677a940f5e934b06873daac02bc1db95953116",
+    "src/gcnalns/algorithms/rc_alns_v32.py": "2fbfb8a3e63b5e64cfd0c616aa16d7d0fe054dda04c6e7577083ee16a0ac9793",
+    "src/gcnalns/algorithms/rc_alns_v33.py": "a482b520cac4666220fa9a95359d39b52b3e5e15b84f56c0ac3773703edb53a5",
+    "src/gcnalns/algorithms/registry.py": "988ce5bd0e9831a00db388fb7c9c03876f41670144ac034fbfdf20c97ef67c81",
+    "src/gcnalns/algorithms/replica_groups.py": "3dd63f0d3fb516a9e724c52b328b126f180e02032c2db4e7b0f6b3bbd49ef769",
+    "src/gcnalns/algorithms/replicas.py": "472012b0d3ad490c3c2b43de3ff573f862ba599231d69f71ec71ddcaab2475df",
+    "src/gcnalns/algorithms/v32_chain.py": "1a246fa7aa97f5aa0d3397429b51fa7a03654a4c44b4586c11404d3d66f3204d",
+    "src/gcnalns/algorithms/v32_profile.py": "beeaa4e40a320268d003a1abcb9cbc9fc05eb3aea5ca37a51b98c8f3ead02cbf",
+    "src/gcnalns/algorithms/v32_scarcity.py": "ecb945dd88531b5634d970c6743090707400004b0fd3545d89ca72e903fd9fb3",
+    "src/gcnalns/algorithms/v33_refresh.py": "2cf9543a4fd3d791caf44d84038e5281f2325a8584b9ee94e311103a7e88e480",
+    "src/gcnalns/config.py": "319a1cdc93e2428f49ab1993e09fa1b1842694e4d97f7146883f2eedc134bb8b",
+    "src/gcnalns/core/__init__.py": "81d7b2c2cad1d9ff7db7f1fed5f34395dbb5cb1b684bbe6304fe4c99989c2b3d",
+    "src/gcnalns/core/cost.py": "641a742f775967a926c86132a94f0d0cede4a9e2ee07dff7ddef9ade2490a71f",
+    "src/gcnalns/core/dag.py": "f8593caf4c1d75a9f162f465e74d3d7197032267f9de561501391e340cbb42d7",
+    "src/gcnalns/core/f4_io.py": "f18fc0eea8c78e17aa4ce2ecc71342f98572e9f4b12658650c0978f29e5847c0",
+    "src/gcnalns/core/fast_f42.py": "e20c9f60c8c9c1822d5a14ea49a59f65981db6db2a1645682a436c7de6d29deb",
+    "src/gcnalns/core/fault_set.py": "d10fd53acf73a58a9c68cd6529c082c69d5cfb16b8845c099ca073f4b2d5baab",
+    "src/gcnalns/core/model.py": "7078c692e3ea83da5f329e190620a16915a0ceb8ea65c2f83eeeaa7c69685f14",
+    "src/gcnalns/core/protection.py": "bac8d85dcf75cee270ef7b338668657f90408d7c3a40acfde5d8db05bd073a65",
+    "src/gcnalns/core/recovery.py": "746e05778f20690e314bd3f81be5a13a28927da1e56c70d945f6a68e3d58170b",
+    "src/gcnalns/core/recovery_ct.py": "81c6a5716b5cccf5a47bbc6044e488da994dd248cbdeffa0189cd0a5bff51ca5",
+    "src/gcnalns/core/recovery_f4.py": "8f64676eb58958c8fa4403335ff3d6bcfebf983e2b7d1ce5aac3e9753126936b",
+    "src/gcnalns/core/resources_f4.py": "cb73dada56805d19c1110195de871606cfbe02691da71f1a0cfafcc35195b3de",
+    "src/gcnalns/core/schedule_eval.py": "a451fccc62c602cc1ed6d04746d8289ba0b16b6076da37f0c0ce2659fe85ea68",
+    "src/gcnalns/core/verify_v11.py": "545a476db498ad90ca51a830c47176cc5692b4af33b009f4fde7bb93c0bf8611",
+    "src/gcnalns/data/__init__.py": "010d74c4e7c5f509338f781104fdec8a1c71e1702692e49e39429004f6ceaf6b",
+    "src/gcnalns/data/alibaba_parser.py": "88b63d1079eb786434b56c91e0ea537441cf7d131c000ae35686da66604cb4c0",
+    "src/gcnalns/data/alibaba_snapshot.py": "8093becb0972f8d21ef0cfebd1e61ecc89361407fbdaa10411d52955280098d8",
+    "src/gcnalns/data/capacity.py": "89ddfe4e024b38bc548eb7959c0f1866abc67c7e6469c01f7de88fee944337c3",
+    "src/gcnalns/data/dax_parser.py": "e0ec93d75699a928297b9bbe06013224c0ea048c4e48725299219a5578078a88",
+    "src/gcnalns/data/f4_inputs.py": "50ffa9bf1c7e59b89a913cc290bd028258c95e39dbfc972a39de760b1da0c179",
+    "src/gcnalns/data/formal_pools.py": "85da3db868dd94b60810d8088a27b42df5804138f1ed3223fd848f7026867ae5",
+    "src/gcnalns/data/instance_builder.py": "888e934088908a6205052fea33326a20648f3648159d4586dbf5ddf5611a5cc9",
+    "src/gcnalns/data/layering.py": "691b2b074c83fef6a10f08ad11ee02506f70e4d90ee01f6c73f260a218829a40",
+    "src/gcnalns/data/links.py": "92c5341f4531631074e80de7917e98dd440c2113006c6635772f669d963d1507",
+    "src/gcnalns/data/pegasus_parser.py": "ec920ca1e84dfb7f2c45badf105d3bae8ce8db28da1c7402fe4c269d84366469",
+    "src/gcnalns/data/protocol.py": "77555b85a8bcf64b27b3d38b14bcdaf7772e823b4aa4b85917b7c50f84bb6a89",
+    "src/gcnalns/data/real_inputs.py": "e733bb37d92ff1d982f47f4f9645e6c4690fb21429a1db805a79e8f9c8797766",
+    "src/gcnalns/data/sla.py": "5c180f7642d60adfc1062814653df30aafd3e7b651219e06a9dcf32ba8e7529c",
+    "src/gcnalns/data/synthetic.py": "d2ff13977feeecff3bb8e775769307f0c4c4c9c2f2d97a194c0cc4092155db15",
+    "src/gcnalns/data/wfinstances.py": "d178c0930633304b5b8a0857c4531413e88e645b65bec530b54a707806cd0b6a",
+    "src/gcnalns/eval/__init__.py": "0414de015ed5ecd79f786466583c091a9fd3b23a84997a723787fce709d8817f",
+    "src/gcnalns/eval/aggregate.py": "6c0a5b28da5e0ada0ad6500c7dd85c6340247887898b97a6993bf4fa9846723b",
+    "src/gcnalns/eval/metrics.py": "f80176085e938b4573e2d43ae8a35308020ecd84c2222bc198d34fc4c9a9c298",
+    "src/gcnalns/experiments/__init__.py": "2a170984d5547dc3ba6dabd8ee1481db4de400c74fc0ccacf8d98f47ba9ec48c",
+    "src/gcnalns/experiments/budget_panel.py": "c18ee9f45461cb32020bf2e1477d39f4db03cd633ab0163ff1e12ec44e91973a",
+    "src/gcnalns/experiments/budget_rc.py": "87ebf3189d5a3476010f56791a2137f0a230334492b1708a4ca45cae95ea70db",
+    "src/gcnalns/experiments/budget_report.py": "36e253853af2eb2ba6fa801b25ceb5dc8ce1d842c54730970d3b9ab395eba3a7",
+    "src/gcnalns/experiments/budget_report_v2b.py": "e3ac314fb01991c4b004e7469a6ee3642beb053da9c7a205411143664dfb8617",
+    "src/gcnalns/experiments/budget_report_v2c.py": "37c77b665721fb96311ce37965e3d3bbd92f115a6fe7b4aaa078973e305f5806",
+    "src/gcnalns/experiments/check_fast_f42.py": "e3db73c1a3f02e9f607cd04113f75803d8355bc7481e3050efd75d97ba1f690c",
+    "src/gcnalns/experiments/finish_budget_v2b.py": "7ae8ef27d29f30639098b3d24b0d3d409b2cf4b95a20325c9d48d0da7e7c3fe5",
+    "src/gcnalns/experiments/fuzz_fast_f42.py": "0563ec5bf65879c276df485fae6127cbffda156a969513e3b0c19f0bd0bfce1d",
+    "src/gcnalns/experiments/run_ablation.py": "7a93f4503ba8febc93cf42ff39b74e897e2af25952e79a1b0ff0423e485b02c7",
+    "src/gcnalns/experiments/run_budget.py": "b6a6030cff9a9ca0c2f21dc8bb1d3d3e8037c9e524e717c359cea2161c369772",
+    "src/gcnalns/experiments/run_budget_v2.py": "1305aefedb68e0bee1402b0617790d533891f91eb1bf2b38cc2c43688b769f70",
+    "src/gcnalns/experiments/run_budget_v2b.py": "f422bb2dfd82ed2ffbf6a4be5a86454ff526a899bf5aa3031cd43504cc5e6c55",
+    "src/gcnalns/experiments/run_budget_v2c.py": "a491a7bb5ddc87df46c24ae2ceaf94a94036d685a9efa9dc5f4acfe837e78736",
+    "src/gcnalns/experiments/run_main.py": "5d480b77d3f45ace1e7bcd9d43994f579a2110bbfd4da62294dcacf306697f2f",
+    "src/gcnalns/experiments/run_model_ab.py": "b4cc241d7451852d7a76eed0ac38be526106bdbaaf9bbb5035269cf1816c214e",
+    "src/gcnalns/experiments/run_scalability.py": "a15ac8638f4e1a9b73bdb7415c6275c50492815abe47f73e51e68777e0f7c147",
+    "src/gcnalns/experiments/run_sensitivity.py": "30dbf36c6f1b0808e1dc548eb00155a3d998ce6ca24c073a842f68d58a6a7c39",
+    "src/gcnalns/experiments/runner.py": "87c194e9bcd32d90ae8563ce41e22a692385a7523666c1a7ecdffc560bfb8d74",
+    "src/gcnalns/experiments/time_f42.py": "52004ac663c15882c177a0eba8147d907ba9af93223cca0d4f4c677843bab5b8",
+    "src/gcnalns/experiments/verify_f3.py": "a28a5f8c7eabd00c0dc23f793d3deb9669949a842f9ff202fa9b0242e232f85b",
+    "src/gcnalns/experiments/verify_f4.py": "bcbdf7fb4ea2f2aac3df8d515cc6bf9f6c5c14ae185c0b844c0abb5ce4f26fc3",
+    "src/gcnalns/gcn/__init__.py": "056c6c5b8e77eeae0ee42d40d5578f6ff1de31e64fec406eff60272877940d62",
+    "src/gcnalns/gcn/dataset.py": "c09959e8720aca9980f8f8daf532f3aaca98af83ab20162dffaef4b6ab169660",
+    "src/gcnalns/gcn/features.py": "62782761cfd6a28dff25c86ff50c0eb07fa5d73be0b2df5909265312689ab0aa",
+    "src/gcnalns/gcn/infer.py": "18fca008f5081c506af7c1ac3909533b31e0bfdfbdaf2badc4f2766d90cca6c9",
+    "src/gcnalns/gcn/model.py": "05c0c9da127cf351d455e39da583f2391104598c62de1a270f29e8dba3d7c4a2",
+    "src/gcnalns/gcn/samples.py": "441d29086791d405eb6166bbe0a4ea9423673fbaa207667a986df7a80412a4b5",
+    "src/gcnalns/gcn/train.py": "da42f6e1eb6450b2a31c94740f9d3fd132c30861b90924f04c2f50e7db6abf4c",
+    "src/gcnalns/reproductions/__init__.py": "ba7e29940c7ea7187bb2f4f0cb5527b932e0fac820933df906393fcfcf33290b",
+    "src/gcnalns/reproductions/_shared.py": "d3136943a68d41cef068ae8d764c06add68514ddd5e25e3bd8b9b99eff1751d8",
+    "src/gcnalns/reproductions/ga_placement.py": "c88f52465816d2969317ec0d0cd49849d5dd0fac11ba2d2bfbe4f7265fd248c0",
+    "src/gcnalns/reproductions/hfwpf.py": "126918c59e821ec20aedd7b6b4f7b4328765a0d77196f98edcc270421e9561b7",
+    "src/gcnalns/reproductions/ra_moma.py": "603fb23321dc1646f82335e5452aa1ebf34a7f51e11f8855e7babbbcb2fa5cc4",
+    "src/gcnalns/reproductions/ra_moma_exact.py": "0fbccd349a7bc01a57c52ea7f74f1d591c2f112d3c4562113caa8e0d6a19a8e7",
+    "src/gcnalns/reproductions/ra_moma_f2.py": "00b77f09f287c73afe0e93f6d65c997051197b2c4d5fadad18fbc8b40a303659",
+    "src/gcnalns/reproductions/ra_moma_faithful.py": "04c1143dda7f799ae016d83c230cd644d9d57204333e3e8b07c0a0df46adf9b1",
+    "src/gcnalns/reproductions/recr_d.py": "c669789ff8dec89e03a6d33bde10e23dee70a31308edf54ecd71c78d59b7b3d6",
+    "src/gcnalns/utils/__init__.py": "0383c9f84553ba554e35f7b1ace86f5029b14b49c09f8987638bc39a4bb872ba",
+    "src/gcnalns/utils/io.py": "a82a13a70303bfa0128d797539270aeee9d11e3e25698222e5020ae50e91c8ab",
+    "src/gcnalns/utils/provenance.py": "b121f5f7f47364ffef7a48d9941621c65ab11424618a0a427d273b21a8383fc5",
+    "src/gcnalns/utils/seeding.py": "39a8afa0c7febac23d0427469adcae878383c8a01210d8745d891c6476247c28",
+    "src/gcnalns/viz/__init__.py": "19863f7f38a2a730e586e5e7376f9bf55cab76def31044445992e0a5b8f6708e",
+    "src/gcnalns/viz/dashboard.py": "2c3c5052ba7dc34bb8cc1595aa3e005073e389c5580cfa1abd216621f240c6dc",
+    "src/gcnalns/viz/plots.py": "524f00093b39b445b752d3c08caa1ae8d64efbb694b75a40aeb269b8e82a0a1a",
+    "config/dev/rc_alns_v2.yaml": "d73b71d37c9008ad22310cfd6dce43e11512e692e5f91e3b33744968c368b27e",
+    "results/v33_dev/pilot_f42_01/run_pilot.py": "5e888f290f5fe38e36196f644fac3676635a788bf6617c420470daa54bfb093d"
+  },
+  "workers": 30,
+  "start": "2026-12-30T16:27:11.140488+00:00"
+}

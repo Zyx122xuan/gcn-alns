@@ -39,7 +39,8 @@ from ..utils.provenance import (
 
 # Algorithms whose output depends on the random seed -> repeated.
 STOCHASTIC = {"RC-ALNS", "RC-ALNS-B", "ALNS", "GCN-ALNS", "Standard-GA", "RA-MOMA", "RA-MOMA-exact"}
-STOCHASTIC.update({"RC-ALNS-v3", "RC-ALNS-v3.1", "RC-ALNS-v3.2", "Longest-First-Search+R1"})
+STOCHASTIC.update({"RC-ALNS-v3", "RC-ALNS-v3.1", "RC-ALNS-v3.2", "RC-ALNS-v3.3",
+                   "Longest-First-Search+R1"})
 STOCHASTIC.update(base + suffix for base in ("Standard-GA", "RA-MOMA")
                   for suffix in ("+RA", "+RA+R1"))
 

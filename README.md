@@ -20,6 +20,8 @@ duration and charge a delay penalty. F4 profiles have a separate recovery promis
 
 [V3.2 必要备份判定、恢复节点和关键依赖链](docs/V32_F42_ZH.md) · 显式选择 `RC-ALNS-v3.2`，保留 V3、V3.1 及原默认算法列表。
 
+[V3.3 交替继承、提前裁剪与可选故障池刷新](docs/V33_F42_ZH.md) · [同预算开发小试](results/v33_dev/pilot_f42_01/REPORT_ZH.md) · 显式选择 `RC-ALNS-v3.3`，默认关闭刷新。
+
 The [195 development inputs](docs/F4_INPUTS_ZH.md#dev195) can be loaded from
 a clean checkout. The repository includes the [CPU and memory measurements](data/real/dev195_utilization.csv.gz)
 for the exact machine/window pairs used by this panel and [derived file volumes](data/real/dev195_inputs.json)
