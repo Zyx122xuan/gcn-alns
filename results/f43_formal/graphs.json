@@ -1,0 +1,222 @@
+[
+  {
+    "w": 0,
+    "g": 0,
+    "family": "1000Genome",
+    "n": 26,
+    "edges": 68,
+    "path": "streamflow/1000genome-streamflow-001.json",
+    "file": "1000genome-streamflow-001.json",
+    "sha256": "df7c13ff0ffadb3e0c97bf94fbd0292720754bc40f5aac3c4bb7eb830f946649"
+  },
+  {
+    "w": 0,
+    "g": 1,
+    "family": "1000Genome",
+    "n": 156,
+    "edges": 228,
+    "path": "pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json",
+    "file": "1000genome-chameleon-6ch-100k-001.json",
+    "sha256": "8d18873c74fa5edd5658c8b266ef7a83f5018613458ba5167452b083218f3f05"
+  },
+  {
+    "w": 0,
+    "g": 2,
+    "family": "1000Genome",
+    "n": 208,
+    "edges": 304,
+    "path": "pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json",
+    "file": "1000genome-chameleon-8ch-100k-001.json",
+    "sha256": "6b62bf9b7a773988e31dadd6f39f389f62b0abedfaa46eec889f6992c0314f2f"
+  },
+  {
+    "w": 1,
+    "g": 0,
+    "family": "PyPSA-Eur",
+    "n": 70,
+    "edges": 192,
+    "path": "snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json",
+    "file": "pypsa-eur-d07-h01-c005-n004.json",
+    "sha256": "75d6bd29c210f6dfe3f8dc5c4f621922f474418af91c003627a16078dfb1797f"
+  },
+  {
+    "w": 1,
+    "g": 1,
+    "family": "PyPSA-Eur",
+    "n": 158,
+    "edges": 488,
+    "path": "snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json",
+    "file": "pypsa-eur-d31-h01-c005-n012.json",
+    "sha256": "42eaea1d5b0fefab4b784c372b4d0b591604ccc8b9408aaa14cf40c0b991daf0"
+  },
+  {
+    "w": 1,
+    "g": 2,
+    "family": "PyPSA-Eur",
+    "n": 235,
+    "edges": 747,
+    "path": "snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json",
+    "file": "pypsa-eur-d07-h24-c005-n019.json",
+    "sha256": "16f0caef3d1dd95a0018946526a294a3950891a4eff8ea31f22d698d940decda"
+  },
+  {
+    "w": 2,
+    "g": 0,
+    "family": "RASflow",
+    "n": 201,
+    "edges": 298,
+    "path": "snakemake/RASflow/RASflow-snakemake-n201.json",
+    "file": "RASflow-snakemake-n201.json",
+    "sha256": "43626c9119cf184d0417eec8442d58c06f415ceac788c4764d3e4153ab04bbb6"
+  },
+  {
+    "w": 3,
+    "g": 0,
+    "family": "BLAST",
+    "n": 43,
+    "edges": 120,
+    "path": "makeflow/blast/blast-chameleon-small-001.json",
+    "file": "blast-chameleon-small-001.json",
+    "sha256": "e755038055c80bf8a391b3fe82a7b235850640ef52a3727078dde92bf30a06ed"
+  },
+  {
+    "w": 3,
+    "g": 1,
+    "family": "BLAST",
+    "n": 103,
+    "edges": 300,
+    "path": "makeflow/blast/blast-chameleon-large-001.json",
+    "file": "blast-chameleon-large-001.json",
+    "sha256": "5cf9d17c95ff6b6f8e3bba5d368b9d82d299062eddac13e7a7162527a5caff6c"
+  },
+  {
+    "w": 4,
+    "g": 0,
+    "family": "BWA",
+    "n": 104,
+    "edges": 400,
+    "path": "makeflow/bwa/bwa-chameleon-small-001.json",
+    "file": "bwa-chameleon-small-001.json",
+    "sha256": "4e22b647c99bd7f081004f86b821524d4d26a47c59ee10b4bc6e280ec3d528d4"
+  },
+  {
+    "w": 5,
+    "g": 0,
+    "family": "Cycles",
+    "n": 134,
+    "edges": 194,
+    "path": "pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json",
+    "file": "cycles-chameleon-1l-2c-9p-001.json",
+    "sha256": "821efe0ebde60334df09d5d5d43fa0dcd4ccaed2c33e59e585305b34bf21ee3c"
+  },
+  {
+    "w": 6,
+    "g": 0,
+    "family": "Epigenomics（真实轨迹）",
+    "n": 73,
+    "edges": 88,
+    "path": "pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json",
+    "file": "epigenomics-chameleon-hep-1seq-50k-001.json",
+    "sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822"
+  },
+  {
+    "w": 6,
+    "g": 1,
+    "family": "Epigenomics（真实轨迹）",
+    "n": 125,
+    "edges": 153,
+    "path": "pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json",
+    "file": "epigenomics-chameleon-ilmn-1seq-100k-001.json",
+    "sha256": "b27dbb5bcec8a881695153d6ef93dbc7663369e7c527d412819b2ed12a0cd5b9"
+  },
+  {
+    "w": 6,
+    "g": 2,
+    "family": "Epigenomics（真实轨迹）",
+    "n": 241,
+    "edges": 298,
+    "path": "pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json",
+    "file": "epigenomics-chameleon-ilmn-1seq-50k-001.json",
+    "sha256": "48da31153ae612020d64ba0bc9a91d130758d016a1e051762a6743fba8c1df73"
+  },
+  {
+    "w": 7,
+    "g": 0,
+    "family": "nf-core airrflow",
+    "n": 212,
+    "edges": 327,
+    "path": "nextflow/legacy/airrflow-dirt02-001.json",
+    "file": "airrflow-dirt02-001.json",
+    "sha256": "24681aba76d3eb37ed69de7d66d066ff11c24ac30c6c626c3b9dc052ac53e940"
+  },
+  {
+    "w": 8,
+    "g": 0,
+    "family": "nf-core mag",
+    "n": 157,
+    "edges": 282,
+    "path": "nextflow/legacy/mag-dirt02-001.json",
+    "file": "mag-dirt02-001.json",
+    "sha256": "29402b6f5dd63ac0961c4a10904a066fa300bc5e593cb7cde65603abbc3d62c8"
+  },
+  {
+    "w": 9,
+    "g": 0,
+    "family": "nf-core rnaseq",
+    "n": 101,
+    "edges": 238,
+    "path": "nextflow/ro-crate/rnaseq-gse110004-disco-001.json",
+    "file": "rnaseq-gse110004-disco-001.json",
+    "sha256": "e96fed56392afc9d3134e37915cade5ca362fefc63ae0775c42745c7df9da308"
+  },
+  {
+    "w": 10,
+    "g": 0,
+    "family": "nf-core sarek",
+    "n": 164,
+    "edges": 499,
+    "path": "nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json",
+    "file": "sarek_somatic_w1_t01.json",
+    "sha256": "5a7e36dbb249a7b66eabc0e11333807f22beeb16e9e07d6b71289ec445be72e0"
+  },
+  {
+    "w": 11,
+    "g": 0,
+    "family": "RNASeqStar",
+    "n": 47,
+    "edges": 105,
+    "path": "snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json",
+    "file": "rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json",
+    "sha256": "a370272bcb9d13b8a0ec67bbe5e6887072d43509f7a6e8e504842a5dd874fdf6"
+  },
+  {
+    "w": 11,
+    "g": 1,
+    "family": "RNASeqStar",
+    "n": 91,
+    "edges": 205,
+    "path": "snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json",
+    "file": "rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json",
+    "sha256": "f726ac8d0ce670119a5a5de0f9a960c3f435ab154d19e8e5ace37f044e172417"
+  },
+  {
+    "w": 11,
+    "g": 2,
+    "family": "RNASeqStar",
+    "n": 173,
+    "edges": 400,
+    "path": "snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json",
+    "file": "rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json",
+    "sha256": "5c31dca6b7b687900f0f656f6c958fd8890f01fb23da9b11fd871723e66949de"
+  },
+  {
+    "w": 12,
+    "g": 0,
+    "family": "SRASearch",
+    "n": 22,
+    "edges": 30,
+    "path": "pegasus/srasearch/srasearch-chameleon-10a-001.json",
+    "file": "srasearch-chameleon-10a-001.json",
+    "sha256": "3c6b71c7ffb24ed4a49f33387b115232a674790722e54ef64f154b452643e65e"
+  }
+]

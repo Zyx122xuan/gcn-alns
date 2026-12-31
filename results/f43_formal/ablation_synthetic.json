@@ -1,0 +1,552 @@
+{
+  "iid": "tiny",
+  "seed": 1201,
+  "external_retry": "file",
+  "config_hash": "7eb6a9a64692c5aa22098be9e5dcad236a864f593f44163a3cff74547c08e7a6",
+  "complete_rounds": 4,
+  "control": {
+    "speed_price": [
+      [
+        2.0,
+        5.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.1
+      ]
+    ],
+    "workload": 4.0,
+    "deadline": 11.501,
+    "recovery_window": 100.0
+  },
+  "excluded": [
+    "cpu",
+    "wall"
+  ],
+  "methods": {
+    "V3.3": {
+      "counts": {
+        "joint": 466,
+        "ordinary_hits": 920,
+        "ordinary_penalties": 920,
+        "recovery_hits": 450,
+        "recovery_penalties": 450,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 264,
+        "chain_attempts": 544,
+        "group_moves": 9,
+        "regression": 1,
+        "early_r1_calls": 0,
+        "resets": 1
+      },
+      "proposals": 2803,
+      "events": 6,
+      "proposal_sha256": "f3cd8dfe1a51bb71c809dac84420d1356ee2fcca23fae3294f97dec26be4cf65",
+      "event_sha256": "0d5cbd49e31a9c20ec72195f4253d62ae34bae5531594b25045d9d0d5ebf9b09",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.15,
+        "chain_probability": 0.15,
+        "enabled": true,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "A1": {
+      "counts": {
+        "joint": 0,
+        "ordinary_hits": 1501,
+        "ordinary_penalties": 1501,
+        "recovery_hits": 519,
+        "recovery_penalties": 519,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 0,
+        "chain_attempts": 0,
+        "group_moves": 1,
+        "regression": 1,
+        "early_r1_calls": 0,
+        "resets": 1
+      },
+      "proposals": 2806,
+      "events": 5,
+      "proposal_sha256": "79164e2dc2f3743a111187456609e8ae9866074de940d3faf399b3d296075592",
+      "event_sha256": "7b30f4fd78d86e15c01b7091cfdd2cc4ff36d38a80a13f8423e5cc118dd018e1",
+      "v3": {
+        "exact": true,
+        "joint": false,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.0,
+        "chain_probability": 0.0,
+        "enabled": true,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "A2": {
+      "counts": {
+        "joint": 653,
+        "ordinary_hits": 1291,
+        "ordinary_penalties": 1291,
+        "recovery_hits": 565,
+        "recovery_penalties": 565,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 0,
+        "chain_attempts": 0,
+        "group_moves": 11,
+        "regression": 1,
+        "early_r1_calls": 0,
+        "resets": 1
+      },
+      "proposals": 2803,
+      "events": 7,
+      "proposal_sha256": "197e1d8b59b1bbcee10972b6770ed06385478007ea0cf60eb996ba6a5cfdeea5",
+      "event_sha256": "79ed44a5e485cfbe7fef3e97058d2649915b5a96b5c8260c98fade8ff525d9d6",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.0,
+        "chain_probability": 0.0,
+        "enabled": true,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "A3": {
+      "counts": {
+        "joint": 469,
+        "ordinary_hits": 919,
+        "ordinary_penalties": 919,
+        "recovery_hits": 426,
+        "recovery_penalties": 426,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 279,
+        "chain_attempts": 553,
+        "group_moves": 0,
+        "regression": 1,
+        "early_r1_calls": 0,
+        "resets": 1
+      },
+      "proposals": 2803,
+      "events": 6,
+      "proposal_sha256": "60a4653a4d41809d1814fbe4aa662a846aefe67f800bd9b279ce20c0bf033001",
+      "event_sha256": "0d5cbd49e31a9c20ec72195f4253d62ae34bae5531594b25045d9d0d5ebf9b09",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.0,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.15,
+        "chain_probability": 0.15,
+        "enabled": true,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "A4": {
+      "counts": {
+        "joint": 350,
+        "ordinary_hits": 920,
+        "ordinary_penalties": 0,
+        "recovery_hits": 463,
+        "recovery_penalties": 0,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 255,
+        "chain_attempts": 517,
+        "group_moves": 1,
+        "regression": 1,
+        "early_r1_calls": 0,
+        "resets": 0
+      },
+      "proposals": 2705,
+      "events": 6,
+      "proposal_sha256": "90878e0e1e44b3d96d1cc69e1949c3548f8f1d75967d7abfd5f7963b0698d0d5",
+      "event_sha256": "0d5cbd49e31a9c20ec72195f4253d62ae34bae5531594b25045d9d0d5ebf9b09",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": false,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.15,
+        "chain_probability": 0.15,
+        "enabled": true,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "A5": {
+      "counts": {
+        "joint": 337,
+        "ordinary_hits": 1374,
+        "ordinary_penalties": 1374,
+        "recovery_hits": 0,
+        "recovery_penalties": 0,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 265,
+        "chain_attempts": 516,
+        "group_moves": 1,
+        "regression": 0,
+        "early_r1_calls": 0,
+        "resets": 0
+      },
+      "proposals": 2705,
+      "events": 6,
+      "proposal_sha256": "aab55a63b2a21950e5a110617e0a0eef5bc529d73b84ac48f4fc55b6e3fbb90e",
+      "event_sha256": "0d5cbd49e31a9c20ec72195f4253d62ae34bae5531594b25045d9d0d5ebf9b09",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.15,
+        "chain_probability": 0.15,
+        "enabled": false,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "direct_v33": {
+      "counts": {
+        "joint": 466,
+        "ordinary_hits": 920,
+        "ordinary_penalties": 920,
+        "recovery_hits": 450,
+        "recovery_penalties": 450,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 264,
+        "chain_attempts": 544,
+        "group_moves": 9,
+        "regression": 1,
+        "early_r1_calls": 0,
+        "resets": 1
+      },
+      "proposals": 2803,
+      "events": 6,
+      "proposal_sha256": "f3cd8dfe1a51bb71c809dac84420d1356ee2fcca23fae3294f97dec26be4cf65",
+      "event_sha256": "0d5cbd49e31a9c20ec72195f4253d62ae34bae5531594b25045d9d0d5ebf9b09",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.15,
+        "chain_probability": 0.15,
+        "enabled": true,
+        "refresh": false,
+        "early_r1": true,
+        "reset_after": 50,
+        "refresh_after": 25,
+        "penalty_factor": 1.05,
+        "penalty_max": 10000.0
+      }
+    },
+    "direct_v32": {
+      "counts": {
+        "joint": 337,
+        "ordinary_hits": 1374,
+        "ordinary_penalties": 1374,
+        "recovery_hits": 0,
+        "recovery_penalties": 0,
+        "wide_joint_moves": 0,
+        "scarcity_attempts": 265,
+        "chain_attempts": 516,
+        "group_moves": 1,
+        "regression": 0,
+        "early_r1_calls": 0,
+        "resets": 0
+      },
+      "proposals": 2705,
+      "events": 6,
+      "proposal_sha256": "aab55a63b2a21950e5a110617e0a0eef5bc529d73b84ac48f4fc55b6e3fbb90e",
+      "event_sha256": "0d5cbd49e31a9c20ec72195f4253d62ae34bae5531594b25045d9d0d5ebf9b09",
+      "v3": {
+        "exact": true,
+        "joint": true,
+        "few": true,
+        "feedback": true,
+        "guide": true,
+        "seed": true,
+        "restart": true,
+        "m_max": 2
+      },
+      "policy": {
+        "group_probability": 0.2,
+        "wide_joint_probability": 0.2,
+        "wide_joint_fraction": 0.5,
+        "scarcity_probability": 0.15,
+        "chain_probability": 0.15
+      }
+    }
+  },
+  "first_differences": {
+    "A1": {
+      "proposal": {
+        "index": 0,
+        "reference": {
+          "round": 1,
+          "step": 1,
+          "stage": "joint",
+          "operators": [
+            "violated",
+            "joint"
+          ],
+          "current": "6ddfc8896e0a0d9a90b9da982c0b3fe2d0bea093ef21a604ce52696832c20b6f",
+          "proposal": "4e0165002c42204cde04d2091caa1d3362081542a30ef5ec5fcbdb5199c5463d"
+        },
+        "variant": {
+          "round": 1,
+          "step": 1,
+          "stage": "min_cost",
+          "operators": [
+            "violated",
+            "min_cost"
+          ],
+          "current": "6ddfc8896e0a0d9a90b9da982c0b3fe2d0bea093ef21a604ce52696832c20b6f",
+          "proposal": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26"
+        }
+      },
+      "event": {
+        "index": 4,
+        "reference": {
+          "round": 2,
+          "step": 13,
+          "cost": 4.0,
+          "layout": "2ecccf59fa8814c293b0801434f9caab60450cc2f5c580057dcab8caf8c7bd7a",
+          "backups": 0,
+          "stage": "joint"
+        },
+        "variant": {
+          "round": 3,
+          "step": 0,
+          "cost": 4.0,
+          "layout": "2ecccf59fa8814c293b0801434f9caab60450cc2f5c580057dcab8caf8c7bd7a",
+          "backups": 0,
+          "stage": "warm"
+        }
+      }
+    },
+    "A2": {
+      "proposal": {
+        "index": 7,
+        "reference": {
+          "round": 1,
+          "step": 8,
+          "stage": "chain",
+          "operators": [],
+          "current": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26",
+          "proposal": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+        },
+        "variant": {
+          "round": 1,
+          "step": 8,
+          "stage": "promote",
+          "operators": [
+            "congested",
+            "promote"
+          ],
+          "current": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26",
+          "proposal": "a92126842c0dd88b4ff2477d9d74e729bf4382bb2727c5adc30a008926b781ea"
+        }
+      },
+      "event": {
+        "index": 4,
+        "reference": {
+          "round": 2,
+          "step": 13,
+          "cost": 4.0,
+          "layout": "2ecccf59fa8814c293b0801434f9caab60450cc2f5c580057dcab8caf8c7bd7a",
+          "backups": 0,
+          "stage": "joint"
+        },
+        "variant": {
+          "round": 2,
+          "step": 10,
+          "cost": 4.8,
+          "layout": "4e69fbf83ec4ec74f1b69402af4cdf8b325b7aaf81af5c25c0c2df3cd9af7f59",
+          "backups": 1,
+          "stage": "joint"
+        }
+      }
+    },
+    "A3": {
+      "proposal": {
+        "index": 306,
+        "reference": {
+          "round": 1,
+          "step": 307,
+          "stage": "promote",
+          "operators": [
+            "violated",
+            "promote"
+          ],
+          "current": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26",
+          "proposal": "a92126842c0dd88b4ff2477d9d74e729bf4382bb2727c5adc30a008926b781ea"
+        },
+        "variant": {
+          "round": 1,
+          "step": 307,
+          "stage": "min_cost",
+          "operators": [
+            "violated",
+            "min_cost"
+          ],
+          "current": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26",
+          "proposal": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26"
+        }
+      },
+      "event": null
+    },
+    "A4": {
+      "proposal": {
+        "index": 1809,
+        "reference": {
+          "round": 3,
+          "step": 7,
+          "stage": "promote",
+          "operators": [
+            "congested",
+            "promote"
+          ],
+          "current": "6ddfc8896e0a0d9a90b9da982c0b3fe2d0bea093ef21a604ce52696832c20b6f",
+          "proposal": "a92126842c0dd88b4ff2477d9d74e729bf4382bb2727c5adc30a008926b781ea"
+        },
+        "variant": {
+          "round": 3,
+          "step": 7,
+          "stage": "promote",
+          "operators": [
+            "congested",
+            "promote"
+          ],
+          "current": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26",
+          "proposal": "a92126842c0dd88b4ff2477d9d74e729bf4382bb2727c5adc30a008926b781ea"
+        }
+      },
+      "event": null
+    },
+    "A5": {
+      "proposal": {
+        "index": 1862,
+        "reference": {
+          "round": 3,
+          "step": 60,
+          "stage": "min_cost",
+          "operators": [
+            "violated",
+            "min_cost"
+          ],
+          "current": "6ddfc8896e0a0d9a90b9da982c0b3fe2d0bea093ef21a604ce52696832c20b6f",
+          "proposal": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26"
+        },
+        "variant": {
+          "round": 3,
+          "step": 60,
+          "stage": "min_cost",
+          "operators": [
+            "violated",
+            "min_cost"
+          ],
+          "current": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26",
+          "proposal": "4c11e46c664a9776b2dd45b2ed2e7eb2d4da151c856b46057ca3ac9224d32b26"
+        }
+      },
+      "event": null
+    }
+  }
+}
