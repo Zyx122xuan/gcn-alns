@@ -1,0 +1,440 @@
+{
+  "task_u_manifest_sha256": "804fbf7179e198b0fb8368c402cb356793712e2b55d1255579e8fb0a495ff4f1",
+  "task_u_audit_sha256": "07af13d35a02e7da2f30794d0f06f73fe3557422a90b8b2e463a0f0b77e14f00",
+  "config_hash": "7eb6a9a64692c5aa22098be9e5dcad236a864f593f44163a3cff74547c08e7a6",
+  "code_sha256": "8dd1dca36166c9527448c0cfe109ebd5d22262896ea50b7c5ffacb725fddf556",
+  "model": "f4.3",
+  "fast": true,
+  "external_retry": "file",
+  "matched": true,
+  "evaluations": 6499,
+  "extra_evaluations": 2,
+  "events": 49,
+  "cases": [
+    {
+      "task_u_index": 4,
+      "iid": "v5_SIPHT_medium_high_medium_1",
+      "method": "RA-MOMA-F50",
+      "seed": 1202,
+      "external_retry": "file",
+      "fast": true,
+      "raw_sha256": "dc26512d483a6effd2cf02d51a6894493dbbe3441814a3bff6c26b6360ca82bc",
+      "evaluations": 754,
+      "invalid": 221,
+      "feasible": 76,
+      "flags_sha256": "338b3144d8368ddb87affbbb8bb506b401c1c38ed67eadebbaa013a4494d5474",
+      "extra_flags_after_old_limit": [
+        [
+          0,
+          0
+        ]
+      ],
+      "events": [
+        {
+          "cost": 988.1581275364566,
+          "step": 2,
+          "layout": "fbb247d5ba7d838e7cf56be0aa45d5b14ffd63779e962d897cc1b2366ceb0c8d",
+          "backups": 100,
+          "stage": "search"
+        },
+        {
+          "cost": 988.0079229826889,
+          "step": 156,
+          "layout": "f70faf5de4a3bb1c19f30404bad123aa97eaa402054cdf8c0ad59456d477aedf",
+          "backups": 100,
+          "stage": "search"
+        },
+        {
+          "cost": 987.9658381971576,
+          "step": 171,
+          "layout": "c2d6d29b62aa87dcaca93c5162380518075363602d7b2f8088ff12c054573ab5",
+          "backups": 100,
+          "stage": "search"
+        },
+        {
+          "cost": 987.2735688714467,
+          "step": 212,
+          "layout": "a6f5a11f68ead5dbd158b752b616bf82eca3e4d4aa8beb72f668ca845c8d6fc4",
+          "backups": 98,
+          "stage": "search"
+        },
+        {
+          "cost": 986.8127274912382,
+          "step": 331,
+          "layout": "91b6ebbbbd44c1b93022a3d01a2a499df10a73029eb793606f1f97f6de401534",
+          "backups": 99,
+          "stage": "search"
+        },
+        {
+          "cost": 986.5596871687441,
+          "step": 364,
+          "layout": "f136a29068c5ee09443ec303de19ddc2301e2624a8721a97e06b94b73f706a40",
+          "backups": 100,
+          "stage": "search"
+        },
+        {
+          "cost": 981.2014668016095,
+          "step": 379,
+          "layout": "b51c259850f5812b1b4aa2163227424e40d783fecdb009c2476ba603775af3df",
+          "backups": 97,
+          "stage": "search"
+        },
+        {
+          "cost": 981.1340174456521,
+          "step": 539,
+          "layout": "c1736ca5dbe01c974cb35b404005a05c8a94ca844314eb87c7a7ef2231810577",
+          "backups": 98,
+          "stage": "search"
+        },
+        {
+          "cost": 980.264729515714,
+          "step": 540,
+          "layout": "180ebf0be36dc1586adcbea374d0502c66441e4e024c56cb365a793deee4bc29",
+          "backups": 98,
+          "stage": "search"
+        }
+      ],
+      "final_layout": "180ebf0be36dc1586adcbea374d0502c66441e4e024c56cb365a793deee4bc29",
+      "final_cost": 980.264729515714
+    },
+    {
+      "task_u_index": 11,
+      "iid": "train_CyberShake_small_medium_r5_tight_draw1_real",
+      "method": "RA-MOMA-F150",
+      "seed": 1202,
+      "external_retry": "file",
+      "fast": true,
+      "raw_sha256": "791ab46fbf4bd35add550a6eac9880d77f8cd0e9b05d1876bba4eb365c90efad",
+      "evaluations": 1813,
+      "invalid": 255,
+      "feasible": 1249,
+      "flags_sha256": "a61b68f8a0a5da4392211e72cb4602cbdf0b22d37c7a10ed9e48f526ba0a334d",
+      "extra_flags_after_old_limit": [],
+      "events": [
+        {
+          "cost": 1050.277673796273,
+          "step": 2,
+          "layout": "484ddb66866aba7db3107782461399dff7fee7fe906562ba8ce6578ff520ebdb",
+          "backups": 30,
+          "stage": "search"
+        },
+        {
+          "cost": 994.7199400728754,
+          "step": 4,
+          "layout": "b4161feb7bd787fc242896f18a4e2baf334cad0674d0bfb26ef58b477182299a",
+          "backups": 30,
+          "stage": "search"
+        },
+        {
+          "cost": 994.6984482368177,
+          "step": 305,
+          "layout": "7b8b4527f52366ec58d579b173044814ba7d8b2120313a1eeba1e56bb490b031",
+          "backups": 29,
+          "stage": "search"
+        },
+        {
+          "cost": 989.6778612528885,
+          "step": 351,
+          "layout": "d226278a5c3a8ee7403e245568e5e23fe5fe7306844f99b305dee35f49bcd177",
+          "backups": 29,
+          "stage": "search"
+        },
+        {
+          "cost": 971.8292274188,
+          "step": 443,
+          "layout": "2861ee2ecc392bfec2fcdb4fe1d85a1c5c58051998541999287305dc11272b46",
+          "backups": 27,
+          "stage": "search"
+        },
+        {
+          "cost": 971.5893646333101,
+          "step": 541,
+          "layout": "37eb184a46b125c6d8b7fa66c94b191d509421a0e1536a4731c82885f69bb010",
+          "backups": 26,
+          "stage": "search"
+        },
+        {
+          "cost": 970.6204645148965,
+          "step": 760,
+          "layout": "c1ee9af0172fc3207da5c6c643a3857bc7089dae05635bc95c91d7a1c7f015c7",
+          "backups": 29,
+          "stage": "search"
+        },
+        {
+          "cost": 967.4577960960783,
+          "step": 801,
+          "layout": "eb660481bc7833ab8df07744de3400a1e1c0179cba7b67064355c516aa3e0aad",
+          "backups": 27,
+          "stage": "search"
+        },
+        {
+          "cost": 967.3325076964305,
+          "step": 824,
+          "layout": "2449f293ff392ee70c4fded67c5f9355192d79755a28775efd3cb88f69d90f9e",
+          "backups": 28,
+          "stage": "search"
+        },
+        {
+          "cost": 955.126598960089,
+          "step": 953,
+          "layout": "f05e5c9170c609b03e888b0f981613dfe76fc6443355c0cf659174c3dc423c27",
+          "backups": 26,
+          "stage": "search"
+        },
+        {
+          "cost": 938.6627647596614,
+          "step": 1014,
+          "layout": "23396bf1f57c20b8603137ba1069773225faa0b2f2619c93d701656d1b289b60",
+          "backups": 25,
+          "stage": "search"
+        },
+        {
+          "cost": 934.6452374208646,
+          "step": 1076,
+          "layout": "ac7bcd05d066f7c16c21e79f7c763f50103956071e7bb36dec75a802744141fa",
+          "backups": 25,
+          "stage": "search"
+        },
+        {
+          "cost": 934.5756937639893,
+          "step": 1090,
+          "layout": "a40aad1ffa6bc7723ad2e2ab768605b7294b299632c682bed3b0accd82196838",
+          "backups": 26,
+          "stage": "search"
+        },
+        {
+          "cost": 916.537785364556,
+          "step": 1244,
+          "layout": "b2700213f7d294f0d05f182d67a18ff3b1da66caa2f575a230aecccae07a4022",
+          "backups": 26,
+          "stage": "search"
+        },
+        {
+          "cost": 911.0136607754074,
+          "step": 1419,
+          "layout": "dd554c6d61311563460bf9ec1aa0847308930b06e139e2817f975fd32993209b",
+          "backups": 24,
+          "stage": "search"
+        },
+        {
+          "cost": 907.4699523291554,
+          "step": 1618,
+          "layout": "0c336cf2bafe4283d7d0d78b8506307e0f24cbf149a9d6fa616dd1da3cacb7d0",
+          "backups": 26,
+          "stage": "search"
+        },
+        {
+          "cost": 877.0613391401074,
+          "step": 1777,
+          "layout": "774fa0efd3426ed93e9e19d0a02d0a90aaf7677130a21ab9359ef41d4ddbacce",
+          "backups": 24,
+          "stage": "search"
+        }
+      ],
+      "final_layout": "774fa0efd3426ed93e9e19d0a02d0a90aaf7677130a21ab9359ef41d4ddbacce",
+      "final_cost": 877.0613391401074
+    },
+    {
+      "task_u_index": 100,
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "method": "RA-MOMA-F150",
+      "seed": 1201,
+      "external_retry": "file",
+      "fast": true,
+      "raw_sha256": "50597eb0b0d81301cb7beeb248251f739d1ab7fda02ab0dde1a44d18b55bed44",
+      "evaluations": 1360,
+      "invalid": 811,
+      "feasible": 125,
+      "flags_sha256": "93b7d6de0b382a84c67ff2c7f54a215a87731e893ea23312c96b4a042cd16f35",
+      "extra_flags_after_old_limit": [
+        [
+          0,
+          0
+        ]
+      ],
+      "events": [
+        {
+          "cost": 853.3962742839957,
+          "step": 2,
+          "layout": "1299981d3d10d1b3202f8d285a3891abdfbc5c7e00af82074e741925464bdb70",
+          "backups": 100,
+          "stage": "search"
+        },
+        {
+          "cost": 850.2180645295142,
+          "step": 304,
+          "layout": "48e84437035a7d4600095bd0c543de742b2f82b241a740deebc5fec9e8adad22",
+          "backups": 99,
+          "stage": "search"
+        },
+        {
+          "cost": 846.5823575521368,
+          "step": 489,
+          "layout": "b21d5a503a6d9dff2a6c77387582921d974c5ba33158533fbd6eb1be1e31846b",
+          "backups": 99,
+          "stage": "search"
+        },
+        {
+          "cost": 845.6303020980455,
+          "step": 677,
+          "layout": "6e6c1d0b16b61298b79bc9f4c4de77511df1ce7a7699c73f8794d8e46a95c9ea",
+          "backups": 99,
+          "stage": "search"
+        }
+      ],
+      "final_layout": "6e6c1d0b16b61298b79bc9f4c4de77511df1ce7a7699c73f8794d8e46a95c9ea",
+      "final_cost": 845.6303020980455
+    },
+    {
+      "task_u_index": 236,
+      "iid": "train_Epigenomics_small_medium_r4_loose_draw1_real",
+      "method": "RA-MOMA-F50",
+      "seed": 1201,
+      "external_retry": "file",
+      "fast": true,
+      "raw_sha256": "19bc8c9369fd42abf9f654955c9e4626fbf9e0fdd9bbdd2db9c6624a61ed09d6",
+      "evaluations": 2572,
+      "invalid": 90,
+      "feasible": 2161,
+      "flags_sha256": "244eb441d3f5b24d116ae5c9cc2c4ba71121119effd6167b66119df708dd6b2c",
+      "extra_flags_after_old_limit": [],
+      "events": [
+        {
+          "cost": 7694.433513283299,
+          "step": 1,
+          "layout": "24d74cf705a0a4835528ed88fbef109b50b69d9514e0bfc16c21c2dbe9cab1d5",
+          "backups": 0,
+          "stage": "search"
+        },
+        {
+          "cost": 7446.480198942458,
+          "step": 105,
+          "layout": "826cd8742e533f412bf13a9298f8e3e88bde45070108a1d13e13e6ce42193ca5",
+          "backups": 0,
+          "stage": "search"
+        },
+        {
+          "cost": 7407.199932454616,
+          "step": 336,
+          "layout": "a4c7c7616d8e57f0ef6687e7a7eff71353a608b0f4633e62ba5e1262603b8f6f",
+          "backups": 0,
+          "stage": "search"
+        },
+        {
+          "cost": 7375.6941227151265,
+          "step": 461,
+          "layout": "a3b25fe51607ab2a483a33314366a2edc434b239d513750d07d2818e449bde16",
+          "backups": 2,
+          "stage": "search"
+        },
+        {
+          "cost": 7348.112456115679,
+          "step": 478,
+          "layout": "f86aaf7244119c5a98c5376b8d8f36ee824d7b0ac1973da0ee040c7c618a8bd5",
+          "backups": 1,
+          "stage": "search"
+        },
+        {
+          "cost": 7287.298099219233,
+          "step": 688,
+          "layout": "8f5024285f93fba1edd765728d3bd65b647bf83e06152bae50883b173dd0f3a5",
+          "backups": 0,
+          "stage": "search"
+        },
+        {
+          "cost": 7235.718941794638,
+          "step": 842,
+          "layout": "e5854e5352b2b76a7a2b1cd69063e1daf330e44c9a17107c5942ce15b5ce5f1a",
+          "backups": 3,
+          "stage": "search"
+        },
+        {
+          "cost": 7234.327553854872,
+          "step": 883,
+          "layout": "880417c3ca741290de39c837345386e7c826a0568b3ad6e2f9f2e9af14bfa035",
+          "backups": 3,
+          "stage": "search"
+        },
+        {
+          "cost": 7234.304152596603,
+          "step": 1024,
+          "layout": "f0f7c7508751b2352d700483416db8ff122c12bfa9231584739921299d471f52",
+          "backups": 3,
+          "stage": "search"
+        },
+        {
+          "cost": 7227.725124029481,
+          "step": 1183,
+          "layout": "12507f841f2616129c6913c7d8d7bb6bb3db0bedac114f0f4da4fe935afa90ed",
+          "backups": 2,
+          "stage": "search"
+        },
+        {
+          "cost": 7226.879870877549,
+          "step": 1279,
+          "layout": "1a7d87ff9fbfe7d70aef8e7ca46c7ac1b251a352e8b64478a2300924cf016655",
+          "backups": 2,
+          "stage": "search"
+        },
+        {
+          "cost": 7210.780966401747,
+          "step": 1544,
+          "layout": "1d74d68ceb7e8e0e7b3a90cc6819811fa2bb4c2adf5dec75470be9bc74e6a395",
+          "backups": 2,
+          "stage": "search"
+        },
+        {
+          "cost": 7209.7759349206235,
+          "step": 1757,
+          "layout": "a9b4e3274969ff95c1eb42dbd9bea6fc054f1827a7dca2e79bb717b09e9a1a19",
+          "backups": 2,
+          "stage": "search"
+        },
+        {
+          "cost": 7122.817606691396,
+          "step": 1761,
+          "layout": "320e13729146272bf3cdbcf9846775d7f4cd998fedef81edec04f6f076a87055",
+          "backups": 3,
+          "stage": "search"
+        },
+        {
+          "cost": 7118.2363511739095,
+          "step": 1794,
+          "layout": "7050ebe7c03077544a1ba6eaa2959c98bbb1e51a2ca10212a54d3c10d1f696d7",
+          "backups": 1,
+          "stage": "search"
+        },
+        {
+          "cost": 7117.635485054973,
+          "step": 1824,
+          "layout": "e8db9d1bea16fce53ee4e743dcb92eb59acdb1ca41dbfe4e35b886d6957c0245",
+          "backups": 1,
+          "stage": "search"
+        },
+        {
+          "cost": 7114.367780573145,
+          "step": 2031,
+          "layout": "1dc2327d5737e50d132b3f912c86684f55154f1c6aba535bdc48c43f6a0a53e0",
+          "backups": 0,
+          "stage": "search"
+        },
+        {
+          "cost": 7114.17420809003,
+          "step": 2296,
+          "layout": "84b3fbb52fcaed97e60bbf246deb6dd3365d37f06b8d6606158c9d24ced198fd",
+          "backups": 0,
+          "stage": "search"
+        },
+        {
+          "cost": 7113.169176608908,
+          "step": 2519,
+          "layout": "8e803abe55b9c3af9cc2dc16c28a2fafb0df392a3fde3cbc34508f6321828192",
+          "backups": 0,
+          "stage": "search"
+        }
+      ],
+      "final_layout": "8e803abe55b9c3af9cc2dc16c28a2fafb0df392a3fde3cbc34508f6321828192",
+      "final_cost": 7113.169176608908
+    }
+  ]
+}
