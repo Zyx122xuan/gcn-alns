@@ -1,0 +1,508 @@
+{
+  "criterion": "paired_instance_ratio",
+  "successes": {
+    "RA-MOMA-F50+R1": 60,
+    "RA-MOMA-F150+R1": 60
+  },
+  "selected": "RA-MOMA-F150+R1",
+  "supplement": "RA-MOMA-F50+R1",
+  "common_runs": 60,
+  "instances": 30,
+  "equal_weight_ratio": {
+    "RA-MOMA-F50+R1": 0.9945860902052652,
+    "RA-MOMA-F150+R1": 0.9938432303672874
+  },
+  "details": [
+    {
+      "iid": "train_CyberShake_small_medium_r5_loose_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 522.8678946232915,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 491.6701402553854,
+        "RA-MOMA-F150+R1": 490.76400715743995
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9403333907307829,
+        "RA-MOMA-F150+R1": 0.9386003849232677
+      }
+    },
+    {
+      "iid": "train_CyberShake_small_medium_r5_medium_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 795.111769687394,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 769.9183180352061,
+        "RA-MOMA-F150+R1": 777.3736283933374
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9683145783867682,
+        "RA-MOMA-F150+R1": 0.9776910090250198
+      }
+    },
+    {
+      "iid": "train_CyberShake_small_medium_r5_tight_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 795.111769687394,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 774.7367108571194,
+        "RA-MOMA-F150+R1": 776.2437802699185
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9743745978778742,
+        "RA-MOMA-F150+R1": 0.9762700161954668
+      }
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_loose_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 7618.934811022562,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 6952.953490254924,
+        "RA-MOMA-F150+R1": 7052.565662397386
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9125886574322514,
+        "RA-MOMA-F150+R1": 0.9256629486046014
+      }
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_medium_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 12361.586154130584,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 10347.905387796633,
+        "RA-MOMA-F150+R1": 11098.812785244996
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.8371017488187722,
+        "RA-MOMA-F150+R1": 0.8978469790898447
+      }
+    },
+    {
+      "iid": "train_Epigenomics_small_medium_r4_tight_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 15202.815862760242,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 13758.872395802655,
+        "RA-MOMA-F150+R1": 13952.201161856621
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9050213144727635,
+        "RA-MOMA-F150+R1": 0.9177379564290429
+      }
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_loose_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 2825.414170807623,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 2567.4430967910657,
+        "RA-MOMA-F150+R1": 2650.6299689928674
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9086961916302634,
+        "RA-MOMA-F150+R1": 0.9381385555361623
+      }
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_medium_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 2825.414170807623,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 2795.355269393108,
+        "RA-MOMA-F150+R1": 2854.736696652192
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9893612406545257,
+        "RA-MOMA-F150+R1": 1.0103781336370192
+      }
+    },
+    {
+      "iid": "train_LIGO_small_medium_r4_tight_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 5503.350878490044,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 4677.047204550017,
+        "RA-MOMA-F150+R1": 4687.368340405089
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.8498544446494133,
+        "RA-MOMA-F150+R1": 0.851729872199456
+      }
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_loose_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 98.6967038274241,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 90.16451535572347,
+        "RA-MOMA-F150+R1": 93.07582763503088
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9135514344367612,
+        "RA-MOMA-F150+R1": 0.9430489978447345
+      }
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_medium_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 98.6967038274241,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 94.89243186104159,
+        "RA-MOMA-F150+R1": 97.1943571189303
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9614549238337841,
+        "RA-MOMA-F150+R1": 0.9847781470886735
+      }
+    },
+    {
+      "iid": "train_Montage_small_medium_r5_tight_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 98.6967038274241,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 111.83639026292622,
+        "RA-MOMA-F150+R1": 134.6378970906348
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.1331319682010605,
+        "RA-MOMA-F150+R1": 1.3641579897749734
+      }
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_loose_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 2485.9567926143436,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 2134.541588527331,
+        "RA-MOMA-F150+R1": 2173.049266921347
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.8586398584516634,
+        "RA-MOMA-F150+R1": 0.8741299419914983
+      }
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_medium_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 2485.9567926143436,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 2920.8674637365,
+        "RA-MOMA-F150+R1": 2424.787790348503
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.1749469952230285,
+        "RA-MOMA-F150+R1": 0.9753941812474093
+      }
+    },
+    {
+      "iid": "train_SIPHT_small_medium_r3_tight_draw1_real",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 4782.909357159133,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 4114.961699907281,
+        "RA-MOMA-F150+R1": 3848.6558815096305
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.8603469964882238,
+        "RA-MOMA-F150+R1": 0.8046683710927749
+      }
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_loose_2",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 468.13597342265143,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 464.61993365865305,
+        "RA-MOMA-F150+R1": 463.6434917415072
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9924892766981956,
+        "RA-MOMA-F150+R1": 0.9904034683592063
+      }
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_medium_1",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 490.8875088834948,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 556.2604083470148,
+        "RA-MOMA-F150+R1": 499.51358951036786
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.1331728721560022,
+        "RA-MOMA-F150+R1": 1.017572418264406
+      }
+    },
+    {
+      "iid": "v5_CyberShake_medium_high_tight_0",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 628.2363741264526,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 638.2429739536855,
+        "RA-MOMA-F150+R1": 635.0077368431862
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.0159280809570232,
+        "RA-MOMA-F150+R1": 1.0107783678176054
+      }
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_loose_1",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 478.9054581335933,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 491.1797482674682,
+        "RA-MOMA-F150+R1": 490.7639230702847
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.025629881483729,
+        "RA-MOMA-F150+R1": 1.0247615990490202
+      }
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_medium_0",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 529.2936137970858,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 501.91327021613904,
+        "RA-MOMA-F150+R1": 501.19311033923873
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9482700284544837,
+        "RA-MOMA-F150+R1": 0.946909422813063
+      }
+    },
+    {
+      "iid": "v5_Epigenomics_medium_high_tight_2",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 399.0810672405251,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 424.20168488744696,
+        "RA-MOMA-F150+R1": 430.10189601724505
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.0629461523209311,
+        "RA-MOMA-F150+R1": 1.0777306450321378
+      }
+    },
+    {
+      "iid": "v5_LIGO_medium_high_loose_0",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 465.89009348388106,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 446.60733013233755,
+        "RA-MOMA-F150+R1": 446.88636104425336
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9586109178511419,
+        "RA-MOMA-F150+R1": 0.9592098378879027
+      }
+    },
+    {
+      "iid": "v5_LIGO_medium_high_medium_2",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 449.3574441687732,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 450.5772660752566,
+        "RA-MOMA-F150+R1": 450.76038895794886
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.0027145915179838,
+        "RA-MOMA-F150+R1": 1.0031221131582027
+      }
+    },
+    {
+      "iid": "v5_LIGO_medium_high_tight_1",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 557.6030373439137,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 561.8674955373585,
+        "RA-MOMA-F150+R1": 535.7086164975876
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.00764783888868,
+        "RA-MOMA-F150+R1": 0.9607347532563346
+      }
+    },
+    {
+      "iid": "v5_Montage_medium_high_loose_0",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 493.206477013367,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 473.0857322884799,
+        "RA-MOMA-F150+R1": 497.2954116641423
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.9592042163624267,
+        "RA-MOMA-F150+R1": 1.0082905128812094
+      }
+    },
+    {
+      "iid": "v5_Montage_medium_high_medium_2",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 427.351980070337,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 510.370389977552,
+        "RA-MOMA-F150+R1": 513.2216999032912
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.194262373356855,
+        "RA-MOMA-F150+R1": 1.2009344143411271
+      }
+    },
+    {
+      "iid": "v5_Montage_medium_high_tight_1",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 463.81054908358857,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 546.9561312233134,
+        "RA-MOMA-F150+R1": 535.3194153055481
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.179266259260395,
+        "RA-MOMA-F150+R1": 1.1541768861515742
+      }
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_loose_2",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 479.53578369853085,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 452.10284549564284,
+        "RA-MOMA-F150+R1": 453.23506324883635
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 0.942792719260062,
+        "RA-MOMA-F150+R1": 0.9451537896779171
+      }
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_medium_1",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 492.3966687660271,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 543.6278906756786,
+        "RA-MOMA-F150+R1": 493.3720264355662
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.1040446151637047,
+        "RA-MOMA-F150+R1": 1.0019808372627366
+      }
+    },
+    {
+      "iid": "v5_SIPHT_medium_high_tight_0",
+      "seeds": [
+        1201,
+        1202
+      ],
+      "reference": 589.1715429467608,
+      "mean_cost": {
+        "RA-MOMA-F50+R1": 661.57161765358,
+        "RA-MOMA-F150+R1": 667.7106786370487
+      },
+      "ratio": {
+        "RA-MOMA-F50+R1": 1.1228845411384056,
+        "RA-MOMA-F150+R1": 1.1333043603862327
+      }
+    }
+  ],
+  "model": "f4.3",
+  "external_retry": "file",
+  "fast": true,
+  "plan_sha256": "4ba1e4e07b4b376eab5c3903f98fe6caf7e6d90a23f055eec9f5df4291eb197e",
+  "task_u_audit_sha256": "07af13d35a02e7da2f30794d0f06f73fe3557422a90b8b2e463a0f0b77e14f00",
+  "reference": "BA-HEFT-Best-of-Three",
+  "supersedes": "RA-MOMA-F50+R1",
+  "old_ratios": {
+    "RA-MOMA-F50+R1": 1.0213891444240024,
+    "RA-MOMA-F150+R1": 1.033797692478216
+  }
+}
