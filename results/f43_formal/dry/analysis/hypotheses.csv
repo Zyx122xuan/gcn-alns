@@ -1,0 +1,11 @@
+panel,control,instances,matched_instances,pairs,v33_success_pct,control_success_pct,success_pp,cost_pct,cluster,clusters,draws,confidence,cost_valid_draws,cost_undefined_draws,success_low_pp,success_high_pp,cost_low_pct,cost_high_pct,success_excludes_zero,cost_excludes_zero,hypothesis,cost_threshold_pct,cost_pass,rate_pass,control_minus_v33_low_pp,control_minus_v33_high_pp,numeric_pass,family_disagrees,formal_graph_pass
+dry,RA-MOMA-F150+R1,15,15,15,100.0,100.0,0.0,-9.086426348786887,graph,5,20000,0.95,20000,0,0.0,0.0,-15.262382915179206,-3.755472154625211,False,True,H2,0,True,True,-0.0,-0.0,True,False,
+dry,Longest-First-Search+R1,15,12,12,100.0,80.0,20.0,-5.5599495019715635,graph,5,20000,0.95,20000,0,0.0,46.666666666666664,-7.667027914271683,-3.62074871204607,False,True,H3,0,True,True,-46.666666666666664,-0.0,True,False,
+dry,BA-HEFT-Best-of-Three,15,15,15,100.0,100.0,0.0,-9.480529650616312,graph,5,20000,0.95,20000,0,0.0,0.0,-12.681690277242321,-6.786483034437405,False,True,H1,-3,True,,-0.0,-0.0,True,False,
+dry,Cheapest-baseline,15,15,15,100.0,100.0,0.0,-4.371422513665307,graph,5,20000,0.95,20000,0,0.0,0.0,-7.288214080509202,-2.5631144199178806,False,True,H4,0,True,,-0.0,-0.0,True,False,
+dry,A1,15,15,15,100.0,100.0,0.0,-2.502569559068432,graph,5,20000,0.95,20000,0,0.0,0.0,-4.402859747907665,-0.8862075337366335,False,True,H5,0,True,True,-0.0,-0.0,True,False,
+dry,RA-MOMA-F150+R1,15,15,15,100.0,100.0,0.0,-9.086426348786887,family,4,20000,0.95,20000,0,0.0,0.0,-16.706056442097516,-4.006672953246468,False,True,H2,0,True,True,-0.0,-0.0,True,False,
+dry,Longest-First-Search+R1,15,12,12,100.0,80.0,20.0,-5.5599495019715635,family,4,20000,0.95,20000,0,0.0,50.0,-8.090538340280348,-4.131433435734115,False,True,H3,0,True,True,-50.0,-0.0,True,False,
+dry,BA-HEFT-Best-of-Three,15,15,15,100.0,100.0,0.0,-9.480529650616312,family,4,20000,0.95,20000,0,0.0,0.0,-12.741115366370549,-6.372500903324615,False,True,H1,-3,True,,-0.0,-0.0,True,False,
+dry,Cheapest-baseline,15,15,15,100.0,100.0,0.0,-4.371422513665307,family,4,20000,0.95,20000,0,0.0,0.0,-8.17763786934009,-2.5958168703403564,False,True,H4,0,True,,-0.0,-0.0,True,False,
+dry,A1,15,15,15,100.0,100.0,0.0,-2.502569559068432,family,4,20000,0.95,20000,0,0.0,0.0,-4.151027774259577,-0.6705787687320052,False,True,H5,0,True,True,-0.0,-0.0,True,False,

@@ -1,0 +1,21 @@
+stratum,level,instances,graphs,families,rows
+all,all,15,5,4,240
+size,<75,6,2,2,96
+size,>=75,9,3,3,144
+load,low,0,0,0,0
+load,medium,15,5,4,240
+load,high,0,0,0,0
+sla,tight,5,5,4,80
+sla,medium,5,5,4,80
+sla,loose,5,5,4,80
+family,1000Genome,3,1,1,48
+family,PyPSA-Eur,3,1,1,48
+family,RASflow,6,2,1,96
+family,RNASeqStar,3,1,1,48
+new_families,all,0,0,0,0
+new_family,BLAST,0,0,0,0
+new_family,BWA,0,0,0,0
+new_family,nf-core airrflow,0,0,0,0
+new_family,nf-core mag,0,0,0,0
+new_family,nf-core rnaseq,0,0,0,0
+new_family,nf-core sarek,0,0,0,0

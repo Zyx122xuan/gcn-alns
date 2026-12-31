@@ -1,0 +1,7 @@
+category,instances,count,row_type,iid,graph,family,n,load,sla,solved_methods,unsolved,infeasible_bound,bound_conflict,v33_solved,winner,winner_all_success_cost,winner_pairs,v33_minus_winner_pp,v33_paired_cost,winner_paired_cost,v33_minus_winner_pct,v33_more_expensive,worst_seed_vs_winner_pct,worst_baseline_comparison,worst_cost_pct,worst_success_pp
+unsolved,15,0,coverage,,,,,,,,,,,,,,,,,,,,,,,
+infeasible_bound,15,0,coverage,,,,,,,,,,,,,,,,,,,,,,,
+bound_conflict,15,0,coverage,,,,,,,,,,,,,,,,,,,,,,,
+v33_more_expensive,15,2,coverage,,,,,,,,,,,,,,,,,,,,,,,
+v33_more_expensive,15,2,instance,f43dry_w00g0_n51_medium_loose,RASflow-snakemake-n051.json,RASflow,51,medium,loose,16,False,False,False,True,Longest-First-Search+R1,271.40406396520916,1,0.0,276.5184473725967,271.40406396520916,1.884416663725107,True,1.884416663725107,Longest-First-Search+R1,1.884416663725107,0.0
+v33_more_expensive,15,2,instance,f43dry_w00g1_n101_medium_medium,RASflow-snakemake-n101.json,RASflow,101,medium,medium,15,False,False,False,True,RA-MOMA-F150+R1,567.7850428882198,1,0.0,571.7409169645515,567.7850428882198,0.6967203743531019,True,0.6967203743531019,RA-MOMA-F150+R1,0.6967203743531019,0.0
