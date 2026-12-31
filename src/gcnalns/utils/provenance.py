@@ -7,7 +7,7 @@ import math
 import subprocess
 from pathlib import Path
 
-from ..config import REPO_ROOT
+from ..config import Config, REPO_ROOT
 from .io import load_json
 
 
@@ -28,6 +28,23 @@ def content_hash(value) -> str:
     encoded = json.dumps(json_safe(value), sort_keys=True, separators=(",", ":"),
                          ensure_ascii=False, allow_nan=False).encode("utf-8")
     return hashlib.sha256(encoded).hexdigest()
+
+
+def portable_config(cfg: Config) -> dict:
+    """Record new experiment settings independently of the local DAX directory.
+
+    Legacy manifests used content_hash on the original configuration verbatim.
+    Input identities (including DAX checksums) are recorded separately.
+    """
+    data = cfg.data
+    if "inputs" in data.get("f4", {}):
+        inputs = {k: v for k, v in data["f4"]["inputs"].items() if k != "dax_dir"}
+        data = dict(data, f4=dict(data["f4"], inputs=inputs))
+    return data
+
+
+def config_hash(cfg: Config) -> str:
+    return content_hash(portable_config(cfg))
 
 
 def file_hash(path: str | Path) -> str:

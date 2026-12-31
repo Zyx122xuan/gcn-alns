@@ -137,6 +137,8 @@ def recovery_charges(inst: Instance, trace: dict, cfg: Config) -> dict[str, floa
 
     Rerouted reads may replace planned reads. Nothing here is a net invoice
     adjustment, and no charge is assigned to a mere switchover signal.
+    In F4.3 an interrupted external request records only the retried file
+    in recovery_reads. A restarted task still records its complete inputs.
     """
     from .schedule_eval import exec_time, require_f4_revision
 

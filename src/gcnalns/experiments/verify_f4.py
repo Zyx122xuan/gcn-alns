@@ -1,4 +1,4 @@
-"""Audit one F4, F4.1 or F4.2 plan, without search or experiment runners.
+"""Audit one F4 through F4.3 plan, without search or experiment runners.
 
 With no input paths this checks a fixed example. With input paths
 supply both INSTANCE and DEPLOYMENT. No files are modified.
@@ -11,7 +11,8 @@ import json
 import math
 from pathlib import Path
 
-from ..config import F4_HOST_REVISIONS, load_f4_config, load_f41_config, load_f42_config
+from ..config import (F4_HOST_REVISIONS, external_retry, load_f4_config,
+                      load_f41_config, load_f42_config, load_f43_config)
 from ..core.cost import compute_cost
 from ..core.f4_io import recovery_charges
 from ..core.fault_set import build_fault_set
@@ -26,17 +27,20 @@ from ..data.links import get_factory
 from ..utils.provenance import json_safe
 
 
-def _profile(f41, f42):
-    if f41 and f42:
+def _profile(f41, f42, f43=False):
+    if sum((f41, f42, f43)) > 1:
         raise ValueError("Select only one F4 revision")
+    if f43:
+        return load_f43_config()
     if f42:
         return load_f42_config()
     return load_f41_config() if f41 else load_f4_config()
 
 
-def example(*, f41=False, f42=False, explicit_sla=False):
-    """Keep the F4.1 placement for F4.2 and use its medium reference limits."""
-    cfg = _profile(f41, f42)
+def example(*, f41=False, f42=False, f43=False, explicit_sla=False):
+    """Keep the F4.1 placement for F4.2/F4.3 and use medium reference limits."""
+    cfg = _profile(f41, f42, f43)
+    f42 = f42 or f43
     if not f42 or explicit_sla:
         cfg["sla"]["mode"] = "explicit"
     cfg["f4"]["inputs"].update(price_mode="provided", demand_mode="provided")
@@ -81,8 +85,15 @@ def _crosscheck(ctx, faults, result):
             lo, hi = b.start[f.i, f.k], b.finish[f.i, f.k]
         else:
             lo, hi = ctx.read_interval(f)
+        cuts = bounds | {lo, hi}
+        if f.kind == "external" and result.external_retry == "file":
+            row = ctx.inst.meta["f4"]["external"][str(f.j)][f.i]
+            prefix = 0
+            for size in row.get("files_bytes", ()):
+                prefix += size
+                cuts.add(ctx.read(row["layer"], f.l, prefix / 1e6))
         end = peak = 0.
-        for t in sorted(bounds | {lo, hi}):
+        for t in sorted(cuts):
             for side in (False, True):
                 if not ((lo < t <= hi and not side) or (lo <= t < hi and side)
                         or (f.kind == "node" and t == 0. and not side)):
@@ -124,7 +135,9 @@ def audit_deployment(inst, sol, cfg, *, check_grid=False):
         cpu, mem = usage_f4(inst, tasks)
         if cpu > n.res_cpu + 1e-9 or mem > n.res_mem + 1e-9:
             excess[k] = dict(cpu=max(0., cpu - n.res_cpu), memory=max(0., mem - n.res_mem))
-    report = dict(model=f"f{revision}" if revision else "f4", iid=inst.iid, sla=inst.meta["f4"].get("sla"),
+    policy = external_retry(cfg)
+    model = "f4.3" if policy == "file" else (f"f{revision}" if revision else "f4")
+    report = dict(model=model, external_retry=policy, iid=inst.iid, sla=inst.meta["f4"].get("sla"),
                   deadline_s=inst.deadline,
                   capacity_excess=excess, copies_by_tier=dict(counts), feasible=False)
     report["task_delay_limit_s" if f42 else "resume_limit_s"] = inst.recovery_window
@@ -191,15 +204,16 @@ def main():
     versions = parser.add_mutually_exclusive_group()
     versions.add_argument("--f41", action="store_true", help="F4.1 with a resumption limit")
     versions.add_argument("--f42", action="store_true", help="F4.2 with an interrupted-task delay limit")
+    versions.add_argument("--f43", action="store_true", help="F4.3 with file-level external retries")
     parser.add_argument("--check-grid", action="store_true", help="also audit a larger event set")
     parser.add_argument("--explicit-sla", action="store_true", help="use the file's limits as F4 D and W")
     args = parser.parse_args()
     if args.instance is None and args.deployment is None:
-        inst, sol, cfg = example(f41=args.f41, f42=args.f42, explicit_sla=args.explicit_sla)
+        inst, sol, cfg = example(f41=args.f41, f42=args.f42, f43=args.f43, explicit_sla=args.explicit_sla)
     elif args.deployment is None:
         parser.error("Supply both instance and deployment, or neither for the built-in example")
     else:
-        cfg = _profile(args.f41, args.f42)
+        cfg = _profile(args.f41, args.f42, args.f43)
         if args.explicit_sla:
             cfg["sla"]["mode"] = "explicit"
         inst = load_instance(args.instance, cfg)

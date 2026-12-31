@@ -34,7 +34,7 @@ from ..eval.metrics import evaluate
 from ..utils.io import _NpEncoder, save_json
 from ..utils.provenance import (
     assert_disjoint, code_version, collect_instances, content_hash, file_hash,
-    write_manifest,
+    portable_config, write_manifest,
 )
 
 # Algorithms whose output depends on the random seed -> repeated.
@@ -363,9 +363,11 @@ def run_experiment(instances_dir, out_dir, cfg: Config,
         model = {"path": model_path, "sha256": file_hash(model_path),
                  "provenance_sha256": file_hash(sidecar) if sidecar.exists() else None}
     version = code_version()
+    recorded_config = portable_config(Config(cfg_data))
+    config_sha = content_hash(recorded_config)
     fingerprint = _freeze_experiment(out_dir, tag, {
-        "schema_version": 1, "tag": tag, "config": cfg_data,
-        "config_sha256": content_hash(cfg_data), "code": version,
+        "schema_version": 1, "tag": tag, "config": recorded_config,
+        "config_sha256": config_sha, "code": version,
         "model": model, "instances": entries,
         "protocol_sha256": protocol["sha256"] if protocol else None,
         "evaluation_split": evaluation_split, "algorithms": algorithms,
@@ -390,7 +392,7 @@ def run_experiment(instances_dir, out_dir, cfg: Config,
                     continue
                 context = {
                     "out_dir": str(out_dir), "experiment_id": fingerprint,
-                    "config_sha256": content_hash(cfg_data),
+                    "config_sha256": config_sha,
                     "code_sha256": version["sha256"],
                     "instance_sha256": entry["sha256"],
                     "model_sha256": model["sha256"] if name == "GCN-ALNS" else None,

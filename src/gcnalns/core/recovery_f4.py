@@ -4,15 +4,18 @@ Full reports evaluate both one-sided limits. F4.2 screening only needs
 right endpoints from the left and the node pre-dispatch event. Completion, task
 delay, resumption and result wait can have different witnesses. F4.2
 bounds the extra time to the first committed result of an interrupted
-task. See docs/MODEL_F42_ZH.md for the clock and interval argument.
+task. F4.3 keeps this clock and adds file boundaries to external reads.
+See docs/MODEL_F42_ZH.md and docs/MODEL_F43_ZH.md.
 """
 from __future__ import annotations
 
+from bisect import bisect_left, bisect_right
 from dataclasses import dataclass, field
+from itertools import accumulate
 import math
 from weakref import proxy
 
-from ..config import F4_HOST_REVISIONS
+from ..config import F4_HOST_REVISIONS, external_retry
 from .dag import schedule_order
 from .f4_io import read_io, upload_seconds, write_io
 from .fault_set import Fault, build_fault_set
@@ -39,6 +42,13 @@ class F4Result(RecoveryResult):
     events: int = 0
     witnesses: dict = field(default_factory=dict)
     screened: bool = False  # one-sided D/W peaks only, never a diagnostic report
+    external_retry: str = "request"
+
+    def rejection(self):
+        """Keep the retry policy even on a negative, early-exit certificate."""
+        rejected = Rejected()
+        rejected.external_retry = self.external_retry
+        return rejected
 
 
 @dataclass(frozen=True)
@@ -48,6 +58,45 @@ class Outcome:
     result_wait: float
     task_delay: float = 0.
     delay_task: int | None = None
+
+
+@dataclass
+class _FileBatch:
+    """One external request. Only a full report needs all its prefix times."""
+
+    layer: str
+    node: int
+    files: list[int]
+    end: float
+    ends: list[float] | None = None
+    largest: tuple[float, int] | None = None
+
+    def boundaries(self, read):
+        if self.ends is None:
+            self.ends = [read(self.layer, self.node, n / 1e6) for n in accumulate(self.files)]
+        return self.ends
+
+    def largest_end(self, read):
+        # Avoid building hundreds of prefix times on the screening path.
+        if self.largest is None:
+            size = max(self.files)
+            prefix = sum(self.files[:self.files.index(size) + 1])
+            self.largest = read(self.layer, self.node, prefix / 1e6), size
+        return self.largest[0]
+
+    def retry(self, read, t, right, wait):
+        if not right and self.largest is not None and t == self.largest[0]:
+            boundary, size = self.largest
+        else:
+            ends = self.boundaries(read)
+            j = (bisect_right if right else bisect_left)(ends, t)
+            boundary, size = ends[j], self.files[j]
+        mb = size / 1e6
+        # t + wait + r_j + (z - b_j), grouped so equal file sizes
+        # give bit-identical peaks in any order. Guard against a sub-ulp
+        # speedup at a left endpoint if both wait and latency are zero.
+        peak = self.end + (wait + read(self.layer, self.node, mb))
+        return max(self.end, peak - (boundary - t)), mb
 
 
 class Replay:
@@ -68,6 +117,7 @@ class Replay:
                      for i in self.order}
         self.hosted = {}
         self.external = {}
+        self.batches = {} if external_retry(cfg) == "file" else None
         for i in self.order:
             self.external[i] = [(row["layer"], row["mb"]) for row in
                                 inst.meta["f4"]["external"].get(str(i), ())]
@@ -120,6 +170,16 @@ class Replay:
         mb = self.inst.workflow.data[f.i, f.j]
         return start, start + self.read(self.nodes[f.k].layer, f.l, mb, f.k)
 
+    def file_batch(self, f):
+        if self.batches is None or f.kind != "external":
+            return None
+        if f not in self.batches:
+            item = self.inst.meta["f4"]["external"][str(f.j)][f.i]
+            files = item.get("files_bytes")
+            self.batches[f] = (_FileBatch(item["layer"], f.l, files, self.read_interval(f)[1])
+                               if files else None)
+        return self.batches[f]
+
     def grid(self, f: Fault):
         """Yield (time, right_limit). No epsilon shift or time discretization."""
         b = self.b
@@ -136,6 +196,9 @@ class Replay:
             cuts.add(b.eff_finish[f.i])
         else:
             lo, hi = self.read_interval(f)
+            batch = self.file_batch(f)
+            if batch is not None:
+                cuts.update(batch.boundaries(self.read))
             if self.bound_task_delay and f.kind == "upload":
                 # A different copy can commit inside this upload window.
                 cuts.add(b.eff_finish[f.i])
@@ -187,17 +250,21 @@ class Replay:
             return x <= t if right else x < t
 
         retry = resume = wait = task_delay = 0.
+        retry_mb = None
         delay_task = None
         if link or upload is not None:
             a, z = self.read_interval(f)
             retry_after = rc["delta_detect"] + rc["delta_link_rec"]
-            transfer = (write_io(self.inst, f.i, f.k, self.cfg).seconds
-                        if upload is not None else z - a)
-            retry = t + (retry_after + transfer)
-            # Keep the full retry on the timeline. Only F4 and F4.1
-            # constrain a read request's own resumption.
-            if not self.bound_task_delay:
-                resume, wait = retry_after, retry_after + transfer
+            batch = self.file_batch(f)
+            if batch is not None:
+                retry, retry_mb = batch.retry(self.read, t, right, retry_after)
+            else:
+                transfer = (write_io(self.inst, f.i, f.k, self.cfg).seconds
+                            if upload is not None else z - a)
+                retry = t + (retry_after + transfer)
+                # Only F4 and F4.1 constrain a read request's own resumption.
+                if not self.bound_task_delay:
+                    resume, wait = retry_after, retry_after + transfer
 
         # Until detection, a worker follows the old queue, waiting at the
         # first missing nominal input. A failed process blocks its worker.
@@ -245,7 +312,7 @@ class Replay:
             for a, (layer, size) in enumerate(self.external[i]):
                 if f.kind == "external" and target == (i, k) and f.i == a:
                     arrival = retry
-                    record_read(layer, k, size)
+                    record_read(layer, k, size if retry_mb is None else retry_mb)
                 else:
                     arrival = (tr if moved else 0.) + self.read(layer, k, size)
                     if moved:
@@ -392,14 +459,15 @@ def verify_f4(inst, sol, fac, cfg, ablation=None, feasibility_only=False, pool=N
     d, w = inst.deadline, inst.recovery_window
     if not (math.isfinite(d) and d > 0 and math.isfinite(w) and w >= 0):
         raise ValueError("Invalid F4 deadline or recovery window")
-    r = F4Result(r_eff=w, by_kind={k: [] for k in ("node", "task", "link", "external")})
+    r = F4Result(r_eff=w, by_kind={k: [] for k in ("node", "task", "link", "external")},
+                 external_retry=external_retry(cfg))
     if cfg.get("f4.revision") in F4_HOST_REVISIONS:
         r.by_kind["upload"] = []
     if (not inst.workflow.tasks or not valid_structure(inst, sol, cfg)
             or not check_protection_policy(inst, sol, ablation, cfg.get("alns.m_max", 2))
             or not check_resource_feasibility(inst, sol)):
         if feasibility_only:
-            return Rejected()
+            return r.rejection()
         r.c_base = r.avg_recovery = INF
         r.c_worst = r.r_max = r.worst_resumption = r.worst_result_wait = r.worst_delay = INF
         r.margin = -INF
@@ -407,7 +475,7 @@ def verify_f4(inst, sol, fac, cfg, ablation=None, feasibility_only=False, pool=N
     base = compute_schedule(inst, sol, fac, cfg)
     r.c_base = r.c_worst = base.cmax
     if feasibility_only and base.cmax > d + EPS:
-        return Rejected()
+        return r.rejection()
     accelerated = fast and cfg.get("f4.revision") == "4.2"
     screen = accelerated and feasibility_only
     ctx = (FastReplay if accelerated else Replay)(inst, sol, base, cfg)
@@ -427,7 +495,7 @@ def verify_f4(inst, sol, fac, cfg, ablation=None, feasibility_only=False, pool=N
             z = ctx.at(f, t, right)
             measured = ctx.window_value(z)
             if feasibility_only and (z.end > d + EPS or measured > w + EPS):
-                rejection = Rejected()
+                rejection = r.rejection()
                 key = scenario_key(sol, f) if f.kind in ("node", "task") else None
                 rejection.failure_key = key
                 if pool is not None and key is not None:

@@ -115,7 +115,7 @@ def load_f41_config() -> Config:
 def load_f42_config() -> Config:
     """F4.2 bounds the extra delay of an interrupted task's first commit."""
     cfg = load_f41_config()
-    cfg["f4"]["revision"] = "4.2"
+    cfg["f4"].update(revision="4.2", external_retry="request")
     # Provisional fractions of the same single-copy HEFT reference used for D.
     # There is no historical minimum delay floor.
     cfg.data["sla"] = {"mode": "reference", "scenarios": {
@@ -124,6 +124,22 @@ def load_f42_config() -> Config:
         "loose": {"alpha": 3., "beta": 1.50},
     }}
     return cfg
+
+
+def load_f43_config() -> Config:
+    """F4.3 keeps F4.2 clocks and tariffs, retrying one external file."""
+    cfg = load_f42_config()
+    cfg["f4"]["external_retry"] = "file"
+    return cfg
+
+
+def external_retry(cfg: Config) -> str:
+    """Older profiles omit the setting and always retry the whole request."""
+    policy = cfg.get("f4.external_retry", "request")
+    if policy not in ("request", "file") or (
+            policy == "file" and cfg.get("f4.revision") != "4.2"):
+        raise ValueError(f"Invalid f4.external_retry for this revision: {policy!r}")
+    return policy
 
 
 def load_real_config(path: str | os.PathLike[str] | None = None) -> Config:

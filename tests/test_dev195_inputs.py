@@ -36,10 +36,12 @@ def test_offline_inputs_match_archived_audit_and_sla(offline, iid):
     inst = load_instance(REPO_ROOT / plan["inputs"][iid]["path"], offline)
     doc = instance_to_dict(inst)
     f4 = doc["meta"]["f4"]
-    # Same input fingerprint as the archived offline_audit.py, including the
-    # individual utilization values, derived task demands and DAX byte volumes.
+    # The archived offline_audit.py hashed the aggregate DAX MB before file
+    # boundaries were retained. Project out only the new optional field.
+    external = {k: [{key: v for key, v in src.items() if key != "files_bytes"}
+                    for src in sources] for k, sources in f4["external"].items()}
     inputs = ([doc[k] for k in ("nodes", "tasks", "edges", "data")] +
-              [f4[k] for k in ("external", "resident_mem", "output_mb")])
+              [external, f4["resident_mem"], f4["output_mb"]])
     assert content_hash(inputs) == expected["data_hash_excluding_sla"]
     assert inst.iid == row["iid"] == iid
     assert f4["provenance"]["files"] == row["input_kind"]

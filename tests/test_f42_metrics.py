@@ -57,6 +57,16 @@ def test_invalid_plan_does_not_report_zero_delay_or_slack():
         assert row[key] is None
 
 
+def test_retry_mode_is_reported_without_changing_revision():
+    cfg = load_f42_config()
+    inst, sol = fixed_plan(cfg)
+    for policy, model in [("request", "f4.2"), ("file", "f4.3")]:
+        cfg["f4"]["external_retry"] = policy
+        row = evaluate(inst, sol, cfg, "fixed")
+        assert row["external_retry"] == policy and row["model"] == model
+        assert cfg.get("f4.revision") == "4.2"
+
+
 def test_reference_parameters_are_taken_from_current_sla_only():
     cfg = load_f42_config()
     inst, sol = fixed_plan(cfg)

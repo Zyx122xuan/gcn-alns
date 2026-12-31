@@ -1,0 +1,49 @@
+{
+ "external_retry": "file",
+ "alpha_beta": {
+  "tight": [
+   1.75,
+   0.35
+  ],
+  "medium": [
+   2.0,
+   0.6
+  ],
+  "loose": [
+   3.0,
+   1.5
+  ]
+ },
+ "columns": [
+  "single_small",
+  "single_medium60",
+  "full_small",
+  "full_medium60"
+ ],
+ "denominators": [
+  45,
+  60,
+  45,
+  60
+ ],
+ "counts": {
+  "tight": [
+   0,
+   3,
+   45,
+   60
+  ],
+  "medium": [
+   11,
+   20,
+   45,
+   60
+  ],
+  "loose": [
+   45,
+   56,
+   45,
+   60
+  ]
+ }
+}

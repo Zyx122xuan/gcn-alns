@@ -13,7 +13,7 @@ from collections import defaultdict
 from copy import deepcopy
 from pathlib import Path
 
-from ..config import Config, F4_HOST_REVISIONS, REPO_ROOT
+from ..config import Config, F4_HOST_REVISIONS, REPO_ROOT, external_retry
 from ..core.model import Instance
 from ..utils.io import load_json
 from ..utils.provenance import content_hash
@@ -48,7 +48,19 @@ def dax_graph_hash(wf):
     return content_hash([sorted(wf.tasks), sorted(wf.edges), sorted(wf.data.items())])
 
 
-def _from_dax(inst, opts):
+def _dax_sources(layer, sizes, *, include_files):
+    """One request per task and layer, serial files in DAX declaration order."""
+    if not isinstance(sizes, list) or any(type(b) is not int or b <= 0 for b in sizes):
+        raise ValueError("Invalid DAX external file sizes")
+    if not sizes:
+        return []
+    source = {"layer": layer, "mb": sum(sizes) / 1e6}
+    if include_files and len(sizes) > 1:
+        source["files_bytes"] = sizes
+    return [source]
+
+
+def _from_dax(inst, opts, *, include_files):
     """Match a DAX by content, job order and dependencies, including control edges."""
     wf, meta = inst.workflow, inst.meta
     name = meta.get("file")
@@ -64,8 +76,10 @@ def _from_dax(inst, opts):
             raise ValueError(f"DAX SHA-256 mismatch for {name}")
         if entry["graph_sha256"] != dax_graph_hash(wf):
             raise ValueError("DAX task IDs, edges or producer volumes do not match the snapshot")
-        external = {k: [{"layer": opts["dax_layer"], "mb": mb}] if mb else []
-                    for k, mb in entry["external_mb"].items()}
+        external = {k: _dax_sources(opts["dax_layer"], sizes, include_files=include_files)
+                    for k, sizes in entry["external_files_bytes"].items()}
+        if {k: src[0]["mb"] if src else 0 for k, src in external.items()} != entry["external_mb"]:
+            raise ValueError("DAX external file sizes do not match the aggregate MB")
         return entry["output_mb"], external
     blob = path.read_bytes()
     if hashlib.sha256(blob).hexdigest() != meta.get("sha256"):
@@ -87,7 +101,7 @@ def _from_dax(inst, opts):
         raise ValueError("DAX task IDs, edges or producer volumes do not match the snapshot")
     output, external = {}, {}
     for jid, job in jobs.items():
-        produced = raw = 0
+        produced, sizes = 0, []
         # transfers() rejects duplicate filenames within a job and direction.
         # A shared output is written once regardless of the number of consumers.
         for use in job.findall("{*}uses"):
@@ -95,10 +109,12 @@ def _from_dax(inst, opts):
             if attr["link"] == "output":
                 produced += _number(int(attr["size"]), "DAX output size")
             elif attr["file"] not in supplied[jid]:
-                raw += _number(int(attr["size"]), "DAX external size")
+                size = _number(int(attr["size"]), "DAX external size")
+                if size:
+                    sizes.append(size)
         key = str(ids[jid])
         output[key] = produced / 1e6
-        external[key] = [{"layer": opts["dax_layer"], "mb": raw / 1e6}] if raw else []
+        external[key] = _dax_sources(opts["dax_layer"], sizes, include_files=include_files)
     return output, external
 
 
@@ -134,6 +150,13 @@ def _validate(wf, fields, *, complete):
                 raise ValueError("F4 external inputs must aggregate MB once per valid layer")
             layers.add(src["layer"])
             _number(src.get("mb"), "external MB", positive=True)
+            if "files_bytes" in src:
+                sizes = src["files_bytes"]
+                if (not isinstance(sizes, list) or len(sizes) < 2
+                        or any(type(b) is not int or b <= 0 for b in sizes)
+                        or sum(sizes) / 1e6 != src["mb"]):
+                    raise ValueError("F4 files_bytes must list multiple positive integer "
+                                     "byte counts summing to the external MB")
     for i, j in wf.edges:
         mb = _number(wf.data.get((i, j), 0.), "dependency MB")
         if mb > fields["output_mb"][str(i)] + 1e-9:
@@ -178,6 +201,7 @@ def apply_f4_inputs(inst: Instance, cfg: Config) -> None:
     if not isinstance(fields, dict):
         raise ValueError("F4 metadata must be an object")
     revision = cfg.get("f4.revision")
+    retry = external_retry(cfg)
     if revision not in (None, *F4_HOST_REVISIONS):
         raise ValueError(f"Unknown F4 configuration revision: {revision}")
     previous = fields.get("revision")
@@ -205,6 +229,20 @@ def apply_f4_inputs(inst: Instance, cfg: Config) -> None:
         if fields["schema"] != 1:
             raise ValueError("Unknown F4 input schema")
         _validate(wf, fields, complete=True)
+        provenance = fields.get("provenance", {})
+        if (retry == "file" and provenance.get("files") == "dax_parent"
+                and not any("files_bytes" in src for sources in fields["external"].values()
+                            for src in sources)):
+            # An older aggregated DAX snapshot cannot distinguish one file from
+            # many. Restore the split only from the matching XML or dev extract.
+            opts = _options(cfg)
+            opts["dax_layer"] = provenance["options"]["dax_layer"]
+            output, external = _from_dax(inst, opts, include_files=True)
+            aggregate = {k: [{"layer": src["layer"], "mb": src["mb"]} for src in sources]
+                         for k, sources in external.items()}
+            if output != fields["output_mb"] or aggregate != fields["external"]:
+                raise ValueError("DAX aggregate volumes do not match the F4 snapshot")
+            fields = dict(fields, external=external)
         for n in nodes.values():
             _number(n.cost_coef, "cost_coef", positive=True)
         inst.meta["f4"] = fields
@@ -217,7 +255,7 @@ def apply_f4_inputs(inst: Instance, cfg: Config) -> None:
         if (str(inst.meta.get("data_source", "")).startswith("pegasus_dax")
                 or str(inst.meta.get("file", "")).endswith(".xml")):
             source = "dax_parent"
-            output, external = _from_dax(inst, opts)
+            output, external = _from_dax(inst, opts, include_files=revision == "4.2")
         else:
             source = "graph_prefix_proxy"
             output, external = _from_graph(wf, opts)

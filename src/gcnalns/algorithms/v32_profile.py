@@ -57,7 +57,7 @@ class RecoveryProfile:
         For a -> b -> c with a zero-volume b -> c edge, every replica of c
         selects the same nominal b copy (same delay and deterministic ties).
         That copy has one designated a source. Delay its external read at
-        the right endpoint from the left. No copy is lost in a read fault,
+        the end of the longest retry unit from the left. No copy is lost in a read fault,
         so the two source choices persist. Dropping queues and internal I/O
         yields a placement-independent lower bound. None means unknown.
         """
@@ -70,10 +70,20 @@ class RecoveryProfile:
         for i, ks in self.hosts.items():
             for index, item in enumerate(inst.meta["f4"]["external"].get(str(i), ())):
                 if item["mb"] > 0:
-                    seconds = min(read_io(inst, item["layer"], k, item["mb"], cfg).seconds
-                                  for k in ks)
-                    if seconds > 0 and (i not in reads or seconds > reads[i][0]):
-                        reads[i] = seconds, index
+                    files = item.get("files_bytes") if cfg.get("f4.external_retry") == "file" else None
+                    retry_mb = max(files) / 1e6 if files else item["mb"]
+
+                    # Both reads go to the same host. Minimize their sum over
+                    # hosts before choosing the strongest external witness.
+                    def durations(k):
+                        full = read_io(inst, item["layer"], k, item["mb"], cfg).seconds
+                        again = (read_io(inst, item["layer"], k, retry_mb, cfg).seconds
+                                 if files else full)
+                        return full + again, full
+
+                    total, seconds = min(map(durations, ks))
+                    if seconds > 0 and (i not in reads or total > reads[i][0]):
+                        reads[i] = total, seconds, index
         best = None
         for b, c in wf.edges:
             if wf.data.get((b, c), 0.) != 0.:
@@ -81,8 +91,8 @@ class RecoveryProfile:
             for a in wf.predecessors(b):
                 if a not in reads:
                     continue
-                seconds, index = reads[a]
-                retry = 2 * seconds + rc["delta_detect"] + rc["delta_link_rec"]
+                total, seconds, index = reads[a]
+                retry = total + rc["delta_detect"] + rc["delta_link_rec"]
                 bound = retry + fastest[a] + fastest[b] + fastest[c]
                 if bound <= inst.deadline + EPS + 16 * ulp(bound):
                     continue

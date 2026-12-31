@@ -159,6 +159,26 @@ def test_locked_control_path_certificate_is_one_sided_and_optional():
     assert RecoveryProfile(inst, cfg).deadline_witness() is None
 
 
+def test_file_witness_counts_one_batch_and_only_the_largest_retry_on_the_same_host():
+    inst, cfg = tiny((4., 3., 1.), edges=[(0, 1), (1, 2)])
+    inst.deadline = 1.
+    sizes = [400_000_000, 600_000_000]
+    inst.meta["f4"]["external"]["0"] = [dict(layer="cloud", mb=1000., files_bytes=sizes)]
+    profile = RecoveryProfile(inst, cfg)
+    old = profile.deadline_witness()
+    cfg["f4"]["external_retry"] = "file"
+    new = profile.deadline_witness()
+    assert old["read_s"] == new["read_s"] == read_io(inst, "cloud", 0, 1000., cfg).seconds
+    saved = new["read_s"] - read_io(inst, "cloud", 0, 600., cfg).seconds
+    assert new["lower_s"] == pytest.approx(old["lower_s"] - saved)
+    sizes.reverse()
+    assert new == profile.deadline_witness()
+    inst.deadline = new["lower_s"]
+    assert profile.deadline_witness() is None
+    cfg["f4"]["external_retry"] = "request"
+    assert profile.deadline_witness() is not None
+
+
 def test_registered_opt_in_only_and_guarded_options():
     _, cfg = tiny()
     for cls in (RCALNSV3, RCALNSV31, RCALNSV32):

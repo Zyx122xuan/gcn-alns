@@ -45,6 +45,7 @@ F4_METRIC_FIELDS = METRIC_FIELDS + (
 
 F42_METRIC_FIELDS = tuple(k for k in F4_METRIC_FIELDS if k != "resume_slack") + (
     "worst_task_delay", "task_delay_slack", "worst_resumption", "t_ref", "alpha", "beta",
+    "external_retry",
 )
 
 
@@ -147,6 +148,8 @@ def evaluate(instance: Instance, solution: Solution, cfg: Config,
             # values from older snapshots kept under original_sla.
             sla = meta["f4"].get("sla", {})
             additional.update(
+                model="f4.3" if res.external_retry == "file" else "f4.2",
+                external_retry=res.external_retry,
                 worst_task_delay=res.r_max if available else None,
                 task_delay_slack=w_slack,
                 worst_resumption=res.worst_resumption if available else None,

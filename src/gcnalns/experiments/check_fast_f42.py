@@ -1,4 +1,4 @@
-"""Check the fast F4.2 verifier against the full reference on one deployment.
+"""Check the fast F4.2 or F4.3 verifier against the full reference on one deployment.
 
 Supply a local development instance JSON. The normal F4.2 loader resolves
 the measured resource window and the original DAX when applicable. Output
@@ -14,7 +14,7 @@ import time
 
 from ..algorithms.ba_heft import ba_heft
 from ..algorithms.base import topo_node_order
-from ..config import load_f42_config
+from ..config import load_f42_config, load_f43_config
 from ..core.dag import schedule_order
 from ..core.fault_set import build_fault_set
 from ..core.recovery_f4 import EPS, FastReplay, fault_peaks, verify_f4
@@ -98,6 +98,7 @@ def check_plan(inst, sol, cfg, *, details=False):
         for attr in ("c_worst", "r_max", "per_fault_cmax", "per_fault"):
             same("screen." + attr, getattr(ref, attr), getattr(screen, attr))
     report = dict(
+        model="f4.3" if ref.external_retry == "file" else "f4.2", external_retry=ref.external_retry,
         iid=inst.iid, tasks=inst.workflow.num_tasks, nodes=inst.continuum.num_nodes,
         protected_tasks=sum(sol.mode.values()), placement_sha256=content_hash(sol.placement),
         files=inst.meta["f4"].get("provenance", {}).get("files"),
@@ -121,8 +122,9 @@ def main():
     parser.add_argument("instance", type=Path)
     parser.add_argument("--plan", choices=("full", "none", "partial"), default="full")
     parser.add_argument("--details", action="store_true", help="include each matched object")
+    parser.add_argument("--f43", action="store_true", help="F4.3 with file-level external retries")
     args = parser.parse_args()
-    cfg = load_f42_config()
+    cfg = load_f43_config() if args.f43 else load_f42_config()
     inst = load_instance(args.instance, cfg)
     sol = fixed_placement(inst, cfg, args.plan)
     report = check_plan(inst, sol, cfg, details=args.details)

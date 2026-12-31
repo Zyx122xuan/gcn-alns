@@ -128,6 +128,7 @@ class Incremental:
             self.hit = self.slot[f.i, f.k]
         else:
             a, z = self.c.read_interval(f)
+            self.batch = self.c.file_batch(f)
             if self.upload:
                 self.target = self.slot[f.i, f.k]
                 length = write_io(self.c.inst, f.i, f.k, self.c.cfg).seconds
@@ -235,6 +236,11 @@ class Incremental:
         self.prepare(f)
         b = self.c.b
         if f.kind in ("external", "link", "upload"):
+            if self.batch is not None:
+                # At b_j- only the file's own retry duration varies. The
+                # receiving replica and its dependents can only be delayed.
+                yield self.batch.largest_end(self.c.read)
+                return
             lo, hi = self.c.read_interval(f)
             if self.upload and lo < b.eff_finish[f.i] < hi:
                 yield b.eff_finish[f.i]
@@ -288,7 +294,10 @@ class Incremental:
     def transfer(self, t, right):
         """A read retry or upload can only delay its original dependents."""
         j, b = self.target, self.c.b
-        retry = t + self.retry_time
+        if self.batch is not None:
+            retry, _ = self.batch.retry(self.c.read, t, right, self.link_wait)
+        else:
+            retry = t + self.retry_time
         resume = wait = delay = 0.
         task = None
         if self.upload:
