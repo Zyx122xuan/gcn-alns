@@ -1,0 +1,30 @@
+stratum,level,instances,graphs,families,rows
+all,all,198,22,13,7524
+size,<75,54,6,6,2052
+size,>=75,144,16,12,5472
+load,low,66,22,13,2508
+load,medium,66,22,13,2508
+load,high,66,22,13,2508
+sla,tight,66,22,13,2508
+sla,medium,66,22,13,2508
+sla,loose,66,22,13,2508
+family,1000Genome,27,3,1,1026
+family,BLAST,18,2,1,684
+family,BWA,9,1,1,342
+family,Cycles,9,1,1,342
+family,Epigenomics（真实轨迹）,27,3,1,1026
+family,PyPSA-Eur,27,3,1,1026
+family,RASflow,9,1,1,342
+family,RNASeqStar,27,3,1,1026
+family,SRASearch,9,1,1,342
+family,nf-core airrflow,9,1,1,342
+family,nf-core mag,9,1,1,342
+family,nf-core rnaseq,9,1,1,342
+family,nf-core sarek,9,1,1,342
+new_families,all,63,7,6,2394
+new_family,BLAST,18,2,1,684
+new_family,BWA,9,1,1,342
+new_family,nf-core airrflow,9,1,1,342
+new_family,nf-core mag,9,1,1,342
+new_family,nf-core rnaseq,9,1,1,342
+new_family,nf-core sarek,9,1,1,342
