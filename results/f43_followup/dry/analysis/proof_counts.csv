@@ -1,0 +1,13 @@
+panel,n,sla,instances,optimal,infeasible,unproven
+dry,all,all,6,5,0,1
+dry,all,tight,2,1,0,1
+dry,all,medium,2,2,0,0
+dry,all,loose,2,2,0,0
+dry,6,all,3,3,0,0
+dry,6,tight,1,1,0,0
+dry,6,medium,1,1,0,0
+dry,6,loose,1,1,0,0
+dry,8,all,3,2,0,1
+dry,8,tight,1,0,0,1
+dry,8,medium,1,1,0,0
+dry,8,loose,1,1,0,0

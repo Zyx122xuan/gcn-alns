@@ -1,0 +1,33 @@
+{
+  "panel": "dry",
+  "dry_run": true,
+  "graph_numeric": {
+    "R1": true,
+    "R2": true,
+    "R3": true
+  },
+  "family_numeric": {
+    "R1": true,
+    "R2": true,
+    "R3": true
+  },
+  "family_disagreements": [],
+  "primary_pass": null,
+  "instances": 15,
+  "margins": [
+    0,
+    20
+  ],
+  "runs": 150,
+  "planned": 137,
+  "planning_failures": 13,
+  "replays": 4932,
+  "infinite_overruns": 0,
+  "small": {
+    "attempts": 30,
+    "instances": 6,
+    "optimal": 5,
+    "infeasible": 0,
+    "unproven": 1
+  }
+}

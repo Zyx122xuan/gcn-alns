@@ -1,0 +1,13 @@
+*.json text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.gz binary
+*.png binary
+*.svg text eol=lf
+small_opt_reference.py -text
+test_small_solver.py -text
+test_small_inputs.py -text
+check_development.py -text
+check_records.py -text

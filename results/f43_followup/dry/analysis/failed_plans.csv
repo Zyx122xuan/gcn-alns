@@ -1,0 +1,15 @@
+panel,kind,count,iid,i,w,g,graph,family,sla,n,m,method,seed
+dry,coverage,13,,,,,,,,,,,
+dry,failure,,f43dry_w01g0_n104_medium_tight,6,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,tight,104,0,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w01g0_n104_medium_tight,6,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,tight,104,20,V3.3,1901
+dry,failure,,f43dry_w01g0_n104_medium_tight,6,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,tight,104,20,RA-MOMA-F150+R1,1901
+dry,failure,,f43dry_w01g0_n104_medium_tight,6,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,tight,104,20,RA-MOMA-F50+R1,1901
+dry,failure,,f43dry_w01g0_n104_medium_tight,6,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,tight,104,20,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w01g0_n104_medium_tight,6,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,tight,104,20,BA-HEFT-Best-of-Three,
+dry,failure,,f43dry_w01g0_n104_medium_medium,7,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,medium,104,0,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w01g0_n104_medium_medium,7,1,0,1000genome-chameleon-4ch-100k-001.json,1000Genome,medium,104,20,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w02g0_n83_medium_tight,9,2,0,rna-seq-star-deseq2_8sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,83,0,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w02g0_n83_medium_tight,9,2,0,rna-seq-star-deseq2_8sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,83,20,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w02g0_n83_medium_medium,10,2,0,rna-seq-star-deseq2_8sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,83,20,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w03g0_n48_medium_tight,12,3,0,pypsa-eur-d07-h06-c015-n002.json,PyPSA-Eur,tight,48,20,Longest-First-Search+R1,1901
+dry,failure,,f43dry_w03g0_n48_medium_medium,13,3,0,pypsa-eur-d07-h06-c015-n002.json,PyPSA-Eur,medium,48,20,Longest-First-Search+R1,1901

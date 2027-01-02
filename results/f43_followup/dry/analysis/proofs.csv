@@ -1,0 +1,7 @@
+panel,iid,n,sla,status,cost,category
+dry,small_w00g0_4ac1d45079f484fa_n6_p2_r0_139000000_139000000_loose,6,loose,optimal,17.68821887562514,optimal
+dry,small_w00g0_4ac1d45079f484fa_n6_p2_r0_139000000_139000000_medium,6,medium,optimal,18.457214701654117,optimal
+dry,small_w00g0_4ac1d45079f484fa_n6_p2_r0_139000000_139000000_tight,6,tight,optimal,38.41321052216487,optimal
+dry,small_w00g1_6b2a894b037a05e8_n8_p2_r1_139000001_139000001_loose,8,loose,optimal,21.3953392122327,optimal
+dry,small_w00g1_6b2a894b037a05e8_n8_p2_r1_139000001_139000001_medium,8,medium,optimal,23.677668932755903,optimal
+dry,small_w00g1_6b2a894b037a05e8_n8_p2_r1_139000001_139000001_tight,8,tight,timeout,,unproven

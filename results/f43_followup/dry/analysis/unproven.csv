@@ -1,0 +1,3 @@
+panel,kind,count,iid,n,sla,status,cost,category
+dry,coverage,1,,,,,,
+dry,instance,,small_w00g1_6b2a894b037a05e8_n8_p2_r1_139000001_139000001_tight,8,tight,timeout,,unproven
