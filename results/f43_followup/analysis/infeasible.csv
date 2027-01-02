@@ -1,0 +1,17 @@
+panel,kind,count,iid,n,sla,status,cost,category
+formal,coverage,15,,,,,,
+formal,instance,,small_w01g0_4cb062170754751d_n8_p2_r0_130000180_130000180_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w02g0_ba117ea9c1479dcf_n8_p2_r0_130000280_130000280_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w03g0_014dc79a8754bb7f_n6_p2_r0_130000360_130000360_medium,6,medium,infeasible,,infeasible
+formal,instance,,small_w03g0_014dc79a8754bb7f_n6_p2_r0_130000360_130000360_tight,6,tight,infeasible,,infeasible
+formal,instance,,small_w03g0_014dc79a8754bb7f_n6_p2_r1_130000361_130000361_medium,6,medium,infeasible,,infeasible
+formal,instance,,small_w03g0_014dc79a8754bb7f_n6_p2_r1_130000361_130000361_tight,6,tight,infeasible,,infeasible
+formal,instance,,small_w03g0_014dc79a8754bb7f_n8_p2_r0_130000380_130000380_medium,8,medium,infeasible,,infeasible
+formal,instance,,small_w03g0_014dc79a8754bb7f_n8_p2_r0_130000380_130000380_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w04g0_e381839ede7be02c_n6_p2_r0_130000460_130000460_tight,6,tight,infeasible,,infeasible
+formal,instance,,small_w04g0_e381839ede7be02c_n8_p2_r1_130000481_130000481_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w06g0_8fddb6c01f2021aa_n8_p2_r1_130000681_130000681_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w07g0_61aecb3d231778d0_n8_p2_r0_130000780_130000780_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w07g0_61aecb3d231778d0_n8_p2_r1_130000781_130000781_tight,8,tight,infeasible,,infeasible
+formal,instance,,small_w11g0_cb7e2a59dc47a76d_n6_p2_r0_130001160_130001160_tight,6,tight,infeasible,,infeasible
+formal,instance,,small_w12g0_98ae59e348fea923_n6_p2_r1_130001261_130001261_tight,6,tight,infeasible,,infeasible

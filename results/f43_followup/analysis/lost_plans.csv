@@ -1,0 +1,193 @@
+panel,kind,method,m,loss_instances,lost,seed,iid,i,w,g,graph,family,sla,n
+formal,coverage,V3.3,10,7,11,,,,,,,,,
+formal,coverage,RA-MOMA-F150+R1,10,6,11,,,,,,,,,
+formal,coverage,RA-MOMA-F50+R1,10,6,12,,,,,,,,,
+formal,coverage,Longest-First-Search+R1,10,14,25,,,,,,,,,
+formal,coverage,BA-HEFT-Best-of-Three,10,5,5,,,,,,,,,
+formal,coverage,V3.3,20,12,23,,,,,,,,,
+formal,coverage,RA-MOMA-F150+R1,20,10,19,,,,,,,,,
+formal,coverage,RA-MOMA-F50+R1,20,11,21,,,,,,,,,
+formal,coverage,Longest-First-Search+R1,20,23,44,,,,,,,,,
+formal,coverage,BA-HEFT-Best-of-Three,20,11,11,,,,,,,,,
+formal,loss,V3.3,10,,,2101,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,10,,,2102,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,10,,,2101,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,10,,,2102,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,10,,,2102,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103
+formal,loss,V3.3,10,,,2101,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,10,,,2102,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,10,,,2101,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,10,,,2102,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,10,,,2101,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,10,,,2102,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F150+R1,10,,,2101,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F150+R1,10,,,2102,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F150+R1,10,,,2101,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F150+R1,10,,,2101,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F150+R1,10,,,2102,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F150+R1,10,,,2101,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,10,,,2102,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,10,,,2101,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,10,,,2102,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,10,,,2101,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F150+R1,10,,,2102,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F50+R1,10,,,2101,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F50+R1,10,,,2102,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F50+R1,10,,,2101,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,10,,,2102,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,10,,,2101,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,10,,,2102,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,10,,,2101,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,10,,,2102,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,10,,,2101,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,10,,,2102,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,10,,,2101,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F50+R1,10,,,2102,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w00g0_n26_high_medium,7,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w11g0_n47_high_medium,169,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,10,,,2101,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22
+formal,loss,Longest-First-Search+R1,10,,,2102,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22
+formal,loss,BA-HEFT-Best-of-Three,10,,,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,BA-HEFT-Best-of-Three,10,,,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,BA-HEFT-Best-of-Three,10,,,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,BA-HEFT-Best-of-Three,10,,,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,BA-HEFT-Best-of-Three,10,,,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,V3.3,20,,,2101,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,20,,,2102,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,20,,,2101,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,20,,,2102,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,V3.3,20,,,2101,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,V3.3,20,,,2102,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,V3.3,20,,,2101,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103
+formal,loss,V3.3,20,,,2102,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103
+formal,loss,V3.3,20,,,2101,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125
+formal,loss,V3.3,20,,,2102,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125
+formal,loss,V3.3,20,,,2101,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241
+formal,loss,V3.3,20,,,2102,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241
+formal,loss,V3.3,20,,,2101,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,V3.3,20,,,2102,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,V3.3,20,,,2101,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,V3.3,20,,,2102,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,V3.3,20,,,2101,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,20,,,2102,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,20,,,2101,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,20,,,2102,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,20,,,2101,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,V3.3,20,,,2101,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,V3.3,20,,,2102,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,RA-MOMA-F150+R1,20,,,2101,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F150+R1,20,,,2102,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,RA-MOMA-F50+R1,20,,,2101,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,RA-MOMA-F50+R1,20,,,2102,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w00g0_n26_high_medium,7,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w00g0_n26_high_medium,7,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w01g1_n158_high_tight,42,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w01g1_n158_high_tight,42,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w01g2_n235_high_tight,51,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w01g2_n235_high_tight,51,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w07g0_n212_low_tight,126,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w07g0_n212_low_tight,126,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w07g0_n212_high_medium,133,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,medium,212
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w07g0_n212_high_medium,133,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,medium,212
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w09g0_n101_low_tight,144,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w09g0_n101_low_tight,144,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w09g0_n101_medium_medium,148,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w09g0_n101_medium_medium,148,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w09g0_n101_high_medium,151,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w09g0_n101_high_medium,151,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g0_n47_low_medium,163,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g0_n47_high_medium,169,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w11g0_n47_high_medium,169,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g1_n91_low_medium,172,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w11g1_n91_low_medium,172,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,Longest-First-Search+R1,20,,,2101,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22
+formal,loss,Longest-First-Search+R1,20,,,2102,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173
+formal,loss,BA-HEFT-Best-of-Three,20,,,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22

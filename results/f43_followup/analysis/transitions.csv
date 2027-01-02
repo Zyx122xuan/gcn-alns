@@ -1,0 +1,191 @@
+panel,stratum,level,method,m,instances,attempts,kept,lost,gained,failed_both,loss_instances
+formal,all,all,V3.3,10,198,396,364,11,0,21,7
+formal,all,all,RA-MOMA-F150+R1,10,198,396,360,11,0,25,6
+formal,all,all,RA-MOMA-F50+R1,10,198,396,360,12,0,24,6
+formal,all,all,Longest-First-Search+R1,10,198,396,196,25,0,175,14
+formal,all,all,BA-HEFT-Best-of-Three,10,198,198,179,5,0,14,5
+formal,all,all,V3.3,20,198,396,352,23,0,21,12
+formal,all,all,RA-MOMA-F150+R1,20,198,396,352,19,0,25,10
+formal,all,all,RA-MOMA-F50+R1,20,198,396,351,21,0,24,11
+formal,all,all,Longest-First-Search+R1,20,198,396,177,44,0,175,23
+formal,all,all,BA-HEFT-Best-of-Three,20,198,198,173,11,0,14,11
+formal,sla,tight,V3.3,10,66,132,107,10,0,15,6
+formal,sla,tight,RA-MOMA-F150+R1,10,66,132,108,8,0,16,4
+formal,sla,tight,RA-MOMA-F50+R1,10,66,132,108,8,0,16,4
+formal,sla,tight,Longest-First-Search+R1,10,66,132,20,4,0,108,2
+formal,sla,tight,BA-HEFT-Best-of-Three,10,66,66,53,5,0,8,5
+formal,sla,tight,V3.3,20,66,132,96,21,0,15,11
+formal,sla,tight,RA-MOMA-F150+R1,20,66,132,102,14,0,16,7
+formal,sla,tight,RA-MOMA-F50+R1,20,66,132,101,15,0,16,8
+formal,sla,tight,Longest-First-Search+R1,20,66,132,12,12,0,108,6
+formal,sla,tight,BA-HEFT-Best-of-Three,20,66,66,48,10,0,8,10
+formal,sla,medium,V3.3,10,66,132,125,1,0,6,1
+formal,sla,medium,RA-MOMA-F150+R1,10,66,132,120,3,0,9,2
+formal,sla,medium,RA-MOMA-F50+R1,10,66,132,120,4,0,8,2
+formal,sla,medium,Longest-First-Search+R1,10,66,132,47,19,0,66,11
+formal,sla,medium,BA-HEFT-Best-of-Three,10,66,66,60,0,0,6,0
+formal,sla,medium,V3.3,20,66,132,124,2,0,6,1
+formal,sla,medium,RA-MOMA-F150+R1,20,66,132,118,5,0,9,3
+formal,sla,medium,RA-MOMA-F50+R1,20,66,132,118,6,0,8,3
+formal,sla,medium,Longest-First-Search+R1,20,66,132,36,30,0,66,16
+formal,sla,medium,BA-HEFT-Best-of-Three,20,66,66,59,1,0,6,1
+formal,sla,loose,V3.3,10,66,132,132,0,0,0,0
+formal,sla,loose,RA-MOMA-F150+R1,10,66,132,132,0,0,0,0
+formal,sla,loose,RA-MOMA-F50+R1,10,66,132,132,0,0,0,0
+formal,sla,loose,Longest-First-Search+R1,10,66,132,129,2,0,1,1
+formal,sla,loose,BA-HEFT-Best-of-Three,10,66,66,66,0,0,0,0
+formal,sla,loose,V3.3,20,66,132,132,0,0,0,0
+formal,sla,loose,RA-MOMA-F150+R1,20,66,132,132,0,0,0,0
+formal,sla,loose,RA-MOMA-F50+R1,20,66,132,132,0,0,0,0
+formal,sla,loose,Longest-First-Search+R1,20,66,132,129,2,0,1,1
+formal,sla,loose,BA-HEFT-Best-of-Three,20,66,66,66,0,0,0,0
+formal,size,<75,V3.3,10,54,108,91,5,0,12,3
+formal,size,<75,RA-MOMA-F150+R1,10,54,108,92,7,0,9,4
+formal,size,<75,RA-MOMA-F50+R1,10,54,108,92,8,0,8,4
+formal,size,<75,Longest-First-Search+R1,10,54,108,42,13,0,53,8
+formal,size,<75,BA-HEFT-Best-of-Three,10,54,54,45,3,0,6,3
+formal,size,<75,V3.3,20,54,108,86,10,0,12,5
+formal,size,<75,RA-MOMA-F150+R1,20,54,108,88,11,0,9,6
+formal,size,<75,RA-MOMA-F50+R1,20,54,108,89,11,0,8,6
+formal,size,<75,Longest-First-Search+R1,20,54,108,39,16,0,53,9
+formal,size,<75,BA-HEFT-Best-of-Three,20,54,54,43,5,0,6,5
+formal,size,>=75,V3.3,10,144,288,273,6,0,9,4
+formal,size,>=75,RA-MOMA-F150+R1,10,144,288,268,4,0,16,2
+formal,size,>=75,RA-MOMA-F50+R1,10,144,288,268,4,0,16,2
+formal,size,>=75,Longest-First-Search+R1,10,144,288,154,12,0,122,6
+formal,size,>=75,BA-HEFT-Best-of-Three,10,144,144,134,2,0,8,2
+formal,size,>=75,V3.3,20,144,288,266,13,0,9,7
+formal,size,>=75,RA-MOMA-F150+R1,20,144,288,264,8,0,16,4
+formal,size,>=75,RA-MOMA-F50+R1,20,144,288,262,10,0,16,5
+formal,size,>=75,Longest-First-Search+R1,20,144,288,138,28,0,122,14
+formal,size,>=75,BA-HEFT-Best-of-Three,20,144,144,130,6,0,8,6
+formal,family,1000Genome,V3.3,10,27,54,48,4,0,2,2
+formal,family,1000Genome,RA-MOMA-F150+R1,10,27,54,50,2,0,2,1
+formal,family,1000Genome,RA-MOMA-F50+R1,10,27,54,50,2,0,2,1
+formal,family,1000Genome,Longest-First-Search+R1,10,27,54,19,3,0,32,2
+formal,family,1000Genome,BA-HEFT-Best-of-Three,10,27,27,24,2,0,1,2
+formal,family,1000Genome,V3.3,20,27,54,46,6,0,2,3
+formal,family,1000Genome,RA-MOMA-F150+R1,20,27,54,46,6,0,2,3
+formal,family,1000Genome,RA-MOMA-F50+R1,20,27,54,46,6,0,2,3
+formal,family,1000Genome,Longest-First-Search+R1,20,27,54,18,4,0,32,2
+formal,family,1000Genome,BA-HEFT-Best-of-Three,20,27,27,23,3,0,1,3
+formal,family,BLAST,V3.3,10,18,36,17,1,0,18,1
+formal,family,BLAST,RA-MOMA-F150+R1,10,18,36,12,3,0,21,2
+formal,family,BLAST,RA-MOMA-F50+R1,10,18,36,12,4,0,20,2
+formal,family,BLAST,Longest-First-Search+R1,10,18,36,12,5,0,19,3
+formal,family,BLAST,BA-HEFT-Best-of-Three,10,18,18,6,0,0,12,0
+formal,family,BLAST,V3.3,20,18,36,16,2,0,18,1
+formal,family,BLAST,RA-MOMA-F150+R1,20,18,36,12,3,0,21,2
+formal,family,BLAST,RA-MOMA-F50+R1,20,18,36,12,4,0,20,2
+formal,family,BLAST,Longest-First-Search+R1,20,18,36,12,5,0,19,3
+formal,family,BLAST,BA-HEFT-Best-of-Three,20,18,18,6,0,0,12,0
+formal,family,BWA,V3.3,10,9,18,18,0,0,0,0
+formal,family,BWA,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,BWA,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,BWA,Longest-First-Search+R1,10,9,18,18,0,0,0,0
+formal,family,BWA,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,BWA,V3.3,20,9,18,18,0,0,0,0
+formal,family,BWA,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,BWA,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,BWA,Longest-First-Search+R1,20,9,18,18,0,0,0,0
+formal,family,BWA,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0
+formal,family,Cycles,V3.3,10,9,18,18,0,0,0,0
+formal,family,Cycles,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,Cycles,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,Cycles,Longest-First-Search+R1,10,9,18,6,0,0,12,0
+formal,family,Cycles,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,Cycles,V3.3,20,9,18,18,0,0,0,0
+formal,family,Cycles,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,Cycles,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,Cycles,Longest-First-Search+R1,20,9,18,6,0,0,12,0
+formal,family,Cycles,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0
+formal,family,Epigenomics（真实轨迹）,V3.3,10,27,54,54,0,0,0,0
+formal,family,Epigenomics（真实轨迹）,RA-MOMA-F150+R1,10,27,54,54,0,0,0,0
+formal,family,Epigenomics（真实轨迹）,RA-MOMA-F50+R1,10,27,54,54,0,0,0,0
+formal,family,Epigenomics（真实轨迹）,Longest-First-Search+R1,10,27,54,18,0,0,36,0
+formal,family,Epigenomics（真实轨迹）,BA-HEFT-Best-of-Three,10,27,27,27,0,0,0,0
+formal,family,Epigenomics（真实轨迹）,V3.3,20,27,54,50,4,0,0,2
+formal,family,Epigenomics（真实轨迹）,RA-MOMA-F150+R1,20,27,54,54,0,0,0,0
+formal,family,Epigenomics（真实轨迹）,RA-MOMA-F50+R1,20,27,54,52,2,0,0,1
+formal,family,Epigenomics（真实轨迹）,Longest-First-Search+R1,20,27,54,18,0,0,36,0
+formal,family,Epigenomics（真实轨迹）,BA-HEFT-Best-of-Three,20,27,27,25,2,0,0,2
+formal,family,PyPSA-Eur,V3.3,10,27,54,54,0,0,0,0
+formal,family,PyPSA-Eur,RA-MOMA-F150+R1,10,27,54,54,0,0,0,0
+formal,family,PyPSA-Eur,RA-MOMA-F50+R1,10,27,54,54,0,0,0,0
+formal,family,PyPSA-Eur,Longest-First-Search+R1,10,27,54,40,0,0,14,0
+formal,family,PyPSA-Eur,BA-HEFT-Best-of-Three,10,27,27,27,0,0,0,0
+formal,family,PyPSA-Eur,V3.3,20,27,54,54,0,0,0,0
+formal,family,PyPSA-Eur,RA-MOMA-F150+R1,20,27,54,54,0,0,0,0
+formal,family,PyPSA-Eur,RA-MOMA-F50+R1,20,27,54,54,0,0,0,0
+formal,family,PyPSA-Eur,Longest-First-Search+R1,20,27,54,36,4,0,14,2
+formal,family,PyPSA-Eur,BA-HEFT-Best-of-Three,20,27,27,27,0,0,0,0
+formal,family,RASflow,V3.3,10,9,18,18,0,0,0,0
+formal,family,RASflow,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,RASflow,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,RASflow,Longest-First-Search+R1,10,9,18,18,0,0,0,0
+formal,family,RASflow,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,RASflow,V3.3,20,9,18,18,0,0,0,0
+formal,family,RASflow,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,RASflow,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,RASflow,Longest-First-Search+R1,20,9,18,18,0,0,0,0
+formal,family,RASflow,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0
+formal,family,RNASeqStar,V3.3,10,27,54,48,5,0,1,3
+formal,family,RNASeqStar,RA-MOMA-F150+R1,10,27,54,48,4,0,2,2
+formal,family,RNASeqStar,RA-MOMA-F50+R1,10,27,54,48,4,0,2,2
+formal,family,RNASeqStar,Longest-First-Search+R1,10,27,54,22,9,0,23,5
+formal,family,RNASeqStar,BA-HEFT-Best-of-Three,10,27,27,24,2,0,1,2
+formal,family,RNASeqStar,V3.3,20,27,54,44,9,0,1,5
+formal,family,RNASeqStar,RA-MOMA-F150+R1,20,27,54,44,8,0,2,4
+formal,family,RNASeqStar,RA-MOMA-F50+R1,20,27,54,45,7,0,2,4
+formal,family,RNASeqStar,Longest-First-Search+R1,20,27,54,18,13,0,23,7
+formal,family,RNASeqStar,BA-HEFT-Best-of-Three,20,27,27,21,5,0,1,5
+formal,family,SRASearch,V3.3,10,9,18,17,1,0,0,1
+formal,family,SRASearch,RA-MOMA-F150+R1,10,9,18,16,2,0,0,1
+formal,family,SRASearch,RA-MOMA-F50+R1,10,9,18,16,2,0,0,1
+formal,family,SRASearch,Longest-First-Search+R1,10,9,18,3,2,0,13,1
+formal,family,SRASearch,BA-HEFT-Best-of-Three,10,9,9,8,1,0,0,1
+formal,family,SRASearch,V3.3,20,9,18,16,2,0,0,1
+formal,family,SRASearch,RA-MOMA-F150+R1,20,9,18,16,2,0,0,1
+formal,family,SRASearch,RA-MOMA-F50+R1,20,9,18,16,2,0,0,1
+formal,family,SRASearch,Longest-First-Search+R1,20,9,18,3,2,0,13,1
+formal,family,SRASearch,BA-HEFT-Best-of-Three,20,9,9,8,1,0,0,1
+formal,family,nf-core airrflow,V3.3,10,9,18,18,0,0,0,0
+formal,family,nf-core airrflow,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core airrflow,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core airrflow,Longest-First-Search+R1,10,9,18,14,4,0,0,2
+formal,family,nf-core airrflow,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,nf-core airrflow,V3.3,20,9,18,18,0,0,0,0
+formal,family,nf-core airrflow,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core airrflow,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core airrflow,Longest-First-Search+R1,20,9,18,10,8,0,0,4
+formal,family,nf-core airrflow,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0
+formal,family,nf-core mag,V3.3,10,9,18,18,0,0,0,0
+formal,family,nf-core mag,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core mag,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core mag,Longest-First-Search+R1,10,9,18,6,0,0,12,0
+formal,family,nf-core mag,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,nf-core mag,V3.3,20,9,18,18,0,0,0,0
+formal,family,nf-core mag,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core mag,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core mag,Longest-First-Search+R1,20,9,18,6,0,0,12,0
+formal,family,nf-core mag,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0
+formal,family,nf-core rnaseq,V3.3,10,9,18,18,0,0,0,0
+formal,family,nf-core rnaseq,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core rnaseq,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core rnaseq,Longest-First-Search+R1,10,9,18,14,0,0,4,0
+formal,family,nf-core rnaseq,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,nf-core rnaseq,V3.3,20,9,18,18,0,0,0,0
+formal,family,nf-core rnaseq,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core rnaseq,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core rnaseq,Longest-First-Search+R1,20,9,18,8,6,0,4,3
+formal,family,nf-core rnaseq,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0
+formal,family,nf-core sarek,V3.3,10,9,18,18,0,0,0,0
+formal,family,nf-core sarek,RA-MOMA-F150+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core sarek,RA-MOMA-F50+R1,10,9,18,18,0,0,0,0
+formal,family,nf-core sarek,Longest-First-Search+R1,10,9,18,6,2,0,10,1
+formal,family,nf-core sarek,BA-HEFT-Best-of-Three,10,9,9,9,0,0,0,0
+formal,family,nf-core sarek,V3.3,20,9,18,18,0,0,0,0
+formal,family,nf-core sarek,RA-MOMA-F150+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core sarek,RA-MOMA-F50+R1,20,9,18,18,0,0,0,0
+formal,family,nf-core sarek,Longest-First-Search+R1,20,9,18,6,2,0,10,1
+formal,family,nf-core sarek,BA-HEFT-Best-of-Three,20,9,9,9,0,0,0,0

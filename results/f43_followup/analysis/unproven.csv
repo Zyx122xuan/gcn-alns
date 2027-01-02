@@ -1,0 +1,9 @@
+panel,kind,count,iid,n,sla,status,cost,category
+formal,coverage,7,,,,,,
+formal,instance,,small_w04g0_e381839ede7be02c_n8_p2_r0_130000480_130000480_loose,8,loose,timeout,,unproven
+formal,instance,,small_w04g0_e381839ede7be02c_n8_p2_r1_130000481_130000481_medium,8,medium,timeout,,unproven
+formal,instance,,small_w05g0_9f2652a20892a197_n8_p2_r0_130000580_130000580_tight,8,tight,timeout,,unproven
+formal,instance,,small_w06g0_8fddb6c01f2021aa_n8_p2_r0_130000680_130000680_tight,8,tight,timeout,176.35611868240042,unproven
+formal,instance,,small_w07g0_61aecb3d231778d0_n6_p2_r1_130000761_130000761_medium,6,medium,timeout,87.41817659428845,unproven
+formal,instance,,small_w08g0_8e9e98b6c86c3a1a_n6_p2_r1_130000861_130000861_tight,6,tight,timeout,,unproven
+formal,instance,,small_w12g0_98ae59e348fea923_n8_p2_r0_130001280_130001280_tight,8,tight,timeout,1921.3489623825144,unproven

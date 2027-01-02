@@ -1,0 +1,961 @@
+panel,kind,count,iid,i,w,g,graph,family,sla,n,m,method,seed
+formal,coverage,959,,,,,,,,,,,
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,V3.3,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,V3.3,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,V3.3,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,V3.3,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_tight,0,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g0_n26_low_medium,1,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_medium,1,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_medium,1,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_medium,1,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_low_medium,1,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_low_medium,1,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,V3.3,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,V3.3,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,V3.3,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,V3.3,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_tight,3,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_medium_medium,4,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_high_tight,6,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_high_tight,6,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_high_tight,6,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_high_tight,6,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_high_tight,6,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_high_tight,6,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,tight,26,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_high_medium,7,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g0_n26_high_medium,7,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g0_n26_high_medium,7,0,0,streamflow/1000genome-streamflow-001.json,1000Genome,medium,26,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_low_tight,9,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_low_tight,9,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_low_tight,9,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_low_tight,9,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_low_tight,9,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_low_tight,9,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_low_medium,10,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_low_medium,10,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_low_medium,10,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_low_medium,10,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_low_medium,10,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_low_medium,10,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,V3.3,2101
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,V3.3,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_tight,12,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g1_n156_medium_medium,13,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_medium,13,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_medium,13,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_medium,13,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_medium_medium,13,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_medium_medium,13,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_high_tight,15,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_high_tight,15,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_high_tight,15,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_high_tight,15,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_high_tight,15,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_high_tight,15,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,tight,156,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_high_medium,16,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_high_medium,16,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_high_medium,16,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_high_medium,16,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g1_n156_high_medium,16,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g1_n156_high_medium,16,0,1,pegasus/1000genome/1000genome-chameleon-6ch-100k-001.json,1000Genome,medium,156,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_low_tight,18,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_low_tight,18,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_low_tight,18,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_low_tight,18,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_low_tight,18,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_low_tight,18,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_low_medium,19,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_low_medium,19,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_low_medium,19,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_low_medium,19,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_low_medium,19,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_low_medium,19,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_medium_tight,21,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_medium_tight,21,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_medium_tight,21,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_medium_tight,21,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_medium_tight,21,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_medium_tight,21,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_medium_medium,22,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_medium_medium,22,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_medium_medium,22,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_medium_medium,22,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_medium_medium,22,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_medium_medium,22,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,V3.3,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,V3.3,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,V3.3,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,V3.3,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,V3.3,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,V3.3,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_tight,24,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,tight,208,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w00g2_n208_high_medium,25,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_medium,25,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_medium,25,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_medium,25,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w00g2_n208_high_medium,25,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w00g2_n208_high_medium,25,0,2,pegasus/1000genome/1000genome-chameleon-8ch-100k-001.json,1000Genome,medium,208,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_low_tight,27,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_low_tight,27,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_low_tight,27,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_low_tight,27,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_low_tight,27,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_low_tight,27,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_medium_tight,30,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_medium_tight,30,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_medium_tight,30,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_medium_tight,30,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_medium_tight,30,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_medium_tight,30,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_high_tight,33,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_high_tight,33,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_high_tight,33,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_high_tight,33,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g0_n70_high_tight,33,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g0_n70_high_tight,33,1,0,snakemake/PyPSA-Eur/pypsa-eur-d07-h01-c005-n004.json,PyPSA-Eur,tight,70,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_low_tight,36,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_low_tight,36,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_low_tight,36,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_low_tight,36,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_low_tight,36,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_low_tight,36,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_medium_tight,39,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_medium_tight,39,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_medium_tight,39,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_medium_tight,39,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_medium_tight,39,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_medium_tight,39,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g1_n158_high_tight,42,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g1_n158_high_tight,42,1,1,snakemake/PyPSA-Eur/pypsa-eur-d31-h01-c005-n012.json,PyPSA-Eur,tight,158,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_low_tight,45,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_low_tight,45,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_low_tight,45,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_low_tight,45,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_low_tight,45,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_low_tight,45,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_medium_tight,48,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_medium_tight,48,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_medium_tight,48,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_medium_tight,48,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_medium_tight,48,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_medium_tight,48,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w01g2_n235_high_tight,51,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w01g2_n235_high_tight,51,1,2,snakemake/PyPSA-Eur/pypsa-eur-d07-h24-c005-n019.json,PyPSA-Eur,tight,235,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_tight,63,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_low_medium,64,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_tight,66,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_medium_medium,67,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_tight,69,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,tight,43,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,V3.3,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,V3.3,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g0_n43_high_medium,70,3,0,makeflow/blast/blast-chameleon-small-001.json,BLAST,medium,43,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_tight,72,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_low_medium,73,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_tight,75,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_medium_medium,76,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,V3.3,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,V3.3,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_tight,78,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,tight,103,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w03g1_n103_high_medium,79,3,1,makeflow/blast/blast-chameleon-large-001.json,BLAST,medium,103,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w05g0_n134_low_tight,90,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_low_tight,90,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_low_tight,90,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_low_tight,90,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_low_tight,90,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_low_tight,90,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_low_medium,91,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_low_medium,91,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_low_medium,91,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_low_medium,91,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_low_medium,91,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_low_medium,91,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_medium_tight,93,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_medium_tight,93,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_medium_tight,93,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_medium_tight,93,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_medium_tight,93,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_medium_tight,93,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_medium_medium,94,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_medium_medium,94,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_medium_medium,94,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_medium_medium,94,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_medium_medium,94,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_medium_medium,94,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_high_tight,96,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_high_tight,96,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_high_tight,96,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_high_tight,96,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_high_tight,96,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_high_tight,96,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,tight,134,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_high_medium,97,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_high_medium,97,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_high_medium,97,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_high_medium,97,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w05g0_n134_high_medium,97,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w05g0_n134_high_medium,97,5,0,pegasus/cycles/cycles-chameleon-1l-2c-9p-001.json,Cycles,medium,134,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_low_tight,99,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_low_tight,99,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_low_tight,99,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_low_tight,99,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_low_tight,99,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_low_tight,99,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_low_medium,100,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_low_medium,100,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_low_medium,100,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_low_medium,100,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_low_medium,100,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_low_medium,100,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_medium_tight,102,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_medium_tight,102,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_medium_tight,102,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_medium_tight,102,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_medium_tight,102,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_medium_tight,102,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_medium_medium,103,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_medium_medium,103,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_medium_medium,103,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_medium_medium,103,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_medium_medium,103,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_medium_medium,103,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_high_tight,105,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_high_tight,105,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_high_tight,105,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_high_tight,105,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_high_tight,105,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_high_tight,105,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,73,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_high_medium,106,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_high_medium,106,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_high_medium,106,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_high_medium,106,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g0_n73_high_medium,106,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g0_n73_high_medium,106,6,0,pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,73,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,V3.3,2101
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,V3.3,2102
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_low_tight,108,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w06g1_n125_low_medium,109,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_low_medium,109,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_low_medium,109,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_low_medium,109,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_low_medium,109,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_low_medium,109,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_medium_tight,111,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_medium_tight,111,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_medium_tight,111,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_medium_tight,111,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_medium_tight,111,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_medium_tight,111,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_medium_medium,112,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_medium_medium,112,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_medium_medium,112,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_medium_medium,112,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_medium_medium,112,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_medium_medium,112,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_high_tight,114,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_high_tight,114,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_high_tight,114,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_high_tight,114,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_high_tight,114,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_high_tight,114,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,tight,125,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_high_medium,115,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_high_medium,115,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_high_medium,115,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_high_medium,115,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g1_n125_high_medium,115,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g1_n125_high_medium,115,6,1,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-100k-001.json,Epigenomics（真实轨迹）,medium,125,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_low_tight,117,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_low_tight,117,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_low_tight,117,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_low_tight,117,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_low_tight,117,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_low_tight,117,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_low_medium,118,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_low_medium,118,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_low_medium,118,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_low_medium,118,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_low_medium,118,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_low_medium,118,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_medium_tight,120,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_medium_tight,120,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_medium_tight,120,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_medium_tight,120,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_medium_tight,120,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_medium_tight,120,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_medium_medium,121,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_medium_medium,121,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_medium_medium,121,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_medium_medium,121,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_medium_medium,121,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_medium_medium,121,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,V3.3,2101
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,V3.3,2102
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_tight,123,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,tight,241,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w06g2_n241_high_medium,124,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_medium,124,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_medium,124,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_medium,124,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w06g2_n241_high_medium,124,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w06g2_n241_high_medium,124,6,2,pegasus/epigenomics/epigenomics-chameleon-ilmn-1seq-50k-001.json,Epigenomics（真实轨迹）,medium,241,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w07g0_n212_low_tight,126,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w07g0_n212_low_tight,126,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w07g0_n212_medium_tight,129,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w07g0_n212_high_tight,132,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,tight,212,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w07g0_n212_high_medium,133,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,medium,212,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w07g0_n212_high_medium,133,7,0,nextflow/legacy/airrflow-dirt02-001.json,nf-core airrflow,medium,212,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_low_tight,135,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_low_tight,135,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_low_tight,135,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_low_tight,135,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_low_tight,135,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_low_tight,135,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_low_medium,136,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_low_medium,136,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_low_medium,136,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_low_medium,136,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_low_medium,136,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_low_medium,136,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_medium_tight,138,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_medium_tight,138,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_medium_tight,138,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_medium_tight,138,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_medium_tight,138,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_medium_tight,138,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_medium_medium,139,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_medium_medium,139,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_medium_medium,139,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_medium_medium,139,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_medium_medium,139,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_medium_medium,139,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_high_tight,141,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_high_tight,141,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_high_tight,141,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_high_tight,141,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_high_tight,141,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_high_tight,141,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,tight,157,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_high_medium,142,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_high_medium,142,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_high_medium,142,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_high_medium,142,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w08g0_n157_high_medium,142,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w08g0_n157_high_medium,142,8,0,nextflow/legacy/mag-dirt02-001.json,nf-core mag,medium,157,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_low_tight,144,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_low_tight,144,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_medium_tight,147,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_medium_tight,147,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_medium_tight,147,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_medium_tight,147,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_medium_tight,147,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_medium_tight,147,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_medium_medium,148,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_medium_medium,148,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_high_tight,150,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_high_tight,150,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_high_tight,150,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_high_tight,150,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_high_tight,150,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_high_tight,150,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,tight,101,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w09g0_n101_high_medium,151,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w09g0_n101_high_medium,151,9,0,nextflow/ro-crate/rnaseq-gse110004-disco-001.json,nf-core rnaseq,medium,101,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_low_tight,153,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_low_tight,153,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_low_tight,153,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_low_tight,153,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_low_tight,153,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_low_tight,153,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_low_medium,154,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_medium_tight,156,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_medium_tight,156,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_medium_tight,156,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_medium_tight,156,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_medium_tight,156,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_medium_tight,156,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_medium_medium,157,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_medium_medium,157,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_medium_medium,157,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_medium_medium,157,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_medium_medium,157,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_medium_medium,157,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_high_tight,159,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_high_tight,159,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_high_tight,159,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_high_tight,159,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_high_tight,159,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_high_tight,159,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,tight,164,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_high_medium,160,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_high_medium,160,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_high_medium,160,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_high_medium,160,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w10g0_n164_high_medium,160,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w10g0_n164_high_medium,160,10,0,nextflow/ro-crate/sarek_somatic/sarek_somatic_w1_t01.json,nf-core sarek,medium,164,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,V3.3,2101
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,V3.3,2102
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_low_tight,162,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g0_n47_low_medium,163,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_low_medium,163,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_low_medium,163,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_low_medium,163,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_medium_tight,165,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_medium_tight,165,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_medium_tight,165,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_medium_tight,165,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_medium_tight,165,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_medium_tight,165,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_medium_medium,166,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,V3.3,2101
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,V3.3,2102
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g0_n47_high_tight,168,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,tight,47,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g0_n47_high_medium,169,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_medium,169,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g0_n47_high_medium,169,11,0,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_4sample_notrim_pca_1contrast_default.json,RNASeqStar,medium,47,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_low_tight,171,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_low_tight,171,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_low_tight,171,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_low_tight,171,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_low_tight,171,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_low_tight,171,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_low_medium,172,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_low_medium,172,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_medium_tight,174,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_medium_tight,174,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_medium_tight,174,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_medium_tight,174,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_medium_tight,174,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_medium_tight,174,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_medium_medium,175,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_high_tight,177,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_high_tight,177,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_high_tight,177,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_high_tight,177,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_high_tight,177,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_high_tight,177,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,tight,91,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_high_medium,178,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_high_medium,178,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_high_medium,178,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_high_medium,178,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g1_n91_high_medium,178,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g1_n91_high_medium,178,11,1,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_8sample_trim_pca_1contrast_default.json,RNASeqStar,medium,91,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,V3.3,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,V3.3,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_tight,180,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_low_medium,181,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,V3.3,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,V3.3,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_tight,183,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_medium_medium,184,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,0,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,V3.3,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,V3.3,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,V3.3,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_tight,186,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,tight,173,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w11g2_n173_high_medium,187,11,2,snakemake/rna-seq-star-deseq2/rna-seq-star-deseq2_16sample_trim_pca_2contrast_additive.json,RNASeqStar,medium,173,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w12g0_n22_low_tight,189,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_low_tight,189,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_tight,189,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_low_tight,189,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_tight,189,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_low_tight,189,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_medium,190,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_low_medium,190,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_medium,190,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_low_medium,190,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_medium,190,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_low_medium,190,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_loose,191,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_loose,191,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_low_loose,191,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_medium_tight,192,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_medium_tight,192,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_medium_tight,192,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_medium_tight,192,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_medium_tight,192,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_medium_tight,192,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_medium_medium,193,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_medium_medium,193,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_medium_medium,193,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_medium_medium,193,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_medium_medium,193,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_medium_medium,193,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,V3.3,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,10,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,V3.3,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,V3.3,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,RA-MOMA-F150+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,RA-MOMA-F150+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,RA-MOMA-F50+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,RA-MOMA-F50+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_tight,195,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,tight,22,20,BA-HEFT-Best-of-Three,
+formal,failure,,f43formal_w12g0_n22_high_medium,196,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,0,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_medium,196,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,0,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_medium,196,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_medium,196,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_medium,196,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_medium,196,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,medium,22,20,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,10,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,10,Longest-First-Search+R1,2102
+formal,failure,,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,20,Longest-First-Search+R1,2101
+formal,failure,,f43formal_w12g0_n22_high_loose,197,12,0,pegasus/srasearch/srasearch-chameleon-10a-001.json,SRASearch,loose,22,20,Longest-First-Search+R1,2102

@@ -1,0 +1,58 @@
+panel,stratum,level,m,included,instances,runs
+formal,all,all,0,True,198,1782
+formal,all,all,10,True,198,1782
+formal,all,all,20,True,198,1782
+formal,sla,tight,0,True,66,594
+formal,sla,tight,10,True,66,594
+formal,sla,tight,20,True,66,594
+formal,sla,medium,0,True,66,594
+formal,sla,medium,10,True,66,594
+formal,sla,medium,20,True,66,594
+formal,sla,loose,0,True,66,594
+formal,sla,loose,10,True,66,594
+formal,sla,loose,20,True,66,594
+formal,size,<75,0,True,54,486
+formal,size,<75,10,True,54,486
+formal,size,<75,20,True,54,486
+formal,size,>=75,0,True,144,1296
+formal,size,>=75,10,True,144,1296
+formal,size,>=75,20,True,144,1296
+formal,family,1000Genome,0,True,27,243
+formal,family,1000Genome,10,True,27,243
+formal,family,1000Genome,20,True,27,243
+formal,family,BLAST,0,True,18,162
+formal,family,BLAST,10,True,18,162
+formal,family,BLAST,20,True,18,162
+formal,family,BWA,0,True,9,81
+formal,family,BWA,10,True,9,81
+formal,family,BWA,20,True,9,81
+formal,family,Cycles,0,True,9,81
+formal,family,Cycles,10,True,9,81
+formal,family,Cycles,20,True,9,81
+formal,family,Epigenomics（真实轨迹）,0,True,27,243
+formal,family,Epigenomics（真实轨迹）,10,True,27,243
+formal,family,Epigenomics（真实轨迹）,20,True,27,243
+formal,family,PyPSA-Eur,0,True,27,243
+formal,family,PyPSA-Eur,10,True,27,243
+formal,family,PyPSA-Eur,20,True,27,243
+formal,family,RASflow,0,True,9,81
+formal,family,RASflow,10,True,9,81
+formal,family,RASflow,20,True,9,81
+formal,family,RNASeqStar,0,True,27,243
+formal,family,RNASeqStar,10,True,27,243
+formal,family,RNASeqStar,20,True,27,243
+formal,family,SRASearch,0,True,9,81
+formal,family,SRASearch,10,True,9,81
+formal,family,SRASearch,20,True,9,81
+formal,family,nf-core airrflow,0,True,9,81
+formal,family,nf-core airrflow,10,True,9,81
+formal,family,nf-core airrflow,20,True,9,81
+formal,family,nf-core mag,0,True,9,81
+formal,family,nf-core mag,10,True,9,81
+formal,family,nf-core mag,20,True,9,81
+formal,family,nf-core rnaseq,0,True,9,81
+formal,family,nf-core rnaseq,10,True,9,81
+formal,family,nf-core rnaseq,20,True,9,81
+formal,family,nf-core sarek,0,True,9,81
+formal,family,nf-core sarek,10,True,9,81
+formal,family,nf-core sarek,20,True,9,81

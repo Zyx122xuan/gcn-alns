@@ -1,0 +1,13 @@
+panel,n,sla,instances,optimal,infeasible,unproven
+formal,all,all,156,134,15,7
+formal,all,tight,52,36,12,4
+formal,all,medium,52,47,3,2
+formal,all,loose,52,51,0,1
+formal,6,all,78,69,7,2
+formal,6,tight,26,20,5,1
+formal,6,medium,26,23,2,1
+formal,6,loose,26,26,0,0
+formal,8,all,78,65,8,5
+formal,8,tight,26,16,7,3
+formal,8,medium,26,24,1,1
+formal,8,loose,26,25,0,1
